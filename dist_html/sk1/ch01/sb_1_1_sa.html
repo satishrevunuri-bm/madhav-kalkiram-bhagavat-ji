@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>प्रथमोऽध्यायः: मुनीनां प्रश्नाः - प्रथमः स्कन्धः: सृष्टिः | Śrīmad Bhāgavata Mahāpurāṇa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      background-color: #fdfbf7;
+      color: #292524;
+      scroll-behavior: smooth;
+    }
+    .font-sanskrit {
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+    }
+    .font-title {
+      font-family: 'Cinzel', serif;
+    }
+    .pancharangi-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        #ffffff 0%, #ffffff 20%,
+        #dc2626 20%, #dc2626 40%,
+        #eab308 40%, #eab308 60%,
+        #16a34a 60%, #16a34a 80%,
+        #0284c7 80%, #0284c7 100%
+      );
+    }
+    /* Hide scrollbar on verse quick-jump pill bar */
+    .sticky-pills::-webkit-scrollbar {
+      display: none !important;
+      height: 0 !important;
+      width: 0 !important;
+    }
+    .sticky-pills {
+      -ms-overflow-style: none !important;
+      scrollbar-width: none !important;
+    }
+
+    /* Reading Mode Segmented Capsule */
+    .mode-pill {
+      border: none !important;
+      background: transparent;
+      color: #57534e; /* stone-600 */
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+    .mode-pill:hover:not(.active) {
+      color: #78350f; /* amber-900 */
+      background: rgba(255, 255, 255, 0.6);
+    }
+    .mode-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(217, 119, 6, 0.35);
+    }
+
+    /* Verse Number Pill Highlighting */
+    .verse-pill {
+      transition: all 0.15s ease;
+    }
+    .verse-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      border-color: #b45309 !important; /* amber-700 */
+      font-weight: 700 !important;
+      transform: scale(1.1);
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Reading Mode Visibility Rules */
+    /* Mode: Shlokas Only (Chanting / Parayana) */
+    body[data-mode="shloka"] .verse-synonyms,
+    body[data-mode="shloka"] .verse-translation {
+      display: none !important;
+    }
+    body[data-mode="shloka"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="shloka"] .verse-iast {
+      margin-bottom: 0.5rem !important;
+    }
+
+    /* Mode: Meaning Only (Continuous Reading) */
+    body[data-mode="meaning"] .verse-sanskrit,
+    body[data-mode="meaning"] .verse-devanagari,
+    body[data-mode="meaning"] .verse-iast,
+    body[data-mode="meaning"] .verse-synonyms {
+      display: none !important;
+    }
+    body[data-mode="meaning"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="meaning"] .translation-label {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-amber-900" data-mode="all">
+
+  <!-- Top Decorative Pancharangi Line -->
+  <div class="pancharangi-bar sticky top-0 z-30"></div>
+
+  <!-- Header Section -->
+  <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
+    <!-- Badges -->
+    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
+        🕉️ प्रथमः स्कन्धः · सृष्टिः (अधिकार-लीला)
+      </span>
+      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+        प्रथमोऽध्यायः · 23 श्लोकाः
+      </span>
+    </div>
+
+    <!-- Main Headings -->
+    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
+      प्रथमोऽध्यायः: मुनीनां प्रश्नाः
+    </h1>
+    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
+      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
+    </p>
+
+    <!-- Chapter Overview Box -->
+    <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
+      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+        </svg>
+        <span>अध्यायस्य सिंहावलोकनम्</span>
+      </div>
+      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+        नैमिषारण्ये पवित्रे दिव्यवने कुलपतिना शौनकेन प्रमुखाः पूज्या मुनयः लोककल्याणार्थं सहस्रवर्षीयं सत्रं कुर्वन्ति स्म। पूज्यं श्रीलसूतगोस्वामिनं महतादरेण नमस्कृत्य, ते मानवानां परमश्रेयसः, सर्वेषां प्रकटितशास्त्राणां सारस्य, भगवतः श्रीकृष्णस्य दिव्यप्राकट्यस्य परमप्रयोजनस्य, तथा भगवतः स्वपरमधामगमनोत्तरं धर्मस्य शाश्वताश्रयस्य विषये षट् मौलिकान् दार्शनिकान् प्रश्नान् उपस्थापयामासुः।
+      </p>
+    </div>
+  </header>
+
+  <!-- Sticky Controls Bar: Unified Segmented View Modes & Verse Navigation -->
+  <nav class="sticky top-1 z-20 bg-[#fdfbf7]/95 backdrop-blur-md border-y border-amber-200/80 py-2 px-3 sm:px-6 shadow-xs">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4">
+      
+      <!-- 1. Reading Mode Segmented Capsule -->
+      <div class="inline-flex items-center p-0.5 bg-stone-200/60 rounded-full border border-stone-300/70 shadow-2xs shrink-0">
+        <button type="button" id="btn-mode-all" onclick="setReadingMode('all')"
+                class="mode-pill active px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          सर्वम्
+        </button>
+        <button type="button" id="btn-mode-shloka" onclick="setReadingMode('shloka')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📿 श्लोकाः
+        </button>
+        <button type="button" id="btn-mode-meaning" onclick="setReadingMode('meaning')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📖 अर्थः
+        </button>
+      </div>
+
+      <!-- Subtle Divider on Tablet/Desktop -->
+      <div class="hidden sm:block h-6 w-px bg-amber-200/80 shrink-0"></div>
+
+      <!-- 2. Sticky Verse Quick-Jump Pills (No scrollbar line, clean centered layout) -->
+      <div class="flex items-center gap-1.5 overflow-hidden w-full sm:w-auto min-w-0 justify-center">
+        <span class="text-2xs font-bold text-stone-500 uppercase tracking-wider shrink-0 pl-1">श्लोकाः:</span>
+        <div id="sticky-pills-bar" class="sticky-pills flex items-center gap-1.5 overflow-x-auto py-1 px-1 scroll-smooth">
+          
+          <a href="#verse-1"
+             id="pill-verse-1"
+             onclick="setActivePillManual(1)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            1
+          </a>
+          
+          <a href="#verse-2"
+             id="pill-verse-2"
+             onclick="setActivePillManual(2)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            2
+          </a>
+          
+          <a href="#verse-3"
+             id="pill-verse-3"
+             onclick="setActivePillManual(3)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            3
+          </a>
+          
+          <a href="#verse-4"
+             id="pill-verse-4"
+             onclick="setActivePillManual(4)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            4
+          </a>
+          
+          <a href="#verse-5"
+             id="pill-verse-5"
+             onclick="setActivePillManual(5)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            5
+          </a>
+          
+          <a href="#verse-6"
+             id="pill-verse-6"
+             onclick="setActivePillManual(6)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            6
+          </a>
+          
+          <a href="#verse-7"
+             id="pill-verse-7"
+             onclick="setActivePillManual(7)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            7
+          </a>
+          
+          <a href="#verse-8"
+             id="pill-verse-8"
+             onclick="setActivePillManual(8)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            8
+          </a>
+          
+          <a href="#verse-9"
+             id="pill-verse-9"
+             onclick="setActivePillManual(9)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            9
+          </a>
+          
+          <a href="#verse-10"
+             id="pill-verse-10"
+             onclick="setActivePillManual(10)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            10
+          </a>
+          
+          <a href="#verse-11"
+             id="pill-verse-11"
+             onclick="setActivePillManual(11)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            11
+          </a>
+          
+          <a href="#verse-12"
+             id="pill-verse-12"
+             onclick="setActivePillManual(12)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            12
+          </a>
+          
+          <a href="#verse-13"
+             id="pill-verse-13"
+             onclick="setActivePillManual(13)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            13
+          </a>
+          
+          <a href="#verse-14"
+             id="pill-verse-14"
+             onclick="setActivePillManual(14)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            14
+          </a>
+          
+          <a href="#verse-15"
+             id="pill-verse-15"
+             onclick="setActivePillManual(15)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            15
+          </a>
+          
+          <a href="#verse-16"
+             id="pill-verse-16"
+             onclick="setActivePillManual(16)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            16
+          </a>
+          
+          <a href="#verse-17"
+             id="pill-verse-17"
+             onclick="setActivePillManual(17)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            17
+          </a>
+          
+          <a href="#verse-18"
+             id="pill-verse-18"
+             onclick="setActivePillManual(18)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            18
+          </a>
+          
+          <a href="#verse-19"
+             id="pill-verse-19"
+             onclick="setActivePillManual(19)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            19
+          </a>
+          
+          <a href="#verse-20"
+             id="pill-verse-20"
+             onclick="setActivePillManual(20)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            20
+          </a>
+          
+          <a href="#verse-21"
+             id="pill-verse-21"
+             onclick="setActivePillManual(21)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            21
+          </a>
+          
+          <a href="#verse-22"
+             id="pill-verse-22"
+             onclick="setActivePillManual(22)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            22
+          </a>
+          
+          <a href="#verse-23"
+             id="pill-verse-23"
+             onclick="setActivePillManual(23)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            23
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Main Content: Verse Cards -->
+  <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-6 space-y-6">
+    
+    
+    <article id="verse-1" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 1
+        </span>
+        <a href="#verse-1" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 1">
+          #1
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
+तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
+तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
+धाम्ना स्वेन सदा निरस्तकुहकं सत्यं परं धीमहि ॥ 1 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        ॐ—हे परमब्रह्मन्; नमः—सभक्तिप्रणामाः विनम्रसमर्पणं च; भगवते—भगवते, सर्वप्रेममयाय परमेश्वराय; वासुदेवाय—श्रीवासुदेवाय (श्रीकृष्णाय, सर्वसृष्टेरन्तर्यामिणे आत्मने); जन्मादि—सृष्टिः, स्थितिः, संहारश्च; अस्य—अस्य ब्रह्माण्डस्य; यतः—यस्मात्; अन्वयात्—साक्षात् (चेतनकारणरूपेण); इतरतः—परम्परया (प्राकृतिकतत्त्वैः); च—च; अर्थेषु—सर्वेषु व्यक्ततत्त्वेषु; अभिज्ञः—सर्वज्ञः सर्वदा ज्ञातृश्च; स्वराट्—पूर्णतया स्वयंप्रकाशः स्वतन्त्रश्च; तेने—प्रकाशितवान्; ब्रह्म—पवित्रं वैदिकं ज्ञानम्; हृदा—हृदयेन; यः—यः; आदिकवये—ब्रह्मणे; मुह्यन्ति—भ्रमं प्राप्नुवन्ति; यत्—यस्मिन् विषये; सूरयः—महाऋषयः देवगणाश्च; तेजोवारिमृदाम्—तेजसः (प्रकाशस्य), जलस्य, मृत्तिकायाश्च; यथा—यथा; विनिमयः—परस्परारोपः भ्रमश्च (यथा मरुभूमौ मृगतृष्णा, स्फटिकभूमौ जलभ्रमः); यत्र—यत्र; त्रिसर्गः—त्रिगुणात्मकः भौतिकसृष्टिः; अमृषा—सत्यवत् भासते, यद्यपि अनित्यः; धाम्ना—स्वकीयदिव्यधाम्ना दिव्यतेजसा च; स्वेन—स्वेन; सदा—सदा; निरस्तकुहकम्—सर्वदा सर्वभ्रमं निराकुर्वन्तम्; सत्यं परम्—परमं सत्यम् (साक्षात् परब्रह्म); धीमहि—वयं ध्यायामः।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          ॐ। सप्रश्रयं सद्भक्तिं च वयं भगवते श्रीवासुदेवाय विनम्रप्रणामाञ्जलिं समर्पयामः। वयं तं परमं, परं सत्यं ध्यायामः—यस्मात् अस्य व्यक्तब्रह्माण्डस्य सृष्टिः, स्थितिः, संहारश्च प्रभवति। सः सर्वेषु विद्यमानेषु तत्त्वेषु साक्षात् परम्परया च अभिज्ञः, सदा स्वयंप्रकाशः पूर्णतया स्वतन्त्रश्च अस्ति। स एव सः यः हृदयेन आदिकवये ब्रह्मणे पवित्रं वैदिकं ज्ञानं प्रकाशितवान्—यद् रहस्यं प्रज्ञावत्तमसूरान् देवगणांश्चापि मोहयति। यथा तेजः, जलं, मृत्तिका च परस्परं भ्रमान् जनयन्ति—यथा मरुभूमौ जलस्य मृगतृष्णा, अथवा स्फटिकभूमौ जलभ्रमः—तथैव एषा त्रिगुणात्मिका भौतिकसृष्टिः तस्य दिव्यसद्भावेन सत्यतया च एव सत्यवत् भासते। स्वेन स्वयंप्रकाशेन दिव्यधाम्ना सदा प्रतिष्ठितं, सर्वं लौकिकं भ्रमं नित्यं निराकुर्वन्तं—तं परमं सत्यं (साक्षात् परब्रह्म) वयं ध्यायामः।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-2" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 2
+        </span>
+        <a href="#verse-2" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 2">
+          #2
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
+वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
+श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
+सद्यो हृद्यवरुध्यतेऽत्र कृतिभिः शुश्रूषोभिस्तत्क्षणात् ॥ 2 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        धर्मः—शुद्धः आध्यात्मिकधर्मः; प्रोज्झित—पूर्णतया परित्यक्तः निरस्तश्च; कैतवः—छलेन, लौकिकाभिलाषेण, मोक्षेच्छया वा प्रेरितः; अत्र—अस्मिन् (अस्मिन् शास्त्रे); परमः—परमः विशुद्धश्च; निर्मत्सराणाम्—ईर्ष्यारहितानाम्; सताम्—सज्जनानां शुद्धहृदयानां च; वेद्यम्—ज्ञातुं योग्यं ज्ञेयं च; वास्तवम्—सत्यं शाश्वतं च; अत्र—अस्मिन्; वस्तु—परमं तत्त्वम्; शिवदम्—परमं मङ्गलं कृपां च प्रदातारम्; तापत्रयोन्मूलनम्—त्रिविधदुःखानां समूलनाशकम्; श्रीमद्भागवते—श्रीमद्भागवत महापुराणे; महामुनिकृते—पूज्येन महर्षिणा वेदव्यासेन विरचिते; किं वा—किं प्रयोजनम्; परैः—अन्यैः शास्त्रैः सह; ईश्वरः—परमेश्वरः; सद्यः—तत्कालम्; हृदि—हृदये; अवरुध्यते—प्रेमपूर्वकं बद्धः साक्षात्कृतश्च भवति; अत्र—अस्मिन्; कृतिभिः—पुण्यवद्भिः भक्तियुक्तैश्च आत्मभिः; शुश्रूषुभिः—श्रद्धया श्रोतुमिच्छुभिः; तत्क्षणात्—तस्मिन्नेव क्षणे।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          सर्वान् स्वार्थपरान्, कपटपूर्णान्, फलकाङ्क्षाप्रेरितान् च हेतून् समूलं परित्यज्य, इदं श्रीमद्भागवतं परमं, निर्मलं आध्यात्मिकं धर्मं घोषयति। इदं शाश्वतं सत्यं निर्मत्सरेभ्यः शुद्धहृदयेभ्यः साधुजनेभ्यः एव उद्दिष्टम्। अत्र परमं तत्त्वं प्रकटितमस्ति यत् परमं मङ्गलं ददाति, भौतिकजीवनस्य त्रिविधदुःखानि च समूलं उन्मूलयति। पूज्येन महर्षिणा वेदव्यासेन स्वस्य आध्यात्मिकानुभूतेः पराकाष्ठायां विरचिते सति, अन्यैः शास्त्रैः किं प्रयोजनम्? यदा कश्चित् श्रद्धालुः आत्मा प्रेमभक्त्या इदं दिव्यं सन्देशं शृणोति, तदैव परमेश्वरः हृदये प्रेमपूर्वकं बद्धः साक्षात्कृतश्च भवति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-3" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 3
+        </span>
+        <a href="#verse-3" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 3">
+          #3
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
+पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        निगम-कल्प-तरोः—सर्ववैदिकज्ञानस्य कल्पवृक्षात्; गलितं फलम्—पूर्णतया पक्वं मधुरं फलम्; शुकमुखात्—मुक्तस्य मुनेः श्रीशुकदेवस्य पवित्रमुखात्; अमृतद्रवसंयुतम्—अमृतद्रवेण दिव्यप्रेम्णा च परिपूर्णम्; पिबत—गभीरतया पिबत आस्वादयत च; भागवतम्—भागवतस्य अमृतम्; रसम्—आध्यात्मिकभावस्य सारम्; आलयम्—मोक्षपर्यन्तम्, अथवा निरन्तरम्; मुहुः—पुनः पुनः; अहो—अहो!; रसिकाः—दिव्यामृतस्य रसज्ञाः; भुवि—अस्यां पृथिव्याम्; भावुकाः—विचारशीलाः भक्तियुक्ताश्च जीवाः।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          हे दिव्यरसास्वादकाः, हे भूमौ विद्यमानाः विचारशीलाः भक्तियुक्ताश्च जीवाः, श्रीमद्भागवतस्य मधुरममृतं गभीरतया निरन्तरं च पिबत! इदं वेदानां कल्पवृक्षात् पतितं पूर्णतया पक्वं फलमस्ति। पूज्यस्य मुनेः श्रीशुकदेवस्य पवित्रमुखात् प्रवहमानं सत्, इदं अधिकेन दिव्यमाधुर्येण युक्तं जातम्, भगवति शुद्धप्रेमस्य अमृतेन च परिपूर्णमस्ति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-4" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 4
+        </span>
+        <a href="#verse-4" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 4">
+          #4
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
+सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        नैमिषे—नैमिषारण्यस्य पवित्रवने; अनिमिषक्षेत्रे—तस्मिन् पवित्रक्षेत्रे यत् अनिमेषं जागरूकस्य भगवतो विष्णोः नित्यं प्रियम् अस्ति; ऋषयः—पूज्या ऋषयः; शौनकादयः—कुलपतिना शौनकेन प्रमुखाः; सत्रम्—एकं महान् यज्ञः; स्वर्गाय लोकाय—सर्वेषां लोकानाम् आध्यात्मिककल्याणाय उन्नत्यै च; सहस्रसमम्—सहस्रवर्षपर्यन्तं प्रचलत्; आसत—आरब्धं कृतं च।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          एकदा, नैमिषारण्यस्य पवित्रवने—यत् अनिमेषं जागरूकस्य भगवतो विष्णोः नित्यं प्रियं पवित्रं क्षेत्रमस्ति—कुलपतिना शौनकेन प्रमुखाः महान्तः ऋषयः सर्वेषां लोकानाम् आध्यात्मिककल्याणाय उन्नत्यै च सहस्रवर्षपर्यन्तं प्रचलन्तं महान्तं यज्ञं कर्तुं समवेताः बभूवुः।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-5" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 5
+        </span>
+        <a href="#verse-5" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 5">
+          #5
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
+सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        ते—ते (ऋषयः); एकदा—एकस्मिन् प्रभाते; तु—तदा; मुनयः—मुनयः; प्रातः—प्रातःकाले; हुतहुताग्नयः—पवित्रेषु यज्ञेषु स्वकीयाहुतीः श्रद्धया समर्प्य; सत्कृतम्—सादरं ससम्मानं च पूजितम्; सूतम्—श्रीलसूतगोस्वामिनम्; आसीनम्—उच्चे सम्माननीयपीठे सुखेन उपविष्टम्; पप्रच्छुः—अपृच्छन्; इदम्—इदम्; आदरात्—गहनश्रद्धया विनयेन च।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          एकस्मिन् प्रभाते, पवित्रेषु यज्ञेषु स्वकीयाहुतीः श्रद्धया समर्प्य, मुनयः विदुषे श्रीलसूतगोस्वामिने एकम् उच्चं सम्माननीयपीठं प्रदत्तवन्तः, विनयेन आदरेण च परिपूर्णैः हृदयैः तं गहनश्रद्धया सम्बोधयामासुः।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-6" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 6
+        </span>
+        <a href="#verse-6" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 6">
+          #6
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ऋषय ऊचुः
+त्वया खलु पुराणानि सेतिहासानि चानघ ।
+आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        ऋषय ऊचुः—पूज्या ऋषयः अवदन्; त्वया—भवता; खलु—निश्चयेन; पुराणानि—सर्वाणि प्राचीनपवित्रपुराणानि; सेतिहासानि—दिव्यैः इतिहासैः सह; च—अपि; अनघ—हे निष्पाप शुद्ध च; आख्यातानि—विश्वस्ततया व्याख्यातानि; अपि—अपि च; अधीतानि—अध्ययनानि कृतवन्तः सावधानतया च जीवितवन्तः; धर्मशास्त्राणि—धर्मस्य शाश्वताः संहिताः; यानि—यानि; उत—अपि च।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          ऋषयः ऊचुः: हे निष्पाप पूज्य सूत, भवता सर्वाणि पवित्रपुराणानि, प्राचीनमहाकाव्यानि, धर्मस्य शाश्वताः संहिताश्च विश्वस्ततया अधीतानि, अनुष्ठितानि, व्याख्यातानि च।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-7" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 7
+        </span>
+        <a href="#verse-7" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 7">
+          #7
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
+अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        यानि—यानि; वेदविदाम्—पवित्रवैदिकज्ञाने निपुणानाम्; श्रेष्ठः—श्रेष्ठतमः; भगवान्—पूज्यः; बादरायणः—महर्षिः वेदव्यासः; अन्ये—अन्ये; च—अपि; मुनयः—ज्ञानिनो मुनयः; सूत—हे सूत; परावरविदः—दृश्यं जगत् परमां च आध्यात्मिकसत्यतां ये जानन्ति; विदुः—जानन्ति।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          भवता तत् सर्वं सम्यग् ज्ञातमस्ति यत् वैदिकद्रष्टृषु श्रेष्ठेन, पूज्येन महर्षिणा बादरायणव्यासेन, तथा अन्यैः ज्ञानिभिः मुनिभिः, ये दृश्यं जगत् परमां च आध्यात्मिकसत्यतां जानन्ति, ज्ञातमस्ति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-8" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 8
+        </span>
+        <a href="#verse-8" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 8">
+          #8
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
+ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        वेत्थ—भवान् जानाति; त्वम्—भवान्; सौम्य—हे सौम्य कृपालो मुने; तत् सर्वम्—तानि सर्वाणि गम्भीराणि सत्यानि; तत्त्वतः—वस्तुतः, तेषां गूढतमे साररूपेण; तदनुग्रहात्—भवतः गुरुणां कृपया आशीर्वादैश्च; ब्रूयुः—ते स्वभावतः उपदिशन्ति; स्निग्धस्य—स्नेहपूर्णाय, सत्यनिष्ठाय, शुद्धहृदयाय च; शिष्यस्य—शिष्यस्य; गुरवः—प्रेमवन्तः आध्यात्मिकगुरवः; गुह्यम्—गोपनीयानि रहस्यानि च अनुभूतीः; अपि—अपि; उत—निश्चयेन।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          हे सौम्य कृपालो मुने, भवान् एतेषां सर्वेषां गम्भीराणां सत्यानां गूढतमं सारं स्वगुरुणां आशीर्वादैः वस्तुतः जानाति। यतः प्रेमवन्तः आध्यात्मिकगुरवः स्वकीयानि अतिगोपनीयानि रहस्यानि च अनुभूतीः अपि एकस्मै भक्तियुक्ताय शुद्धहृदयाय शिष्याय स्वभावतः प्रकटयन्ति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-9" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 9
+        </span>
+        <a href="#verse-9" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 9">
+          #9
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
+पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        तत्र तत्र—तेषु तेषु पवित्रशास्त्रेषु; अञ्जसा—स्पष्टतया निश्चयेन च; आयुष्मन्—हे दीर्घायुषा युक्त; भवता—भवद्भिः; यत्—यत्; विनिश्चितम्—निश्चिततया ज्ञातम्; पुंसाम्—सर्वेषां मानवानाम्; एकान्ततः—परमं, निरपेक्षं; श्रेयः—परमं आध्यात्मिकं कल्याणम्; तत्—तत्; नः—अस्मभ्यम्; शंसितुमर्हसि—कृपया प्रकटयितुम् अर्हसि।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          अतः, हे दीर्घायुषा युक्ताः पूज्याः, वयं सविनयं प्रार्थयामहे यत् भवान् अस्मभ्यं तत् स्पष्टतया प्रकटयेत् यत् भवता निश्चिततया मानवात्मनः परमं, निरपेक्षं श्रेयः इति ज्ञातमस्ति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-10" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 10
+        </span>
+        <a href="#verse-10" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 10">
+          #10
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
+मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        प्रायेण—प्रायशः; अल्पायुषः—अल्पायुष्याः; सभ्य—हे श्रेष्ठ मुने; कलौ—अस्मिन् कलियुगे; अस्मिन्—अस्मिन्; युगे—युगे; जनाः—जनाः; मन्दाः—आध्यात्मिकजीवने मन्दाः निरुत्साहाश्च; सुमन्दमतयः—बुद्ध्या भ्रान्ताः विमूढाश्च; मन्दभाग्याः—आध्यात्मिकदृष्ट्या दुर्भाग्याः; हि—निश्चयेन; उपद्रुताः—चिन्ताभिः विघ्नैश्च निरन्तरं पीडिताः।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          हे श्रेष्ठ मुने, अस्मिन् वर्तमानकलियुगे मानवाः केवलम् अल्पायुषा युक्ताः सन्ति। जनाः स्वभावतः चञ्चलाः, आध्यात्मिकजीवने मन्दाः, सुगमतया भ्रान्ताः, दुर्भाग्याः, चिन्ताभिः पीडाभिः च निरन्तरं क्लेशितश्च सन्ति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-11" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 11
+        </span>
+        <a href="#verse-11" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 11">
+          #11
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
+अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
+ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        भूरीणि—अनेकानि; भूरिकर्माणि—अनेकानि कर्तव्यानि निर्दिशन्ति; श्रोतव्यानि—अध्येतव्यानि श्रोतव्यानि च; विभागशः—व्यवस्थितविभागेन; अतः—अतः; साधो—हे साधो सन्तमुने; अत्र—एतेषु उपदेशेषु; यत्—यत्; सारम्—शुद्धं सारम्; समुद्धृत्य—निष्कास्य; मनीषया—भवतः प्रबुद्धप्रज्ञया; ब्रूहि—कृपया वद; भद्राय—मङ्गलमयशुभार्थम्; भूतानाम्—सर्वेषां प्राणिनाम्; येन—येन; आत्मा—आत्मा; सम्प्रसीदति—पूर्णतया शान्तः, आनन्दितः, सन्तुष्टश्च भवति।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          शास्त्राणि विस्तीर्णानि सन्ति, अनेकानि कर्तव्यानि च निर्दिशन्ति यानि ज्ञातुं अनुष्ठातुं च कठिनम् अस्ति। अतः, हे साधो, कृपया भवान् स्वप्रबुद्धप्रज्ञया सर्वेषां उपदेशानां सारं सर्वेषां प्राणिनां मङ्गलमयशुभार्थं निष्कास्य वदतु, येन आत्मा पूर्णतया शान्तिं सन्तुष्टिं च प्राप्नुयात्।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-12" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 12
+        </span>
+        <a href="#verse-12" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 12">
+          #12
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
+देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        सूत—हे सूत; जानासि—त्वं वेत्सि; भद्रं ते—ते सर्वं मङ्गलं भूयात्; भगवान्—परमेश्वरः; सात्वतां पतिः—भक्तानां प्रभुः पालकश्च; देवक्याम्—देवकीमातुर्गर्भे; वसुदेवस्य—वसुदेवात्; जातः—प्रादुर्भूतः; यस्य—यस्य; चिकीर्षया—दिव्यं कार्यं साधयितुम् इच्छया।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          हे सूत, ते सर्वं मङ्गलं भूयात्! भवान् निश्चितं जानाति यत् केन दिव्यप्रयोजनेन भक्तपालको भगवान् श्रीकृष्णो वसुदेवाद् देवकीमातुर्गर्भे प्रादुर्बभूव।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-13" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 13
+        </span>
+        <a href="#verse-13" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 13">
+          #13
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
+यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        तत्—तत्; नः—अस्माकम्; शुश्रूषमाणानाम्—ये श्रोतुं परमोत्सुकाः सन्ति; अर्हसि—त्वं योग्यः असि; अङ्ग—हे प्रिय मुने; अनुवर्णितुम्—क्रमेण वर्णयितुम्; यस्य—यस्य; अवतारः—दिव्यं भूम्यावतरणम् अवतारश्च; भूतानाम्—सर्वेषां प्राणिनाम्; क्षेमाय—आत्मिकरक्षायाः समृद्धये च; च—च; भवाय—उद्धाराय मुक्तये च; च—अपि।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          वयं तु एतत् श्रोतुं परमोत्सुकाः स्मः। अतः, हे प्रिय मुने, कृपया अस्माकं कृते तस्य दिव्यस्य अवतारस्य महिमानं वर्णय, यः सर्वेषां प्राणिनां रक्षणाय, आत्मिक-उद्धाराय, परममुक्तये च केवलं भवति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-14" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 14
+        </span>
+        <a href="#verse-14" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 14">
+          #14
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
+ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        आपन्नः—पतितः; संसृतिम्—जन्ममृत्युसागरम्; घोराम्—भयङ्करीं दारुणां च; यन्नाम—यस्य पवित्रं नाम; विवशः—अशक्तोऽपि वा अनिच्छन्नपि; गृणन्—उच्चारयन् वा जपन्; ततः—तस्मात्; सद्यः—तत्क्षणम्; विमुच्येत—मुच्यते विमुक्तो भवति च; यत्—यस्मात्; बिभेति—भयेन कम्पते; स्वयम्—स्वयमेव; भयम्—भयम् एव।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          जन्ममृत्योर्घोरे सागरे पतितो जीवो यदि विवशोऽपि भगवतो नामोच्चारयति, तर्हि स तत्क्षणमेव विमुक्तो भवति—यतो हि भयमेव तस्माद् बिभेति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-15" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 15
+        </span>
+        <a href="#verse-15" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 15">
+          #15
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
+सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        यत्पादसंश्रयाः—येषां चरणकमलयोः पूर्णं शरणं गताः सन्ति; सूत—हे सूत; मुनयः—साधुभक्ताः ऋषयश्च; प्रशमायनाः—परमशान्तौ स्थिताः; सद्यः—तत्क्षणम्; पुनन्ति—पवित्रीकुर्वन्ति; उपस्पृष्टाः—केवलं तेषां पवित्रस्पर्शेण वा सान्निध्येन; स्वर्धुन्यापः—स्वर्गस्य दिव्यनद्याः (गङ्गायाः) पवित्रजलानि; अनुसेवया—निरन्तरस्नानसेवानन्तरमेव।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          हे सूत, ये साधुभक्ता भगवतः चरणकमलयोः पूर्णं शरणं गताः सन्ति, तेषां सान्निध्ये आगमनेन तत्क्षणमेव हृदयस्य शुद्धिर्भवति, यदा तु दिव्यगङ्गायाः पवित्रजलानि दीर्घकालस्नानसेवानन्तरमेव पवित्रीकुर्वन्ति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-16" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 16
+        </span>
+        <a href="#verse-16" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 16">
+          #16
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
+शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        कः—कः; वा—वा; भगवतः—परमेश्वरस्य; तस्य—तस्य; पुण्यश्लोकेड्यकर्मणः—यस्य दिव्यानि कर्माणि साधुभक्तैः पवित्रस्तोत्रैः स्तूयन्ते; शुद्धिकामः—आत्मिकशुद्धिम् इच्छुः; न शृणुयात्—शृण्वन् कदापि न श्राम्येत; यशः—पवित्रीकरणीयं यशः; कलिमलापहम्—यत् कलियुगस्य सर्वाणि मलानि नाशयति।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          कः खलु आत्मिकशुद्धिम् इच्छुः परमेश्वरस्य पवित्रीकरणीयानि यशोगानं श्रुत्वा कदापि श्राम्येत, यस्य दिव्यानि कर्माणि परमसाधुभिः स्तूयन्ते, यस्य पवित्रं यशश्च कलियुगस्य सर्वाणि मलानि प्रक्षालयति?
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-17" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 17
+        </span>
+        <a href="#verse-17" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 17">
+          #17
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
+ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        तस्य—तस्य; कर्माण्य—दिव्यानि कार्याणि लीलाश्च; उदारानि—महान्ति उदात्तानि च; परिगीतानि—प्रेम्णा गीयमानानि; सूरिभिः—ज्ञानिभिः द्रष्टृभिः; ब्रूहि—कृपया कथय; नः—अस्माकम्; श्रद्दधानानाम्—ये श्रद्धाभक्तिपूर्णहृदयैः शृण्वन्ति; लीलया—स्वकीयया दिव्यलीला-इच्छया; दधतः—प्रकटयतः; कलाः—तस्य दिव्यान् अवतारान् पूर्णरूपाणि च।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          तस्योदाराणि महान्ति च कर्माणि ज्ञानिभिः सूरिभिः सदा प्रेम्णा गीयन्ते। कृपया तानि अस्माकं कृते वर्णय, ये श्रद्धाभक्तिपूर्णहृदयैः शृण्मः, कथं भगवान् स्वदिव्यान् अवतारान् प्रकटयति इति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-18" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 18
+        </span>
+        <a href="#verse-18" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 18">
+          #18
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
+लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        अथ—अथ; आख्याहि—वर्णय; हरेः—श्रीहरेः; धीमन्—हे बुद्धिमान् विवेकिन् मुने; अवतारकथाः—दिव्यावताराणां कथाः; शुभाः—सर्वाणि मङ्गलानि; लीलाः—दिव्या लीलाः; विदधतः—कुर्वतः; स्वैरम्—स्वकीयया परमस्वतन्त्रेच्छया; ईश्वरस्य—परमेश्वरस्य; आत्ममायया—स्वकीयया आध्यात्मिक्या दिव्यशक्त्या।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          अतः, हे धीमन् मुने, अस्माकं कृते श्रीहरेर्दिव्यावताराणां सर्वाणि मङ्गलानि लीलाः कथय, याभिः परमेश्वरः स्वकीयया आध्यात्मिक्या शक्त्या स्वदिव्यलीलां करोति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-19" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 19
+        </span>
+        <a href="#verse-19" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 19">
+          #19
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
+यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        वयम्—वयम्; तु—तु; न वितृप्यामः—कदापि तृप्तिं न लभामहे; उत्तमश्लोकविक्रमे—उत्कृष्टैर्दिव्यस्तोत्रैः स्तुतस्य भगवतो वीरोदारलीलाः शृण्वन्तः; यत्—यत्; शृण्वताम्—ये निरन्तरं शृण्वन्ति तेषाम्; रसज्ञानाम्—ये आध्यात्मिकं रसं जानन्ति; स्वादु स्वादु—प्रतिपदमधिकं मधुरं मधुरतरं च; पदे पदे—प्रत्येकस्मिन् उत्तरोत्तरपदे।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          उत्कृष्टैर्दिव्यस्तोत्रैः स्तुतस्य भगवतो दिव्याद्भुतलीलाः शृण्वन्तो वयं कदापि तृप्तिं न लभामहे। ये आध्यात्मिकरसज्ञाः सन्ति, तेषां कृते प्रत्येकं पदं प्रतिपदमधिकं मधुरं नूतनं च प्रतीयते!
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-20" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 20
+        </span>
+        <a href="#verse-20" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 20">
+          #20
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कृतवानथ कर्माणि सह रामेण केशवः ।
+अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        कृतवान्—अकरोत्; अथ—ततः; कर्माण्य—कर्माणि; सह रामेण—बलरामेण सह; केशवः—भगवान् केशवः (श्रीकृष्णः); अतिमर्त्यानि—सर्वाणि मानुषीं शक्तिम् अतिक्रामन्ति; भगवान्—परमेश्वरः; गूढः—स्वदिव्यतां गोपयन्; कपटमानुषः—मानुषरूपेण प्रच्छन्नः।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          स्वपरमदिव्यतां गोपयन् मानुषरूपेण प्रच्छन्नो भूत्वा अस्माकं मध्ये विचरन् भगवान् केशवः, बलरामेण सह, सर्वाणि मानुषीं शक्तिम् अतिक्रामन्ति चमत्काराणि कर्माणि अकरोत्।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-21" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 21
+        </span>
+        <a href="#verse-21" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 21">
+          #21
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
+आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        कलिम्—कलियुगम्; आगतम्—आगतम्; आज्ञाय—सम्यग् ज्ञात्वा; क्षेत्रे—अस्मिन् पवित्रस्थाने; अस्मिन्—अस्मिन्; वैष्णवे—विष्णवे पवित्रम्; वयम्—वयम्; आसीनाः—सह उपविष्टाः; दीर्घसत्रेण—अस्मिन् दीर्घकालीने यज्ञे; कथायाम्—दिव्यलीलानां चर्चासु; सक्षणाः—अवकाशेन सुवर्णसरेण च धन्याः; हरेः—श्रीहरेः।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          कलियुगस्य आगमनं सम्यग् ज्ञात्वा, वयं विष्णोः अस्मिन् पवित्रक्षेत्रे अस्मिन् दीर्घकालीने यज्ञे समागताः स्मः, श्रीहरेर्दिव्यमहिमासु स्वहृदयानि निमज्जयितुम् एतं बहुमूल्यं कालं लब्ध्वा धन्यान् मन्यामहे।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-22" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 22
+        </span>
+        <a href="#verse-22" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 22">
+          #22
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
+कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        त्वम्—त्वम्; नः—अस्माकम्; सन्दर्शितः—अस्माकं दृष्टिपथम् आनीतः; धात्रा—दैवी-ईश्वर-व्यवस्थाया; दुस्तरम्—अतिदुस्तरम्; निस्तितीर्षताम्—पारं गन्तुम् इच्छताम्; कलिम्—कलियुगम्; सत्त्वहरम्—यत् मानवानां सत्त्वं, सद्गुणं, आध्यात्मिकं प्रकाशं च हरति; पुंसाम्—मानवानाम्; कर्णधारः—कुशलः कर्णधारः / नाविकः; इव—इव; अर्णवम्—विशालं भयङ्करं च सागरम्।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          वयं मन्यामहे यत् दैवी-ईश्वर-व्यवस्थया भवान् अस्माकं समीपे आनीतः, कुशलकर्णधार इव, ये वयं कलियुगस्य भयङ्करं क्षुब्धं सागरं तरितुम् इच्छामः, यत् युगं मानवानां सत्त्वं, सद्गुणं, आध्यात्मिकं प्रकाशं च हरति।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-23" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          श्लोकः 23
+        </span>
+        <a href="#verse-23" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 23">
+          #23
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
+स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          पदशः अर्थाः:
+        </span>
+        ब्रूहि—अस्मान् कथय; योगेश्वरे—यदा सर्वेषां योगानां परमेश्वरे; कृष्णे—श्रीकृष्णे; ब्रह्मण्ये—दिव्यज्ञानस्य धर्मस्य च रक्षिते; धर्मवर्मणि—धर्मस्य दिव्यकवचे; स्वां काष्ठाम्—स्वकीयम् अनन्तधाम; अधुना—इदानीम्; अपेते—गते सति; धर्मः—धर्मः सदाचारश्च; कम्—कस्य; शरणम्—शरणम्; गतः—गतः।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          अनुवादः:
+        </span>
+        <p class="font-medium text-stone-800">
+          कृपया अस्मान् कथय, हे धीमन्: इदानीं यदा सर्वेषां योगानां परमेश्वरः, दिव्यज्ञानस्य धर्मस्य च रक्षकः, धर्मस्य दिव्यकवचभूतः श्रीकृष्णः स्वकीयम् अनन्तधाम प्रतिगतः, तदा धर्मस्य सिद्धान्ताः कस्य शरणं गताः सन्ति?
+        </p>
+      </div>
+
+    </article>
+    
+  </main>
+
+  <!-- Bottom Navigation / Chapter Links Footer -->
+  <footer class="mt-auto border-t border-amber-200 bg-amber-50/60 py-8 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto flex items-center justify-between gap-4 flex-wrap">
+      
+      <!-- Prev Chapter Button -->
+      
+      <div></div>
+      
+
+      <!-- Back to Top -->
+      <a href="#" class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-900 hover:underline">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+        <span>उपरि गच्छतु</span>
+      </a>
+
+      <!-- Next Chapter Button -->
+      
+      <a href="sb_1_2_sa.html"
+         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+        <span>उत्तरोऽध्यायः</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      
+
+    </div>
+
+    <!-- Sacred Colophon -->
+    <div class="text-center mt-8 pt-6 border-t border-amber-200/50 text-xs text-stone-500">
+      <p class="font-sanskrit text-sm text-stone-700 font-semibold mb-1">
+        ॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे प्रथमोऽध्यायः ॥
+      </p>
+      <p class="italic">
+        इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे 'मुनीनां प्रश्नाः' नाम प्रथमोऽध्यायः समाप्तः।
+      </p>
+    </div>
+  </footer>
+
+  <!-- Client-side Interactive JavaScript -->
+  <script>
+    // 1. Reading Mode Switcher (All / Shlokas Only / Meaning Only)
+    function setReadingMode(mode) {
+      document.body.setAttribute('data-mode', mode);
+      
+      // Update active pill state
+      const buttons = {
+        'all': document.getElementById('btn-mode-all'),
+        'shloka': document.getElementById('btn-mode-shloka'),
+        'meaning': document.getElementById('btn-mode-meaning')
+      };
+      
+      Object.keys(buttons).forEach(key => {
+        if (buttons[key]) {
+          if (key === mode) {
+            buttons[key].classList.add('active');
+          } else {
+            buttons[key].classList.remove('active');
+          }
+        }
+      });
+
+      try {
+        localStorage.setItem('sb_reading_mode', mode);
+      } catch (e) {}
+    }
+
+    // Restore saved reading mode
+    try {
+      const savedMode = localStorage.getItem('sb_reading_mode');
+      if (savedMode && ['all', 'shloka', 'meaning'].includes(savedMode)) {
+        setReadingMode(savedMode);
+      }
+    } catch (e) {}
+
+    // 2. Persistent Verse Pill Active State & Smooth Scroll-Spy
+    let isManualClick = false;
+    let manualClickTimer = null;
+
+    function setActivePill(vNum, scrollIntoBar = true) {
+      document.querySelectorAll('.verse-pill').forEach(pill => {
+        pill.classList.remove('active');
+      });
+      const targetPill = document.getElementById('pill-verse-' + vNum);
+      if (targetPill) {
+        targetPill.classList.add('active');
+        if (scrollIntoBar) {
+          targetPill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      }
+    }
+
+    function setActivePillManual(vNum) {
+      isManualClick = true;
+      setActivePill(vNum, true);
+      clearTimeout(manualClickTimer);
+      manualClickTimer = setTimeout(() => {
+        isManualClick = false;
+      }, 800);
+    }
+
+    // Scroll-Spy: Highlights verse pill as user scrolls through verses on desktop & mobile
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (isManualClick) return;
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            if (id && id.startsWith('verse-')) {
+              const vNum = id.replace('verse-', '');
+              setActivePill(vNum, true);
+            }
+          }
+        });
+      }, {
+        root: null,
+        rootMargin: '-15% 0px -65% 0px',
+        threshold: 0
+      });
+
+      document.querySelectorAll('article[id^="verse-"]').forEach(article => {
+        observer.observe(article);
+      });
+    }
+
+    // Set first verse active by default on initial load
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash;
+      if (hash && hash.startsWith('#verse-')) {
+        const vNum = hash.replace('#verse-', '');
+        setActivePill(vNum, true);
+      } else {
+        setActivePill(1, false);
+      }
+    });
+  </script>
+
+</body>
+</html>

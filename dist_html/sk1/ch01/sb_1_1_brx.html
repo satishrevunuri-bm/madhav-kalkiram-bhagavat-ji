@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="brx">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>खन्ड 1: मुनिफोरनि सोंनायफोर - कान्टो 1: बुनाय | Śrīmad Bhāgavata Mahāpurāṇa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      background-color: #fdfbf7;
+      color: #292524;
+      scroll-behavior: smooth;
+    }
+    .font-sanskrit {
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+    }
+    .font-title {
+      font-family: 'Cinzel', serif;
+    }
+    .pancharangi-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        #ffffff 0%, #ffffff 20%,
+        #dc2626 20%, #dc2626 40%,
+        #eab308 40%, #eab308 60%,
+        #16a34a 60%, #16a34a 80%,
+        #0284c7 80%, #0284c7 100%
+      );
+    }
+    /* Hide scrollbar on verse quick-jump pill bar */
+    .sticky-pills::-webkit-scrollbar {
+      display: none !important;
+      height: 0 !important;
+      width: 0 !important;
+    }
+    .sticky-pills {
+      -ms-overflow-style: none !important;
+      scrollbar-width: none !important;
+    }
+
+    /* Reading Mode Segmented Capsule */
+    .mode-pill {
+      border: none !important;
+      background: transparent;
+      color: #57534e; /* stone-600 */
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+    .mode-pill:hover:not(.active) {
+      color: #78350f; /* amber-900 */
+      background: rgba(255, 255, 255, 0.6);
+    }
+    .mode-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(217, 119, 6, 0.35);
+    }
+
+    /* Verse Number Pill Highlighting */
+    .verse-pill {
+      transition: all 0.15s ease;
+    }
+    .verse-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      border-color: #b45309 !important; /* amber-700 */
+      font-weight: 700 !important;
+      transform: scale(1.1);
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Reading Mode Visibility Rules */
+    /* Mode: Shlokas Only (Chanting / Parayana) */
+    body[data-mode="shloka"] .verse-synonyms,
+    body[data-mode="shloka"] .verse-translation {
+      display: none !important;
+    }
+    body[data-mode="shloka"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="shloka"] .verse-iast {
+      margin-bottom: 0.5rem !important;
+    }
+
+    /* Mode: Meaning Only (Continuous Reading) */
+    body[data-mode="meaning"] .verse-sanskrit,
+    body[data-mode="meaning"] .verse-devanagari,
+    body[data-mode="meaning"] .verse-iast,
+    body[data-mode="meaning"] .verse-synonyms {
+      display: none !important;
+    }
+    body[data-mode="meaning"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="meaning"] .translation-label {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-amber-900" data-mode="all">
+
+  <!-- Top Decorative Pancharangi Line -->
+  <div class="pancharangi-bar sticky top-0 z-30"></div>
+
+  <!-- Header Section -->
+  <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
+    <!-- Badges -->
+    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
+        🕉️ कान्टो 1 · बुनाय (अधिकार-लीला)
+      </span>
+      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+        खन्ड 1 · 23 स्लोकफोर
+      </span>
+    </div>
+
+    <!-- Main Headings -->
+    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
+      खन्ड 1: मुनिफोरनि सोंनायफोर
+    </h1>
+    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
+      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
+    </p>
+
+    <!-- Chapter Overview Box -->
+    <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
+      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+        </svg>
+        <span>खन्डनि फारसे नायबिजिरनाय</span>
+      </div>
+      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+        नैमिषारण्यनि गुबुन आरो दैबियै हाग्रायाव, कुलुपति शौनकनि दैदेननायाव मानिनाय मुनिफोरा गासै संसारनि मोजांनि थाखाय बोसोर रोजासे जावनाय खुंदोंमोन। मानिनाय श्रील सूत गोस्वामीनिसिम गोजोननायजों मान होनानै, बिसोर मानसिफोरनि जोबथा गियान, गासै फोरमायजानाय शास्त्रफोरनि सार, श्री कृष्णनि दैबियै फैनायनि जोबथा थांखि आरो प्रभुनि गावनि जोबथा धामसिम खारफिननायनि उनाव धर्मनि जोबथा आरजनि फारसे गाहाइ गु दान्थेनि सोंनायफोर सोंदोंमोन।
+      </p>
+    </div>
+  </header>
+
+  <!-- Sticky Controls Bar: Unified Segmented View Modes & Verse Navigation -->
+  <nav class="sticky top-1 z-20 bg-[#fdfbf7]/95 backdrop-blur-md border-y border-amber-200/80 py-2 px-3 sm:px-6 shadow-xs">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4">
+      
+      <!-- 1. Reading Mode Segmented Capsule -->
+      <div class="inline-flex items-center p-0.5 bg-stone-200/60 rounded-full border border-stone-300/70 shadow-2xs shrink-0">
+        <button type="button" id="btn-mode-all" onclick="setReadingMode('all')"
+                class="mode-pill active px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          गासैबो
+        </button>
+        <button type="button" id="btn-mode-shloka" onclick="setReadingMode('shloka')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📿 स्लोकफोर
+        </button>
+        <button type="button" id="btn-mode-meaning" onclick="setReadingMode('meaning')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📖 अर्थ
+        </button>
+      </div>
+
+      <!-- Subtle Divider on Tablet/Desktop -->
+      <div class="hidden sm:block h-6 w-px bg-amber-200/80 shrink-0"></div>
+
+      <!-- 2. Sticky Verse Quick-Jump Pills (No scrollbar line, clean centered layout) -->
+      <div class="flex items-center gap-1.5 overflow-hidden w-full sm:w-auto min-w-0 justify-center">
+        <span class="text-2xs font-bold text-stone-500 uppercase tracking-wider shrink-0 pl-1">स्लोकफोर:</span>
+        <div id="sticky-pills-bar" class="sticky-pills flex items-center gap-1.5 overflow-x-auto py-1 px-1 scroll-smooth">
+          
+          <a href="#verse-1"
+             id="pill-verse-1"
+             onclick="setActivePillManual(1)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            1
+          </a>
+          
+          <a href="#verse-2"
+             id="pill-verse-2"
+             onclick="setActivePillManual(2)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            2
+          </a>
+          
+          <a href="#verse-3"
+             id="pill-verse-3"
+             onclick="setActivePillManual(3)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            3
+          </a>
+          
+          <a href="#verse-4"
+             id="pill-verse-4"
+             onclick="setActivePillManual(4)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            4
+          </a>
+          
+          <a href="#verse-5"
+             id="pill-verse-5"
+             onclick="setActivePillManual(5)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            5
+          </a>
+          
+          <a href="#verse-6"
+             id="pill-verse-6"
+             onclick="setActivePillManual(6)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            6
+          </a>
+          
+          <a href="#verse-7"
+             id="pill-verse-7"
+             onclick="setActivePillManual(7)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            7
+          </a>
+          
+          <a href="#verse-8"
+             id="pill-verse-8"
+             onclick="setActivePillManual(8)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            8
+          </a>
+          
+          <a href="#verse-9"
+             id="pill-verse-9"
+             onclick="setActivePillManual(9)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            9
+          </a>
+          
+          <a href="#verse-10"
+             id="pill-verse-10"
+             onclick="setActivePillManual(10)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            10
+          </a>
+          
+          <a href="#verse-11"
+             id="pill-verse-11"
+             onclick="setActivePillManual(11)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            11
+          </a>
+          
+          <a href="#verse-12"
+             id="pill-verse-12"
+             onclick="setActivePillManual(12)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            12
+          </a>
+          
+          <a href="#verse-13"
+             id="pill-verse-13"
+             onclick="setActivePillManual(13)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            13
+          </a>
+          
+          <a href="#verse-14"
+             id="pill-verse-14"
+             onclick="setActivePillManual(14)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            14
+          </a>
+          
+          <a href="#verse-15"
+             id="pill-verse-15"
+             onclick="setActivePillManual(15)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            15
+          </a>
+          
+          <a href="#verse-16"
+             id="pill-verse-16"
+             onclick="setActivePillManual(16)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            16
+          </a>
+          
+          <a href="#verse-17"
+             id="pill-verse-17"
+             onclick="setActivePillManual(17)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            17
+          </a>
+          
+          <a href="#verse-18"
+             id="pill-verse-18"
+             onclick="setActivePillManual(18)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            18
+          </a>
+          
+          <a href="#verse-19"
+             id="pill-verse-19"
+             onclick="setActivePillManual(19)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            19
+          </a>
+          
+          <a href="#verse-20"
+             id="pill-verse-20"
+             onclick="setActivePillManual(20)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            20
+          </a>
+          
+          <a href="#verse-21"
+             id="pill-verse-21"
+             onclick="setActivePillManual(21)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            21
+          </a>
+          
+          <a href="#verse-22"
+             id="pill-verse-22"
+             onclick="setActivePillManual(22)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            22
+          </a>
+          
+          <a href="#verse-23"
+             id="pill-verse-23"
+             onclick="setActivePillManual(23)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            23
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Main Content: Verse Cards -->
+  <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-6 space-y-6">
+    
+    
+    <article id="verse-1" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 1
+        </span>
+        <a href="#verse-1" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 1">
+          #1
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
+तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
+तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
+धाम्ना स्वेन सदा निरस्तकुहकं सत्यं परं धीमहि ॥ 1 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        om—ओ गुबै परम; namaḥ—माननायनि गोजोननाय आरो गोजोननायनि गोजोननाय; bhagavate—भगबानखौ, गासैबो मोजां मोनग्रा गुबै फंबायखौ; vāsudevāya—श्री बासुदेबखौ (श्री कृष्ण, गासैबो जौनि जिउ); janma-ādi—सृष्टि, मोजां लाखिनाय, आरो नास खालामनाय; asya—बे ब्रह्माण्डनि; yataḥ—जाहाबनिफ्राय; anvayāt—सिदा (चेतनानि गुबै जोंनिफ्राय); itarataḥ—असिदा (ब्रह्माण्डनि गुबै नियमनि गेजेरजों); ca—आरो; artheṣu—गासैबो जाफुंफुंनि गेजेराव; abhijñaḥ—गासैबो मिथिग्रा आरो सानग्रा; svarāṭ—गावनि जोंनिफ्रायनो जोंनिफ्रायनो आरो गावनि जोंनिफ्रायनो जोंनिफ्रायनो; tene—जाफुंफुं खालामनाय; brahma—गोथार बेदिक गियानखौ; hṛdā—गोसोनि गेजेरजों; yaḥ—जेराव; ādi-kavaye—ब्रह्माखौ; muhyanti—बाथ्रायाव गोरोन्थि जायो; yat—जाहाबनि सोमोन्दोआव; sūrayaḥ—गोथार मुनि आरो देबथाफोर; tejaḥ-vāri-mṛdām—जौनि (जौ), दै, आरो हायाव; yathā—जेरै; vinimayaḥ—अनलाइननि गेजेरजों गोरोन्थि आरो माया (जेरै मरुभूमिआव दै बायदि नुयो, एबा दै बायदि नुग्रा गोमोनायनि आयनानि मावनाय); yatra—जेराव; tri-sargaḥ—ब्रह्माण्डनि गांसे सृष्टि; amṛṣā—सोरगिदिं नुयो, अब्लाबो गोथार नङा; dhāmnā—बियो गावनि जौनि बासथाना आरो जौनि मानजों; svena—गावनि; sadā—सदा; nirasta-kuhakam—सदा मायाखौ नास खालामग्रा; satyam param—गुबै सत्य (साक्षात परमब्रह्म); dhīmahi—जों धियान खालामो।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          ओम्। गोजोननाय आरो भक्तीजों, जों भगबान श्री बासुदेबखौ जोंनि गोजोननायखौ जावो। जों धियान खालामो बे गुबै, जौनि सत्यखौ—जाहाबनिफ्राय बे जाफुंफुंनि ब्रह्माण्डनि सृष्टि, मोजां लाखिनाय, आरो नास खालामनाय जायो। बियो सिदा आरो असिदा गासैबो दंफांनि सोमोन्दोआव मिथिग्रा, सदा गावनि जोंनिफ्रायनो जोंनिफ्रायनो आरो गावनि जोंनिफ्रायनो जोंनिफ्रायनो। बियोनो गोसोनि गेजेरजों गोथार बेदिक गियानखौ ब्रह्माखौ जाफुंफुं खालामदोंमोन—बे गुबै बाथ्राया गोथार मुनि आरो देबथाफोरखौबो गोरोन्थि खालामो। जेरै जौ, दै, आरो हाया अनलाइननि गेजेरजों गोरोन्थि खालामो—जेरै मरुभूमिआव दै बायदि नुयो, एबा दै बायदि नुग्रा गोमोनायनि आयनानि मावनाय—बे गांसे भौतिक सृष्टिबो बियो गावनि जौनि दंफां आरो सत्यजोंसो सोरगिदिं नुयो। बियो गावनि जोंनिफ्रायनो जोंनिफ्रायनो जौनि बासथानाव सदा दंफां, सदा गासैबो ब्रह्माण्डनि मायाखौ नास खालामग्रा—बे गुबै सत्यखौ (साक्षात परमब्रह्म), जों धियान खालामो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-2" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 2
+        </span>
+        <a href="#verse-2" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 2">
+          #2
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
+वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
+श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
+सद्यो हृद्यवरुध्यतेऽत्र कृतिभिः शुश्रूषोभिस्तत्क्षणात् ॥ 2 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        धर्मः—गुबुन आथमा धर्म; प्रोज्झित—गासैखौबो नागारनाय आरो गारनाय; कैतवः—थगायनाय, संसारनि आसा एबा मोखांनि आसाजों दैदेनजानाय; अत्र—बेयाव (बे शास्त्रआव); परमः—जोबथा आरो गुबुन; निर्मत्सराणाम्—जायफोरनि गेजेराव इर्षा गैया; सताम्—मानिनाय, गुबुन गोसोनि जिउफोरनि; वेद्यम्—बुजिनाय आरो मिथिनाय; वास्तवम्—सथ्य आरो सदायाव थानाय; अत्र—बेयाव; वस्तु—जोबथा बाथ्रा; शिवदम्—जोबथा मोजां आरो अनसुलायनाय होग्रा; ताप-त्रय-उन्मूलनम्—जिउनि गुबुन गुबुन दुखुफोरखौ फोजोबग्रा; श्रीमद्-भागवते—मोजां श्रीमाद भागवत महापुराणआव; महा-मुनि-कृते—मानिनाय महर्षि बेदब्यासाजों बुनाय; किं वा—मा नांगौ; परैः—गुबुन शास्त्रफोरजों; ईश्वरः—जोबथा प्रभु; सद्यः—थाबैनो; हृदि—गोसोनि गेजेराव; अवरुध्यते—मोजां मोननायजों बान्दोनाय आरो बुजिनाय जायो; अत्र—बेयाव; कृतिभिः—धर्म गोनां आरो भक्ति गोनां जिउफोरजों; शुश्रूषोभिः—मानिनायजों खोनानो लुबैग्राफोरजों; तत्-क्षणात्—बे समआव।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          गासै गावनि, थगायनाय आरो बान्था लुबैनायनि थांखिफोरखौ गासैखौबो नागारनानै, बे मोजां श्रीमाद-भागबतमआ जोबथा, गुबुन आथमा धर्मखौ फोरमायो। बे सदायाव थानाय सथ्यआ गुबुन गोसोनि, साधु जिउफोरनि थाखाय, जायफोरनि गेजेराव इर्षा गैया। बेयाव जोबथा सथ्यखौ फोरमायजादों, जायआ जोबथा मोजां होयो आरो मुननि जिउनि गुबुन गुबुन दुखुफोरखौ सदायाव फोजोबो। मानिनाय महर्षि बेदब्यासाजों बिथांनि आथमा बुजिनायनि जोबथा थावनियाव बुनाय, गुबुन शास्त्रनि मा नांगौ? जेब्ला मोनसे सथ्य गोसोनि जिउआ बे दैबियै खौरांखौ मोजां मोननायनि मानिनायजों खोनायो, बे समआव जोबथा प्रभु गोसोनि गेजेराव मोजां मोननायजों बान्दोनाय आरो बुजिनाय जायो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-3" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 3
+        </span>
+        <a href="#verse-3" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 3">
+          #3
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
+पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        निगम-कल्प-तरोः—गासै बैदिक गियाननि आसा-दारुनि; गलितं फलम्—गासैखौबो फोजोबनाय, गोथाव फोल; शुक-मुखात्—मोखांनि गुबुन ओंखारनायनिफ्राय श्री शुकदेब मुनि; अमृत-द्रव-संयुतम्—अमृतनि दै आरो दैबियै मोजां मोननायजों गोरोबनाय; पिबता—गोजोननायजों लों आरो मोजां मोन; भागवतम्—भागबतमनि अमृत; रसम—आथमानि गोसोनि सार; आलयम्—मोखांनि सिमासिम, एबा सदायाव; मुहुः—फिन फिन; अहो—ओ!; रसिकाः—दैबियै अमृतनि गियान गोनांफोर; भुवि—बे बुहुमाव; भावुकाः—साननाय गोनां आरो भक्ति गोनां जिउफोर।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          ओ दैबियै अमृतनि गियान गोनांफोर, ओ बुहुमाव थानाय साननाय गोनां आरो भक्ति गोनां जिउफोर, श्रीमाद-भागबतमनि गोथाव अमृतखौ गोजोननायजों आरो सदायाव लों! बेया बैदिकनि आसा-दारुनिफ्राय गोग्लैनाय गासैखौबो फोजोबनाय फोल। मानिनाय मुनि श्री शुकदेबनि गुबुन ओंखारनायनिफ्राय बोहैनानै, बेयाव गुबुन दैबियै गोथावनाय फैदों, भगबाननि गुबुन मोजां मोननायनि अमृतजों बोहैनानै।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-4" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 4
+        </span>
+        <a href="#verse-4" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 4">
+          #4
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
+सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        नैमिषे—नैमिषारण्यनि गुबुन हाग्रायाव; अनिमिष-क्षेत्रे—बे गुबुन थावनियाव, जायआ सदायाव जोबथा प्रभु बिष्णुनि मोजां मोननायनि; ऋषयः—मानिनाय मुनिफोर; शौनक-आदयः—कुलपति शौनकनि दैदेननायाव; सत्रम्—मोनसे महान जावनाय; स्वर्गाय लोकाय—गासै संसारनि आथमा मोजांनि थाखाय; सहस्र-समम्—बोसोर रोजासे थांनाय; आसत—खालामदोंमोन आरो खुंदोंमोन।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          मोनसे समआव, नैमिषारण्यनि गुबुन हाग्रायाव—जायआ सदायाव जोबथा प्रभु बिष्णुनि मोजां मोननायनि गुबुन थावनि—कुलपति शौनकनि दैदेननायाव महान मुनिफोरा बोसोर रोजासे थांनाय मोनसे महान जावनाय खुंनो ज'नाय जादोंमोन, जायआ गासै संसारनि आथमा मोजांनि थाखायमोन।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-5" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 5
+        </span>
+        <a href="#verse-5" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 5">
+          #5
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
+सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        ते—बिसोर (मुनिफोर); एकदा—मोनसे साननि फुंआव; तु—दा; मुनयः—मुनिफोर; प्रातः—फुंआव; हुत-हुत-अग्नयः—गुबुन जावनायनि जौआव मानिनायजों गावनि बान्थाफोरखौ फोजोबनानै; सत्-कृतम्—गोथाव आरो मानिनायजों मान होजानाय; सूतम्—श्रील सूत गोस्वामि; आसीनम्—माननि जोलुर सिंआव गोजोननायजों फोजानाय; पप्रच्छुः—सोंदोंमोन; इदम्—बे; आदरात्—गोजोननाय आरो गोजोननायनि गोसोजों।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          मोनसे साननि फुंआव, गुबुन जावनायनि जौआव मानिनायजों गावनि बान्थाफोरखौ फोजोबनानै, मुनिफोरा गियान गोनां श्रील सूत गोस्वामीनिसिम माननि जोलुर सिं होदोंमोन आरो, गोजोननाय आरो माननि गोसोजों, बिथांनि फारसे गोजोननायजों बुंदोंमोन।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-6" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 6
+        </span>
+        <a href="#verse-6" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 6">
+          #6
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ऋषय ऊचुः
+त्वया खलु पुराणानि सेतिहासानि चानघ ।
+आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        ऋषयः ऊचुः—मानिनाय मुनिफोरा बुंदोंमोन; त्वया—नोंजों; खलु—सथ्यै; पुराणानि—गासै गिबि गुबुन पुराणफोर; स-इतिहासानि—दैबियै महाकाव्यफोर आरो इतिहासफोरजों लोगोसे; च—आरो; अनघ—ओ पाप गैया आरो गुबुन गोनां; आख्यातानि—सथ्यै फोरमायजानाय; अपि—आरोबो; अधीतानि—मोजांयै फरायनाय आरो जिउ खुंनाय; धर्म-शास्त्राणि—सदायाव थानाय सथ्यनि नेमफोर; यानि—जाय; उत—आरोबो।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          मुनिफोरा बुंदोंमोन: ओ पाप गैया आरो मानिनाय सूत, नों सथ्यै फरायदों, जिउ खुंदों आरो गासै गुबुन पुराणफोर, गिबि महाकाव्यफोर आरो धर्मनि सदायाव थानाय नेमफोरखौ फोरमायदों।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-7" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 7
+        </span>
+        <a href="#verse-7" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 7">
+          #7
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
+अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        यानि—जाय; वेद-विदाम्—गुबुन बैदिक गियानआव गियान गोनांफोरनि; श्रेष्ठः—जोबथा; भगवान्—मानिनाय; बादरायणः—महर्षि बेदब्यासा; अन्ये—गुबुनफोर; च—आरो; मुनयः—गियान गोनां मुनिफोर; सूत—ओ सूत; परावर-विदः—जायफोरा नुनाय संसार आरो जोबथा आथमा सथ्यखौ बुजियो; विदुः—बुजियो।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          नों बैदिक मुनिफोरनि गेजेराव जोबथा, मानिनाय महर्षि बादरायण ब्यासाजों मिथिनाय गासैखौबो मोजांयै मिथिग्रा, आरो गुबुन गियान गोनां मुनिफोरनि गियानखौबो, जायफोरा नुनाय संसार आरो जोबथा आथमा सथ्यखौ बुजियो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-8" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 8
+        </span>
+        <a href="#verse-8" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 8">
+          #8
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
+ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        वेत्थ—नों मिथिगौ; त्वम्—नों; सौम्य—ओ गोजोन आरो अनसुला मुनि; तत् सर्वम्—गासै बे गियान गोनां सथ्यफोर; तत्त्वतः—सथ्यै, बिथांफोरनि गुदि सारआव; तत्-अनुग्रहात्—नोंनि गुरुफोरनि अनसुलायनाय आरो बुरहाइनायजों; ब्रूयुः—बिसोर गावनो होयो; स्निग्धस्य—मोनसे मोजां मोनग्रा, सथ्य आरो गुबुन गोसोनि; शिष्यस्य—फरायसा; गुरवः—मोजां मोनग्रा आथमा गुरुफोर; गुह्यम्—गोथार आरो गुबुन बुजिनायफोर; अपि—आरोबो; उत—सथ्यै।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          ओ गोजोन आरो अनसुला मुनि, नों सथ्यै बे गासै गियान गोनां सथ्यफोरनि गुदि सारखौ नोंनि गुरुफोरनि बुरहाइनायजों मिथिगौ। मोजां मोनग्रा आथमा गुरुफोरा गावनो बिथांफोरनि जोबथा गोथार आरो गुबुन बुजिनायफोरखौ मोनसे भक्ति गोनां आरो गुबुन गोसोनि फरायसानिसिम फोरमायो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-9" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 9
+        </span>
+        <a href="#verse-9" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 9">
+          #9
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
+पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        तत्र तत्र—बे गुबुन शास्त्रफोरनि मोनफ्रोमआव; अञ्जसा—साफायै आरो जोबथा महरै; आयुष्मन्—ओ गोजोननायनि जिउ गोनां; भवता—नोंनि मोजां गावनो; यत्—जाय; विनिश्चितम्—सथ्यै बुजिनाय; पुंसाम्—गासै मानसिफोरनि थाखाय; एकान्ततः—जोबथा, नेम गैया; श्रेयः—जोबथा आथमा मोजां; तत्—बे; नः—जोंनिसिम; शंसितुम अर्हसि—नों अनसुलायनायजों फोरमायनो नांगौ।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          बेनि थाखाय, ओ मानिनाय, गोजोननायनि जिउ गोनां, जों सथ्यै आरज खालामो दि नों जोंनिसिम साफायै फोरमाय, जायखौ नों मानसिफोरनि जिउनि थाखाय जोबथा, नेम गैया मोजां (श्रेयस) महरै सथ्यै बुजिदों।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-10" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 10
+        </span>
+        <a href="#verse-10" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 10">
+          #10
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
+मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        प्रायेण—गिबि महरै; अल्प-आयुषः—जिउनि सम खम; सभ्य—ओ मानिनाय मुनि; कलौ—बे कलि जुगआव; अस्मिन्—बेयाव; युगे—जुगआव; जनाः—मानसिफोर; मन्दाः—आथमा जिउनि फारसे गोसो गैया आरो गोसो गैया; सुमन्द-मतयः—बुद्धिआव गोरोबनाय आरो गोरोबनाय; मन्द-भाग्याः—आथमा महरै गोजोन गैया; हि—सथ्यै; उपद्रुताः—सदायाव दुखु आरो गोरोबनायजों दुखु मोननाय।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          ओ मानिनाय मुनि, बे कलि जुगआव, मानसिफोरनि जिउनि समआ खम। मानसिफोरा गावनो गोसो गैया, आथमा जिउनि फारसे गोसो गैया, थाबैनो गोरोबनाय जायो, गोजोन गैया, आरो सदायाव दुखु आरो गोरोबनायजों दुखु मोननाय जायो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-11" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 11
+        </span>
+        <a href="#verse-11" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 11">
+          #11
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
+अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
+ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        भूरीणि—अनजिमा गैया; भूरि-कर्माणि—गुबुन गुबुन खामानि फोरमायग्रा; श्रोतव्यानि—फरायनो आरो खोनानो नांगौ; विभागशः—नेम महरै बाहागो खालामनानै; अतः—बेनि थाखाय; साधो—ओ मोजां आरो साधु मुनि; अत्र—बे फोरोंनायफोरआव; यत्—जाय; सारम्—गुबुन सार; समुद्धृत्य—बाछिनानै; मनीषया—नोंनि जोंनाय गियानजों; ब्रूहि—अनसुलायनायजों बुं; भद्राय—मोजांनि थाखाय; भूतानाम्—गासै जिउ गोनांफोरनि; येन—जायजों; आत्मा—जिउ; सम्प्रसीदति—गासैखौबो गोजोन, गोजोननाय आरो फोजोबनाय जायो।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          शास्त्रफोरा गोबां आरो गुबुन गुबुन खामानि फोरमायो जायखौ बुजिनो आरो खालामनो खस्थ। बेनि थाखाय, ओ मोजां जिउ, अनसुलायनायजों नोंनि जोंनाय गियानजों गासै फोरोंनायफोरनि सारखौ बाछिनानै गासै जिउ गोनांफोरनि मोजांनि थाखाय बुं, जायजों जिउआ गासैखौबो गोजोन, गोजोननाय आरो फोजोबनाय मोननो हायो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-12" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 12
+        </span>
+        <a href="#verse-12" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 12">
+          #12
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
+देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        सूत—अ' सूत; जानासि—नों मिथिगौ; भद्रं ते—नोंनि गासैबो मोजां जाथों; भगवान्—परमेश्वर; सात्वतां पतिः—भक्तफोरनि नाथ' आरो रखियागिरि; देवक्यां—बिमा देवकीनि फिसाजोनि उदरआव; वसुदेवस्य—वसुदेवनिफ्राय; जातः—जोनोम जादोंमोन; यस्य—बैनि; चिकीर्षया—दैबियै खामानि मावनो थाखाय।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          अ' सूत, नोंनि गासैबो मोजां जाथों! नों बेखौ निस्सय मिथिगौदि, भक्तफोरनि नाथ' आरो रखियागिरि भगवान् श्री कृष्णआ मा दैबियै खामानि मावनो थाखाय बिमा देवकीनि फिसाजोनि उदरआव वसुदेवनिफ्राय जोनोम जादोंमोन।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-13" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 13
+        </span>
+        <a href="#verse-13" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 13">
+          #13
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
+यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        तत्—बे; नः—जोंनो; शुश्रूषमाणानाम्—जेराव जों गोसो गोरबोयै खोनानो लुबैयो; अर्हसि—नों खालामनांगौ; अङ्ग—अ' मोजां मोनग्रा मुनि; अनुवर्णितुम्—गुवारै फोरमायनो; यस्य—बैनि; अवतारः—दैबियै फैनाय आरो अवतार; भूतानाम्—गासैबो जीवफोरनि; क्षेमाय—आत्मिक रैखाथि आरो जौगानायनि थाखाय; च—आरो; भवाय—जौगानाय आरो मोखथांनि थाखाय; च—आरो।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          जों बेखौ गोसो गोरबोयै खोनानो लुबैयो। बेनिखायनो, अ' मोजां मोनग्रा मुनि, जोंनो बिथांनि दैबियै फैनायनि मान-मजथिखौ फोरमायना हो, जाय फैनाया गासैबो जीवफोरनि रैखाथि, आत्मिक जौगानाय आरो जोबथा मोखथांनि थाखायसो जायो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-14" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 14
+        </span>
+        <a href="#verse-14" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 14">
+          #14
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
+ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        आपन्नः—गोसारनाय; संसृतिम्—जोमोनि आरो थैनायनि समुन्द्र; घोराम्—गोब्राब आरो गोजोननाय गैयि; यत्-नाम—बैनि पवित्र मुङा; विवशः—असहायै बा गोसो गैयैयैबो; गृणन्—खोनो बा जप खालामोब्ला; ततः—बेनिफ्राय; सद्यः—थाबैनो; विमुच्येत—मोखथां मोनो आरो उदां जायो; यत्—बैनि; बिभेति—गिदोंनायजों खमखायो; स्वयम्—गावनो; भयम्—गिदोंनाय।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          जोमोनि आरो थैनायनि गोब्राब समुन्द्रआव गुदुं जानाय जिवा, जुदि बियो असहायैबो प्रभुनि पवित्र मुंखौ जप खालामोब्ला, थाबैनो मोखथां मोनो— मानोना गिदोंनायानो बिथांनिफ्राय गिदोंनाय मोनो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-15" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 15
+        </span>
+        <a href="#verse-15" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 15">
+          #15
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
+सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        यत्-पाद-संश्रयाः—बैनि पद-कमलआव जोबोद आरज गाबनायफोर; सूत—अ' सूत; मुनयः—पवित्र भक्तफोर आरो मुनिफोर; प्रशम-अयनाः—जोबोद आत्मिक शान्तिआव थानाय; सद्यः—थाबैनो; पुनन्ति—गोथां खालामो; उपस्पृष्टाः—बिथांमोननि पवित्र नांथाबनाय बा थांनायजों; स्वर्धुनी-आपः—सर्गनि दैबियै दैमा (गंगा) नि पवित्र दै; अनुसेवया—नागाइलायै लोंनाय आरो सेवा खालामनायनि उनावसो।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          अ' सूत, प्रभुनि पद-कमलआव जोबोद आरज गाबनाय पवित्र भक्तफोरा, बिसोरनि सिगाङाव फैनाय लोगो लोगो गोसोखौ गोथां खालामो, नाथाय स्वर्गनि दैबियै गंगा दैआ गोबाव सम लोंनाय आरो सेवा खालामनायनि उनावसो गोथां खालामो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-16" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 16
+        </span>
+        <a href="#verse-16" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 16">
+          #16
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
+शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        कः—सोरो; वा—साच्चैनो; भगवतः—परमेश्वरनि; तस्य—बैनि; पुण्य-श्लोक-ईड्य-कर्मणः—बैनि दैबियै खामानिफोरखौ पवित्र भक्तफोरा पवित्र स्तुतिफोरजों बाखनायो; शुद्धि-कामः—आत्मिक गोथांथि लुबैग्रा; न शृणुयात्—खोनानायनिफ्राय बोरैबो थाबनो हाया; यशः—गोथां खालामग्रा मुंदांथि; कलि-मल-अपहम्—जाय कलि जुगनि गासैबो मैलाफोरखौ फोजोबो।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          सोरबा जुदि साच्चैनो आत्मिक गोथांथि लुबैयोब्ला, परमेश्वरनि गोथां खालामग्रा मान-मजथिखौ खोनानायनिफ्राय बोरैबो थाबनो हागोन, जायनि खामानिफोरखौ जोबोद पवित्र आत्माफोरा बाखनायो आरो जायनि पवित्र मुंदांथिया कलि जुगनि गासैबो मैलाफोरखौ सफा खालामो?
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-17" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 17
+        </span>
+        <a href="#verse-17" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 17">
+          #17
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
+ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        तस्य—बैनि; कर्माणि—दैबियै खामानि आरो लीलाफोर; उदाराणि—महान आरो गोजोनथाव; परिगीतानि—मोजां मोननायजों मेथाय खननाय; सूरिभिः—गियानिफोरजों; ब्रूहि—खोनथाना हो; नः—जोंनो; श्रद्दधानानाम्—जायफोरा बिस्वास आरो भक्ति गोसोजों खोनायो; लीलया—बिथांनि दैबियै लीला गोसोजों; दधतः—फोरमान खालामनाय; कलाः—बिथांनि दैबियै अवतारफोर आरो जोबथा रुपफोर।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          बिथांनि महान आरो गोजोनथाव खामानिफोरखौ गियानिफोरजों मोजां मोननायजों मेथाय खननाय जायो। जोंनो बेफोरखौ खोनथाना हो, जायफोरा बिस्वास आरो गोसो होनानै खोनायो, प्रभुवा बोरै बिथांनि दैबियै अवतारफोरखौ फोरमान खालामो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-18" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 18
+        </span>
+        <a href="#verse-18" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 18">
+          #18
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
+लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        अथ—दा; आख्याहि—खोनथाना हो; हरेः—प्रभु श्री हरिनि; धीमन्—अ' गियानि आरो बिबेक गोनां मुनि; अवतार-कथाः—दैबियै अवतारफोरनि बाथ्राफोर; शुभाः—गासैबो मोजां; लीलाः—दैबियै लीलाफोर; विदधतः—मावनाय; स्वैरम्—बिथांनि जोबथा उदां गोसोजों; ईश्वरस्य—परमेश्वरनि; आत्म-मायया—बिथांनि गावनि आत्मिक आरो दैबियै शक्तिजों।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          बेनिखायनो, अ' गियानि मुनि, जोंनो प्रभु श्री हरिनि दैबियै अवतारफोरनि गासैबो मोजां लीलाफोरखौ खोनथाना हो, जायनि गेजेरजों परमेश्वरा बिथांनि गावनि आत्मिक शक्तिजों बिथांनि दैबियै लीलाखौ मावो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-19" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 19
+        </span>
+        <a href="#verse-19" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 19">
+          #19
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
+यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        वयम्—जों; तु—साच्चैनो; न वितृप्यामह—बोरैबो थिगैनाय मोननो हाया; उत्तम-श्लोक-विक्रमे—प्रभुनि दैबियै स्तुतिफोरजों बाखनायजानाय बिर आरो गोमोथाव लीलाफोरखौ खोनानायाव; यत्—जाय; शृण्वताम्—जायफोरा नागाइलायै खोनायो; रस-ज्ञानाम्—जायफोरा आत्मिक रसखौ बुजियो; स्वादु स्वादु—गोथावसिन आरो गोथावसिन जाबोयो; पदे पदे—मोनफ्रोमबो जाखांफुनाय खुन्थियाव।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          जों प्रभुनि महान, गोमोथाव लीलाफोरखौ खोनानायनिफ्राय बोरैबो थिगैनाय मोननो हाया, जायखौ जोबथा दैबियै स्तुतिफोरजों बाखनायजायो। जायफोरनि आत्मिक रसनि थाखाय गोसो दं, बिसोरनि थाखाय मोनफ्रोमबो रावआ मोनफ्रोमबो खुन्थियाव गोथावसिन आरो गोदानसिन जाबोयो!
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-20" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 20
+        </span>
+        <a href="#verse-20" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 20">
+          #20
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कृतवानथ कर्माणि सह रामेण केशवः ।
+अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        कृतवान्—मावदोंमोन; अथ—उनाव; कर्माणि—खामानिफोर; सह रामेण—प्रभु बलरामजों लोगोसे; केशवः—प्रभु केशव (श्री कृष्ण); अति-मर्त्यानि—मानसिफोरनि गासैबो शक्तिखौ बारग'नाय; भगवान्—परमेश्वर; गूढः—बिथांनि दैबियै शक्तिखौ लुकायो; कपट-मानुषः—मानसि बायदि रुपआव लुकाजानाय।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          बिथांनि जोबथा दैबियै शक्तिखौ लुकायो आरो मानसि बायदि रुपआव लुकाजानानै जोंनि गेजेराव थांनानै, प्रभु केशवआ, प्रभु बलरामजों लोगोसे, मानसिफोरनि गासैबो शक्तिखौ बारग'नाय गोमोथाव खामानिफोरखौ मावदोंमोन।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-21" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 21
+        </span>
+        <a href="#verse-21" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 21">
+          #21
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
+आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        कलिम्—कलि जुग; आगतम्—फैबाय; आज्ञाय—मोजाङै मिथियो; क्षेत्रे—बे पवित्र जायगायाव; अस्मिन्—बेयाव; वैष्णवे—प्रभु विष्णुनि थाखाय पवित्र; वयम्—जों; आसीनाः—लोगोसे फोजोनाय; दीर्घ-सत्रेण—बे गोलाव जौगोननि खामानियाव; कथायाम्—दैबियै लीलाफोरनि सावरायनायाव; स-क्षणाः—उदां सम आरो गुबुन सुबिदाजों बुरजानाय; हरेः—प्र प्रभु श्री हरिनि।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          कलि जुग फैबाय होननानै मिथियो, जों बे प्रभु विष्णुनि पवित्र जायगायाव बे गोलाव जौगोननि थाखाय जम्मा जादों, जोंनि गोसोखौ श्री हरिनि दैबियै मान-मजथियाव गुदुं खालामनो थाखाय बे गोथाव समखौ मोननानै जों गावनो बुरजानाय मोनदों।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-22" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 22
+        </span>
+        <a href="#verse-22" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 22">
+          #22
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
+कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        त्वम्—नों; नः—जोंनो; सन्दर्शितः—जोंनि नोजोरआव लाबोनाय; धात्रा—दैबियै बिधानजों; दुस्तरम्—बारग'नो जोबोद खस्थ; निस्तितीर्षताम्—बारग'नो लुबैग्रा; कलिम्—कलि जुग; सत्त्व-हरम्—जाय मानसिफोरनि मोजांथि, गुन आरो आत्मिक सोदोबखौ लुयो; पुंसां—मानसिफोरनि; कर्ण-धारः—एसे गियानि नाविक / कप्तान; इव—बायदि; अर्णवम्—गोलाव आरो गोब्राब समुन्द्र।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          जों सानोदि, दैबियै बिधानजों नोंखौ जोंनि सिगाङाव लाबोनाय जादों, एसे गियानि नाविक बायदि, जायफोरा कलि जुगनि गोब्राब, गोब्राब समुन्द्रखौ बारग'नो लुबैयो, जाय जुगआ मानसिफोरनि मोजांथि, गुन आरो आत्मिक सोदोबखौ लुयो।
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-23" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          स्लोक 23
+        </span>
+        <a href="#verse-23" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 23">
+          #23
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
+स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          सोदोबनि अर्थफोर:
+        </span>
+        ब्रूहि—जोंनो खोनथा; योग-ईश्वरे—जेब्ला गासैबो योगनि परम गुरु; कृष्णे—श्री कृष्ण; ब्रह्मण्ये—दैबियै गियान आरो पवित्रतानि रखियागिरि; धर्म-वर्मणि—धर्मनि दैबियै ढाल; स्वां काष्ठाम्—बिथांनि गावनि जोबथा धामआव; अधुना—दा; अपेत—थांनायनि उनाव; धर्मः—सोनारि आरो धर्म; कम्—सोरनि; शरणम्—आरज; गतः—थांदों।
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          बिजिरनाय:
+        </span>
+        <p class="font-medium text-stone-800">
+          अ' गियानि, जोंनो खोनथाना हो: दा जेब्ला श्री कृष्ण, गासैबो योगनि परम गुरु आरो धर्मनि दैबियै ढाल, बिथांनि गावनि जोबथा धामआव थांफिनबाय, धर्मनि नेमफोरखौ सोरनि आरजआव दा रैखा मोनदों?
+        </p>
+      </div>
+
+    </article>
+    
+  </main>
+
+  <!-- Bottom Navigation / Chapter Links Footer -->
+  <footer class="mt-auto border-t border-amber-200 bg-amber-50/60 py-8 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto flex items-center justify-between gap-4 flex-wrap">
+      
+      <!-- Prev Chapter Button -->
+      
+      <div></div>
+      
+
+      <!-- Back to Top -->
+      <a href="#" class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-900 hover:underline">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+        <span>गाहाइसिम खारफिन</span>
+      </a>
+
+      <!-- Next Chapter Button -->
+      
+      <a href="sb_1_2_brx.html"
+         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+        <span>आगामिनि खन्ड</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      
+
+    </div>
+
+    <!-- Sacred Colophon -->
+    <div class="text-center mt-8 pt-6 border-t border-amber-200/50 text-xs text-stone-500">
+      <p class="font-sanskrit text-sm text-stone-700 font-semibold mb-1">
+        ॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे प्रथमोऽध्यायः ॥
+      </p>
+      <p class="italic">
+        बेबायदिनो जोबबाय मोजां श्रीमाद भागवत महापुराणनि गिबि कान्टोनि गिबि खन्डआ, जायनि मुङा "मुनिफोरनि सोंनायफोर।"
+      </p>
+    </div>
+  </footer>
+
+  <!-- Client-side Interactive JavaScript -->
+  <script>
+    // 1. Reading Mode Switcher (All / Shlokas Only / Meaning Only)
+    function setReadingMode(mode) {
+      document.body.setAttribute('data-mode', mode);
+      
+      // Update active pill state
+      const buttons = {
+        'all': document.getElementById('btn-mode-all'),
+        'shloka': document.getElementById('btn-mode-shloka'),
+        'meaning': document.getElementById('btn-mode-meaning')
+      };
+      
+      Object.keys(buttons).forEach(key => {
+        if (buttons[key]) {
+          if (key === mode) {
+            buttons[key].classList.add('active');
+          } else {
+            buttons[key].classList.remove('active');
+          }
+        }
+      });
+
+      try {
+        localStorage.setItem('sb_reading_mode', mode);
+      } catch (e) {}
+    }
+
+    // Restore saved reading mode
+    try {
+      const savedMode = localStorage.getItem('sb_reading_mode');
+      if (savedMode && ['all', 'shloka', 'meaning'].includes(savedMode)) {
+        setReadingMode(savedMode);
+      }
+    } catch (e) {}
+
+    // 2. Persistent Verse Pill Active State & Smooth Scroll-Spy
+    let isManualClick = false;
+    let manualClickTimer = null;
+
+    function setActivePill(vNum, scrollIntoBar = true) {
+      document.querySelectorAll('.verse-pill').forEach(pill => {
+        pill.classList.remove('active');
+      });
+      const targetPill = document.getElementById('pill-verse-' + vNum);
+      if (targetPill) {
+        targetPill.classList.add('active');
+        if (scrollIntoBar) {
+          targetPill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      }
+    }
+
+    function setActivePillManual(vNum) {
+      isManualClick = true;
+      setActivePill(vNum, true);
+      clearTimeout(manualClickTimer);
+      manualClickTimer = setTimeout(() => {
+        isManualClick = false;
+      }, 800);
+    }
+
+    // Scroll-Spy: Highlights verse pill as user scrolls through verses on desktop & mobile
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (isManualClick) return;
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            if (id && id.startsWith('verse-')) {
+              const vNum = id.replace('verse-', '');
+              setActivePill(vNum, true);
+            }
+          }
+        });
+      }, {
+        root: null,
+        rootMargin: '-15% 0px -65% 0px',
+        threshold: 0
+      });
+
+      document.querySelectorAll('article[id^="verse-"]').forEach(article => {
+        observer.observe(article);
+      });
+    }
+
+    // Set first verse active by default on initial load
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash;
+      if (hash && hash.startsWith('#verse-')) {
+        const vNum = hash.replace('#verse-', '');
+        setActivePill(vNum, true);
+      } else {
+        setActivePill(1, false);
+      }
+    });
+  </script>
+
+</body>
+</html>

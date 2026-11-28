@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ບົດທີ 1: ຄຳຖາມຂອງບັນດາພຣະມະຫາຣືສີ - ຄັນໂທທີ 1: ການສ້າງ | Śrīmad Bhāgavata Mahāpurāṇa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      background-color: #fdfbf7;
+      color: #292524;
+      scroll-behavior: smooth;
+    }
+    .font-sanskrit {
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+    }
+    .font-title {
+      font-family: 'Cinzel', serif;
+    }
+    .pancharangi-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        #ffffff 0%, #ffffff 20%,
+        #dc2626 20%, #dc2626 40%,
+        #eab308 40%, #eab308 60%,
+        #16a34a 60%, #16a34a 80%,
+        #0284c7 80%, #0284c7 100%
+      );
+    }
+    /* Hide scrollbar on verse quick-jump pill bar */
+    .sticky-pills::-webkit-scrollbar {
+      display: none !important;
+      height: 0 !important;
+      width: 0 !important;
+    }
+    .sticky-pills {
+      -ms-overflow-style: none !important;
+      scrollbar-width: none !important;
+    }
+
+    /* Reading Mode Segmented Capsule */
+    .mode-pill {
+      border: none !important;
+      background: transparent;
+      color: #57534e; /* stone-600 */
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+    .mode-pill:hover:not(.active) {
+      color: #78350f; /* amber-900 */
+      background: rgba(255, 255, 255, 0.6);
+    }
+    .mode-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(217, 119, 6, 0.35);
+    }
+
+    /* Verse Number Pill Highlighting */
+    .verse-pill {
+      transition: all 0.15s ease;
+    }
+    .verse-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      border-color: #b45309 !important; /* amber-700 */
+      font-weight: 700 !important;
+      transform: scale(1.1);
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Reading Mode Visibility Rules */
+    /* Mode: Shlokas Only (Chanting / Parayana) */
+    body[data-mode="shloka"] .verse-synonyms,
+    body[data-mode="shloka"] .verse-translation {
+      display: none !important;
+    }
+    body[data-mode="shloka"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="shloka"] .verse-iast {
+      margin-bottom: 0.5rem !important;
+    }
+
+    /* Mode: Meaning Only (Continuous Reading) */
+    body[data-mode="meaning"] .verse-sanskrit,
+    body[data-mode="meaning"] .verse-devanagari,
+    body[data-mode="meaning"] .verse-iast,
+    body[data-mode="meaning"] .verse-synonyms {
+      display: none !important;
+    }
+    body[data-mode="meaning"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="meaning"] .translation-label {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-amber-900" data-mode="all">
+
+  <!-- Top Decorative Pancharangi Line -->
+  <div class="pancharangi-bar sticky top-0 z-30"></div>
+
+  <!-- Header Section -->
+  <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
+    <!-- Badges -->
+    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
+        🕉️ ຄັນໂທທີ 1 · ການສ້າງ (Adhikāra-līlā)
+      </span>
+      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+        ບົດທີ 1 · 23 ໂສລກ
+      </span>
+    </div>
+
+    <!-- Main Headings -->
+    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
+      ບົດທີ 1: ຄຳຖາມຂອງບັນດາພຣະມະຫາຣືສີ
+    </h1>
+    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
+      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
+    </p>
+
+    <!-- Chapter Overview Box -->
+    <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
+      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+        </svg>
+        <span>ພາບລວມຂອງບົດ</span>
+      </div>
+      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+        ໃນປ່າອັນສັກສິດແລະສູງສົ່ງແຫ່ງໄນມິສາຣັນຍະ (Naimiṣāraṇya), ບັນດາພຣະມະຫາຣືສີຜູ້ເປັນທີ່ເຄົາລົບນັບຖື ນຳໂດຍ ກຸລະປະຕິ ເສາະນະກະ (Kulapati Śaunaka) ໄດ້ປະກອບພິທີບູຊາຢັນ (yajna) ພັນປີ ເພື່ອຄວາມຜາສຸກຂອງຈັກກະວານ. ເມື່ອໄດ້ຕ້ອນຮັບ ພຣະສີລະ ສູຕະ ໂຄສະວາມີ (Śrīla Sūta Gosvāmī) ຜູ້ເປັນທີ່ເຄົາລົບດ້ວຍຄວາມນັບຖືຢ່າງສູງ, ພວກເພິ່ນໄດ້ຕັ້ງຄຳຖາມປັດຊະຍາພື້ນຖານຫົກຂໍ້ ກ່ຽວກັບຈຸດໝາຍປາຍທາງສູງສຸດຂອງມະນຸດຊາດ, ເນື້ອແທ້ຂອງພຣະຄຳພີທີ່ຖືກເປີດເຜີຍທັງໝົດ, ຈຸດປະສົງສູງສຸດຂອງການສະເດັດມາຂອງ ພຣະສີ ກຣິສະນະ (Śrī Kṛṣṇa) ຜູ້ຊົງລິດທິເດດ, ແລະ ທີ່ເພິ່ງນິລັນດອນຂອງ ທັມມະ (Dharma) ເມື່ອພຣະຜູ້ເປັນເຈົ້າສະເດັດກັບຄືນສູ່ພຣະທຳອັນສູງສຸດຂອງພຣະອົງ.
+      </p>
+    </div>
+  </header>
+
+  <!-- Sticky Controls Bar: Unified Segmented View Modes & Verse Navigation -->
+  <nav class="sticky top-1 z-20 bg-[#fdfbf7]/95 backdrop-blur-md border-y border-amber-200/80 py-2 px-3 sm:px-6 shadow-xs">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4">
+      
+      <!-- 1. Reading Mode Segmented Capsule -->
+      <div class="inline-flex items-center p-0.5 bg-stone-200/60 rounded-full border border-stone-300/70 shadow-2xs shrink-0">
+        <button type="button" id="btn-mode-all" onclick="setReadingMode('all')"
+                class="mode-pill active px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          ທັງໝົດ
+        </button>
+        <button type="button" id="btn-mode-shloka" onclick="setReadingMode('shloka')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📿 ໂສລກ
+        </button>
+        <button type="button" id="btn-mode-meaning" onclick="setReadingMode('meaning')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📖 ຄວາມໝາຍ
+        </button>
+      </div>
+
+      <!-- Subtle Divider on Tablet/Desktop -->
+      <div class="hidden sm:block h-6 w-px bg-amber-200/80 shrink-0"></div>
+
+      <!-- 2. Sticky Verse Quick-Jump Pills (No scrollbar line, clean centered layout) -->
+      <div class="flex items-center gap-1.5 overflow-hidden w-full sm:w-auto min-w-0 justify-center">
+        <span class="text-2xs font-bold text-stone-500 uppercase tracking-wider shrink-0 pl-1">ໂສລກ:</span>
+        <div id="sticky-pills-bar" class="sticky-pills flex items-center gap-1.5 overflow-x-auto py-1 px-1 scroll-smooth">
+          
+          <a href="#verse-1"
+             id="pill-verse-1"
+             onclick="setActivePillManual(1)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            1
+          </a>
+          
+          <a href="#verse-2"
+             id="pill-verse-2"
+             onclick="setActivePillManual(2)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            2
+          </a>
+          
+          <a href="#verse-3"
+             id="pill-verse-3"
+             onclick="setActivePillManual(3)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            3
+          </a>
+          
+          <a href="#verse-4"
+             id="pill-verse-4"
+             onclick="setActivePillManual(4)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            4
+          </a>
+          
+          <a href="#verse-5"
+             id="pill-verse-5"
+             onclick="setActivePillManual(5)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            5
+          </a>
+          
+          <a href="#verse-6"
+             id="pill-verse-6"
+             onclick="setActivePillManual(6)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            6
+          </a>
+          
+          <a href="#verse-7"
+             id="pill-verse-7"
+             onclick="setActivePillManual(7)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            7
+          </a>
+          
+          <a href="#verse-8"
+             id="pill-verse-8"
+             onclick="setActivePillManual(8)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            8
+          </a>
+          
+          <a href="#verse-9"
+             id="pill-verse-9"
+             onclick="setActivePillManual(9)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            9
+          </a>
+          
+          <a href="#verse-10"
+             id="pill-verse-10"
+             onclick="setActivePillManual(10)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            10
+          </a>
+          
+          <a href="#verse-11"
+             id="pill-verse-11"
+             onclick="setActivePillManual(11)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            11
+          </a>
+          
+          <a href="#verse-12"
+             id="pill-verse-12"
+             onclick="setActivePillManual(12)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            12
+          </a>
+          
+          <a href="#verse-13"
+             id="pill-verse-13"
+             onclick="setActivePillManual(13)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            13
+          </a>
+          
+          <a href="#verse-14"
+             id="pill-verse-14"
+             onclick="setActivePillManual(14)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            14
+          </a>
+          
+          <a href="#verse-15"
+             id="pill-verse-15"
+             onclick="setActivePillManual(15)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            15
+          </a>
+          
+          <a href="#verse-16"
+             id="pill-verse-16"
+             onclick="setActivePillManual(16)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            16
+          </a>
+          
+          <a href="#verse-17"
+             id="pill-verse-17"
+             onclick="setActivePillManual(17)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            17
+          </a>
+          
+          <a href="#verse-18"
+             id="pill-verse-18"
+             onclick="setActivePillManual(18)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            18
+          </a>
+          
+          <a href="#verse-19"
+             id="pill-verse-19"
+             onclick="setActivePillManual(19)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            19
+          </a>
+          
+          <a href="#verse-20"
+             id="pill-verse-20"
+             onclick="setActivePillManual(20)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            20
+          </a>
+          
+          <a href="#verse-21"
+             id="pill-verse-21"
+             onclick="setActivePillManual(21)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            21
+          </a>
+          
+          <a href="#verse-22"
+             id="pill-verse-22"
+             onclick="setActivePillManual(22)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            22
+          </a>
+          
+          <a href="#verse-23"
+             id="pill-verse-23"
+             onclick="setActivePillManual(23)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            23
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Main Content: Verse Cards -->
+  <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-6 space-y-6">
+    
+    
+    <article id="verse-1" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 1
+        </span>
+        <a href="#verse-1" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 1">
+          #1
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
+तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
+तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
+धाम्ना स्वेन सदा निरस्तकुहकं सत्यं परं धीमहि ॥ 1 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+oṁ namo bhagavate vāsudevāya
+janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
+tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
+tejo-vāri-mṛdāṁ yathā vinimayo yatra tri-sargo 'mṛṣā
+dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        om—ໂອ້ ພຣະຜູ້ເປັນເຈົ້າສູງສຸດ; namaḥ—ການກົ້ມຂາບດ້ວຍຄວາມເຄົາລົບ ແລະ ການຍອມຈຳນົນຢ່າງຖ່ອມຕົນ; bhagavate—ແດ່ ພຣະພະຄະວານ (Bhagavān), ພຣະຜູ້ເປັນເຈົ້າສູງສຸດຜູ້ຊົງຮັກທຸກສິ່ງ; vāsudevāya—ແດ່ ພຣະສີວາສຸເທວະ (Śrī Vāsudeva) (ພຣະສີກຣິສະນະ (Śrī Kṛṣṇa), ພຣະວິນຍານທີ່ສະຖິດຢູ່ໃນທຸກສິ່ງທີ່ຖືກສ້າງຂຶ້ນ); janma-ādi—ການສ້າງ, ການຄ້ຳຈູນ, ແລະ ການທຳລາຍ; asya—ຂອງຈັກກະວານອັນກວ້າງໃຫຍ່ນີ້; yataḥ—ຈາກຜູ້ຊົງ; anvayāt—ໂດຍກົງ (ໃນຖານະເປັນແຫຼ່ງກຳເນີດທີ່ມີສະຕິ); itarataḥ—ໂດຍທາງອ້ອມ (ຜ່ານຫຼັກການຂອງຈັກກະວານ); ca—ແລະ; artheṣu—ໃນຄວາມເປັນຈິງທີ່ປາກົດທັງໝົດ; abhijñaḥ—ຊົງຮູ້ທຸກສິ່ງ ແລະ ຊົງຮັບຮູ້ຢູ່ສະເໝີ; svarāṭ—ຊົງສະຫວ່າງດ້ວຍຕົນເອງຢ່າງເຕັມທີ່ ແລະ ເປັນອິດສະຫຼະ; tene—ໄດ້ເປີດເຜີຍ; brahma—ປັນຍາສັກສິດຂອງພຣະເວດ; hṛdā—ຜ່ານຫົວໃຈ; yaḥ—ຜູ້ຊົງ; ādi-kavaye—ແດ່ ພຣະພຣົມ (Brahmā); muhyanti—ສັບສົນ; yat—ກ່ຽວກັບຜູ້ຊົງ; sūrayaḥ—ມະຫາຣືສີ ແລະ ເທບພະເຈົ້າ; tejaḥ-vāri-mṛdām—ຂອງໄຟ (ແສງ), ນໍ້າ, ແລະ ດິນ; yathā—ດັ່ງທີ່; vinimayaḥ—ການຊ້ອນທັບກັນ ແລະ ພາບລວງຕາ (ເຊັ່ນ: ພາບລວງຕາຂອງນໍ້າໃນທະເລຊາຍ, ຫຼື ພື້ນຜິວຄຣິສຕັນທີ່ຂັດເງົາຖືກເຂົ້າໃຈຜິດວ່າເປັນນໍ້າ); yatra—ເຊິ່ງໃນນັ້ນ; tri-sargaḥ—ການສ້າງຈັກກະວານສາມປະເພດຂອງຄຸນນະທຳທາງວັດຖຸ; amṛṣā—ປາກົດວ່າເປັນຈິງ, ເຖິງແມ່ນວ່າຈະບໍ່ຖາວອນ; dhāmnā—ໂດຍທີ່ປະທັບອັນລໍ້າເລີດ ແລະ ລັດສະໝີພາບອັນສັກສິດຂອງພຣະອົງ; svena—ຂອງພຣະອົງເອງ; sadā—ຕະຫຼອດໄປ; nirasta-kuhakam—ຂັບໄລ່ພາບລວງຕາທັງໝົດຕະຫຼອດໄປ; satyam param—ຄວາມຈິງສູງສຸດ (ສາຂະສາດ ປະຣະພຣົມ (Sākṣāt Parabrahma)); dhīmahi—ພວກເຮົາພິຈາລະນາ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ໂອມ. ດ້ວຍຄວາມເຄົາລົບແລະຄວາມສັດທາອັນເລິກເຊິ່ງ, ພວກເຮົາຂໍນ້ອມຖວາຍຄວາມເຄົາລົບອັນຖ່ອມຕົນແດ່ ພຣະພະຄະວານ ສີວາສຸເທວະ. ພວກເຮົາພິຈາລະນາເຖິງຄວາມຈິງອັນສູງສຸດ, ອັນລໍ້າເລີດນັ້ນ—ແຫຼ່ງກຳເນີດເດີມທີ່ການສ້າງ, ການຄ້ຳຈູນ, ແລະ ການທຳລາຍຂອງຈັກກະວານທີ່ປາກົດນີ້ເກີດຂຶ້ນມາ. ພຣະອົງຊົງຮັບຮູ້ໂດຍກົງແລະໂດຍທາງອ້ອມເຖິງທຸກສິ່ງທີ່ມີຢູ່, ຊົງສະຫວ່າງດ້ວຍຕົນເອງຢູ່ສະເໝີ ແລະ ເປັນອິດສະຫຼະຢ່າງສົມບູນ. ພຣະອົງຜູ້ຊົງເປີດເຜີຍປັນຍາສັກສິດຂອງພຣະເວດຜ່ານຫົວໃຈແດ່ ພຣະພຣົມ—ເປັນຄວາມລຶກລັບທີ່ເຮັດໃຫ້ແມ້ແຕ່ມະຫາຣືສີແລະເທບພະເຈົ້າທີ່ສະຫຼາດທີ່ສຸດກໍຍັງສັບສົນ. ດັ່ງທີ່ແສງ, ນໍ້າ, ແລະ ດິນກໍ່ໃຫ້ເກີດພາບລວງຕາເຊິ່ງກັນແລະກັນ—ເຊັ່ນ: ພາບລວງຕາຂອງນໍ້າທີ່ສ່ອງແສງຢູ່ເທິງພື້ນດິນຊາຍ, ຫຼື ພື້ນຜິວຄຣິສຕັນທີ່ຂັດເງົາຖືກເຂົ້າໃຈຜິດວ່າເປັນນໍ້າ—ການສ້າງທາງວັດຖຸສາມປະເພດນີ້ກໍປາກົດວ່າເປັນຈິງພຽງແຕ່ໂດຍການປະທັບຢູ່ແລະຄວາມເປັນຈິງອັນສັກສິດຂອງພຣະອົງເທົ່ານັ້ນ. ຊົງສະຖິດຢູ່ຕະຫຼອດໄປໃນທີ່ປະທັບອັນລໍ້າເລີດທີ່ສະຫວ່າງດ້ວຍຕົນເອງຂອງພຣະອົງ, ຊົງຂັບໄລ່ພາບລວງຕາຂອງຈັກກະວານທັງໝົດຕະຫຼອດໄປ—ພວກເຮົາພິຈາລະນາເຖິງຄວາມຈິງສູງສຸດ) ນັ້ນ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-2" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 2
+        </span>
+        <a href="#verse-2" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 2">
+          #2
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
+वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
+श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
+सद्यो हृद्यवरुध्यतेऽत्र कृतिभिः शुश्रूषोभिस्तत्क्षणात् ॥ 2 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
+vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
+śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
+sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        dharmaḥ—ທັມມະທາງວິນຍານອັນບໍລິສຸດ; projjhita—ຖືກປະຕິເສດແລະໂຍນຖິ້ມຢ່າງສິ້ນເຊີງ; kaitavaḥ—ຖືກກະຕຸ້ນດ້ວຍການຫຼອກລວງ, ຄວາມທະເຍີທະຍານທາງໂລກ, ຫຼືຄວາມປາຖະໜາເພື່ອການຫຼຸດພົ້ນ; atra—ໃນນີ້ (ໃນພຣະຄຳພີນີ້); paramaḥ—ສູງສຸດແລະບໍລິສຸດ; nirmatsarāṇām—ຂອງຜູ້ທີ່ປາສະຈາກຄວາມອິດສາຢ່າງສິ້ນເຊີງ; satām—ຂອງຈິດວິນຍານທີ່ສູງສົ່ງແລະບໍລິສຸດ; vedyam—ເຂົ້າໃຈໄດ້ແລະຮູ້ໄດ້; vāstavam—ເປັນຈິງແລະນິລັນດອນ; atra—ໃນນີ້; vastu—ສານສູງສຸດ; śivadam—ຜູ້ປະທານຄວາມເປັນສິລິມຸງຄຸນແລະພຣະຄຸນສູງສຸດ; tāpa-traya-unmūlanam—ຜູ້ຖອນຮາກຖອນໂຄນຄວາມທຸກສາມປະການຂອງການດຳລົງຢູ່; śrīmad-bhāgavate—ໃນ ພຣະສີມັດ ພາຄະວະຕະ ມະຫາປຸຣານະ ອັນຮຸ່ງເຮືອງ; mahā-muni-kṛte—ຖືກຮວບຮວມໂດຍ ພຣະມະຫາຣືສີ ເວທະວະຢາສະ (Maharṣi Vedavyāsa) ຜູ້ເປັນທີ່ເຄົາລົບ; kim vā—ມີຄວາມຈຳເປັນຫຍັງ; paraiḥ—ກັບພຣະຄຳພີອື່ນໆ; īśvaraḥ—ພຣະຜູ້ເປັນເຈົ້າສູງສຸດ; sadyaḥ—ທັນທີ; hṛdi—ພາຍໃນຫົວໃຈ; avarudhyate—ກາຍເປັນທີ່ຜູກພັນດ້ວຍຄວາມຮັກແລະຖືກຮັບຮູ້; atra—ໃນນີ້; kṛtibhiḥ—ໂດຍຈິດວິນຍານທີ່ບໍລິສຸດແລະສັດທາ; śuśrūṣubhiḥ—ໂດຍຜູ້ທີ່ກະຕືລືລົ້ນທີ່ຈະຟັງດ້ວຍຄວາມເຄົາລົບ; tat-kṣaṇāt—ໃນຂະນະນັ້ນເອງ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ໂດຍການປະຖິ້ມແຮງຈູງໃຈທີ່ເຫັນແກ່ຕົວ, ຫຼອກລວງ, ແລະ ຫວັງຜົນຕອບແທນທັງໝົດຢ່າງສິ້ນເຊີງ, ພຣະສີມັດ-ພາຄະວະຕຳ (Śrīmad-Bhāgavatam) ອັນຮຸ່ງເຮືອງນີ້ ໄດ້ປະກາດເຖິງ ທັມມະ ທາງວິນຍານອັນສູງສຸດແລະບໍລິສຸດ. ຄວາມຈິງນິລັນດອນນີ້ມີໄວ້ສຳລັບຈິດວິນຍານທີ່ບໍລິສຸດ, ຜູ້ຊົງຄຸນທຳທີ່ປາສະຈາກຄວາມອິດສາຢ່າງສິ້ນເຊີງ. ໃນນີ້ໄດ້ເປີດເຜີຍເຖິງ ຄວາມເປັນຈິງສູງສຸດ ທີ່ປະທານຄວາມເປັນສິລິມຸງຄຸນຢ່າງແທ້ຈິງ ແລະ ຖອນຮາກຖອນໂຄນຄວາມທຸກສາມປະການຂອງການດຳລົງຢູ່ທາງວັດຖຸຢ່າງຖາວອນ. ຖືກຮວບຮວມໂດຍ ພຣະມະຫາຣືສີ ເວທະວະຢາສະ ຜູ້ເປັນທີ່ເຄົາລົບ ໃນຈຸດສູງສຸດຂອງການບັນລຸທັມທາງວິນຍານຂອງເພິ່ນ, ຈະມີຄວາມຈຳເປັນຫຍັງສຳລັບພຣະຄຳພີອື່ນອີກ? ໃນຂະນະທີ່ຈິດວິນຍານທີ່ຕັ້ງໃຈຟັງພຣະທຳອັນສັກສິດນີ້ດ້ວຍຄວາມເຄົາລົບແລະຄວາມຮັກ, ພຣະຜູ້ເປັນເຈົ້າສູງສຸດກໍຈະກາຍເປັນທີ່ຜູກພັນດ້ວຍຄວາມຮັກແລະຖືກຮັບຮູ້ພາຍໃນຫົວໃຈ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-3" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 3
+        </span>
+        <a href="#verse-3" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 3">
+          #3
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
+पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+nigama-kalpa-taror galitaṁ phalaṁ
+śuka-mukhād amṛta-drava-saṁyutam
+pibata bhāgavataṁ rasam ālayam
+muhur aho rasikā bhuvi bhāvukāḥ (3)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        nigama-kalpa-taroḥ—ຂອງຕົ້ນໄມ້ແຫ່ງຄວາມປາຖະໜາຂອງປັນຍາເວທະທັງໝົດ; galitam phalam—ໝາກໄມ້ທີ່ສຸກເຕັມທີ່ແລະຫວານ; śuka-mukhāt—ຈາກພຣະໂອສຂອງ ພຣະສີ ສຸກະເທວະ (Śrī Śukadeva) ຜູ້ບັນລຸທັມ; amṛta-drava-saṁyutam—ເຕັມໄປດ້ວຍນໍ້າອະມະຕະແຫ່ງຄວາມເປັນອະມະຕະແລະຄວາມຮັກອັນສັກສິດ; pibata—ດື່ມດ່ຳແລະຊື່ນຊົມ; bhāgavatam—ນໍ້າອະມະຕະຂອງ ພາຄະວະຕຳ (Bhāgavatam); rasam—ເນື້ອແທ້ຂອງອາລົມທາງວິນຍານ; ālayam—ຈົນກວ່າຈະບັນລຸການຫຼຸດພົ້ນ, ຫຼືບໍ່ຢຸດຢັ້ງ; muhuḥ—ເທື່ອແລ້ວເທື່ອອີກ; aho—ໂອ້!; rasikāḥ—ຜູ້ຊ່ຽວຊານດ້ານນໍ້າອະມະຕະອັນສັກສິດ; bhuvi—ເທິງໂລກນີ້; bhāvukāḥ—ຈິດວິນຍານທີ່ຄິດພິຈາລະນາແລະສັດທາ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ໂອ້ ຜູ້ຊ່ຽວຊານດ້ານນໍ້າອະມະຕະອັນສັກສິດ, ໂອ້ ຈິດວິນຍານທີ່ຄິດພິຈາລະນາແລະສັດທາເທິງໂລກ, ຈົ່ງດື່ມດ່ຳແລະຊື່ນຊົມຢ່າງບໍ່ຢຸດຢັ້ງກັບນໍ້າອະມະຕະອັນຫວານຊື່ນຂອງ ພຣະສີມັດ-ພາຄະວະຕຳ! ມັນຄືໝາກໄມ້ທີ່ສຸກເຕັມທີ່ທີ່ຕົກລົງມາຈາກຕົ້ນໄມ້ແຫ່ງຄວາມປາຖະໜາຂອງພຣະເວທະ. ເມື່ອໄດ້ໄຫຼອອກມາຈາກພຣະໂອສອັນສັກສິດຂອງ ພຣະມະຫາຣືສີ ສີ ສຸກະເທວະ ຜູ້ສູງສົ່ງ, ມັນກໍໄດ້ກາຍເປັນສິ່ງທີ່ເຕັມໄປດ້ວຍຄວາມຫວານຊື່ນອັນສູງສົ່ງຍິ່ງຂຶ້ນ, ເຕັມປ່ຽມດ້ວຍນໍ້າອະມະຕະແຫ່ງຄວາມຮັກອັນບໍລິສຸດຕໍ່ ພຣະພາຄະວານ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-4" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 4
+        </span>
+        <a href="#verse-4" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 4">
+          #4
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
+सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+naimiṣe 'nimiṣa-kṣetre
+ṛṣayaḥ śaunakādayaḥ
+satraṁ svargāya lokāya
+sahasra-samam āsata (4)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        naimiṣe—ໃນປ່າອັນສັກສິດແຫ່ງ ໄນມິສາຣັນຍະ; animiṣa-kṣetre—ໃນດິນແດນອັນສັກສິດນັ້ນທີ່ເປັນທີ່ຮັກແພງຂອງ ພຣະວິສະນຸ (Viṣṇu) ຜູ້ຊົງເຝົ້າລະວັງຢູ່ສະເໝີ; ṛṣayaḥ—ບັນດາພຣະມະຫາຣືສີຜູ້ເປັນທີ່ເຄົາລົບ; śaunaka-ādayaḥ—ນຳໂດຍ ກຸລະປະຕິ ເສາະນະກະ; satram—ພິທີບູຊາຢັນອັນຍິ່ງໃຫຍ່; svargāya lokāya—ເພື່ອຄວາມຜາສຸກທາງວິນຍານແລະການຍົກລະດັບຂອງທຸກໂລກ; sahasra-samam—ດຳເນີນໄປເປັນເວລາພັນປີ; āsata—ໄດ້ດຳເນີນການແລະປະກອບພິທີ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ຄັ້ງໜຶ່ງ, ໃນປ່າອັນສັກສິດແຫ່ງ ໄນມິສາຣັນຍະ—ດິນແດນອັນສັກສິດທີ່ເປັນທີ່ຮັກແພງຂອງ ພຣະຜູ້ເປັນເຈົ້າ ວິສະນຸ ຜູ້ຊົງເຝົ້າລະວັງຢູ່ສະເໝີ—ບັນດາພຣະມະຫາຣືສີຜູ້ຍິ່ງໃຫຍ່ ນຳໂດຍ ກຸລະປະຕິ ເສາະນະກະ ໄດ້ມາເຕົ້າໂຮມກັນເພື່ອປະກອບພິທີບູຊາຢັນອັນຍິ່ງໃຫຍ່ທີ່ດຳເນີນໄປເປັນເວລາພັນປີ, ເພື່ອອຸທິດໃຫ້ແກ່ຄວາມຜາສຸກທາງວິນຍານແລະການຍົກລະດັບຂອງທຸກໂລກ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-5" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 5
+        </span>
+        <a href="#verse-5" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 5">
+          #5
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
+सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+ta ekadā tu munayaḥ
+prātar huta-hutāgnayaḥ
+sat-kṛtaṁ sūtam āsīnaṁ
+papracchur idam ādarāt (5)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        te—ພວກເພິ່ນ (ບັນດາພຣະມະຫາຣືສີ); ekadā—ເຊົ້າວັນໜຶ່ງ; tu—ແລ້ວ; munayaḥ—ບັນດາພຣະມະຫາຣືສີ; prātaḥ—ໃນຍາມເຊົ້າ; huta-huta-agnayaḥ—ເມື່ອໄດ້ສຳເລັດການຖວາຍເຄື່ອງບູຊາດ້ວຍຄວາມເຄົາລົບໃນໄຟບູຊາຢັນອັນສັກສິດ; sat-kṛtam—ໄດ້ຮັບການໃຫ້ກຽດຢ່າງອົບອຸ່ນແລະເຄົາລົບ; sūtam—ພຣະສີລະ ສູຕະ ໂຄສະວາມີ; āsīnam—ນັ່ງຢ່າງສະບາຍເທິງບ່ອນນັ່ງອັນສູງສົ່ງທີ່ໃຫ້ກຽດ; papracchuḥ—ໄດ້ສອບຖາມ; idam—ສິ່ງນີ້; ādarāt—ດ້ວຍຄວາມເຄົາລົບແລະຄວາມຖ່ອມຕົນຢ່າງເລິກເຊິ່ງ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ເຊົ້າວັນໜຶ່ງ, ເມື່ອໄດ້ສຳເລັດການຖວາຍເຄື່ອງບູຊາດ້ວຍຄວາມເຄົາລົບໃນໄຟບູຊາຢັນອັນສັກສິດ, ບັນດາພຣະມະຫາຣືສີໄດ້ຖວາຍບ່ອນນັ່ງອັນສູງສົ່ງທີ່ໃຫ້ກຽດແກ່ ພຣະສີລະ ສູຕະ ໂຄສະວາມີ ຜູ້ຊົງຄວາມຮູ້ ແລະ ດ້ວຍຫົວໃຈທີ່ເຕັມໄປດ້ວຍຄວາມຖ່ອມຕົນແລະຄວາມເຄົາລົບ, ພວກເພິ່ນໄດ້ກ່າວຕໍ່ເພິ່ນດ້ວຍຄວາມເຄົາລົບຢ່າງເລິກເຊິ່ງ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-6" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 6
+        </span>
+        <a href="#verse-6" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 6">
+          #6
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ऋषय ऊचुः
+त्वया खलु पुराणानि सेतिहासानि चानघ ।
+आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+ṛṣaya ūcuḥ
+tvayā khalu purāṇāni
+setihāsāni cānagha
+ākhyātāny apy adhītāni
+dharma-śāstrāṇi yāny uta (6)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        ṛṣayaḥ ūcuḥ—ບັນດາພຣະມະຫາຣືສີຜູ້ເປັນທີ່ເຄົາລົບກ່າວວ່າ; tvayā—ໂດຍທ່ານ; khalu—ແທ້ຈິງແລ້ວ; purāṇāni—ພຣະປຸຣານະ (Purāṇas) ອັນສັກສິດບູຮານທັງໝົດ; sa-itihāsāni—ພ້ອມດ້ວຍມະຫາກາບແລະປະຫວັດສາດອັນສັກສິດ; ca—ແລະ; anagha—ໂອ້ ຜູ້ປາສະຈາກບາບແລະບໍລິສຸດ; ākhyātāni—ໄດ້ອະທິບາຍຢ່າງຊື່ສັດ; api—ກໍ; adhītāni—ໄດ້ສຶກສາແລະປະຕິບັດຢ່າງພາກພຽນ; dharma-śāstrāṇi—ປະມວນກົດແຫ່ງການປະພຶດຊອບນິລັນດອນ; yāni—ເຊິ່ງ; uta—ຍິ່ງໄປກວ່ານັ້ນ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ບັນດາພຣະມະຫາຣືສີກ່າວວ່າ: ໂອ້ ພຣະສູຕະ (Sūta) ຜູ້ປາສະຈາກບາບແລະເປັນທີ່ເຄົາລົບ, ທ່ານໄດ້ສຶກສາ, ປະຕິບັດ, ແລະ ອະທິບາຍຢ່າງຊື່ສັດເຖິງພຣະປຸຣານະ ອັນສັກສິດທັງໝົດ, ມະຫາກາບບູຮານ, ແລະ ປະມວນກົດແຫ່ງ ທັມມະ ອັນນິລັນດອນ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-7" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 7
+        </span>
+        <a href="#verse-7" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 7">
+          #7
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
+अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+yāni veda-vidāṁ śreṣṭho
+bhagavān bādarāyaṇaḥ
+anye ca munayaḥ sūta
+parāvara-vido viduḥ (7)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        yāni—ເຊິ່ງ; veda-vidām—ຂອງຜູ້ທີ່ຊ່ຽວຊານໃນຄວາມຮູ້ເວທະອັນສັກສິດ; śreṣṭhaḥ—ຜູ້ທີ່ໂດດເດັ່ນທີ່ສຸດ; bhagavān—ຜູ້ເປັນທີ່ເຄົາລົບ; bādarāyaṇaḥ—ພຣະມະຫາຣືສີ ເວທະວະຢາສະ; anye—ຄົນອື່ນໆ; ca—ແລະ; munayaḥ—ບັນດາພຣະມະຫາຣືສີຜູ້ຕັດສະຮູ້; sūta—ໂອ້ ພຣະສູຕະ; parāvara-vidaḥ—ຜູ້ທີ່ເຂົ້າໃຈທັງໂລກທີ່ເຫັນໄດ້ແລະຄວາມເປັນຈິງທາງວິນຍານສູງສຸດ; viduḥ—ເຂົ້າໃຈ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ທ່ານຊົງເຂົ້າໃຈຢ່າງຄົບຖ້ວນເຖິງທຸກສິ່ງທີ່ເປັນທີ່ຮູ້ຈັກໂດຍຜູ້ທີ່ໂດດເດັ່ນທີ່ສຸດໃນບັນດາພຣະມະຫາຣືສີແຫ່ງພຣະເວທະ, ພຣະມະຫາຣືສີ ບາທະຣາຍະນະ ວະຢາສະ (Maharṣi Bādarāyaṇa Vyāsa) ຜູ້ເປັນທີ່ເຄົາລົບ, ລວມທັງປັນຍາອັນເລິກເຊິ່ງຂອງບັນດາພຣະມະຫາຣືສີຜູ້ຕັດສະຮູ້ອື່ນໆ ຜູ້ທີ່ຮູ້ທັງໂລກທີ່ເຫັນໄດ້ແລະຄວາມເປັນຈິງທາງວິນຍານສູງສຸດ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-8" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 8
+        </span>
+        <a href="#verse-8" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 8">
+          #8
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
+ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+vettha tvaṁ saumya tat sarvaṁ
+tattvatas tad-anugrahāt
+brūyuḥ snigdhasya śiṣyasya
+guravo guhyam apy uta (8)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        vettha—ທ່ານຮູ້; tvam—ທ່ານ; saumya—ໂອ້ ພຣະມະຫາຣືສີຜູ້ອ່ອນໂຍນແລະມີພຣະຄຸນ; tat sarvam—ຄວາມຈິງອັນເລິກເຊິ່ງທັງໝົດນັ້ນ; tattvataḥ—ຢ່າງແທ້ຈິງ, ໃນເນື້ອແທ້ທີ່ສຸດຂອງພວກມັນ; tat-anugrahāt—ໂດຍພຣະຄຸນແລະພຣະພອນຂອງຄູບາອາຈານຂອງທ່ານ; brūyuḥ—ພວກເພິ່ນຍ່ອມຖ່າຍທອດ; snigdhasya—ແກ່ຜູ້ທີ່ມີຄວາມຮັກ, ຈິງໃຈ, ແລະ ມີຫົວໃຈບໍລິສຸດ; śiṣyasya—ສິດ; guravaḥ—ຄູບາອາຈານທາງວິນຍານຜູ້ຊົງຄວາມຮັກ; guhyam—ການບັນລຸທັມທີ່ເປັນຄວາມລັບແລະສ່ວນຕົວ; api—ແມ່ນແຕ່; uta—ແທ້ຈິງແລ້ວ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ໂອ້ ພຣະມະຫາຣືສີຜູ້ອ່ອນໂຍນແລະມີພຣະຄຸນ, ທ່ານຊົງຮູ້ເນື້ອແທ້ທີ່ສຸດຂອງຄວາມຈິງອັນເລິກເຊິ່ງເຫຼົ່ານີ້ຢ່າງແທ້ຈິງ ໂດຍຜ່ານພຣະພອນຂອງຄູບາອາຈານຂອງທ່ານ. ເພາະວ່າຄູບາອາຈານທາງວິນຍານຜູ້ຊົງຄວາມຮັກຍ່ອມເປີດເຜີຍແມ່ນແຕ່ການບັນລຸທັມທີ່ຖືກຮັກສາໄວ້ຢ່າງດີທີ່ສຸດແລະເປັນຄວາມລັບຂອງພວກເພິ່ນແກ່ສິດທີ່ສັດທາແລະມີຫົວໃຈບໍລິສຸດ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-9" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 9
+        </span>
+        <a href="#verse-9" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 9">
+          #9
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
+पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tatra tatrāñjasāyuṣman
+bhavatā yad viniścitam
+puṁsām ekāntataḥ śreyas
+tan naḥ śaṁsitum arhasi (9)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        tatra tatra—ໃນພຣະຄຳພີສັກສິດແຕ່ລະສະບັບນັ້ນ; añjasā—ຢ່າງຊັດເຈນແລະສະຫຼຸບ; āyuṣman—ໂອ້ ຜູ້ໄດ້ຮັບພອນໃຫ້ມີອາຍຸຍືນ; bhavatā—ໂດຍທ່ານຜູ້ຊົງຄຸນ; yat—ເຊິ່ງ; viniścitam—ໄດ້ຢັ້ງຢືນຢ່າງແນ່ນອນ; puṁsām—ສຳລັບມະນຸດຊາດທັງໝົດ; ekāntataḥ—ສູງສຸດ, ບໍ່ມີເງື່ອນໄຂ; śreyaḥ—ຄວາມດີທາງວິນຍານສູງສຸດ; tat—ສິ່ງນັ້ນ; naḥ—ແກ່ພວກເຮົາ; śaṁsitum arhasi—ທ່ານຄວນຈະເປີດເຜີຍດ້ວຍຄວາມເມດຕາ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ດັ່ງນັ້ນ, ໂອ້ ຜູ້ເປັນທີ່ເຄົາລົບທີ່ໄດ້ຮັບພອນໃຫ້ມີອາຍຸຍືນ, ພວກເຮົາຂໍອະທິຖານຢ່າງຈິງໃຈວ່າ ທ່ານຈົ່ງເປີດເຜີຍຢ່າງຊັດເຈນແກ່ພວກເຮົາເຖິງສິ່ງທີ່ທ່ານໄດ້ຢັ້ງຢືນຢ່າງແນ່ນອນວ່າເປັນຄວາມດີສູງສຸດ, ບໍ່ມີເງື່ອນໄຂ (śreyas) ສຳລັບຈິດວິນຍານຂອງມະນຸດຊາດ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-10" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 10
+        </span>
+        <a href="#verse-10" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 10">
+          #10
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
+मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+prāyeṇālpāyuṣaḥ sabhya
+kalāv asmin yuge janāḥ
+mandāḥ sumanda-matayo
+manda-bhāgyā hy upadrutāḥ (10)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        prāyeṇa—ສ່ວນໃຫຍ່; alpa-āyuṣaḥ—ມີອາຍຸສັ້ນ; sabhya—ໂອ້ ພຣະມະຫາຣືສີຜູ້ສູງສົ່ງ; kalau—ໃນຍຸກເຫຼັກແຫ່ງ ກາລີ (Kali) ນີ້; asmin—ໃນນີ້; yuge—ຍຸກ; janāḥ—ຜູ້ຄົນ; mandāḥ—ຊັກຊ້າແລະບໍ່ມີຄວາມປາຖະໜາຕໍ່ຊີວິດທາງວິນຍານ; sumanda-matayaḥ—ຖືກຊັກນຳຜິດແລະສັບສົນທາງສະຕິປັນຍາ; manda-bhāgyāḥ—ໂຊກຮ້າຍທາງວິນຍານ; hi—ແນ່ນອນ; upadrutāḥ—ຖືກລົບກວນດ້ວຍຄວາມວິຕົກກັງວົນແລະຄວາມວຸ້ນວາຍຢູ່ສະເໝີ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ໂອ້ ພຣະມະຫາຣືສີຜູ້ສູງສົ່ງ, ໃນຍຸກ ກາລີ ປັດຈຸບັນນີ້, ມະນຸດມີອາຍຸສັ້ນ. ຜູ້ຄົນໂດຍທຳມະຊາດແລ້ວແມ່ນບໍ່ສະຫງົບ, ຊັກຊ້າຕໍ່ຊີວິດທາງວິນຍານ, ຖືກຊັກນຳຜິດໄດ້ງ່າຍ, ໂຊກຮ້າຍ, ແລະ ຖືກທໍລະມານດ້ວຍຄວາມວິຕົກກັງວົນແລະຄວາມທຸກທໍລະມານຢູ່ສະເໝີ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-11" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 11
+        </span>
+        <a href="#verse-11" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 11">
+          #11
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
+अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
+ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+bhūrīṇi bhūri-karmāṇi
+śrotavyāni vibhāgaśaḥ
+ataḥ sādho 'tra yat sāraṁ
+samuddhṛtya manīṣayā
+brūhi bhadrāya bhūtānāṁ
+yenātmā samprasīdati (11)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        bhūrīṇi—ນັບບໍ່ຖ້ວນ; bhūri-karmāṇi—ກຳນົດໜ້າທີ່ຫຼາຍຢ່າງ; śrotavyāni—ທີ່ຈະຕ້ອງສຶກສາແລະຟັງ; vibhāgaśaḥ—ໂດຍການແບ່ງແຍກຢ່າງເປັນລະບົບ; ataḥ—ດັ່ງນັ້ນ; sādho—ໂອ້ ພຣະມະຫາຣືສີຜູ້ຊົງຄຸນທຳແລະບໍລິສຸດ; atra—ໃນຄຳສອນເຫຼົ່ານີ້; yat—ເຊິ່ງ; sāram—ເນື້ອແທ້ອັນບໍລິສຸດ; samuddhṛtya—ສະກັດເອົາ; manīṣayā—ໂດຍປັນຍາອັນສະຫວ່າງໄສວຂອງທ່ານ; brūhi—ກະລຸນາກ່າວ; bhadrāya—ເພື່ອຄວາມຜາສຸກອັນເປັນສິລິມຸງຄຸນ; bhūtānām—ຂອງສິ່ງມີຊີວິດທັງໝົດ; yena—ໂດຍສິ່ງໃດ; ātmā—ຈິດວິນຍານ; samprasīdati—ກາຍເປັນຜູ້ສະຫງົບ, ເບີກບານ, ແລະ ສົມຫວັງຢ່າງສົມບູນ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ພຣະຄຳພີມີຢ່າງຫຼວງຫຼາຍແລະກຳນົດໜ້າທີ່ຫຼາຍຢ່າງທີ່ຍາກທີ່ຈະເຂົ້າໃຈແລະປະຕິບັດ. ດັ່ງນັ້ນ, ໂອ້ ຈິດວິນຍານຜູ້ຊົງຄຸນທຳ, ກະລຸນາສະກັດເອົາເນື້ອແທ້ຂອງຄຳສອນທັງໝົດດ້ວຍປັນຍາອັນສະຫວ່າງໄສວຂອງທ່ານ ເພື່ອຄວາມຜາສຸກອັນເປັນສິລິມຸງຄຸນຂອງສິ່ງມີຊີວິດທັງໝົດ, ເພື່ອວ່າຈິດວິນຍານຈະໄດ້ພົບຄວາມສະຫງົບແລະຄວາມສົມຫວັງຢ່າງສົມບູນ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-12" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 12
+        </span>
+        <a href="#verse-12" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 12">
+          #12
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
+देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+sūta jānāsi bhadraṁ te
+bhagavān sātvatāṁ patiḥ
+devakyāṁ vasudevasya
+jāto yasya cikīrṣayā (12)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        sūta—ໂອ້ ສູຕະ; jānāsi—ທ່ານຮູ້; bhadram te—ຂໍໃຫ້ພອນອັນເປັນສິລິມຸງຄຸນທັງປວງຈົ່ງມີແກ່ທ່ານ; bhagavān—ພຣະຜູ້ເປັນເຈົ້າສູງສຸດ; sātvatām patiḥ—ພຣະຜູ້ເປັນເຈົ້າ ແລະ ຜູ້ປົກປ້ອງບັນດາຜູ້ອຸທິດ; devakyām—ໃນຄັນຂອງພຣະແມ່ ເທວະກີ (Devakī); vasudevasya—ຈາກ ວາສຸເທວະ (Vasudeva); jātaḥ—ໄດ້ປະກົດ; yasya—ຂອງຜູ້ໃດ; cikīrṣayā—ດ້ວຍຈຸດປະສົງອັນສັກສິດທີ່ຈະສຳເລັດ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ໂອ້ ສູຕະ, ຂໍໃຫ້ພອນອັນເປັນສິລິມຸງຄຸນທັງປວງຈົ່ງມີແກ່ທ່ານ! ທ່ານຍ່ອມຮູ້ຈຸດປະສົງອັນສັກສິດທີ່ພຣະຄະວານ ສຣີ ກຣິສະນະ, ພຣະຜູ້ເປັນເຈົ້າ ແລະ ຜູ້ປົກປ້ອງບັນດາຜູ້ອຸທິດ, ໄດ້ປະກົດຂຶ້ນຈາກ ວາສຸເທວະ ໃນຄັນຂອງພຣະແມ່ ເທວະກີ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-13" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 13
+        </span>
+        <a href="#verse-13" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 13">
+          #13
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
+यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tan naḥ śuśrūṣamāṇānām
+arhasy aṅgānuvarṇitum
+yasyāvatāro bhūtānāṁ
+kṣemāya ca bhavāya ca (13)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        tat—ນັ້ນ; naḥ—ແກ່ພວກເຮົາ; śuśrūṣamāṇānām—ຜູ້ທີ່ກະຕືລືລົ້ນຢ່າງແຮງກ້າທີ່ຈະຟັງ; arhasi—ທ່ານຄວນ; aṅga—ໂອ້ ມະຫາຣືສີ (Maharishi) ທີ່ຮັກແພງ; anuvarṇitum—ເພື່ອພັນລະນາຕາມລຳດັບ; yasya—ຂອງຜູ້ໃດ; avatāraḥ—ການສະເດັດລົງມາ ແລະ ການອະວະຕານ (avatāra) ອັນສັກສິດ; bhūtānām—ຂອງສັບພະສັດທັງປວງ; kṣemāya—ເພື່ອການປົກປ້ອງທາງວິນຍານ ແລະ ຄວາມຈະເລີນຮຸ່ງເຮືອງ; ca—ແລະ; bhavāya—ເພື່ອການຍົກລະດັບ ແລະ ການຫຼຸດພົ້ນ; ca—ເຊັ່ນກັນ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ພວກຂ້ານ້ອຍມີຄວາມກະຕືລືລົ້ນຢ່າງແຮງກ້າທີ່ຈະໄດ້ຍິນເລື່ອງນີ້. ດັ່ງນັ້ນ, ໂອ້ ມະຫາຣືສີ ທີ່ຮັກແພງ, ຂໍຄວາມກະລຸນາເລົ່າເຖິງຄວາມສະຫງ່າລາສີແຫ່ງການສະເດັດລົງມາອັນສັກສິດຂອງພຣະອົງ, ເຊິ່ງເກີດຂຶ້ນເພື່ອການປົກປ້ອງ, ການຍົກລະດັບທາງວິນຍານ, ແລະ ການຫຼຸດພົ້ນອັນສູງສຸດຂອງສັບພະສັດທັງປວງ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-14" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 14
+        </span>
+        <a href="#verse-14" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 14">
+          #14
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
+ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+āpannaḥ saṁsṛtiṁ ghorāṁ
+yan-nāma vivaśo gṛṇan
+tataḥ sadyo vimucyeta
+yad bibheti svayaṁ bhayam (14)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        āpannaḥ—ຕົກຢູ່ໃນ; saṁsṛtim—ມະຫາສະໝຸດແຫ່ງການເກີດ ແລະ ຕາຍ; ghorām—ໜ້າຢ້ານກົວ ແລະ ສະຫຍອງຂວັນ; yat-nāma—ພຣະນາມອັນສັກສິດຂອງຜູ້ໃດ; vivaśaḥ—ແມ່ນແຕ່ໂດຍບໍ່ໄດ້ຕັ້ງໃຈ ຫຼື ໂດຍບໍ່ສະໝັກໃຈ; gṛṇan—ກ່າວ ຫຼື ສວດ; tataḥ—ຈາກນັ້ນ; sadyaḥ—ທັນທີ; vimucyeta—ໄດ້ຮັບການປົດປ່ອຍ ແລະ ຫຼຸດພົ້ນ; yat—ຂອງຜູ້ໃດ; bibheti—ສັ່ນສະເທືອນດ້ວຍຄວາມຢ້ານກົວ; svayam—ດ້ວຍຕົນເອງ; bhayam—ຄວາມຢ້ານກົວເອງ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ດວງວິນຍານທີ່ຕິດຢູ່ໃນມະຫາສະໝຸດແຫ່ງການເກີດ ແລະ ຕາຍອັນໜ້າຢ້ານກົວ ຈະໄດ້ຮັບການປົດປ່ອຍທັນທີ ຫາກພຽງແຕ່ລາວສວດພຣະນາມອັນສັກສິດຂອງພຣະຜູ້ເປັນເຈົ້າ—ເພາະແມ່ນແຕ່ຄວາມຢ້ານກົວເອງກໍຍັງສັ່ນສະເທືອນດ້ວຍຄວາມຢ້ານພຣະອົງ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-15" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 15
+        </span>
+        <a href="#verse-15" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 15">
+          #15
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
+सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+yat-pāda-saṁśrayāḥ sūta
+munayaḥ praśamāyanāḥ
+sadyaḥ punanty upaspṛṣṭāḥ
+svardhuny-āpo 'nusevayā (15)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        yat-pāda-saṁśrayāḥ—ຜູ້ທີ່ໄດ້ພັກພິງຢ່າງສົມບູນທີ່ພຣະບາດດອກບົວຂອງຜູ້ໃດ; sūta—ໂອ້ ສູຕະ; munayaḥ—ບັນດາຜູ້ອຸທິດ ແລະ ມະຫາຣືສີ ຜູ້ບໍລິສຸດ; praśama-ayanāḥ—ດຳລົງຢູ່ໃນຄວາມສະຫງົບທາງວິນຍານອັນສູງສົ່ງ; sadyaḥ—ທັນທີ; punanti—ຊຳລະລ້າງ; upaspṛṣṭāḥ—ພຽງແຕ່ດ້ວຍການສຳຜັດອັນສັກສິດ ຫຼື ການປະກົດຕົວຂອງພວກເຂົາ; svardhunī-āpaḥ—ນໍ້າສັກສິດຂອງແມ່ນໍ້າສະຫວັນ (ຄັງຄາ (Gaṅgā)); anusevayā—ພຽງແຕ່ຫຼັງຈາກການອາບນໍ້າ ແລະ ການຮັບໃຊ້ຢ່າງຕໍ່ເນື່ອງ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ໂອ້ ສູຕະ, ບັນດາຜູ້ອຸທິດຜູ້ບໍລິສຸດທີ່ໄດ້ພັກພິງຢ່າງສົມບູນທີ່ພຣະບາດດອກບົວຂອງພຣະຜູ້ເປັນເຈົ້າ ຈະຊຳລະລ້າງຈິດໃຈໃນທັນທີທີ່ຜູ້ໃດຜູ້ໜຶ່ງເຂົ້າມາໃນການປະກົດຕົວຂອງພວກເຂົາ, ໃນຂະນະທີ່ນໍ້າສັກສິດຂອງແມ່ນໍ້າ ຄັງຄາ (Gaṅgā) ອັນສັກສິດ ຈະຊຳລະລ້າງໄດ້ພຽງແຕ່ຫຼັງຈາກການອາບນໍ້າ ແລະ ການຮັບໃຊ້ເປັນເວລາດົນນານ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-16" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 16
+        </span>
+        <a href="#verse-16" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 16">
+          #16
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
+शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+ko vā bhagavatas tasya
+puṇya-ślokeḍya-karmaṇaḥ
+śuddhi-kāmo na śṛṇuyād
+yaśaḥ kali-malāpaham (16)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        kaḥ—ໃຜ; vā—ແທ້ຈິງແລ້ວ; bhagavataḥ—ຂອງພຣະຜູ້ເປັນເຈົ້າສູງສຸດ; tasya—ຂອງພຣະອົງ; puṇya-śloka-īḍya-karmaṇaḥ—ຜູ້ທີ່ມີພຣະກຳອັນສັກສິດທີ່ໄດ້ຮັບການສັນລະເສີນໃນບົດເພງສັກສິດໂດຍບັນດາຜູ້ອຸທິດຜູ້ບໍລິສຸດ; śuddhi-kāmaḥ—ຜູ້ທີ່ປາຖະໜາຄວາມບໍລິສຸດທາງວິນຍານ; na śṛṇuyāt—ຈະເບື່ອໜ່າຍໃນການຟັງ; yaśaḥ—ຊື່ສຽງອັນສັກສິດ; kali-mala-apaham—ເຊິ່ງກຳຈັດມົນທິນທັງປວງຂອງຍຸກ ກະລິ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ຜູ້ໃດທີ່ປາຖະໜາຄວາມບໍລິສຸດທາງວິນຍານຢ່າງແທ້ຈິງ ຈະເບື່ອໜ່າຍໃນການໄດ້ຍິນຄວາມສະຫງ່າລາສີອັນສັກສິດຂອງພຣະຜູ້ເປັນເຈົ້າສູງສຸດ, ຜູ້ທີ່ມີພຣະກຳໄດ້ຮັບການສັນລະເສີນໂດຍບັນດາດວງວິນຍານຜູ້ບໍລິສຸດທີ່ສຸດ ແລະ ຜູ້ທີ່ມີພຣະນາມອັນສັກສິດຊຳລະລ້າງມົນທິນທັງປວງຂອງຍຸກ ກະລິ?
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-17" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 17
+        </span>
+        <a href="#verse-17" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 17">
+          #17
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
+ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tasya karmāṇy udārāṇi
+parigītāni sūribhiḥ
+brūhi naḥ śraddadhānānāṁ
+līlayā dadhataḥ kalāḥ (17)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        tasya—ຂອງພຣະອົງ; karmāṇi—ພຣະກິດຈະກຳ ແລະ ລີລາ (leela) ອັນສັກສິດ; udārāṇi—ໃຈກວ້າງ ແລະ ສູງສົ່ງ; parigītāni—ຖືກຂັບຮ້ອງດ້ວຍຄວາມຮັກ; sūribhiḥ—ໂດຍບັນດານັກປາດຜູ້ຮູ້ແຈ້ງ; brūhi—ກະລຸນາເລົ່າ; naḥ—ແກ່ພວກເຮົາ; śraddadhānānām—ຜູ້ທີ່ຟັງດ້ວຍໃຈທີ່ສັດທາ ແລະ ອຸທິດ; līlayā—ໂດຍພຣະປະສົງອັນສັກສິດຂອງພຣະອົງ; dadhataḥ—ສຳແດງ; kalāḥ—ການອະວະຕານ ອັນສັກສິດ ແລະ ພຣະຮູບແບບອັນສົມບູນຂອງພຣະອົງ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ພຣະກຳອັນສູງສົ່ງ ແລະ ໃຈກວ້າງຂອງພຣະອົງ ໄດ້ຖືກຂັບຮ້ອງດ້ວຍຄວາມຮັກໂດຍບັນດານັກປາດຜູ້ຮູ້ແຈ້ງສະເໝີ. ຂໍຄວາມກະລຸນາເລົ່າເລື່ອງເຫຼົ່ານັ້ນແກ່ພວກເຮົາ, ຜູ້ທີ່ຟັງດ້ວຍໃຈທີ່ສັດທາ ແລະ ພ້ອມທີ່ຈະຮັບ, ໂດຍພັນລະນາເຖິງວິທີທີ່ພຣະຜູ້ເປັນເຈົ້າສຳແດງການອະວະຕານ ອັນສັກສິດຂອງພຣະອົງ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-18" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 18
+        </span>
+        <a href="#verse-18" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 18">
+          #18
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
+लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+athākhyāhi harer dhīmann
+avatāra-kathāḥ śubhāḥ
+līlā vidadhataḥ svairam
+īśvarasyātma-māyayā (18)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        atha—ບັດນີ້; ākhyāhi—ເລົ່າຄືນ; hareḥ—ຂອງພຣະຜູ້ເປັນເຈົ້າ ສຣີ ຫະຣິ (Śrī Hari); dhīman—ໂອ້ ມະຫາຣືສີ ຜູ້ສະຫຼາດຫຼັກແຫຼມ ແລະ ມີວິຈາລະນະຍານ; avatāra-kathāḥ—ເລື່ອງລາວຂອງການອະວະຕານ ອັນລໍ້າເລີດ; śubhāḥ—ເປັນສິລິມຸງຄຸນທັງປວງ; līlāḥ—ລີລາ ອັນສັກສິດ; vidadhataḥ—ກະທຳ; svairam—ຕາມພຣະປະສົງອັນເປັນອິດສະຫຼະສູງສຸດຂອງພຣະອົງ; īśvarasya—ຂອງພຣະຜູ້ປົກຄອງສູງສຸດ; ātma-māyayā—ໂດຍພຣະສັກກະຍະພາບທາງວິນຍານ ແລະ ອັນສັກສິດຂອງພຣະອົງເອງ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ດັ່ງນັ້ນ, ໂອ້ ມະຫາຣືສີ ຜູ້ສະຫຼາດຫຼັກແຫຼມ, ຂໍຈົ່ງເລົ່າຄືນແກ່ພວກເຮົາເຖິງລີລາ ອັນເປັນສິລິມຸງຄຸນທັງປວງຂອງການອະວະຕານ ອັນລໍ້າເລີດຂອງພຣະຜູ້ເປັນເຈົ້າ ສຣີ ຫະຣິ, ໂດຍຜ່ານສິ່ງເຫຼົ່ານັ້ນ ພຣະຜູ້ເປັນເຈົ້າສູງສຸດໄດ້ສະແດງລີລາ ອັນສັກສິດຂອງພຣະອົງດ້ວຍພຣະສັກກະຍະພາບທາງວິນຍານຂອງພຣະອົງເອງ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-19" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 19
+        </span>
+        <a href="#verse-19" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 19">
+          #19
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
+यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+vayaṁ tu na vitṛpyāma
+uttama-śloka-vikrame
+yac-chṛṇvatāṁ rasa-jñānāṁ
+svādu svādu pade pade (19)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        vayam—ພວກເຮົາ; tu—ແທ້ຈິງແລ້ວ; na vitṛpyāmaḥ—ບໍ່ເຄີຍຮູ້ສຶກອີ່ມໜຳສຳລານ; uttama-śloka-vikrame—ໃນການໄດ້ຍິນລີລາ ອັນກ້າຫານ ແລະ ອັດສະຈັນຂອງພຣະຜູ້ເປັນເຈົ້າທີ່ໄດ້ຮັບການສັນລະເສີນດ້ວຍບົດເພງອັນສັກສິດທີ່ເລືອກສັນມາຢ່າງດີ; yat—ເຊິ່ງ; śṛṇvatām—ສຳລັບຜູ້ທີ່ຟັງຢ່າງຕໍ່ເນື່ອງ; rasa-jñānām—ຜູ້ທີ່ຊື່ນຊົມນໍ້າອະມະຕະທາງວິນຍານ; svādu svādu—ມີລົດຊາດຫວານຂຶ້ນເລື້ອຍໆ; pade pade—ໃນທຸກໆບາດກ້າວທີ່ສືບຕໍ່ໄປ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ພວກຂ້ານ້ອຍບໍ່ເຄີຍຮູ້ສຶກອີ່ມໜຳສຳລານໃນການຟັງລີລາ ອັນສູງສົ່ງ ແລະ ອັດສະຈັນຂອງພຣະຜູ້ເປັນເຈົ້າ, ຜູ້ທີ່ໄດ້ຮັບການສັນລະເສີນດ້ວຍບົດເພງອັນສັກສິດສູງສຸດ. ສຳລັບຜູ້ທີ່ມີຄວາມປາຖະໜາໃນນໍ້າອະມະຕະທາງວິນຍານ, ທຸກໆຄຳເວົ້າຈະມີລົດຊາດຫວານຊື່ນ ແລະ ສົດໃໝ່ຂຶ້ນເລື້ອຍໆໃນທຸກໆບາດກ້າວ!
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-20" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 20
+        </span>
+        <a href="#verse-20" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 20">
+          #20
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कृतवानथ कर्माणि सह रामेण केशवः ।
+अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+kṛtavān atha karmāṇi
+saha rāmeṇa keśavaḥ
+ati-martyāni bhagavān
+gūḍhaḥ kapaṭa-mānuṣaḥ (20)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        kṛtavān—ໄດ້ກະທຳ; atha—ຈາກນັ້ນ; karmāṇi—ພຣະກຳ; saha rāmeṇa—ພ້ອມກັບພຣະຜູ້ເປັນເຈົ້າ ພະລາຣາມະ (Balarāma); keśavaḥ—ພຣະຜູ້ເປັນເຈົ້າ ເກສະວະ (Keśava) (ສຣີ ກຣິສະນະ (Śrī Kṛṣṇa)); ati-martyāni—ເກີນກວ່າຄວາມສາມາດຂອງມະນຸດທັງປວງ; bhagavān—ພຣະຜູ້ເປັນເຈົ້າສູງສຸດ; gūḍhaḥ—ປິດບັງຄວາມເປັນທິບຂອງພຣະອົງ; kapaṭa-mānuṣaḥ—ປອມຕົວໃນຮູບແບບຄ້າຍມະນຸດ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ໂດຍການປິດບັງຄວາມເປັນທິບສູງສຸດຂອງພຣະອົງ ແລະ ສະເດັດໄປມາໃນໝູ່ພວກເຮົາໂດຍປອມຕົວເປັນມະນຸດ, ພຣະຜູ້ເປັນເຈົ້າ ເກສະວະ, ພ້ອມດ້ວຍພຣະຜູ້ເປັນເຈົ້າ ພະລາຣາມະ, ໄດ້ກະທຳພຣະກຳອັນອັດສະຈັນທີ່ເກີນກວ່າອຳນາດຂອງມະນຸດທັງປວງ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-21" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 21
+        </span>
+        <a href="#verse-21" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 21">
+          #21
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
+आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+kalim āgatam ājñāya
+kṣetre 'smin vaiṣṇave vayam
+āsīnā dīrgha-satreṇa
+kathāyāṁ sa-kṣaṇā hareḥ (21)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        kalim—ຍຸກ ກະລິ; āgatam—ໄດ້ມາເຖິງ; ājñāya—ຮູ້ດີ; kṣetre—ໃນສະຖານທີ່ສັກສິດແຫ່ງນີ້; asmin—ໃນນີ້; vaiṣṇave—ສັກສິດແກ່ພຣະຜູ້ເປັນເຈົ້າ ວິສະນຸ; vayam—ພວກເຮົາ; āsīnāḥ—ນັ່ງຮ່ວມກັນ; dīrgha-satreṇa—ໃນພິທີບູຊາອັນຍາວນານນີ້; kathāyām—ໃນການສົນທະນາກ່ຽວກັບລີລາ ອັນສັກສິດ; sa-kṣaṇāḥ—ໄດ້ຮັບພອນດ້ວຍເວລາຫວ່າງ ແລະ ໂອກາດອັນລໍ້າຄ່າ; hareḥ—ຂອງພຣະຜູ້ເປັນເຈົ້າ ສຣີ ຫະຣິ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ໂດຍຮູ້ວ່າຍຸກ ກະລິ ອັນມືດມົນໄດ້ມາເຖິງແລ້ວ, ພວກຂ້ານ້ອຍໄດ້ມາເຕົ້າໂຮມກັນຢູ່ທີ່ສະຖານທີ່ສັກສິດແຫ່ງພຣະຜູ້ເປັນເຈົ້າ ວິສະນຸ ແຫ່ງນີ້ ເພື່ອພິທີບູຊາອັນຍາວນານນີ້, ໂດຍຖືວ່າຕົນເອງໄດ້ຮັບພອນດ້ວຍເວລາອັນລໍ້າຄ່ານີ້ ເພື່ອຈຸ່ມຈິດໃຈຂອງພວກເຮົາໃນຄວາມສະຫງ່າລາສີອັນສັກສິດຂອງ ສຣີ ຫະຣິ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-22" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 22
+        </span>
+        <a href="#verse-22" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 22">
+          #22
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
+कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tvaṁ naḥ sandarśito dhātrā
+dustaraṁ nistitīrṣatām
+kaliṁ sattva-haraṁ puṁsāṁ
+karṇa-dhāra ivārṇavam (22)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        tvam—ທ່ານ; naḥ—ແກ່ພວກເຮົາ; sandarśitaḥ—ຖືກນຳມາສູ່ສາຍຕາຂອງພວກເຮົາ; dhātrā—ໂດຍພຣະພອນແຫ່ງສະຫວັນ; dustaram—ຍາກທີ່ສຸດທີ່ຈະຂ້າມຜ່ານ; nistitīrṣatām—ປາຖະໜາທີ່ຈະເອົາຊະນະ; kalim—ຍຸກ ກະລິ; sattva-haram—ເຊິ່ງປຸ້ນສະດົມມະນຸດຊາດຈາກຄວາມດີ, ຄຸນນະທຳ, ແລະ ແສງສະຫວ່າງທາງວິນຍານ; puṁsām—ຂອງມະນຸດ; karṇa-dhāraḥ—ນາຍທ້າຍເຮືອ/ນາຍເຮືອຜູ້ຊ່ຽວຊານ; iva—ຄືກັບ; arṇavam—ມະຫາສະໝຸດອັນກວ້າງໃຫຍ່ ແລະ ອັນຕະລາຍ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ພວກຂ້ານ້ອຍເຊື່ອວ່າພຣະພອນແຫ່ງສະຫວັນໄດ້ນຳພາທ່ານມາຫາພວກເຮົາ ຄືກັບນາຍທ້າຍເຮືອຜູ້ຊ່ຽວຊານ ເພື່ອນຳພາພວກເຮົາຜູ້ທີ່ປາຖະໜາຈະຂ້າມມະຫາສະໝຸດອັນຕະລາຍ ແລະ ປັ່ນປ່ວນຂອງຍຸກ ກະລິ, ເຊິ່ງເປັນຍຸກທີ່ປຸ້ນສະດົມມະນຸດຊາດຈາກຄວາມດີ, ຄຸນນະທຳ, ແລະ ແສງສະຫວ່າງທາງວິນຍານ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-23" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ໂສລກ 23
+        </span>
+        <a href="#verse-23" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 23">
+          #23
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
+स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+brūhi yogeśvare kṛṣṇe
+brahmaṇye dharma-varmaṇi
+svāṁ kāṣṭhām adhunāpete
+dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          ຄວາມໝາຍຂອງຄຳສັບ:
+        </span>
+        brūhi—ບອກພວກເຮົາ; yoga-īśvare—ເມື່ອພຣະຜູ້ເປັນເຈົ້າສູງສຸດແຫ່ງໂຍຄະ (yoga) ທັງປວງ; kṛṣṇe—ສຣີ ກຣິສະນະ; brahmaṇye—ຜູ້ປົກປ້ອງປັນຍາທິບ ແລະ ຄວາມສັດຊື່; dharma-varmaṇi—ໂລ່ປ້ອງກັນອັນສັກສິດແຫ່ງ ທຳມະ; svām kāṣṭhām—ສູ່ພຣະນິເວດອັນນິລັນດອນຂອງພຣະອົງເອງ; adhunā—ບັດນີ້; apete—ໄດ້ຈາກໄປແລ້ວ; dharmaḥ—ຄວາມຊອບທຳ ແລະ ທຳມະ; kam—ຂອງຜູ້ໃດ; śaraṇam—ທີ່ພັກພິງ; gataḥ—ໄດ້ໄປ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          ຄຳແປ:
+        </span>
+        <p class="font-medium text-stone-800">
+          ຂໍຄວາມກະລຸນາບອກພວກເຮົາ, ໂອ້ ຜູ້ສະຫຼາດຫຼັກແຫຼມ: ບັດນີ້ເມື່ອ ສຣີ ກຣິສະນະ, ພຣະຜູ້ເປັນເຈົ້າສູງສຸດແຫ່ງໂຍຄະ ທັງປວງ ແລະ ໂລ່ປ້ອງກັນອັນສັກສິດແຫ່ງ ທຳມະ, ໄດ້ສະເດັດກັບຄືນສູ່ພຣະນິເວດອັນນິລັນດອນຂອງພຣະອົງແລ້ວ, ຫຼັກການແຫ່ງ ທຳມະ ໄດ້ໄປພັກພິງຢູ່ໃຕ້ການປົກປ້ອງຂອງຜູ້ໃດ?
+        </p>
+      </div>
+
+    </article>
+    
+  </main>
+
+  <!-- Bottom Navigation / Chapter Links Footer -->
+  <footer class="mt-auto border-t border-amber-200 bg-amber-50/60 py-8 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto flex items-center justify-between gap-4 flex-wrap">
+      
+      <!-- Prev Chapter Button -->
+      
+      <div></div>
+      
+
+      <!-- Back to Top -->
+      <a href="#" class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-900 hover:underline">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+        <span>ກັບຄືນສູ່ເທິງສຸດ</span>
+      </a>
+
+      <!-- Next Chapter Button -->
+      
+      <a href="sb_1_2_lo.html"
+         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+        <span>ບົດຕໍ່ໄປ</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      
+
+    </div>
+
+    <!-- Sacred Colophon -->
+    <div class="text-center mt-8 pt-6 border-t border-amber-200/50 text-xs text-stone-500">
+      <p class="font-sanskrit text-sm text-stone-700 font-semibold mb-1">
+        ॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे प्रथमोऽध्यायः ॥
+      </p>
+      <p class="italic">
+        ຈົບລົງດ້ວຍນີ້ ບົດທີໜຶ່ງຂອງຄັນໂທທີໜຶ່ງ ແຫ່ງ ພຣະສີມັດ ພາຄະວະຕະ ມະຫາປຸຣານະ (Śrīmad Bhāgavata Mahāpurāṇa) ອັນຮຸ່ງເຮືອງ, ທີ່ມີຊື່ວ່າ "ຄຳຖາມຂອງບັນດາພຣະມະຫາຣືສີ".
+      </p>
+    </div>
+  </footer>
+
+  <!-- Client-side Interactive JavaScript -->
+  <script>
+    // 1. Reading Mode Switcher (All / Shlokas Only / Meaning Only)
+    function setReadingMode(mode) {
+      document.body.setAttribute('data-mode', mode);
+      
+      // Update active pill state
+      const buttons = {
+        'all': document.getElementById('btn-mode-all'),
+        'shloka': document.getElementById('btn-mode-shloka'),
+        'meaning': document.getElementById('btn-mode-meaning')
+      };
+      
+      Object.keys(buttons).forEach(key => {
+        if (buttons[key]) {
+          if (key === mode) {
+            buttons[key].classList.add('active');
+          } else {
+            buttons[key].classList.remove('active');
+          }
+        }
+      });
+
+      try {
+        localStorage.setItem('sb_reading_mode', mode);
+      } catch (e) {}
+    }
+
+    // Restore saved reading mode
+    try {
+      const savedMode = localStorage.getItem('sb_reading_mode');
+      if (savedMode && ['all', 'shloka', 'meaning'].includes(savedMode)) {
+        setReadingMode(savedMode);
+      }
+    } catch (e) {}
+
+    // 2. Persistent Verse Pill Active State & Smooth Scroll-Spy
+    let isManualClick = false;
+    let manualClickTimer = null;
+
+    function setActivePill(vNum, scrollIntoBar = true) {
+      document.querySelectorAll('.verse-pill').forEach(pill => {
+        pill.classList.remove('active');
+      });
+      const targetPill = document.getElementById('pill-verse-' + vNum);
+      if (targetPill) {
+        targetPill.classList.add('active');
+        if (scrollIntoBar) {
+          targetPill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      }
+    }
+
+    function setActivePillManual(vNum) {
+      isManualClick = true;
+      setActivePill(vNum, true);
+      clearTimeout(manualClickTimer);
+      manualClickTimer = setTimeout(() => {
+        isManualClick = false;
+      }, 800);
+    }
+
+    // Scroll-Spy: Highlights verse pill as user scrolls through verses on desktop & mobile
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (isManualClick) return;
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            if (id && id.startsWith('verse-')) {
+              const vNum = id.replace('verse-', '');
+              setActivePill(vNum, true);
+            }
+          }
+        });
+      }, {
+        root: null,
+        rootMargin: '-15% 0px -65% 0px',
+        threshold: 0
+      });
+
+      document.querySelectorAll('article[id^="verse-"]').forEach(article => {
+        observer.observe(article);
+      });
+    }
+
+    // Set first verse active by default on initial load
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash;
+      if (hash && hash.startsWith('#verse-')) {
+        const vNum = hash.replace('#verse-', '');
+        setActivePill(vNum, true);
+      } else {
+        setActivePill(1, false);
+      }
+    });
+  </script>
+
+</body>
+</html>

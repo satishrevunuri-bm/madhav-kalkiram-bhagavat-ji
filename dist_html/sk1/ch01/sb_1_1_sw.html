@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sura ya 1: Maswali ya Manabii - Canto 1: Uumbaji | Śrīmad Bhāgavata Mahāpurāṇa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      background-color: #fdfbf7;
+      color: #292524;
+      scroll-behavior: smooth;
+    }
+    .font-sanskrit {
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+    }
+    .font-title {
+      font-family: 'Cinzel', serif;
+    }
+    .pancharangi-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        #ffffff 0%, #ffffff 20%,
+        #dc2626 20%, #dc2626 40%,
+        #eab308 40%, #eab308 60%,
+        #16a34a 60%, #16a34a 80%,
+        #0284c7 80%, #0284c7 100%
+      );
+    }
+    /* Hide scrollbar on verse quick-jump pill bar */
+    .sticky-pills::-webkit-scrollbar {
+      display: none !important;
+      height: 0 !important;
+      width: 0 !important;
+    }
+    .sticky-pills {
+      -ms-overflow-style: none !important;
+      scrollbar-width: none !important;
+    }
+
+    /* Reading Mode Segmented Capsule */
+    .mode-pill {
+      border: none !important;
+      background: transparent;
+      color: #57534e; /* stone-600 */
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+    .mode-pill:hover:not(.active) {
+      color: #78350f; /* amber-900 */
+      background: rgba(255, 255, 255, 0.6);
+    }
+    .mode-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(217, 119, 6, 0.35);
+    }
+
+    /* Verse Number Pill Highlighting */
+    .verse-pill {
+      transition: all 0.15s ease;
+    }
+    .verse-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      border-color: #b45309 !important; /* amber-700 */
+      font-weight: 700 !important;
+      transform: scale(1.1);
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Reading Mode Visibility Rules */
+    /* Mode: Shlokas Only (Chanting / Parayana) */
+    body[data-mode="shloka"] .verse-synonyms,
+    body[data-mode="shloka"] .verse-translation {
+      display: none !important;
+    }
+    body[data-mode="shloka"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="shloka"] .verse-iast {
+      margin-bottom: 0.5rem !important;
+    }
+
+    /* Mode: Meaning Only (Continuous Reading) */
+    body[data-mode="meaning"] .verse-sanskrit,
+    body[data-mode="meaning"] .verse-devanagari,
+    body[data-mode="meaning"] .verse-iast,
+    body[data-mode="meaning"] .verse-synonyms {
+      display: none !important;
+    }
+    body[data-mode="meaning"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="meaning"] .translation-label {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-amber-900" data-mode="all">
+
+  <!-- Top Decorative Pancharangi Line -->
+  <div class="pancharangi-bar sticky top-0 z-30"></div>
+
+  <!-- Header Section -->
+  <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
+    <!-- Badges -->
+    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
+        🕉️ Canto 1 · Uumbaji (Adhikāra-līlā)
+      </span>
+      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+        Sura ya 1 · Shloka 23
+      </span>
+    </div>
+
+    <!-- Main Headings -->
+    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
+      Sura ya 1: Maswali ya Manabii
+    </h1>
+    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
+      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
+    </p>
+
+    <!-- Chapter Overview Box -->
+    <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
+      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+        </svg>
+        <span>Muhtasari wa Sura</span>
+      </div>
+      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+        Katika msitu mtakatifu na wa kimbingu wa Naimiṣāraṇya, manabii watukufu wakiongozwa na Kulapati Śaunaka wanafanya sadaka ya miaka elfu kwa ajili ya ustawi wa ulimwengu wote. Wakimsalimu Śrīla Sūta Gosvāmī mtukufu kwa heshima kubwa, wanauliza maswali sita ya msingi ya kifalsafa kuhusu hatima ya mwisho ya wanadamu, kiini cha maandiko yote yaliyofunuliwa, kusudi kuu la ujio wa kimbingu wa Śrī Kṛṣṇa, na kimbilio la milele la Dharma Bwana anaporudi kwenye ulimwengu Wake mkuu.
+      </p>
+    </div>
+  </header>
+
+  <!-- Sticky Controls Bar: Unified Segmented View Modes & Verse Navigation -->
+  <nav class="sticky top-1 z-20 bg-[#fdfbf7]/95 backdrop-blur-md border-y border-amber-200/80 py-2 px-3 sm:px-6 shadow-xs">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4">
+      
+      <!-- 1. Reading Mode Segmented Capsule -->
+      <div class="inline-flex items-center p-0.5 bg-stone-200/60 rounded-full border border-stone-300/70 shadow-2xs shrink-0">
+        <button type="button" id="btn-mode-all" onclick="setReadingMode('all')"
+                class="mode-pill active px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          Yote
+        </button>
+        <button type="button" id="btn-mode-shloka" onclick="setReadingMode('shloka')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📿 Shloka
+        </button>
+        <button type="button" id="btn-mode-meaning" onclick="setReadingMode('meaning')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📖 Maana
+        </button>
+      </div>
+
+      <!-- Subtle Divider on Tablet/Desktop -->
+      <div class="hidden sm:block h-6 w-px bg-amber-200/80 shrink-0"></div>
+
+      <!-- 2. Sticky Verse Quick-Jump Pills (No scrollbar line, clean centered layout) -->
+      <div class="flex items-center gap-1.5 overflow-hidden w-full sm:w-auto min-w-0 justify-center">
+        <span class="text-2xs font-bold text-stone-500 uppercase tracking-wider shrink-0 pl-1">Aya:</span>
+        <div id="sticky-pills-bar" class="sticky-pills flex items-center gap-1.5 overflow-x-auto py-1 px-1 scroll-smooth">
+          
+          <a href="#verse-1"
+             id="pill-verse-1"
+             onclick="setActivePillManual(1)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            1
+          </a>
+          
+          <a href="#verse-2"
+             id="pill-verse-2"
+             onclick="setActivePillManual(2)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            2
+          </a>
+          
+          <a href="#verse-3"
+             id="pill-verse-3"
+             onclick="setActivePillManual(3)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            3
+          </a>
+          
+          <a href="#verse-4"
+             id="pill-verse-4"
+             onclick="setActivePillManual(4)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            4
+          </a>
+          
+          <a href="#verse-5"
+             id="pill-verse-5"
+             onclick="setActivePillManual(5)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            5
+          </a>
+          
+          <a href="#verse-6"
+             id="pill-verse-6"
+             onclick="setActivePillManual(6)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            6
+          </a>
+          
+          <a href="#verse-7"
+             id="pill-verse-7"
+             onclick="setActivePillManual(7)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            7
+          </a>
+          
+          <a href="#verse-8"
+             id="pill-verse-8"
+             onclick="setActivePillManual(8)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            8
+          </a>
+          
+          <a href="#verse-9"
+             id="pill-verse-9"
+             onclick="setActivePillManual(9)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            9
+          </a>
+          
+          <a href="#verse-10"
+             id="pill-verse-10"
+             onclick="setActivePillManual(10)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            10
+          </a>
+          
+          <a href="#verse-11"
+             id="pill-verse-11"
+             onclick="setActivePillManual(11)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            11
+          </a>
+          
+          <a href="#verse-12"
+             id="pill-verse-12"
+             onclick="setActivePillManual(12)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            12
+          </a>
+          
+          <a href="#verse-13"
+             id="pill-verse-13"
+             onclick="setActivePillManual(13)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            13
+          </a>
+          
+          <a href="#verse-14"
+             id="pill-verse-14"
+             onclick="setActivePillManual(14)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            14
+          </a>
+          
+          <a href="#verse-15"
+             id="pill-verse-15"
+             onclick="setActivePillManual(15)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            15
+          </a>
+          
+          <a href="#verse-16"
+             id="pill-verse-16"
+             onclick="setActivePillManual(16)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            16
+          </a>
+          
+          <a href="#verse-17"
+             id="pill-verse-17"
+             onclick="setActivePillManual(17)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            17
+          </a>
+          
+          <a href="#verse-18"
+             id="pill-verse-18"
+             onclick="setActivePillManual(18)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            18
+          </a>
+          
+          <a href="#verse-19"
+             id="pill-verse-19"
+             onclick="setActivePillManual(19)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            19
+          </a>
+          
+          <a href="#verse-20"
+             id="pill-verse-20"
+             onclick="setActivePillManual(20)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            20
+          </a>
+          
+          <a href="#verse-21"
+             id="pill-verse-21"
+             onclick="setActivePillManual(21)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            21
+          </a>
+          
+          <a href="#verse-22"
+             id="pill-verse-22"
+             onclick="setActivePillManual(22)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            22
+          </a>
+          
+          <a href="#verse-23"
+             id="pill-verse-23"
+             onclick="setActivePillManual(23)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            23
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Main Content: Verse Cards -->
+  <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-6 space-y-6">
+    
+    
+    <article id="verse-1" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 1
+        </span>
+        <a href="#verse-1" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 1">
+          #1
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
+तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
+तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
+धाम्ना स्वेन सदा निरस्तकुहकं सत्यं परं धीमहि ॥ 1 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+oṁ namo bhagavate vāsudevāya
+janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
+tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
+tejo-vāri-mṛdāṁ yathā vinimayo yatra tri-sargo 'mṛṣā
+dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        om—Ewe Mkuu Kabisa; namaḥ—kusujudu kwa heshima na kujisalimisha kwa unyenyekevu; bhagavate—kwa Bhagavān, Bwana Mkuu Mwenye Upendo Wote; vāsudevāya—kwa Śrī Vāsudeva (Śrī Kṛṣṇa, Nafsi inayoishi ndani ya uumbaji wote); janma-ādi—uumbaji, utunzaji, na uharibifu; asya—wa ulimwengu huu wa anga; yataḥ—kutoka kwake; anvayāt—moja kwa moja (kama chanzo chenye fahamu); itarataḥ—kwa njia isiyo ya moja kwa moja (kupitia kanuni za ulimwengu); ca—na; artheṣu—katika uhalisi wote uliofunuliwa; abhijñaḥ—daima anayejua yote na mwenye ufahamu; svarāṭ—anayejitegemea kikamilifu na anayejitegemea; tene—alifunua; brahma—hekima takatifu ya Vedic; hṛdā—kupitia moyo; yaḥ—ambaye; ādi-kavaye—kwa Brahmā; muhyanti—wanachanganyikiwa; yat—kuhusu nani; sūrayaḥ—waonaji wakuu na viumbe vya mbinguni; tejaḥ-vāri-mṛdām—ya moto (nuru), maji, na ardhi; yathā—kama vile; vinimayaḥ—kuwekana juu kwa pande zote na udanganyifu (kama fatamorgana juu ya mchanga wa jangwa, au sakafu ya kioo iliyong'arishwa ikichukuliwa kimakosa kuwa maji); yatra—ambapo; tri-sargaḥ—uumbaji wa anga wa pande tatu wa hali za nyenzo; amṛṣā—huonekana halisi, ingawa ni ya muda mfupi; dhāmnā—kwa makao Yake ya kimungu na utukufu wa kimungu; svena—Yake mwenyewe; sadā—milele; nirasta-kuhakam—akiondoa milele udanganyifu wote; satyam param—Ukweli Mkuu (Sākṣāt Parabrahma); dhīmahi—tunatafakari.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Oṁ. Kwa heshima kubwa na ibada ya kina, tunatoa heshima zetu za unyenyekevu kwa Bhagavān Śrī Vāsudeva. Tunatafakari Ukweli huo Mkuu, Uliopita mipaka yote—chanzo cha kwanza ambacho kutoka kwake hutoka uumbaji, utunzaji, na uharibifu wa ulimwengu huu uliofunuliwa. Yeye anajua moja kwa moja na kwa njia isiyo ya moja kwa moja yote yaliyopo, daima aking'aa mwenyewe na huru kabisa. Ni Yeye ambaye, kupitia moyo, alifunua hekima takatifu ya Vedic kwa Brahmā—siri inayowachanganya hata waonaji wenye hekima zaidi na viumbe vya mbinguni. Kama vile nuru, maji, na ardhi huleta udanganyifu wa pande zote—kama vile fatamorgana ya maji inayong'aa juu ya mchanga wa jangwa, au sakafu ya kioo iliyong'arishwa ikichukuliwa kimakosa kuwa maji—ndivyo pia uumbaji huu wa nyenzo wa pande tatu huonekana halisi tu kwa uwepo Wake wa kimungu na uhalisi Wake. Akiwa amejisimika milele katika makao Yake ya kimungu yanayong'aa mwenyewe, akiondoa milele udanganyifu wote wa ulimwengu—juu ya Ukweli huo Mkuu, tunatafakari.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-2" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 2
+        </span>
+        <a href="#verse-2" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 2">
+          #2
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
+वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
+श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
+सद्यो हृद्यवरुध्यतेऽत्र कृतिभिः शुश्रूषोभिस्तत्क्षणात् ॥ 2 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
+vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
+śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
+sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        dharmaḥ—dharma safi ya kiroho; projjhita—iliyokataliwa kabisa na kutupiliwa mbali; kaitavaḥ—iliyochochewa na udanganyifu, tamaa za kidunia, au hamu ya ukombozi; atra—humu (katika maandiko haya); paramaḥ—kuu na isiyo na uchafu; nirmatsarāṇām—wa wale wasio na wivu kabisa; satām—wa nafsi tukufu, zenye mioyo safi; vedyam—inayoeleweka na inayojulikana; vāstavam—halisi na ya milele; atra—hapa; vastu—Dutu Kuu; śivadam—ikitoa baraka kuu na neema; tāpa-traya-unmūlanam—ikiondoa mizizi ya mateso ya mara tatu ya kuwepo; śrīmad-bhāgavate—katika Śrīmad Bhāgavata Mahāpurāṇa tukufu; mahā-muni-kṛte—iliyokusanywa na Maharṣi Vedavyāsa mtukufu; kim vā—kuna haja gani; paraiḥ—na maandiko mengine; īśvaraḥ—Bwana Mkuu; sadyaḥ—mara moja; hṛdi—ndani ya moyo; avarudhyate—anafumbatwa kwa upendo na kutambuliwa; atra—humu; kṛtibhiḥ—na nafsi takatifu na zenye ibada; śuśrūṣubhiḥ—na wale wenye hamu ya kusikia kwa heshima; tat-kṣaṇāt—wakati huo huo.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Kwa kuondoa kabisa nia zote za ubinafsi, udanganyifu, na kutafuta malipo, Śrīmad-Bhāgavatam hii tukufu inatangaza Dharma kuu, isiyo na doa ya kiroho. Ukweli huu wa milele umekusudiwa kwa nafsi zenye mioyo safi, takatifu ambazo zimekombolewa kabisa kutoka kwa wivu. Humu inafunuliwa Hali Halisi ya mwisho inayotoa baraka kamili na kuondoa kabisa mateso ya mara tatu ya kuwepo kwa kimwili. Ikiwa imekusanywa na Maharṣi Vedavyāsa mtukufu katika kilele cha utambuzi wake wa kiroho, kuna haja gani ya maandiko mengine yoyote? Wakati ule ule nafsi yenye bidii inaposikia ujumbe huu wa kimungu kwa heshima ya upendo, Bwana Mkuu anafumbatwa kwa upendo na kutambuliwa ndani ya moyo.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-3" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 3
+        </span>
+        <a href="#verse-3" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 3">
+          #3
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
+पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+nigama-kalpa-taror galitaṁ phalaṁ
+śuka-mukhād amṛta-drava-saṁyutam
+pibata bhāgavataṁ rasam ālayam
+muhur aho rasikā bhuvi bhāvukāḥ (3)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        nigama-kalpa-taroḥ—wa mti wa matakwa wa hekima yote ya Vedic; galitam phalam—tunda lililoiva kikamilifu, tamu; śuka-mukhāt—kutoka midomo mitakatifu ya sage aliyekombolewa Śrī Śukadeva; amṛta-drava-saṁyutam—iliyojazwa na kiowevu cha nektari cha kutokufa na upendo wa kimungu; pibata—kunywa kwa kina na kufurahia; bhāgavatam—ambrosia ya Bhāgavatam; rasam—kiini cha hisia za kiroho; ālayam—hadi ukombozi, au bila kukoma; muhuḥ—tena na tena; aho—Ewe!; rasikāḥ—wataalamu wa nektari ya kimungu; bhuvi—duniani hapa; bhāvukāḥ—nafsi zenye kufikiri na kujitolea.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Enyi wataalamu wa nektari ya kimungu, enyi nafsi zenye kufikiri na kujitolea duniani, kunyweni kwa kina na bila kukoma ambrosia tamu ya Śrīmad-Bhāgavatam! Ni tunda lililoiva kikamilifu lililoanguka kutoka kwenye mti wa matakwa wa Vedas. Baada ya kutiririka kutoka midomo mitakatifu ya sage mtukufu Śrī Śukadeva, imejazwa utamu mkuu zaidi wa kimbingu, ikifurika na kinywaji cha kutokufa cha upendo safi kwa Bhagavān.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-4" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 4
+        </span>
+        <a href="#verse-4" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 4">
+          #4
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
+सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+naimiṣe 'nimiṣa-kṣetre
+ṛṣayaḥ śaunakādayaḥ
+satraṁ svargāya lokāya
+sahasra-samam āsata (4)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        naimiṣe—katika msitu mtakatifu wa Naimiṣāraṇya; animiṣa-kṣetre—katika ulimwengu huo uliotakaswa unaopendwa daima na Bwana Viṣṇu anayekesha bila kulala; ṛṣayaḥ—manabii watukufu; śaunaka-ādayaḥ—wakiongozwa na Kulapati Śaunaka; satram—tambiko kuu la sadaka; svargāya lokāya—kwa ajili ya ustawi wa kiroho na kuinuliwa kwa walimwengu wote; sahasra-samam—lililodumu kwa miaka elfu; āsata—walifanya na kutekeleza.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Wakati mmoja, katika msitu mtakatifu wa Naimiṣāraṇya—eneo lililotakaswa linalopendwa daima na Bwana Viṣṇu anayekesha bila kulala—manabii wakuu wakiongozwa na Kulapati Śaunaka walikusanyika kufanya tambiko kuu la sadaka lililodumu miaka elfu, lililowekwa wakfu kwa ustawi wa kiroho na kuinuliwa kwa walimwengu wote.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-5" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 5
+        </span>
+        <a href="#verse-5" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 5">
+          #5
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
+सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+ta ekadā tu munayaḥ
+prātar huta-hutāgnayaḥ
+sat-kṛtaṁ sūtam āsīnaṁ
+papracchur idam ādarāt (5)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        te—wao (manabii); ekadā—asubuhi moja; tu—basi; munayaḥ—manabii; prātaḥ—alfajiri; huta-huta-agnayaḥ—wakiwa wamemaliza kwa heshima sadaka zao katika moto mtakatifu wa tambiko; sat-kṛtam—aliyeheshimiwa kwa uchangamfu na heshima; sūtam—Śrīla Sūta Gosvāmī; āsīnam—akiwa ameketi kwa raha juu ya kiti cha heshima kilichoinuliwa; papracchuḥ—waliuliza; idam—hii; ādarāt—kwa heshima kubwa na unyenyekevu.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Asubuhi moja, wakiwa wamemaliza kwa heshima sadaka zao katika moto mtakatifu wa tambiko, manabii walimpa Śrīla Sūta Gosvāmī mwenye elimu kiti cha heshima kilichoinuliwa na, kwa mioyo iliyojaa unyenyekevu na heshima, walimwambia kwa heshima kubwa.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-6" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 6
+        </span>
+        <a href="#verse-6" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 6">
+          #6
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ऋषय ऊचुः
+त्वया खलु पुराणानि सेतिहासानि चानघ ।
+आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+ṛṣaya ūcuḥ
+tvayā khalu purāṇāni
+setihāsāni cānagha
+ākhyātāny apy adhītāni
+dharma-śāstrāṇi yāny uta (6)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        ṛṣayaḥ ūcuḥ—manabii watukufu walisema; tvayā—na wewe; khalu—hakika; purāṇāni—Purāṇa zote za kale takatifu; sa-itihāsāni—pamoja na epiki na historia za kimungu; ca—na; anagha—Ewe usiye na dhambi na safi; ākhyātāni—iliyoelezwa kwa uaminifu; api—pia; adhītāni—iliyosomwa na kuishi kwa bidii; dharma-śāstrāṇi—kanuni za milele za mwenendo mwema; yāni—ambazo; uta—zaidi ya hayo.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Manabii walisema: Ewe Sūta usiye na dhambi na mtukufu, umesoma, umeishi, na umefafanua kwa uaminifu Purāṇa zote takatifu, epiki za kale, na kanuni za milele za Dharma.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-7" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 7
+        </span>
+        <a href="#verse-7" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 7">
+          #7
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
+अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+yāni veda-vidāṁ śreṣṭho
+bhagavān bādarāyaṇaḥ
+anye ca munayaḥ sūta
+parāvara-vido viduḥ (7)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        yāni—ambazo; veda-vidām—wa wale waliobobea katika hekima takatifu ya Vedic; śreṣṭhaḥ—aliye bora zaidi; bhagavān—mtukufu; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—wengine; ca—na; munayaḥ—manabii walioelimika; sūta—Ewe Sūta; parāvara-vidaḥ—wale wanaoelewa ulimwengu unaoonekana na Hali Halisi ya juu kabisa ya kiroho; viduḥ—wanaelewa.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Wewe unafahamu kikamilifu yote yanayojulikana na walio bora zaidi kati ya waonaji wa Vedic, Maharṣi Bādarāyaṇa Vyāsa mtukufu, pamoja na hekima kubwa ya manabii wengine walioelimika wanaojua ulimwengu unaoonekana na Hali Halisi ya juu kabisa ya kiroho.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-8" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 8
+        </span>
+        <a href="#verse-8" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 8">
+          #8
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
+ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+vettha tvaṁ saumya tat sarvaṁ
+tattvatas tad-anugrahāt
+brūyuḥ snigdhasya śiṣyasya
+guravo guhyam apy uta (8)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        vettha—unajua; tvam—wewe; saumya—Ewe sage mpole na mwenye neema; tat sarvam—kweli hizo zote za kina; tattvataḥ—kweli, katika kiini chao cha ndani kabisa; tat-anugrahāt—kwa neema na baraka za walimu wako; brūyuḥ—wanatoa kwa asili; snigdhasya—kwa mwenye upendo, mkweli, na mwenye moyo safi; śiṣyasya—mwanafunzi; guravaḥ—walimu wa kiroho wenye upendo; guhyam—utambuzi wa siri na wa faragha; api—hata; uta—hakika.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ewe sage mpole na mwenye neema, wewe unajua kweli kiini cha ndani kabisa cha kweli hizi zote za kina kupitia baraka za walimu wako. Kwa maana walimu wa kiroho wenye upendo hufunua kwa asili hata utambuzi wao uliolindwa zaidi na wa faragha kwa mwanafunzi aliyejitolea na mwenye moyo safi.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-9" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 9
+        </span>
+        <a href="#verse-9" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 9">
+          #9
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
+पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tatra tatrāñjasāyuṣman
+bhavatā yad viniścitam
+puṁsām ekāntataḥ śreyas
+tan naḥ śaṁsitum arhasi (9)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        tatra tatra—katika kila moja ya maandiko hayo matakatifu; añjasā—wazi na kwa uhakika; āyuṣman—Ewe uliyebarikiwa maisha marefu; bhavatā—na wewe mwenyewe; yat—ambacho; viniścitam—kilichothibitishwa kwa uhakika; puṁsām—kwa wanadamu wote; ekāntataḥ—kabisa, bila masharti; śreyaḥ—wema mkuu wa kiroho; tat—hiyo; naḥ—kwetu sisi; śaṁsitum arhasi—unapaswa kutufunulia kwa fadhili.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Kwa hiyo, Ewe mtukufu uliyebarikiwa maisha marefu, tunaomba kwa dhati kwamba utufunulie waziwazi kile ulichothibitisha kwa uhakika kuwa wema mkuu, usio na masharti (śreyas) kwa nafsi ya wanadamu.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-10" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 10
+        </span>
+        <a href="#verse-10" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 10">
+          #10
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
+मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+prāyeṇālpāyuṣaḥ sabhya
+kalāv asmin yuge janāḥ
+mandāḥ sumanda-matayo
+manda-bhāgyā hy upadrutāḥ (10)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        prāyeṇa—mara nyingi; alpa-āyuṣaḥ—wenye maisha mafupi; sabhya—Ewe sage mtukufu; kalau—katika umri huu wa chuma wa Kali; asmin—katika huu; yuge—umri; janāḥ—watu; mandāḥ—wavivu na wasio na hamu ya maisha ya kiroho; sumanda-matayaḥ—waliopotoka na kuchanganyikiwa kiakili; manda-bhāgyāḥ—wasio na bahati kiroho; hi—hakika; upadrutāḥ—wanaosumbuliwa daima na wasiwasi na fujo.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ewe sage mtukufu, katika umri huu wa sasa wa Kali, wanadamu wamebarikiwa maisha mafupi tu. Watu kwa asili hawana utulivu, ni wavivu kuelekea maisha ya kiroho, wanapotoshwa kwa urahisi, hawana bahati, na wanasumbuliwa daima na wasiwasi na mateso.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-11" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 11
+        </span>
+        <a href="#verse-11" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 11">
+          #11
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
+अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
+ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+bhūrīṇi bhūri-karmāṇi
+śrotavyāni vibhāgaśaḥ
+ataḥ sādho 'tra yat sāraṁ
+samuddhṛtya manīṣayā
+brūhi bhadrāya bhūtānāṁ
+yenātmā samprasīdati (11)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        bhūrīṇi—zisizohesabika; bhūri-karmāṇi—zinazoelekeza majukumu mengi; śrotavyāni—zinazopaswa kusomwa na kusikilizwa; vibhāgaśaḥ—kwa mgawanyo wa kimfumo; ataḥ—kwa hiyo; sādho—Ewe sage mwema na mtakatifu; atra—katika mafundisho haya; yat—ambacho; sāram—kiini safi; samuddhṛtya—ukitoa; manīṣayā—kwa hekima yako iliyoangazwa; brūhi—tafadhali sema; bhadrāya—kwa ustawi wenye baraka; bhūtānām—wa viumbe vyote vilivyo hai; yena—ambacho; ātmā—nafsi; samprasīdati—inakuwa tulivu kabisa, yenye furaha, na iliyotimizwa.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Maandiko ni mengi na yanaelekeza majukumu mengi ambayo ni magumu kuelewa na kutekeleza. Kwa hiyo, Ewe nafsi njema, tafadhali toa kwa hekima yako iliyoangazwa kiini halisi cha mafundisho yote kwa ajili ya ustawi wenye baraka wa viumbe vyote, ili nafsi ipate amani kamili na utimilifu.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-12" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 12
+        </span>
+        <a href="#verse-12" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 12">
+          #12
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
+देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+sūta jānāsi bhadraṁ te
+bhagavān sātvatāṁ patiḥ
+devakyāṁ vasudevasya
+jāto yasya cikīrṣayā (12)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        sūta—Ee Sūta; jānāsi—wajua; bhadram te—baraka zote njema ziwe kwako; bhagavān—Bhagavān; sātvatām patiḥ—Bwana na mlinzi wa waja; devakyām—katika tumbo la mama Devakī; vasudevasya—kutoka kwa Vasudeva; jātaḥ—alijitokeza; yasya—ambaye; cikīrṣayā—kwa kusudi la kimungu la kutimiza.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ee Sūta, baraka zote njema ziwe kwako! Hakika wajua kusudi la kimungu ambalo kwayo Bhagavān Śrī Kṛṣṇa, Bwana na mlinzi wa waja, alijitokeza kutoka kwa Vasudeva katika tumbo la mama Devakī.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-13" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 13
+        </span>
+        <a href="#verse-13" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 13">
+          #13
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
+यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tan naḥ śuśrūṣamāṇānām
+arhasy aṅgānuvarṇitum
+yasyāvatāro bhūtānāṁ
+kṣemāya ca bhavāya ca (13)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        tat—hilo; naḥ—kwetu sisi; śuśrūṣamāṇānām—ambao tuna hamu kubwa ya kusikiliza; arhasi—unapaswa; aṅga—Ee sage mpendwa; anuvarṇitum—kueleza kwa mpangilio; yasya—ambaye; avatāraḥ—kushuka kwa kimungu na umwilisho; bhūtānām—wa viumbe vyote; kṣemāya—kwa ulinzi wa kiroho na ustawi; ca—na; bhavāya—kwa kuinuliwa na ukombozi; ca—pia.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Tuna hamu kubwa ya kusikia haya. Kwa hivyo, ee sage mpendwa, tafadhali tuelezee utukufu wa kushuka Kwake kwa kimungu, ambako hutokea kwa ajili ya ulinzi, kuinuliwa kiroho, na ukombozi wa mwisho wa viumbe vyote hai.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-14" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 14
+        </span>
+        <a href="#verse-14" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 14">
+          #14
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
+ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+āpannaḥ saṁsṛtiṁ ghorāṁ
+yan-nāma vivaśo gṛṇan
+tataḥ sadyo vimucyeta
+yad bibheti svayaṁ bhayam (14)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        āpannaḥ—aliyeanguka ndani ya; saṁsṛtim—bahari ya kuzaliwa na kufa; ghorām—ya kutisha na ya kuogofya; yat-nāma—jina lake takatifu; vivaśaḥ—hata bila msaada au bila kukusudia; gṛṇan—kutamka au kuimba; tataḥ—kutoka hapo; sadyaḥ—mara moja; vimucyeta—huokolewa na kukombolewa; yat—ambaye; bibheti—hutetemeka kwa hofu; svayam—mwenyewe; bhayam—hofu yenyewe.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Nafsi iliyonaswa katika bahari ya kutisha ya kuzaliwa na kufa huokolewa mara moja hata kama akiimba jina takatifu la Bwana bila msaada—kwani hofu yenyewe hutetemeka kwa kumwogopa Yeye.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-15" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 15
+        </span>
+        <a href="#verse-15" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 15">
+          #15
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
+सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+yat-pāda-saṁśrayāḥ sūta
+munayaḥ praśamāyanāḥ
+sadyaḥ punanty upaspṛṣṭāḥ
+svardhuny-āpo 'nusevayā (15)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        yat-pāda-saṁśrayāḥ—wale ambao wamechukua kimbilio kamili kwenye miguu yake ya lotus; sūta—Ee Sūta; munayaḥ—waja watakatifu na sages; praśama-ayanāḥ—wanaokaa katika amani kuu ya kiroho; sadyaḥ—mara moja; punanti—hutakasa; upaspṛṣṭāḥ—kwa kugusa au uwepo wao mtakatifu tu; svardhunī-āpaḥ—maji matakatifu ya mto wa mbinguni (Gaṅgā); anusevayā—tu baada ya kuoga na kuhudumia mfululizo.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ee Sūta, waja watakatifu ambao wamechukua kimbilio kamili kwenye miguu ya lotus ya Bwana husafisha moyo papo hapo mtu anapokuja katika uwepo wao, ilhali maji matakatifu ya Gaṅgā ya mbinguni husafisha tu baada ya kuoga na kuhudumia kwa muda mrefu.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-16" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 16
+        </span>
+        <a href="#verse-16" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 16">
+          #16
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
+शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+ko vā bhagavatas tasya
+puṇya-ślokeḍya-karmaṇaḥ
+śuddhi-kāmo na śṛṇuyād
+yaśaḥ kali-malāpaham (16)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        kaḥ—nani; vā—hakika; bhagavataḥ—wa Bwana Mkuu; tasya—wake; puṇya-śloka-īḍya-karmaṇaḥ—ambaye matendo yake ya kimungu husifiwa katika nyimbo takatifu na waja watakatifu; śuddhi-kāmaḥ—anayetaka usafi wa kiroho; na śṛṇuyāt—angewahi kuchoka kusikia; yaśaḥ—sifa takatifu; kali-mala-apaham—ambayo huondoa uchafu wote wa zama za Kali.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Nani anayetaka usafi wa kiroho kweli angewahi kuchoka kusikia utukufu mtakatifu wa Bwana Mkuu, ambaye matendo Yake huadhimishwa na nafsi takatifu zaidi na ambaye sifa Yake takatifu huosha uchafu wote wa zama za Kali?
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-17" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 17
+        </span>
+        <a href="#verse-17" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 17">
+          #17
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
+ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tasya karmāṇy udārāṇi
+parigītāni sūribhiḥ
+brūhi naḥ śraddadhānānāṁ
+līlayā dadhataḥ kalāḥ (17)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        tasya—Yake; karmāṇi—shughuli na burudani za kimungu; udārāṇi—za ukarimu na tukufu; parigītāni—zinazoimbwa kwa upendo; sūribhiḥ—na waonaji walioelimika; brūhi—tafadhali simulia; naḥ—kwetu sisi; śraddadhānānām—ambao tunasikiliza kwa mioyo ya imani na kujitolea; līlayā—kwa mapenzi Yake ya kimungu ya michezo; dadhataḥ—akidhihirisha; kalāḥ—avataras Zake za kimungu na fomu kamili.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Matendo Yake matukufu na ya ukarimu huimbwa daima kwa upendo na waonaji walioelimika. Tafadhali tuelezee hayo, sisi tusikilizao kwa mioyo ya imani na yenye kupokea, ukieleza jinsi Bwana anavyodhihirisha avataras Zake za kimungu.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-18" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 18
+        </span>
+        <a href="#verse-18" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 18">
+          #18
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
+लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+athākhyāhi harer dhīmann
+avatāra-kathāḥ śubhāḥ
+līlā vidadhataḥ svairam
+īśvarasyātma-māyayā (18)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        atha—sasa; ākhyāhi—simulia; hareḥ—za Bwana Śrī Hari; dhīman—Ee sage mwenye hekima na busara; avatāra-kathāḥ—hadithi za avataras za kimungu; śubhāḥ—zenye baraka zote; līlāḥ—burudani za kimungu; vidadhataḥ—akifanya; svairam—kwa mapenzi Yake makuu huru; īśvarasya—wa Mtawala Mkuu; ātma-māyayā—kwa uwezo Wake mwenyewe wa kiroho na kimungu.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Kwa hivyo, ee sage mwenye hekima, tuelezee burudani zenye baraka zote za umwilisho wa kimungu wa Bwana Śrī Hari, ambazo kupitia hizo Bwana Mkuu hufanya michezo Yake ya kimungu kwa uwezo Wake mwenyewe wa kiroho.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-19" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 19
+        </span>
+        <a href="#verse-19" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 19">
+          #19
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
+यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+vayaṁ tu na vitṛpyāma
+uttama-śloka-vikrame
+yac-chṛṇvatāṁ rasa-jñānāṁ
+svādu svādu pade pade (19)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        vayam—sisi; tu—hakika; na vitṛpyāmaḥ—hatuwezi kamwe kutosheka; uttama-śloka-vikrame—katika kusikia burudani za kishujaa na za ajabu za Bwana zinazosifiwa na nyimbo teule za kimungu; yat—ambazo; śṛṇvatām—kwa wale wanaosikiliza mfululizo; rasa-jñānām—wanaothamini nekta ya kiroho; svādu svādu—zinazo ladha tamu zaidi na zaidi; pade pade—katika kila hatua inayofuata.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Hatuwezi kamwe kutosheka kusikiliza burudani tukufu na za ajabu za Bwana, ambaye hutukuzwa na nyimbo za juu kabisa za kimungu. Kwa wale walio na hamu ya nekta ya kiroho, kila neno lina ladha tamu na mpya zaidi katika kila hatua!
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-20" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 20
+        </span>
+        <a href="#verse-20" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 20">
+          #20
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कृतवानथ कर्माणि सह रामेण केशवः ।
+अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+kṛtavān atha karmāṇi
+saha rāmeṇa keśavaḥ
+ati-martyāni bhagavān
+gūḍhaḥ kapaṭa-mānuṣaḥ (20)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        kṛtavān—alifanya; atha—kisha; karmāṇi—matendo; saha rāmeṇa—pamoja na Bwana Balarāma; keśavaḥ—Bwana Keśava (Śrī Kṛṣṇa); ati-martyāni—yakivuka uwezo wote wa kibinadamu; bhagavān—Bhagavān; gūḍhaḥ—akificha uungu Wake; kapaṭa-mānuṣaḥ—akijificha katika umbo la kibinadamu.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Akificha uungu Wake mkuu na kutembea miongoni mwetu akijificha kama mwanadamu, Bwana Keśava, akifuatana na Bwana Balarāma, alifanya matendo ya miujiza yanayovuka mbali nguvu zote za kibinadamu.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-21" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 21
+        </span>
+        <a href="#verse-21" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 21">
+          #21
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
+आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+kalim āgatam ājñāya
+kṣetre 'smin vaiṣṇave vayam
+āsīnā dīrgha-satreṇa
+kathāyāṁ sa-kṣaṇā hareḥ (21)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        kalim—zama za Kali; āgatam—zimefika; ājñāya—tukijua vyema; kṣetre—katika patakatifu hapa; asmin—hapa; vaiṣṇave—patakatifu kwa Bwana Viṣṇu; vayam—sisi; āsīnāḥ—tumeketi pamoja; dīrgha-satreṇa—katika sherehe hii ndefu ya sadaka; kathāyām—katika majadiliano ya burudani za kimungu; sa-kṣaṇāḥ—tumebarikiwa na fursa na wakati wa dhahabu; hareḥ—za Bwana Śrī Hari.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Tukijua kwamba zama za giza za Kali zimefika, tumekusanyika hapa katika patakatifu hapa pa Bwana Viṣṇu kwa ajili ya sadaka hii ndefu, tukijiona tumebarikiwa na wakati huu wa thamani wa kuzamisha mioyo yetu katika utukufu wa kimungu wa Śrī Hari.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-22" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 22
+        </span>
+        <a href="#verse-22" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 22">
+          #22
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
+कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tvaṁ naḥ sandarśito dhātrā
+dustaraṁ nistitīrṣatām
+kaliṁ sattva-haraṁ puṁsāṁ
+karṇa-dhāra ivārṇavam (22)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        tvam—wewe; naḥ—kwetu sisi; sandarśitaḥ—umeletwa mbele yetu; dhātrā—na Uongozi wa Kimungu; dustaram—ngumu sana kuvuka; nistitīrṣatām—tukitamani kushinda; kalim—zama za Kali; sattva-haram—ambayo huwapora wanadamu wema wao, fadhila, na nuru ya kiroho; puṁsām—wa wanadamu; karṇa-dhāraḥ—nahodha/mwendeshaji stadi; iva—kama; arṇavam—bahari kubwa na hatari.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Tunaamini kwamba Uongozi wa Kimungu umekuleta kwetu kama nahodha stadi wa kuwaongoza wale wetu wanaotamani kuvuka bahari hatari na yenye misukosuko ya Kali, zama zinazowapora wanadamu wema wao, fadhila, na nuru ya kiroho.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-23" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Shloka 23
+        </span>
+        <a href="#verse-23" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 23">
+          #23
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
+स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+brūhi yogeśvare kṛṣṇe
+brahmaṇye dharma-varmaṇi
+svāṁ kāṣṭhām adhunāpete
+dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Maana za Maneno:
+        </span>
+        brūhi—tuambie; yoga-īśvare—wakati Bwana Mkuu wa yoga zote; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—mlinzi wa hekima ya kimungu na uchaji; dharma-varmaṇi—ngao ya kimungu ya Dharma; svām kāṣṭhām—kwenye makao Yake ya milele; adhunā—sasa; apete—akiwa ameondoka; dharmaḥ—haki na Dharma; kam—nani; śaraṇam—kimbilio; gataḥ—amekwenda.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Tafsiri:
+        </span>
+        <p class="font-medium text-stone-800">
+          Tafadhali tuambie, ee mwenye hekima: sasa kwa kuwa Śrī Kṛṣṇa, Bwana Mkuu wa yoga zote na ngao ya kimungu ya Dharma, amerudi kwenye makao Yake ya milele, kanuni za Dharma zimechukua kimbilio kwa nani sasa?
+        </p>
+      </div>
+
+    </article>
+    
+  </main>
+
+  <!-- Bottom Navigation / Chapter Links Footer -->
+  <footer class="mt-auto border-t border-amber-200 bg-amber-50/60 py-8 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto flex items-center justify-between gap-4 flex-wrap">
+      
+      <!-- Prev Chapter Button -->
+      
+      <div></div>
+      
+
+      <!-- Back to Top -->
+      <a href="#" class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-900 hover:underline">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+        <span>Rudi Juu</span>
+      </a>
+
+      <!-- Next Chapter Button -->
+      
+      <a href="sb_1_2_sw.html"
+         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+        <span>Sura Inayofuata</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      
+
+    </div>
+
+    <!-- Sacred Colophon -->
+    <div class="text-center mt-8 pt-6 border-t border-amber-200/50 text-xs text-stone-500">
+      <p class="font-sanskrit text-sm text-stone-700 font-semibold mb-1">
+        ॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे प्रथमोऽध्यायः ॥
+      </p>
+      <p class="italic">
+        Hivyo ndivyo inavyoishia Sura ya Kwanza ya Canto ya Kwanza ya Śrīmad Bhāgavata Mahāpurāṇa tukufu, yenye kichwa "Maswali ya Manabii."
+      </p>
+    </div>
+  </footer>
+
+  <!-- Client-side Interactive JavaScript -->
+  <script>
+    // 1. Reading Mode Switcher (All / Shlokas Only / Meaning Only)
+    function setReadingMode(mode) {
+      document.body.setAttribute('data-mode', mode);
+      
+      // Update active pill state
+      const buttons = {
+        'all': document.getElementById('btn-mode-all'),
+        'shloka': document.getElementById('btn-mode-shloka'),
+        'meaning': document.getElementById('btn-mode-meaning')
+      };
+      
+      Object.keys(buttons).forEach(key => {
+        if (buttons[key]) {
+          if (key === mode) {
+            buttons[key].classList.add('active');
+          } else {
+            buttons[key].classList.remove('active');
+          }
+        }
+      });
+
+      try {
+        localStorage.setItem('sb_reading_mode', mode);
+      } catch (e) {}
+    }
+
+    // Restore saved reading mode
+    try {
+      const savedMode = localStorage.getItem('sb_reading_mode');
+      if (savedMode && ['all', 'shloka', 'meaning'].includes(savedMode)) {
+        setReadingMode(savedMode);
+      }
+    } catch (e) {}
+
+    // 2. Persistent Verse Pill Active State & Smooth Scroll-Spy
+    let isManualClick = false;
+    let manualClickTimer = null;
+
+    function setActivePill(vNum, scrollIntoBar = true) {
+      document.querySelectorAll('.verse-pill').forEach(pill => {
+        pill.classList.remove('active');
+      });
+      const targetPill = document.getElementById('pill-verse-' + vNum);
+      if (targetPill) {
+        targetPill.classList.add('active');
+        if (scrollIntoBar) {
+          targetPill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      }
+    }
+
+    function setActivePillManual(vNum) {
+      isManualClick = true;
+      setActivePill(vNum, true);
+      clearTimeout(manualClickTimer);
+      manualClickTimer = setTimeout(() => {
+        isManualClick = false;
+      }, 800);
+    }
+
+    // Scroll-Spy: Highlights verse pill as user scrolls through verses on desktop & mobile
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (isManualClick) return;
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            if (id && id.startsWith('verse-')) {
+              const vNum = id.replace('verse-', '');
+              setActivePill(vNum, true);
+            }
+          }
+        });
+      }, {
+        root: null,
+        rootMargin: '-15% 0px -65% 0px',
+        threshold: 0
+      });
+
+      document.querySelectorAll('article[id^="verse-"]').forEach(article => {
+        observer.observe(article);
+      });
+    }
+
+    // Set first verse active by default on initial load
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash;
+      if (hash && hash.startsWith('#verse-')) {
+        const vNum = hash.replace('#verse-', '');
+        setActivePill(vNum, true);
+      } else {
+        setActivePill(1, false);
+      }
+    });
+  </script>
+
+</body>
+</html>

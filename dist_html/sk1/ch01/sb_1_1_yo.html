@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="yo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orí Kìíní: Àwọn Ìbéèrè Láti Ọwọ́ Àwọn Ọ̀mọ̀ràn Mímọ́ - Canto 1: Ìṣẹ̀dá | Śrīmad Bhāgavata Mahāpurāṇa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      background-color: #fdfbf7;
+      color: #292524;
+      scroll-behavior: smooth;
+    }
+    .font-sanskrit {
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+    }
+    .font-title {
+      font-family: 'Cinzel', serif;
+    }
+    .pancharangi-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        #ffffff 0%, #ffffff 20%,
+        #dc2626 20%, #dc2626 40%,
+        #eab308 40%, #eab308 60%,
+        #16a34a 60%, #16a34a 80%,
+        #0284c7 80%, #0284c7 100%
+      );
+    }
+    /* Hide scrollbar on verse quick-jump pill bar */
+    .sticky-pills::-webkit-scrollbar {
+      display: none !important;
+      height: 0 !important;
+      width: 0 !important;
+    }
+    .sticky-pills {
+      -ms-overflow-style: none !important;
+      scrollbar-width: none !important;
+    }
+
+    /* Reading Mode Segmented Capsule */
+    .mode-pill {
+      border: none !important;
+      background: transparent;
+      color: #57534e; /* stone-600 */
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+    .mode-pill:hover:not(.active) {
+      color: #78350f; /* amber-900 */
+      background: rgba(255, 255, 255, 0.6);
+    }
+    .mode-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(217, 119, 6, 0.35);
+    }
+
+    /* Verse Number Pill Highlighting */
+    .verse-pill {
+      transition: all 0.15s ease;
+    }
+    .verse-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      border-color: #b45309 !important; /* amber-700 */
+      font-weight: 700 !important;
+      transform: scale(1.1);
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Reading Mode Visibility Rules */
+    /* Mode: Shlokas Only (Chanting / Parayana) */
+    body[data-mode="shloka"] .verse-synonyms,
+    body[data-mode="shloka"] .verse-translation {
+      display: none !important;
+    }
+    body[data-mode="shloka"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="shloka"] .verse-iast {
+      margin-bottom: 0.5rem !important;
+    }
+
+    /* Mode: Meaning Only (Continuous Reading) */
+    body[data-mode="meaning"] .verse-sanskrit,
+    body[data-mode="meaning"] .verse-devanagari,
+    body[data-mode="meaning"] .verse-iast,
+    body[data-mode="meaning"] .verse-synonyms {
+      display: none !important;
+    }
+    body[data-mode="meaning"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="meaning"] .translation-label {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-amber-900" data-mode="all">
+
+  <!-- Top Decorative Pancharangi Line -->
+  <div class="pancharangi-bar sticky top-0 z-30"></div>
+
+  <!-- Header Section -->
+  <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
+    <!-- Badges -->
+    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
+        🕉️ Canto 1 · Ìṣẹ̀dá (Adhikāra-līlā)
+      </span>
+      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+        Orí Kìíní · Ẹsẹ 23
+      </span>
+    </div>
+
+    <!-- Main Headings -->
+    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
+      Orí Kìíní: Àwọn Ìbéèrè Láti Ọwọ́ Àwọn Ọ̀mọ̀ràn Mímọ́
+    </h1>
+    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
+      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
+    </p>
+
+    <!-- Chapter Overview Box -->
+    <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
+      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+        </svg>
+        <span>Àkọsílẹ̀ Kúkúrú Orí</span>
+      </div>
+      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+        Nínú igbó mímọ́ àti àkọ́jágbèé ti Naimiṣāraṇya, àwọn ọ̀mọ̀ràn mímọ́ tí Kulapati Śaunaka jẹ́ olórí wọn ń ṣe ìrúbọ ọdún ẹgbẹ̀rún kan fún ire gbogbo ayé. Nígbà tí wọ́n kí Śrīla Sūta Gosvāmī olókìkí pẹ̀lú ọlá ńlá, wọ́n béèrè ìbéèrè mẹ́fà pàtàkì nípa ìgbẹ̀yìn gangan ti ẹ̀dá ènìyàn, ìpilẹ̀ṣẹ̀ gbogbo ìwé mímọ́ tí a fihàn, ète gíga jùlọ ti ìfarahàn àkọ́jágbèé ti Śrī Kṛṣṇa, àti ààbò ayérayé ti Dharma nígbà tí Olúwa bá padà sí ìjọba rẹ̀ tí ó ga jùlọ.
+      </p>
+    </div>
+  </header>
+
+  <!-- Sticky Controls Bar: Unified Segmented View Modes & Verse Navigation -->
+  <nav class="sticky top-1 z-20 bg-[#fdfbf7]/95 backdrop-blur-md border-y border-amber-200/80 py-2 px-3 sm:px-6 shadow-xs">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4">
+      
+      <!-- 1. Reading Mode Segmented Capsule -->
+      <div class="inline-flex items-center p-0.5 bg-stone-200/60 rounded-full border border-stone-300/70 shadow-2xs shrink-0">
+        <button type="button" id="btn-mode-all" onclick="setReadingMode('all')"
+                class="mode-pill active px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          Gbogbo Rẹ̀
+        </button>
+        <button type="button" id="btn-mode-shloka" onclick="setReadingMode('shloka')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📿 Àwọn Ẹsẹ
+        </button>
+        <button type="button" id="btn-mode-meaning" onclick="setReadingMode('meaning')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📖 Ìtumọ̀
+        </button>
+      </div>
+
+      <!-- Subtle Divider on Tablet/Desktop -->
+      <div class="hidden sm:block h-6 w-px bg-amber-200/80 shrink-0"></div>
+
+      <!-- 2. Sticky Verse Quick-Jump Pills (No scrollbar line, clean centered layout) -->
+      <div class="flex items-center gap-1.5 overflow-hidden w-full sm:w-auto min-w-0 justify-center">
+        <span class="text-2xs font-bold text-stone-500 uppercase tracking-wider shrink-0 pl-1">Àwọn Ẹsẹ:</span>
+        <div id="sticky-pills-bar" class="sticky-pills flex items-center gap-1.5 overflow-x-auto py-1 px-1 scroll-smooth">
+          
+          <a href="#verse-1"
+             id="pill-verse-1"
+             onclick="setActivePillManual(1)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            1
+          </a>
+          
+          <a href="#verse-2"
+             id="pill-verse-2"
+             onclick="setActivePillManual(2)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            2
+          </a>
+          
+          <a href="#verse-3"
+             id="pill-verse-3"
+             onclick="setActivePillManual(3)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            3
+          </a>
+          
+          <a href="#verse-4"
+             id="pill-verse-4"
+             onclick="setActivePillManual(4)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            4
+          </a>
+          
+          <a href="#verse-5"
+             id="pill-verse-5"
+             onclick="setActivePillManual(5)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            5
+          </a>
+          
+          <a href="#verse-6"
+             id="pill-verse-6"
+             onclick="setActivePillManual(6)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            6
+          </a>
+          
+          <a href="#verse-7"
+             id="pill-verse-7"
+             onclick="setActivePillManual(7)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            7
+          </a>
+          
+          <a href="#verse-8"
+             id="pill-verse-8"
+             onclick="setActivePillManual(8)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            8
+          </a>
+          
+          <a href="#verse-9"
+             id="pill-verse-9"
+             onclick="setActivePillManual(9)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            9
+          </a>
+          
+          <a href="#verse-10"
+             id="pill-verse-10"
+             onclick="setActivePillManual(10)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            10
+          </a>
+          
+          <a href="#verse-11"
+             id="pill-verse-11"
+             onclick="setActivePillManual(11)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            11
+          </a>
+          
+          <a href="#verse-12"
+             id="pill-verse-12"
+             onclick="setActivePillManual(12)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            12
+          </a>
+          
+          <a href="#verse-13"
+             id="pill-verse-13"
+             onclick="setActivePillManual(13)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            13
+          </a>
+          
+          <a href="#verse-14"
+             id="pill-verse-14"
+             onclick="setActivePillManual(14)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            14
+          </a>
+          
+          <a href="#verse-15"
+             id="pill-verse-15"
+             onclick="setActivePillManual(15)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            15
+          </a>
+          
+          <a href="#verse-16"
+             id="pill-verse-16"
+             onclick="setActivePillManual(16)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            16
+          </a>
+          
+          <a href="#verse-17"
+             id="pill-verse-17"
+             onclick="setActivePillManual(17)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            17
+          </a>
+          
+          <a href="#verse-18"
+             id="pill-verse-18"
+             onclick="setActivePillManual(18)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            18
+          </a>
+          
+          <a href="#verse-19"
+             id="pill-verse-19"
+             onclick="setActivePillManual(19)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            19
+          </a>
+          
+          <a href="#verse-20"
+             id="pill-verse-20"
+             onclick="setActivePillManual(20)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            20
+          </a>
+          
+          <a href="#verse-21"
+             id="pill-verse-21"
+             onclick="setActivePillManual(21)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            21
+          </a>
+          
+          <a href="#verse-22"
+             id="pill-verse-22"
+             onclick="setActivePillManual(22)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            22
+          </a>
+          
+          <a href="#verse-23"
+             id="pill-verse-23"
+             onclick="setActivePillManual(23)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            23
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Main Content: Verse Cards -->
+  <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-6 space-y-6">
+    
+    
+    <article id="verse-1" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 1
+        </span>
+        <a href="#verse-1" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 1">
+          #1
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
+तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
+तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
+धाम्ना स्वेन सदा निरस्तकुहकं सत्यं परं धीमहि ॥ 1 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+oṁ namo bhagavate vāsudevāya
+janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
+tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
+tejo-vāri-mṛdāṁ yathā vinimayo yatra tri-sargo 'mṛṣā
+dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        om—Ìwọ Àìlẹ́gbẹ́ Gíga Jù Lọ; namaḥ—ìforíbalẹ̀ pẹ̀lú ọ̀wọ̀ àti ìtẹríba onírẹ̀lẹ̀; bhagavate—fún Bhagavān, Olúwa Gíga Jù Lọ Olùfẹ́ gbogbo; vāsudevāya—fún Śrī Vāsudeva (Śrī Kṛṣṇa, Ọkàn tí ó ń gbé inú gbogbo ìṣẹ̀dá); janma-ādi—ìṣẹ̀dá, ìtọ́jú, àti ìparun; asya—ti àgbáyé àìnípẹ̀kun yìí; yataḥ—láti ọ̀dọ̀ ẹni tí; anvayāt—ní tààrà (gẹ́gẹ́ bí orísun onímọ̀); itarataḥ—ní àìfọ̀rọ̀wọ́rọ̀ (nípasẹ̀ àwọn ìlànà àgbáyé); ca—àti; artheṣu—ní gbogbo òtítọ́ tí ó hàn; abhijñaḥ—nígbà gbogbo onímọ̀ gbogbo àti onímọ̀; svarāṭ—tí ó tan ìmọ́lẹ̀ fúnra rẹ̀ pátápátá àti aládàáṣe; tene—fihàn; brahma—ọgbọ́n Vedic mímọ́; hṛdā—nípasẹ̀ ọkàn; yaḥ—ẹni tí; ādi-kavaye—fún Brahmā; muhyanti—dààmú; yat—nípa ẹni tí; sūrayaḥ—àwọn wòlíì ńlá àti àwọn ẹ̀dá ọ̀run; tejaḥ-vāri-mṛdām—ti iná (ìmọ́lẹ̀), omi, àti ilẹ̀; yathā—gẹ́gẹ́ bí; vinimayaḥ—ìfìṣe-lórí-ara-ẹni àti ìtànjẹ (gẹ́gẹ́ bí ìrìsì omi lórí iyanrìn aṣálẹ̀, tàbí ilẹ̀ kristali tí a fọ́ tí a fi rò pé omi ni); yatra—níbi tí; tri-sargaḥ—ìṣẹ̀dá àgbáyé onígbà mẹ́ta ti àwọn ipò ohun èlò; amṛṣā—farahàn gẹ́gẹ́ bí òtítọ́, bí ó tilẹ̀ jẹ́ pé ó kọjá lọ; dhāmnā—nípasẹ̀ ibùgbé rẹ̀ tí ó kọjá ti ayé àti ògo àtọ̀runwá; svena—tìrẹ̀ fúnra rẹ̀; sadā—títí ayé; nirasta-kuhakam—tí ó ń mú gbogbo ìtànjẹ kúrò títí ayé; satyam param—Òtítọ́ Gíga Jù Lọ (Sākṣāt Parabrahma); dhīmahi—a ń ṣe àṣàrò lórí rẹ̀.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Oṁ. Pẹ̀lú ọ̀wọ̀ jíjinlẹ̀ àti ìfọkànsìn, a fi ìforíbalẹ̀ onírẹ̀lẹ̀ wa fún Bhagavān Śrī Vāsudeva. A ń ṣe àṣàrò lórí Òtítọ́ Gíga Jù Lọ, Tí Ó Kọjá Ti Ayé—orísun àtijọ́ láti ọ̀dọ̀ ẹni tí ìṣẹ̀dá, ìtọ́jú, àti ìparun àgbáyé tí ó hàn yìí ti wá. Òun ni ó mọ gbogbo ohun tí ó wà ní tààrà àti ní àìfọ̀rọ̀wọ́rọ̀, tí ó ń tan ìmọ́lẹ̀ fúnra rẹ̀ nígbà gbogbo, tí ó sì jẹ́ aládàáṣe pátápátá. Òun ni ẹni tí, nípasẹ̀ ọkàn, fi ọgbọ́n Vedic mímọ́ hàn fún Brahmā—àṣírí kan tí ó ń dààmú àwọn wòlíì ọlọ́gbọ́n jùlọ àti àwọn ẹ̀dá ọ̀run pàápàá. Gẹ́gẹ́ bí ìmọ́lẹ̀, omi, àti ilẹ̀ ṣe ń fa ìtànjẹ ara wọn—bí ìrìsì omi tí ó ń dán lórí iyanrìn aṣálẹ̀, tàbí ilẹ̀ kristali tí a fọ́ tí a fi rò pé omi ni—bẹ́ẹ̀ náà ni ìṣẹ̀dá ohun èlò onígbà mẹ́ta yìí ṣe farahàn gẹ́gẹ́ bí òtítọ́ nípasẹ̀ wíwàníhìn-ín àtọ̀runwá àti òtítọ́ Rẹ̀ nìkan. Tí ó fi ìdí múlẹ̀ títí ayé nínú ibùgbé rẹ̀ tí ó tan ìmọ́lẹ̀ fúnra rẹ̀, tí ó sì ń mú gbogbo ìtànjẹ àgbáyé kúrò títí ayé—lórí Òtítọ́ Gíga Jù Lọ yẹn, a ń ṣe àṣàrò.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-2" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 2
+        </span>
+        <a href="#verse-2" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 2">
+          #2
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
+वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
+श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
+सद्यो हृद्यवरुध्यतेऽत्र कृतिभिः शुश्रूषोभिस्तत्क्षणात् ॥ 2 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
+vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
+śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
+sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        dharmaḥ—dharma tẹ̀mí mímọ́; projjhita—tí a ti kọ̀ sílẹ̀ pátápátá tí a sì ti yà sọ́tọ̀; kaitavaḥ—tí ìtànjẹ, ìfẹ́-ọkàn ayé, tàbí ìfẹ́ fún ìgbàlà ń tì; atra—níhìn-ín (nínú ìwé mímọ́ yìí); paramaḥ—èyí tí ó ga jùlọ tí kò sì ní àbùkù; nirmatsarāṇām—ti àwọn tí kò ní ìlara rárá; satām—ti àwọn ọlọ́lá, àwọn ọkàn mímọ́; vedyam—tí ó ṣe é lóye tí ó sì ṣe é mọ̀; vāstavam—òtítọ́ àti ayérayé; atra—níhìn-ín; vastu—Ohun Gíga Jùlọ; śivadam—tí ń fúnni ní oríire àti oore-ọ̀fẹ́ gíga jùlọ; tāpa-traya-unmūlanam—tí ń fa àwọn ìpọ́njú onígbà-mẹ́ta ti ìwàláàyè tu; śrīmad-bhāgavate—nínú Śrīmad Bhāgavata Mahāpurāṇa olókìkí; mahā-muni-kṛte—tí Maharṣi Vedavyāsa olókìkí kó jọ; kim vā—ìwúlò wo ni ó wà; paraiḥ—pẹ̀lú àwọn ìwé mímọ́ mìíràn; īśvaraḥ—Olúwa Gíga Jùlọ; sadyaḥ—lójúkan náà; hṛdi—nínú ọkàn; avarudhyate—di èyí tí a fi ìfẹ́ dè tí a sì mọ̀; atra—níhìn-ín; kṛtibhiḥ—láti ọwọ́ àwọn ọkàn olùfọkànsìn àti olùfọkànsìn; śuśrūṣubhiḥ—láti ọwọ́ àwọn tí ó ń fẹ́ gbọ́ pẹ̀lú ọlá; tat-kṣaṇāt—ní àkókò yẹn gan-an.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ní kíkọ̀ gbogbo ète ìmọtara-ẹni-nìkan, ìtànjẹ, àti ìwá-èrè sílẹ̀ pátápátá, Śrīmad-Bhāgavatam olókìkí yìí ń kéde Dharma tẹ̀mí tí ó ga jùlọ, tí kò lábàwọ́n. Òtítọ́ ayérayé yìí jẹ́ fún àwọn ọkàn mímọ́, àwọn ọkàn mímọ́ tí kò ní ìlara rárá. Níhìn-ín ni a ti fi Òtítọ́ gíga jùlọ hàn tí ó ń fúnni ní oríire pípé tí ó sì ń fa àwọn ìpọ́njú onígbà-mẹ́ta ti ìwàláàyè ohun èlò tu títí láé. Tí Maharṣi Vedavyāsa olókìkí kó jọ ní òkè ìrírí tẹ̀mí rẹ̀, ìwúlò wo ni ó wà fún ìwé mímọ́ mìíràn? Ní àkókò gan-an tí ọkàn tí ó ní ìfẹ́-ọkàn bá gbọ́ ìhìn iṣẹ́ àtọ̀runwá yìí pẹ̀lú ọlá ìfẹ́, Olúwa Gíga Jùlọ di èyí tí a fi ìfẹ́ dè tí a sì mọ̀ nínú ọkàn.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-3" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 3
+        </span>
+        <a href="#verse-3" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 3">
+          #3
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
+पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+nigama-kalpa-taror galitaṁ phalaṁ
+śuka-mukhād amṛta-drava-saṁyutam
+pibata bhāgavataṁ rasam ālayam
+muhur aho rasikā bhuvi bhāvukāḥ (3)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        nigama-kalpa-taroḥ—ti igi-ìfẹ́ gbogbo ọgbọ́n Vedic; galitam phalam—èso tí ó pọn dáadáa, tí ó dùn; śuka-mukhāt—láti ẹnu mímọ́ ti ọ̀mọ̀ràn tí ó ti di òmìnira Śrī Śukadeva; amṛta-drava-saṁyutam—tí ó kún fún omi-òógùn àìkú àti ìfẹ́ àtọ̀runwá; pibata—mu dáadáa kí o sì gbádùn; bhāgavatam—omi-òógùn Bhāgavatam; rasam—ìpilẹ̀ṣẹ̀ gangan ti ìmọ̀lára tẹ̀mí; ālayam—títí di ìgbàlà, tàbí láìdáwọ́dúró; muhuḥ—léraléra; aho—Háà!; rasikāḥ—àwọn amọ̀ràn omi-òógùn àtọ̀runwá; bhuvi—lórí ilẹ̀ ayé yìí; bhāvukāḥ—àwọn ọkàn tí ó ròjinlẹ̀ àti olùfọkànsìn.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ẹ̀yin amọ̀ràn omi-òógùn àtọ̀runwá, ẹ̀yin ọkàn tí ó ròjinlẹ̀ àti olùfọkànsìn lórí ilẹ̀ ayé, ẹ mu dáadáa láìdáwọ́dúró nínú omi-òógùn dídùn ti Śrīmad-Bhāgavatam! Òun ni èso tí ó pọn dáadáa tí ó bọ́ láti orí igi tí ń mú ìfẹ́ ṣẹ ti àwọn Vedas. Níwọ̀n bí ó ti ti ẹnu mímọ́ ti ọ̀mọ̀ràn gíga Śrī Śukadeva jáde, ó ti di èyí tí ó kún fún adùn àkọ́jágbèé tí ó pọ̀ sí i, tí ó kún fún omi-òógùn àìkú ti ìfẹ́ mímọ́ fún Bhagavān.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-4" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 4
+        </span>
+        <a href="#verse-4" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 4">
+          #4
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
+सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+naimiṣe 'nimiṣa-kṣetre
+ṛṣayaḥ śaunakādayaḥ
+satraṁ svargāya lokāya
+sahasra-samam āsata (4)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        naimiṣe—nínú igbó mímọ́ ti Naimiṣāraṇya; animiṣa-kṣetre—nínú ilẹ̀ mímọ́ yẹn tí ó jẹ́ àyànfẹ́ Olúwa Viṣṇu tí kò sùn tí ó sì ń ṣọ́; ṛṣayaḥ—àwọn ọ̀mọ̀ràn olókìkí; śaunaka-ādayaḥ—tí Kulapati Śaunaka jẹ́ olórí wọn; satram—ìrúbọ ńlá kan; svargāya lokāya—fún ire tẹ̀mí àti ìgbéga gbogbo ayé; sahasra-samam—tí ó wà fún ẹgbẹ̀rún ọdún; āsata—gbéṣe tí wọ́n sì ṣe.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Lẹ́ẹ̀kan, nínú igbó mímọ́ ti Naimiṣāraṇya—ilẹ̀ mímọ́ kan tí ó jẹ́ àyànfẹ́ Olúwa Viṣṇu tí kò sùn tí ó sì ń ṣọ́—àwọn ọ̀mọ̀ràn ńlá tí Kulapati Śaunaka jẹ́ olórí wọn péjọ láti ṣe ìrúbọ ńlá kan tí yóò wà fún ẹgbẹ̀rún ọdún, tí a yàsọ́tọ̀ fún ire tẹ̀mí àti ìgbéga gbogbo ayé.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-5" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 5
+        </span>
+        <a href="#verse-5" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 5">
+          #5
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
+सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+ta ekadā tu munayaḥ
+prātar huta-hutāgnayaḥ
+sat-kṛtaṁ sūtam āsīnaṁ
+papracchur idam ādarāt (5)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        te—wọ́n (àwọn ọ̀mọ̀ràn); ekadā—ní òwúrọ̀ kan; tu—nígbà náà; munayaḥ—àwọn ọ̀mọ̀ràn; prātaḥ—ní àfẹ̀mọ́jú; huta-huta-agnayaḥ—lẹ́hìn tí wọ́n ti fi ọlá parí àwọn ọrẹ wọn sínú iná ìrúbọ mímọ́; sat-kṛtam—tí a fi ìfẹ́ àti ọlá bu ọlá fún; sūtam—Śrīla Sūta Gosvāmī; āsīnam—tí ó jókòó ní ìfọ̀kànbalẹ̀ lórí ìjókòó gíga ti ọlá; papracchuḥ—béèrè; idam—èyí; ādarāt—pẹ̀lú ọlá ńlá àti ìrẹ̀lẹ̀.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ní òwúrọ̀ kan, lẹ́hìn tí wọ́n ti fi ọlá parí àwọn ọrẹ wọn sínú iná ìrúbọ mímọ́, àwọn ọ̀mọ̀ràn náà fi ìjókòó gíga ti ọlá fún Śrīla Sūta Gosvāmī tí ó ní ìmọ̀, pẹ̀lú ọkàn tí ó kún fún ìrẹ̀lẹ̀ àti ọlá, wọ́n bá a sọ̀rọ̀ pẹ̀lú ọlá jíjinlẹ̀.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-6" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 6
+        </span>
+        <a href="#verse-6" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 6">
+          #6
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ऋषय ऊचुः
+त्वया खलु पुराणानि सेतिहासानि चानघ ।
+आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+ṛṣaya ūcuḥ
+tvayā khalu purāṇāni
+setihāsāni cānagha
+ākhyātāny apy adhītāni
+dharma-śāstrāṇi yāny uta (6)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        ṛṣayaḥ ūcuḥ—àwọn ọ̀mọ̀ràn olókìkí wí pé; tvayā—láti ọwọ́ rẹ; khalu—lóòótọ́; purāṇāni—gbogbo àwọn Purāṇas mímọ́ àtijọ́; sa-itihāsāni—pẹ̀lú àwọn ìtàn àròsọ àtọ̀runwá àti àwọn ìtàn; ca—àti; anagha—Ìwọ aláìlẹ́ṣẹ̀ àti mímọ́; ākhyātāni—tí a ti ṣàlàyé pẹ̀lú òtítọ́; api—pẹ̀lú; adhītāni—tí a ti kà tí a sì ti gbé pẹ̀lú ìṣe; dharma-śāstrāṇi—àwọn òfin ayérayé ti ìwà rere; yāni—èyí tí; uta—síwájú sí i.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Àwọn ọ̀mọ̀ràn náà wí pé: Ìwọ Sūta aláìlẹ́ṣẹ̀ àti olókìkí, o ti fi òtítọ́ kẹ́kọ̀ọ́, gbé, tí o sì ṣàlàyé gbogbo àwọn Purāṇas mímọ́, àwọn ìtàn àròsọ àtijọ́, àti àwọn òfin ayérayé ti Dharma.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-7" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 7
+        </span>
+        <a href="#verse-7" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 7">
+          #7
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
+अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+yāni veda-vidāṁ śreṣṭho
+bhagavān bādarāyaṇaḥ
+anye ca munayaḥ sūta
+parāvara-vido viduḥ (7)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        yāni—èyí tí; veda-vidām—ti àwọn tí ó mọ̀ nípa ìmọ̀ Vedic mímọ́; śreṣṭhaḥ—èyí tí ó jẹ́ olórí; bhagavān—olókìkí; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—àwọn mìíràn; ca—àti; munayaḥ—àwọn ọ̀mọ̀ràn tí a ti là lójú; sūta—Ìwọ Sūta; parāvara-vidaḥ—àwọn tí ó lóye ayé tí ó hàn àti Òtítọ́ tẹ̀mí gíga jùlọ; viduḥ—lóye.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          O mọ̀ dáadáa gbogbo ohun tí àwọn olórí láàárín àwọn wòlíì Vedic mọ̀, Maharṣi Bādarāyaṇa Vyāsa olókìkí, àti ọgbọ́n jíjinlẹ̀ ti àwọn ọ̀mọ̀ràn mìíràn tí a ti là lójú tí ó mọ ayé tí ó hàn àti Òtítọ́ tẹ̀mí gíga jùlọ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-8" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 8
+        </span>
+        <a href="#verse-8" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 8">
+          #8
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
+ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+vettha tvaṁ saumya tat sarvaṁ
+tattvatas tad-anugrahāt
+brūyuḥ snigdhasya śiṣyasya
+guravo guhyam apy uta (8)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        vettha—o mọ̀; tvam—ìwọ; saumya—Ìwọ ọ̀mọ̀ràn onírẹ̀lẹ̀ àti olóore; tat sarvam—gbogbo àwọn òtítọ́ jíjinlẹ̀ yẹn; tattvataḥ—lóòótọ́, nínú ìpilẹ̀ṣẹ̀ wọn gangan; tat-anugrahāt—nípasẹ̀ oore-ọ̀fẹ́ àti ìbùkún àwọn olùkọ́ rẹ; brūyuḥ—wọ́n máa ń fi fúnni nípa ti ara; snigdhasya—sí ẹni tí ó nífẹ̀ẹ́, tí ó jẹ́ òtítọ́, tí ó sì ní ọkàn mímọ́; śiṣyasya—ọmọ-ẹ̀yìn; guravaḥ—àwọn olùkọ́ tẹ̀mí olùfẹ́; guhyam—àwọn ìrírí ìkọ̀kọ̀ àti àṣírí; api—pàápàá; uta—lóòótọ́.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ìwọ ọ̀mọ̀ràn onírẹ̀lẹ̀ àti olóore, o mọ̀ dáadáa ìpilẹ̀ṣẹ̀ gangan ti gbogbo àwọn òtítọ́ jíjinlẹ̀ wọ̀nyí nípasẹ̀ ìbùkún àwọn olùkọ́ rẹ. Nítorí pé àwọn olùkọ́ tẹ̀mí olùfẹ́ máa ń fi àwọn ìrírí ìkọ̀kọ̀ àti àṣírí wọn hàn sí ọmọ-ẹ̀yìn olùfọkànsìn àti ọkàn mímọ́.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-9" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 9
+        </span>
+        <a href="#verse-9" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 9">
+          #9
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
+पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tatra tatrāñjasāyuṣman
+bhavatā yad viniścitam
+puṁsām ekāntataḥ śreyas
+tan naḥ śaṁsitum arhasi (9)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        tatra tatra—nínú ọ̀kọ̀ọ̀kan àwọn ìwé mímọ́ yẹn; añjasā—ní kedere àti pẹ̀lú ìparí; āyuṣman—Ìwọ tí a bùkún fún pẹ̀lú ìgbésí ayé gígùn; bhavatā—láti ọwọ́ ìwọ fúnra rẹ; yat—èyí tí; viniścitam—tí a ti fi ìdánilójú mọ̀; puṁsām—fún gbogbo aráyé; ekāntataḥ—pípé, aláìlámọ̀; śreyaḥ—ire tẹ̀mí gíga jùlọ; tat—ìyẹn; naḥ—sí wa; śaṁsitum arhasi—o yẹ kí o fi hàn pẹ̀lú inú rere.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Nítorí náà, ìwọ olókìkí tí a bùkún fún pẹ̀lú ìgbésí ayé gígùn, a fi tọkàntọkàn gbàdúrà pé kí o fi hàn wá ní kedere ohun tí o ti fi ìdánilójú mọ̀ pé ó jẹ́ ire gíga jùlọ, aláìlámọ̀ (śreyas) fún ọkàn aráyé.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-10" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 10
+        </span>
+        <a href="#verse-10" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 10">
+          #10
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
+मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+prāyeṇālpāyuṣaḥ sabhya
+kalāv asmin yuge janāḥ
+mandāḥ sumanda-matayo
+manda-bhāgyā hy upadrutāḥ (10)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        prāyeṇa—ní ọ̀pọ̀lọpọ̀ ìgbà; alpa-āyuṣaḥ—kúkúrú nípa ìgbésí ayé; sabhya—Ìwọ ọ̀mọ̀ràn ọlọ́lá; kalau—nínú àkókò irin ti Kali yìí; asmin—nínú èyí; yuge—ọjọ́-ìgbà; janāḥ—àwọn ènìyàn; mandāḥ—ọ̀lẹ tí kò sì ní ìfẹ́ sí ìgbésí ayé tẹ̀mí; sumanda-matayaḥ—tí a ti ṣi lọ́nà tí ó sì dààmú nínú ọpọlọ; manda-bhāgyāḥ—aláìláǹfààní nípa tẹ̀mí; hi—dájúdájú; upadrutāḥ—tí àwọn àníyàn àti ìdàrúdàpọ̀ ń yọ lẹ́nu nígbà gbogbo.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ìwọ ọ̀mọ̀ràn ọlọ́lá, ní àkókò Kali yìí, àwọn ènìyàn ní ìgbésí ayé kúkúrú lásán. Àwọn ènìyàn jẹ́ aláìnísìnmi nípa ti ara, ọ̀lẹ sí ìgbésí ayé tẹ̀mí, tí a ti ṣi lọ́nà ní rírọrùn, aláìláǹfààní, tí àwọn àníyàn àti ìpọ́njú sì ń yọ lẹ́nu nígbà gbogbo.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-11" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 11
+        </span>
+        <a href="#verse-11" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 11">
+          #11
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
+अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
+ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+bhūrīṇi bhūri-karmāṇi
+śrotavyāni vibhāgaśaḥ
+ataḥ sādho 'tra yat sāraṁ
+samuddhṛtya manīṣayā
+brūhi bhadrāya bhūtānāṁ
+yenātmā samprasīdati (11)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        bhūrīṇi—láìníye; bhūri-karmāṇi—tí ó ń fúnni ní ọ̀pọ̀lọpọ̀ ojúṣe; śrotavyāni—láti kẹ́kọ̀ọ́ àti láti gbọ́; vibhāgaśaḥ—nípasẹ̀ pípín sí ìsọ̀rí; ataḥ—nítorí náà; sādho—Ìwọ ọ̀mọ̀ràn olóore àti mímọ́; atra—nínú àwọn ẹ̀kọ́ wọ̀nyí; yat—èyí tí; sāram—ìpilẹ̀ṣẹ̀ mímọ́; samuddhṛtya—yíyọ jáde; manīṣayā—nípasẹ̀ ọgbọ́n rẹ tí a ti là lójú; brūhi—jọ̀wọ́ sọ; bhadrāya—fún ire oríire; bhūtānām—ti gbogbo ẹ̀dá alààyè; yena—nípasẹ̀ èyí tí; ātmā—ọkàn; samprasīdati—di pípé ní ìfọ̀kànbalẹ̀, ayọ̀, àti ìmúṣẹ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Àwọn ìwé mímọ́ pọ̀ gan-an, wọ́n sì ń fúnni ní ọ̀pọ̀lọpọ̀ ojúṣe tí ó ṣòro láti lóye àti láti ṣe. Nítorí náà, ìwọ ọkàn olóore, jọ̀wọ́ yọ jáde nípasẹ̀ ọgbọ́n rẹ tí a ti là lójú ìpilẹ̀ṣẹ̀ gangan ti gbogbo ẹ̀kọ́ fún ire oríire gbogbo ẹ̀dá, kí ọkàn lè rí àlàáfíà pípé àti ìmúṣẹ.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-12" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 12
+        </span>
+        <a href="#verse-12" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 12">
+          #12
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
+देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+sūta jānāsi bhadraṁ te
+bhagavān sātvatāṁ patiḥ
+devakyāṁ vasudevasya
+jāto yasya cikīrṣayā (12)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        sūta—Ìwọ Sūta; jānāsi—o mọ̀; bhadram te—kí gbogbo ìbùkún rere wà lórí rẹ; bhagavān—Olúwa Gíga Jùlọ; sātvatām patiḥ—Olúwa àti aláàbò àwọn olùfọkànsìn; devakyām—nínú oyún ìyá Devakī; vasudevasya—láti ọ̀dọ̀ Vasudeva; jātaḥ—farahàn; yasya—ẹni tí; cikīrṣayā—pẹ̀lú ète àtọ̀runwá láti ṣe àṣeyọrí.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ìwọ Sūta, kí gbogbo ìbùkún rere wà lórí rẹ! Dájúdájú o mọ ète àtọ̀runwá tí Bhagavān Śrī Kṛṣṇa, Olúwa àti aláàbò àwọn olùfọkànsìn, fi farahàn láti ọ̀dọ̀ Vasudeva nínú oyún ìyá Devakī.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-13" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 13
+        </span>
+        <a href="#verse-13" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 13">
+          #13
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
+यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tan naḥ śuśrūṣamāṇānām
+arhasy aṅgānuvarṇitum
+yasyāvatāro bhūtānāṁ
+kṣemāya ca bhavāya ca (13)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        tat—ìyẹn; naḥ—sí wa; śuśrūṣamāṇānām—àwọn tí ó ní ìfẹ́ jíjinlẹ̀ láti gbọ́; arhasi—o yẹ kí o; aṅga—Ìwọ olùfẹ́ ṛṣi; anuvarṇitum—láti ṣàlàyé lẹ́sẹẹsẹ; yasya—ẹni tí; avatāraḥ—ìsọ̀kalẹ̀ àtọ̀runwá àti ìfarahàn; bhūtānām—ti gbogbo ẹ̀dá; kṣemāya—fún ààbò tẹ̀mí àti àlàáfíà; ca—àti; bhavāya—fún ìgbéga àti ìdáǹdè; ca—pẹ̀lú.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          A ní ìfẹ́ jíjinlẹ̀ láti gbọ́ èyí. Nítorí náà, ìwọ olùfẹ́ ṛṣi, jọ̀wọ́ sọ fún wa nípa ògo ìsọ̀kalẹ̀ àtọ̀runwá Rẹ̀, èyí tí ó máa ń wáyé kìkì fún ààbò, ìgbéga tẹ̀mí, àti ìdáǹdè gbogbo ẹ̀dá alààyè.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-14" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 14
+        </span>
+        <a href="#verse-14" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 14">
+          #14
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
+ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+āpannaḥ saṁsṛtiṁ ghorāṁ
+yan-nāma vivaśo gṛṇan
+tataḥ sadyo vimucyeta
+yad bibheti svayaṁ bhayam (14)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        āpannaḥ—tí ó ti bọ́ sínú; saṁsṛtim—òkun ìbí àti ikú; ghorām—bíbẹ̀rù àti ẹ̀rùjẹ̀jẹ̀; yat-nāma—orúkọ mímọ́ ẹni tí; vivaśaḥ—kódà láìfọkànbalẹ̀ tàbí láìfọkànbalẹ̀; gṛṇan—sísọ tàbí kíkọrin; tataḥ—láti inú ìyẹn; sadyaḥ—lẹ́sẹ̀kẹsẹ̀; vimucyeta—di gbígbàlà àti dídáǹdè; yat—ẹni tí; bibheti—ń gbọ̀n nínú ìbẹ̀rù; svayam—fúnra rẹ̀; bhayam—ìbẹ̀rù fúnra rẹ̀.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ọkàn tí ó bá di dídè nínú òkun ìbí àti ikú tí ó bani lẹ́rù ni a óò gbàlà lẹ́sẹ̀kẹsẹ̀ bí ó bá tilẹ̀ kọ orúkọ mímọ́ Olúwa láìfọkànbalẹ̀—nítorí ìbẹ̀rù fúnra rẹ̀ ń gbọ̀n nínú ìbẹ̀rù Rẹ̀.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-15" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 15
+        </span>
+        <a href="#verse-15" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 15">
+          #15
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
+सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+yat-pāda-saṁśrayāḥ sūta
+munayaḥ praśamāyanāḥ
+sadyaḥ punanty upaspṛṣṭāḥ
+svardhuny-āpo 'nusevayā (15)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        yat-pāda-saṁśrayāḥ—àwọn tí ó ti gba ààbò pípé ní ẹsẹ̀-ìtàgé lotus ẹni tí; sūta—Ìwọ Sūta; munayaḥ—àwọn olùfọkànsìn mímọ́ àti àwọn ṛṣi; praśama-ayanāḥ—tí wọ́n ń gbé nínú àlàáfíà tẹ̀mí gíga; sadyaḥ—lẹ́sẹ̀kẹsẹ̀; punanti—wọ́n sọ di mímọ́; upaspṛṣṭāḥ—nípasẹ̀ ìfọwọ́kàn mímọ́ tàbí wíwà wọn lásán; svardhunī-āpaḥ—àwọn omi mímọ́ ti odò àtọ̀runwá (Gaṅgā); anusevayā—kìkì lẹ́hìn ìwẹ̀wẹ̀ àti ìsìn títí ayé.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ìwọ Sūta, àwọn olùfọkànsìn mímọ́ tí wọ́n ti gba ààbò pípé ní ẹsẹ̀-ìtàgé lotus Olúwa ń sọ ọkàn di mímọ́ ní àkókò tí ènìyàn bá wá síwájú wọn, nígbà tí àwọn omi mímọ́ ti Gaṅgā àtọ̀runwá ń sọ di mímọ́ kìkì lẹ́hìn ìwẹ̀wẹ̀ àti ìsìn pípẹ́.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-16" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 16
+        </span>
+        <a href="#verse-16" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 16">
+          #16
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
+शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+ko vā bhagavatas tasya
+puṇya-ślokeḍya-karmaṇaḥ
+śuddhi-kāmo na śṛṇuyād
+yaśaḥ kali-malāpaham (16)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        kaḥ—ta ni; vā—lóòótọ́; bhagavataḥ—ti Olúwa Gíga Jùlọ; tasya—ti Rẹ̀; puṇya-śloka-īḍya-karmaṇaḥ—ẹni tí àwọn iṣẹ́ àtọ̀runwá Rẹ̀ ti jẹ́ yíyìn nínú àwọn orin mímọ́ láti ọwọ́ àwọn olùfọkànsìn mímọ́; śuddhi-kāmaḥ—ẹni tí ó ń fẹ́ ìwẹ̀nùmọ́ tẹ̀mí; na śṛṇuyāt—yóò rẹ̀ láti gbọ́; yaśaḥ—òkìkí tí ó ń sọ di mímọ́; kali-mala-apaham—èyí tí ó ń mú gbogbo àìmọ́ kúrò nínú ọjọ́-ìgbà Kali.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ta ni ẹni tí ó bá fẹ́ ìwẹ̀nùmọ́ tẹ̀mí ní tòótọ́ tí yóò rẹ̀ láti gbọ́ ògo tí ó ń sọ di mímọ́ ti Olúwa Gíga Jùlọ, ẹni tí àwọn ọkàn mímọ́ jùlọ ń yìn iṣẹ́ Rẹ̀, tí òkìkí mímọ́ Rẹ̀ sì ń wẹ gbogbo àìmọ́ ọjọ́-ìgbà Kali nù?
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-17" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 17
+        </span>
+        <a href="#verse-17" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 17">
+          #17
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
+ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tasya karmāṇy udārāṇi
+parigītāni sūribhiḥ
+brūhi naḥ śraddadhānānāṁ
+līlayā dadhataḥ kalāḥ (17)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        tasya—Ti Rẹ̀; karmāṇi—àwọn iṣẹ́ àtọ̀runwá àti àwọn ìgbafẹ́; udārāṇi—aláàánú àti ọlọ́lá; parigītāni—tí a kọ pẹ̀lú ìfẹ́; sūribhiḥ—láti ọwọ́ àwọn aríran tí ó làálàá; brūhi—jọ̀wọ́ sọ; naḥ—sí wa; śraddadhānānām—àwọn tí ó ń gbọ́ pẹ̀lú ọkàn olóòótọ́ àti olùfọkànsìn; līlayā—nípasẹ̀ ìfẹ́ ìṣeré àtọ̀runwá Rẹ̀; dadhataḥ—tí ó ń fi hàn; kalāḥ—àwọn avatara àtọ̀runwá Rẹ̀ àti àwọn ìrísí pípé.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Àwọn iṣẹ́ ọlọ́lá àti aláàánú Rẹ̀ ni àwọn aríran tí ó làálàá máa ń kọ pẹ̀lú ìfẹ́. Jọ̀wọ́ sọ wọ́n fún wa, àwa tí a ń fi ọkàn olóòótọ́ àti gbígbàgbọ́ gbọ́, tí o ń ṣàlàyé bí Olúwa ṣe ń fi àwọn avatara àtọ̀runwá Rẹ̀ hàn.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-18" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 18
+        </span>
+        <a href="#verse-18" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 18">
+          #18
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
+लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+athākhyāhi harer dhīmann
+avatāra-kathāḥ śubhāḥ
+līlā vidadhataḥ svairam
+īśvarasyātma-māyayā (18)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        atha—nísinsìnyí; ākhyāhi—sọ ìtàn; hareḥ—ti Olúwa Śrī Hari; dhīman—Ìwọ ṛṣi ọlọ́gbọ́n àti olóye; avatāra-kathāḥ—àwọn ìtàn àwọn avatara àtọ̀runwá; śubhāḥ—gbogbo-rere; līlāḥ—àwọn ìgbafẹ́ àtọ̀runwá; vidadhataḥ—tí ó ń ṣe; svairam—nípasẹ̀ ìfẹ́ òmìnira Rẹ̀ tí ó ga jùlọ; īśvarasya—ti Ọba Aláṣẹ Gíga Jùlọ; ātma-māyayā—nípasẹ̀ agbára tẹ̀mí àti àtọ̀runwá Rẹ̀ fúnra Rẹ̀.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Nítorí náà, ìwọ ṛṣi ọlọ́gbọ́n, sọ fún wa nípa àwọn ìgbafẹ́ gbogbo-rere ti àwọn ìfarahàn àtọ̀runwá Olúwa Śrī Hari, nípasẹ̀ èyí tí Olúwa Gíga Jùlọ fi ń ṣe ìṣeré àtọ̀runwá Rẹ̀ nípasẹ̀ agbára tẹ̀mí Rẹ̀ fúnra Rẹ̀.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-19" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 19
+        </span>
+        <a href="#verse-19" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 19">
+          #19
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
+यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+vayaṁ tu na vitṛpyāma
+uttama-śloka-vikrame
+yac-chṛṇvatāṁ rasa-jñānāṁ
+svādu svādu pade pade (19)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        vayam—àwa; tu—lóòótọ́; na vitṛpyāmaḥ—kò lè tẹ́ wa lọ́rùn láé; uttama-śloka-vikrame—ní gbígbọ́ àwọn ìgbafẹ́ akọni àti ìyanu ti Olúwa tí a fi àwọn orin àtọ̀runwá yìn; yat—èyí tí; śṛṇvatām—fún àwọn tí ó ń gbọ́ nígbà gbogbo; rasa-jñānām—àwọn tí ó mọyì omi-ògógóró tẹ̀mí; svādu svādu—tí ó dùn sí i, tí ó sì dùn sí i; pade pade—ní gbogbo ìgbésẹ̀ tí ó tẹ̀lé e.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          A kò lè tẹ́ wa lọ́rùn láé ní gbígbọ́ àwọn ìgbafẹ́ gíga, ìyanu ti Olúwa, ẹni tí a fi àwọn orin àtọ̀runwá gíga jùlọ yìn. Fún àwọn tí ó ní ìfẹ́ fún omi-ògógóró tẹ̀mí, gbogbo ọ̀rọ̀ dùn sí i, ó sì tutù sí i ní gbogbo ìgbésẹ̀!
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-20" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 20
+        </span>
+        <a href="#verse-20" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 20">
+          #20
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कृतवानथ कर्माणि सह रामेण केशवः ।
+अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+kṛtavān atha karmāṇi
+saha rāmeṇa keśavaḥ
+ati-martyāni bhagavān
+gūḍhaḥ kapaṭa-mānuṣaḥ (20)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        kṛtavān—ṣe; atha—nígbà náà; karmāṇi—iṣẹ́; saha rāmeṇa—pẹ̀lú Olúwa Balarāma; keśavaḥ—Olúwa Keśava (Śrī Kṛṣṇa); ati-martyāni—tí ó kọjá gbogbo agbára ènìyàn; bhagavān—Olúwa Gíga Jùlọ; gūḍhaḥ—tí ó ń fi ìwà-ọlọ́run Rẹ̀ pamọ́; kapaṭa-mānuṣaḥ—tí ó fara pamọ́ sí ìrísí ènìyàn.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Tí ó fi ìwà-ọlọ́run Rẹ̀ tí ó ga jùlọ pamọ́, tí ó sì ń rìn láàárín wa ní ìfarapamọ́ bí ènìyàn, Olúwa Keśava, pẹ̀lú Olúwa Balarāma, ṣe àwọn iṣẹ́ ìyanu tí ó kọjá gbogbo agbára ènìyàn.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-21" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 21
+        </span>
+        <a href="#verse-21" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 21">
+          #21
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
+आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+kalim āgatam ājñāya
+kṣetre 'smin vaiṣṇave vayam
+āsīnā dīrgha-satreṇa
+kathāyāṁ sa-kṣaṇā hareḥ (21)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        kalim—ọjọ́-ìgbà Kali; āgatam—dé; ājñāya—mímọ̀ dáadáa; kṣetre—nínú ibi mímọ́ yìí; asmin—nínú èyí; vaiṣṇave—mímọ́ fún Olúwa Viṣṇu; vayam—àwa; āsīnāḥ—jókòó pọ̀; dīrgha-satreṇa—nínú ayẹyẹ ìrúbọ gígùn yìí; kathāyām—nínú àwọn ìjíròrò àwọn ìgbafẹ́ àtọ̀runwá; sa-kṣaṇāḥ—tí a bùkún fún pẹ̀lú àkókò àti àǹfààní wúrà; hareḥ—ti Olúwa Śrī Hari.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Ní mímọ̀ pé ọjọ́-ìgbà òkùnkùn ti Kali ti dé, a ti péjọ síhìn-ín nínú ibi mímọ́ Olúwa Viṣṇu yìí fún ìrúbọ gígùn yìí, a sì ń ka ara wa sí ẹni tí a bùkún fún pẹ̀lú àkókò iyebíye yìí láti fi ọkàn wa bọ̀ nínú ògo àtọ̀runwá ti Śrī Hari.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-22" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 22
+        </span>
+        <a href="#verse-22" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 22">
+          #22
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
+कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+tvaṁ naḥ sandarśito dhātrā
+dustaraṁ nistitīrṣatām
+kaliṁ sattva-haraṁ puṁsāṁ
+karṇa-dhāra ivārṇavam (22)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        tvam—ìwọ; naḥ—sí wa; sandarśitaḥ—mú wá sí ojú wa; dhātrā—nípasẹ̀ Ìpèsè àtọ̀runwá; dustaram—tí ó nira jùlọ láti là kọjá; nistitīrṣatām—tí ó fẹ́ láti borí; kalim—ọjọ́-ìgbà Kali; sattva-haram—èyí tí ó ń ja ènìyàn ní rere rẹ̀, ìwà rere rẹ̀, àti ìmọ́lẹ̀ tẹ̀mí rẹ̀; puṁsām—ti aráyé; karṇa-dhāraḥ—atukọ̀ / balógun ọkọ̀ ojú omi tí ó mọṣẹ́; iva—bí; arṇavam—òkun gbígbòòrò àti ewu.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          A gbàgbọ́ pé Ìpèsè ti mú ọ wá sí ọ̀dọ̀ wa bí atukọ̀ tí ó mọṣẹ́ láti tọ́ àwọn tí ó fẹ́ láti là òkun ewu, ríru ti Kali kọjá, ọjọ́-ìgbà tí ó ń ja ènìyàn ní rere rẹ̀, ìwà rere rẹ̀, àti ìmọ́lẹ̀ tẹ̀mí rẹ̀.
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-23" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          Ẹsẹ 23
+        </span>
+        <a href="#verse-23" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 23">
+          #23
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
+स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
+      
+      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+brūhi yogeśvare kṛṣṇe
+brahmaṇye dharma-varmaṇi
+svāṁ kāṣṭhām adhunāpete
+dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
+      </div>
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+          Ìtumọ̀ Ọ̀rọ̀:
+        </span>
+        brūhi—sọ fún wa; yoga-īśvare—nígbà tí Olúwa Gíga Jùlọ ti gbogbo yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—aláàbò ọgbọ́n àtọ̀runwá àti ìwà-bí-Ọlọ́run; dharma-varmaṇi—ààbò àtọ̀runwá ti Dharma; svām kāṣṭhām—sí ibùjókòó ayérayé Rẹ̀ fúnra Rẹ̀; adhunā—nísinsìnyí; apete—tí ó ti lọ; dharmaḥ—òdodo àti Dharma; kam—ti ta ni; śaraṇam—ààbò; gataḥ—ti lọ.
+      </div>
+
+      <!-- 4. Translation -->
+      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+          Ìtumọ̀:
+        </span>
+        <p class="font-medium text-stone-800">
+          Jọ̀wọ́ sọ fún wa, ìwọ ọlọ́gbọ́n: nísinsìnyí tí Śrī Kṛṣṇa, Olúwa Gíga Jùlọ ti gbogbo yoga àti ààbò àtọ̀runwá ti Dharma, ti padà sí ibùjókòó ayérayé Rẹ̀ fúnra Rẹ̀, ààbò ta ni àwọn ìlànà Dharma ti wá gbà nísinsìnyí?
+        </p>
+      </div>
+
+    </article>
+    
+  </main>
+
+  <!-- Bottom Navigation / Chapter Links Footer -->
+  <footer class="mt-auto border-t border-amber-200 bg-amber-50/60 py-8 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto flex items-center justify-between gap-4 flex-wrap">
+      
+      <!-- Prev Chapter Button -->
+      
+      <div></div>
+      
+
+      <!-- Back to Top -->
+      <a href="#" class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-900 hover:underline">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+        <span>Padà sí Òkè</span>
+      </a>
+
+      <!-- Next Chapter Button -->
+      
+      <a href="sb_1_2_yo.html"
+         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+        <span>Orí Tí Ó Bọ̀</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      
+
+    </div>
+
+    <!-- Sacred Colophon -->
+    <div class="text-center mt-8 pt-6 border-t border-amber-200/50 text-xs text-stone-500">
+      <p class="font-sanskrit text-sm text-stone-700 font-semibold mb-1">
+        ॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे प्रथमोऽध्यायः ॥
+      </p>
+      <p class="italic">
+        Báyìí ni Orí Kìíní ti Canto Kìíní ti Śrīmad Bhāgavata Mahāpurāṇa olókìkí, tí àkọlé rẹ̀ jẹ́ "Àwọn Ìbéèrè Láti Ọwọ́ Àwọn Ọ̀mọ̀ràn Mímọ́," parí.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Client-side Interactive JavaScript -->
+  <script>
+    // 1. Reading Mode Switcher (All / Shlokas Only / Meaning Only)
+    function setReadingMode(mode) {
+      document.body.setAttribute('data-mode', mode);
+      
+      // Update active pill state
+      const buttons = {
+        'all': document.getElementById('btn-mode-all'),
+        'shloka': document.getElementById('btn-mode-shloka'),
+        'meaning': document.getElementById('btn-mode-meaning')
+      };
+      
+      Object.keys(buttons).forEach(key => {
+        if (buttons[key]) {
+          if (key === mode) {
+            buttons[key].classList.add('active');
+          } else {
+            buttons[key].classList.remove('active');
+          }
+        }
+      });
+
+      try {
+        localStorage.setItem('sb_reading_mode', mode);
+      } catch (e) {}
+    }
+
+    // Restore saved reading mode
+    try {
+      const savedMode = localStorage.getItem('sb_reading_mode');
+      if (savedMode && ['all', 'shloka', 'meaning'].includes(savedMode)) {
+        setReadingMode(savedMode);
+      }
+    } catch (e) {}
+
+    // 2. Persistent Verse Pill Active State & Smooth Scroll-Spy
+    let isManualClick = false;
+    let manualClickTimer = null;
+
+    function setActivePill(vNum, scrollIntoBar = true) {
+      document.querySelectorAll('.verse-pill').forEach(pill => {
+        pill.classList.remove('active');
+      });
+      const targetPill = document.getElementById('pill-verse-' + vNum);
+      if (targetPill) {
+        targetPill.classList.add('active');
+        if (scrollIntoBar) {
+          targetPill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      }
+    }
+
+    function setActivePillManual(vNum) {
+      isManualClick = true;
+      setActivePill(vNum, true);
+      clearTimeout(manualClickTimer);
+      manualClickTimer = setTimeout(() => {
+        isManualClick = false;
+      }, 800);
+    }
+
+    // Scroll-Spy: Highlights verse pill as user scrolls through verses on desktop & mobile
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (isManualClick) return;
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            if (id && id.startsWith('verse-')) {
+              const vNum = id.replace('verse-', '');
+              setActivePill(vNum, true);
+            }
+          }
+        });
+      }, {
+        root: null,
+        rootMargin: '-15% 0px -65% 0px',
+        threshold: 0
+      });
+
+      document.querySelectorAll('article[id^="verse-"]').forEach(article => {
+        observer.observe(article);
+      });
+    }
+
+    // Set first verse active by default on initial load
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash;
+      if (hash && hash.startsWith('#verse-')) {
+        const vNum = hash.replace('#verse-', '');
+        setActivePill(vNum, true);
+      } else {
+        setActivePill(1, false);
+      }
+    });
+  </script>
+
+</body>
+</html>
