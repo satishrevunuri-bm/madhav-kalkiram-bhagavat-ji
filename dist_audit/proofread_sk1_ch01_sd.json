@@ -1,0 +1,27 @@
+{
+  "language": "Sindhi",
+  "lang_code": "sd",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good with reverent language, but contains a few critical semantic inaccuracies and imprecise spiritual terms that need correction.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "اگني",
+      "fix": "روشني",
+      "short_note": "Light vs Fire"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "واسوديو کان ظاهر ٿيو",
+      "fix": "واسوديو جي ذريعي ظاهر ٿيو",
+      "short_note": "Imprecise phrasing"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "درويشن",
+      "fix": "رِشين",
+      "short_note": "Inaccurate term for seers"
+    }
+  ]
+}

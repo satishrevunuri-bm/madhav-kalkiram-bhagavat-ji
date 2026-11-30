@@ -1,0 +1,51 @@
+{
+  "language": "Mongolian",
+  "lang_code": "mn",
+  "score": 77,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good but contains several semantic inaccuracies regarding 'advent', 'realm', and 'deeds', along with a minor typo.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "дээд оршихуйн зорилго",
+      "fix": "дээд илрэлийн зорилго",
+      "short_note": "advent not existence"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Эзэн Өөрийн дээд оршихуйдаа буцаж ирэхэд",
+      "fix": "Эзэн Өөрийн дээд оронд буцаж ирэхэд",
+      "short_note": "realm not existence"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "Түүний өөрийн гэрэлт трансцендент оршихуйд",
+      "fix": "Түүний өөрийн гэрэлт трансцендент оронд",
+      "short_note": "abode not existence"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "цэввэр",
+      "fix": "цэвэр",
+      "short_note": "Typo correction"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "ариун газар",
+      "fix": "ариун орон",
+      "short_note": "realm not place"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "хамгийн ариун сүнснүүдийн магтан дуулдаг",
+      "fix": "хамгийн ариун сүнснүүдийн магтан дуулдаг үйлс нь",
+      "short_note": "deeds not renown"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Өөрийн мөнхийн оршихуйд буцсан тул",
+      "fix": "Өөрийн мөнхийн оронд буцсан тул",
+      "short_note": "abode not existence"
+    }
+  ]
+}

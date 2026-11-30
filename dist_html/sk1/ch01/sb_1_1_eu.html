@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,52 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Lehen Kantoa · Sorkuntza (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Lehen Kantoa · Sorkuntza
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Lehen Kapitulua · 23 Shloka
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Lehen Kapitulua: Jakintsuen Galderak
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Jakintsuen Galderak
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Kapituluaren Laburpena</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         Naimiṣāraṇya baso sakratu eta transzendentalean, Kulapati Śaunaka buru zuten jakintsu agurgarriek mila urteko yajna bat egiten dute unibertsoaren ongizaterako. Śrīla Sūta Gosvāmī agurgarria estimu handiz agurtuz, sei galdera filosofiko funtsezko planteatu zizkioten, gizateriaren azken patuari, agerian dauden idazki guztien esentziari, Śrī Kṛṣṇa-ren etorrera transzendentalaren helburu gorenari, eta Dharma-ren betiko babesari buruz, Jauna bere goreneko eremura itzuli zenean.
       </p>
     </div>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        om—Oi Absolutu Goren; namaḥ—begirunezko ahuspezteak eta umilki amore ematea; bhagavate—Bhagavāni, Jaun Goren Guztiz Maitekorrari; vāsudevāya—Śrī Vāsudevari (Śrī Kṛṣṇa, sorkuntza guztiaren barneko Arima); janma-ādi—sorkuntza, iraunkortasuna eta desegitea; asya—unibertso kosmiko honen; yataḥ—nongandik; anvayāt—zuzenean (iturri kontziente gisa); itarataḥ—zeharka (printzipio kosmikoen bidez); ca—eta; artheṣu—adierazitako errealitate guztian; abhijñaḥ—beti orojakile eta kontziente; svarāṭ—erabat auto-distiratsu eta independente; tene—agerian utzi zuen; brahma—Vedako jakinduria sakratua; hṛdā—bihotzaren bidez; yaḥ—nork; ādi-kavaye—Brahmāri; muhyanti—nahastuta daude; yat—hari buruz; sūrayaḥ—ikusle handiak eta zeruko izakiak; tejaḥ-vāri-mṛdām—suaren (argiaren), uraren eta lurraren; yathā—bezala; vinimayaḥ—elkarrekiko gainjartzea eta ilusioa (basamortuko harearen gaineko ispilatze bat bezala, edo urarekin nahastutako kristalezko zoru leundu bat); yatra—non; tri-sargaḥ—modu materialen hiru aldiko sorkuntza kosmikoa; amṛṣā—erreala dirudi, iragankorra izan arren; dhāmnā—Bere egoitza transzendentalean eta jainkozko aintzan; svena—Bere propioa; sadā—betirako; nirasta-kuhakam—ilusio oro betirako uxatuz; satyam param—Goi Egia (Sākṣāt Parabrahma); dhīmahi—meditatzen dugu.
+        <div class="verse-synonyms-body text-stone-700">
+          om—Oi Absolutu Goren; namaḥ—begirunezko ahuspezteak eta umilki amore ematea; bhagavate—Bhagavāni, Jaun Goren Guztiz Maitekorrari; vāsudevāya—Śrī Vāsudevari (Śrī Kṛṣṇa, sorkuntza guztiaren barneko Arima); janma-ādi—sorkuntza, iraunkortasuna eta desegitea; asya—unibertso kosmiko honen; yataḥ—nongandik; anvayāt—zuzenean (iturri kontziente gisa); itarataḥ—zeharka (printzipio kosmikoen bidez); ca—eta; artheṣu—adierazitako errealitate guztian; abhijñaḥ—beti orojakile eta kontziente; svarāṭ—erabat auto-distiratsu eta independente; tene—agerian utzi zuen; brahma—Vedako jakinduria sakratua; hṛdā—bihotzaren bidez; yaḥ—nork; ādi-kavaye—Brahmāri; muhyanti—nahastuta daude; yat—hari buruz; sūrayaḥ—ikusle handiak eta zeruko izakiak; tejaḥ-vāri-mṛdām—suaren (argiaren), uraren eta lurraren; yathā—bezala; vinimayaḥ—elkarrekiko gainjartzea eta ilusioa (basamortuko harearen gaineko ispilatze bat bezala, edo urarekin nahastutako kristalezko zoru leundu bat); yatra—non; tri-sargaḥ—modu materialen hiru aldiko sorkuntza kosmikoa; amṛṣā—erreala dirudi, iragankorra izan arren; dhāmnā—Bere egoitza transzendentalean eta jainkozko aintzan; svena—Bere propioa; sadā—betirako; nirasta-kuhakam—ilusio oro betirako uxatuz; satyam param—Goi Egia (Sākṣāt Parabrahma); dhīmahi—meditatzen dugu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. Begirune eta debozio sakonarekin, gure ahuspezte umilak eskaintzen dizkiogu Bhagavān Śrī Vāsudevari. Meditatzen dugu Egia Goren, Transzendente hori—unibertso agertu honen sorkuntza, iraunkortasuna eta desegitea sortzen diren jatorrizko iturria. Bera zuzenean eta zeharka da existitzen den guztiaz kontziente, beti auto-distiratsu eta erabat independentea. Bera da, bihotzaren bidez, Vedako jakinduria sakratua Brahmāri agerian utzi ziona—ikusle jakintsuenak eta zeruko izakiak ere nahasten dituen misterioa. Argia, ura eta lurra elkarrekiko ilusioak sortzen dituzten bezala—basamortuko harearen gainean dirdiratzen duen ur-ispilatze bat bezala, edo urarekin nahastutako kristalezko zoru leundu bat bezala—hala ere, hiru aldiko sorkuntza material honek erreala dirudi soilik Bere jainkozko presentzia eta errealitatearen bidez. Betirako ezarria Bere auto-distiratsu egoitza transzendentalean, ilusio kosmiko oro betirako uxatuz—Goi Egia hori meditatzen dugu.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. Begirune eta debozio sakonarekin, gure ahuspezte umilak eskaintzen dizkiogu Bhagavān Śrī Vāsudevari. Meditatzen dugu Egia Goren, Transzendente hori—unibertso agertu honen sorkuntza, iraunkortasuna eta desegitea sortzen diren jatorrizko iturria. Bera zuzenean eta zeharka da existitzen den guztiaz kontziente, beti auto-distiratsu eta erabat independentea. Bera da, bihotzaren bidez, Vedako jakinduria sakratua Brahmāri agerian utzi ziona—ikuslari jakintsuenak eta zeruko izakiak ere nahasten dituen misterioa. Argia, ura eta lurra elkarrekiko ilusioak sortzen dituzten bezala—basamortuko harearen gainean dirdiratzen duen fatamorgana bat bezala, edo uratzat hartutako kristalezko zoru leundu bat bezala—hala ere, hirukoitza den sorkuntza material honek erreala dirudi soilik Bere jainkozko presentzia eta errealitatearen bidez. Betirako ezarria Bere auto-distiratsu egoitza transzendentalean, ilusio kosmiko oro betirako uxatuz—Goi Egia horretan (Sākṣāt Parabrahma) meditatzen dugu.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,20 +515,22 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        dharmaḥ—dharma espiritual purua; projjhita—erabat baztertua eta alde batera utzia; kaitavaḥ—iruzurrak, munduko anbizioak edo askapen nahiaren bidez motibatua; atra—hemen (idazki honetan); paramaḥ—gorena eta nahasgabea; nirmatsarāṇām—inbidiarik gabekoen; satām—arima noble eta bihotz-garbien; vedyam—ulertzeko eta ezagutzeko modukoa; vāstavam—erreala eta betikoa; atra—hemen; vastu—Goreneko Substantzia; śivadam—gorengo zorte ona eta grazia ematen duena; tāpa-traya-unmūlanam—existentziaren hiru-aldiko miseriak errotik kentzen dituena; śrīmad-bhāgavate—Śrīmad Bhāgavata Mahāpurāṇa loriatsuan; mahā-muni-kṛte—Maharṣi Vedavyāsa agurgarriak bilduta; kim vā—zer behar da; paraiḥ—beste idazki batzuekin; īśvaraḥ—Jaun Gorena; sadyaḥ—berehala; hṛdi—bihotzean; avarudhyate—maitasunez lotuta eta gauzatuta geratzen da; atra—hemen; kṛtibhiḥ—arima jainkozale eta deboziozkoek; śuśrūṣubhiḥ—errespetuz entzuteko irrikaz daudenek; tat-kṣaṇāt—une horretan bertan.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma espiritual purua; projjhita—erabat baztertua eta alde batera utzia; kaitavaḥ—iruzurrak, munduko anbizioak edo askapen nahiaren bidez motibatua; atra—hemen (idazki honetan); paramaḥ—gorena eta nahasgabea; nirmatsarāṇām—inbidiarik gabekoen; satām—arima noble eta bihotz-garbien; vedyam—ulertzeko eta ezagutzeko modukoa; vāstavam—erreala eta betikoa; atra—hemen; vastu—Goreneko Substantzia; śivadam—gorengo zorte ona eta grazia ematen duena; tāpa-traya-unmūlanam—existentziaren hiru-aldiko miseriak errotik kentzen dituena; śrīmad-bhāgavate—Śrīmad Bhāgavata Mahāpurāṇa loriatsuan; mahā-muni-kṛte—Maharṣi Vedavyāsa agurgarriak bilduta; kim vā—zer behar da; paraiḥ—beste idazki batzuekin; īśvaraḥ—Jaun Gorena; sadyaḥ—berehala; hṛdi—bihotzean; avarudhyate—maitasunez lotuta eta gauzatuta geratzen da; atra—hemen; kṛtibhiḥ—arima jainkozale eta deboziozkoek; śuśrūṣubhiḥ—errespetuz entzuteko irrikaz daudenek; tat-kṣaṇāt—une horretan bertan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
-          Motibo berekoi, engainagarri eta sari-bilatzaile guztiak erabat alde batera utzita, Śrīmad-Bhāgavatam loriatsu honek Dharma espiritual goren eta garbia aldarrikatzen du. Betiko egia hau inbidiarik gabe dauden arima bihotz-garbi eta santuentzat da. Hemen agerian geratzen da zorte ona absolutua ematen duen eta existentzia materialaren hiru-aldiko miseriak betiko errotik kentzen dituen azken Errealitatea. Maharṣi Vedavyāsa agurgarriak bere errealizazio espiritualaren gailurrean bilduta, zer behar da beste idazki batentzat? Arima zintzo batek jainkozko mezu hau maitasunezko errespetuarekin entzuten duen une berean, Jaun Gorena bihotzean maitasunez lotuta eta gauzatuta geratzen da.
+        <p class="translation-body font-normal sm:font-medium">
+          Motibo berekoi, engainagarri eta sari-bilatzaile guztiak erabat alde batera utzita, Śrīmad-Bhāgavatam loriatsu honek Dharma espiritual goren eta garbia aldarrikatzen du. Betiko egia hau inbidiarik gabe dauden arima bihotz-garbi eta santuentzat da. Hemen agerian geratzen da ongia absolutua ematen duen eta existentzia materialaren miseria hirukoitzak betiko errotik kentzen dituen azken Errealitatea. Maharṣi Vedavyāsa agurgarriak bere errealizazio espiritualaren gailurrean bilduta, zer behar da beste idazki batentzat? Arima zintzo batek jainkozko mezu hau maitasunezko errespetuarekin entzuten duen une berean, Jaun Gorena bihotzean maitasunez lotuta eta gauzatuta geratzen da.
         </p>
       </div>
 
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,19 +569,21 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        nigama-kalpa-taroḥ—Vediko jakinduria guztiaren desio-zuhaitzaren; galitam phalam—erabat heldutako fruitu gozoa; śuka-mukhāt—Śrī Śukadeva jakintsu askatuaren ezpain sakratuetatik; amṛta-drava-saṁyutam—hilezkortasunaren eta jainkozko maitasunaren nektar-likidoz saturatua; pibata—edan sakon eta gozatu; bhāgavatam—Bhāgavatam-aren anbrosia; rasam—emozio espiritualaren kintesentzia; ālayam—askapenera arte, edo etengabe; muhuḥ—behin eta berriro; aho—Oi!; rasikāḥ—nektar jainkozkoaren ezagutzaileak; bhuvi—lurrean; bhāvukāḥ—arima pentsakor eta deboziozkoak.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—Vediko jakinduria guztiaren desio-zuhaitzaren; galitam phalam—erabat heldutako fruitu gozoa; śuka-mukhāt—Śrī Śukadeva jakintsu askatuaren ezpain sakratuetatik; amṛta-drava-saṁyutam—hilezkortasunaren eta jainkozko maitasunaren nektar-likidoz saturatua; pibata—edan sakon eta gozatu; bhāgavatam—Bhāgavatam-aren anbrosia; rasam—emozio espiritualaren kintesentzia; ālayam—askapenera arte, edo etengabe; muhuḥ—behin eta berriro; aho—Oi!; rasikāḥ—nektar jainkozkoaren ezagutzaileak; bhuvi—lurrean; bhāvukāḥ—arima pentsakor eta deboziozkoak.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Oi nektar jainkozkoaren ezagutzaileak, oi lurreko arima pentsakor eta deboziozkoak, edan sakon eta etengabe Śrīmad-Bhāgavatam-aren anbrosia gozoa! Veden desioak betetzen dituen zuhaitzetik eroritako fruitu erabat heldua da. Śrī Śukadeva jakintsu gorenaren ezpain sakratuetatik isuri ondoren, are gozotasun transzendental handiagoaz bete da, Bhagavān-enganako maitasun puruaren elixir hilezkorrez gainezka.
         </p>
       </div>
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        naimiṣe—Naimiṣāraṇya baso sakratuan; animiṣa-kṣetre—Viṣṇu Jaun erne eta loezinari beti maite zaion eremu santifikatu horretan; ṛṣayaḥ—jakintsu agurgarriak; śaunaka-ādayaḥ—Kulapati Śaunaka buru zutela; satram—sakrifizio-erritu handi bat; svargāya lokāya—mundu guztien ongizate espiritualerako eta goratzerako; sahasra-samam—mila urtez iraungo zuena; āsata—egin eta burutu zuten.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—Naimiṣāraṇya baso sakratuan; animiṣa-kṣetre—Viṣṇu Jaun erne eta loezinari beti maite zaion eremu santifikatu horretan; ṛṣayaḥ—jakintsu agurgarriak; śaunaka-ādayaḥ—Kulapati Śaunaka buru zutela; satram—sakrifizio-erritu handi bat; svargāya lokāya—mundu guztien ongizate espiritualerako eta goratzerako; sahasra-samam—mila urtez iraungo zuena; āsata—egin eta burutu zuten.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Behin batean, Naimiṣāraṇya baso sakratuan —Viṣṇu Jaun erne eta loezinari beti maite zaion eremu santifikatu batean— Kulapati Śaunaka buru zuten jakintsu handiak bildu ziren mila urtez iraungo zuen yajna handi bat egiteko, mundu guztien ongizate espiritualerako eta goratzerako eskainia.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        te—haiek (jakintsuak); ekadā—goiz batean; tu—orduan; munayaḥ—jakintsuak; prātaḥ—egunsentian; huta-huta-agnayaḥ—su sakratuetan eskaintzak errespetuz amaitu ondoren; sat-kṛtam—bero eta errespetuz ohoreztatua; sūtam—Śrīla Sūta Gosvāmī; āsīnam—ohorezko eserleku goratu batean eroso eserita; papracchuḥ—galdetu zioten; idam—hau; ādarāt—errespetu eta apaltasun sakonarekin.
+        <div class="verse-synonyms-body text-stone-700">
+          te—haiek (jakintsuak); ekadā—goiz batean; tu—orduan; munayaḥ—jakintsuak; prātaḥ—egunsentian; huta-huta-agnayaḥ—su sakratuetan eskaintzak errespetuz amaitu ondoren; sat-kṛtam—bero eta errespetuz ohoreztatua; sūtam—Śrīla Sūta Gosvāmī; āsīnam—ohorezko eserleku goratu batean eroso eserita; papracchuḥ—galdetu zioten; idam—hau; ādarāt—errespetu eta apaltasun sakonarekin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Goiz batean, su sakratuetan eskaintzak errespetuz amaitu ondoren, jakintsuek ohorezko eserleku goratu bat eskaini zioten Śrīla Sūta Gosvāmī jakintsuari eta, apaltasun eta errespetuz beteriko bihotzekin, errespetu sakonarekin zuzendu zitzaizkion.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        ṛṣayaḥ ūcuḥ—jakintsu agurgarriek esan zuten; tvayā—zuk; khalu—izan ere; purāṇāni—Purāṇa sakratu zahar guztiak; sa-itihāsāni—epika eta historia jainkozkoekin batera; ca—eta; anagha—Oi bekatugabe eta garbia; ākhyātāni—fideltasunez azalduak; api—ere; adhītāni—arduraz aztertu eta bizi izan dituzu; dharma-śāstrāṇi—jokabide zuzenaren betiko kodeak; yāni—zeinak; uta—gainera.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—jakintsu agurgarriek esan zuten; tvayā—zuk; khalu—izan ere; purāṇāni—Purāṇa sakratu zahar guztiak; sa-itihāsāni—epika eta historia jainkozkoekin batera; ca—eta; anagha—Oi bekatugabe eta garbia; ākhyātāni—fideltasunez azalduak; api—ere; adhītāni—arduraz aztertu eta bizi izan dituzu; dharma-śāstrāṇi—jokabide zuzenaren betiko kodeak; yāni—zeinak; uta—gainera.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Jakintsuek esan zuten: Oi Sūta bekatugabe eta agurgarria, fideltasunez aztertu, bizi eta azaldu dituzu Purāṇa sakratu guztiak, antzinako epikak eta Dharma-ren betiko kodeak.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        yāni—zeinak; veda-vidām—Vediko jakindurian aditu direnen; śreṣṭhaḥ—gorena; bhagavān—agurgarria; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—beste batzuk; ca—eta; munayaḥ—jakintsu argituak; sūta—Oi Sūta; parāvara-vidaḥ—mundu ikusgaia eta Errealitate espiritual gorena ulertzen dituztenak; viduḥ—ulertzen dute.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—zeinak; veda-vidām—Vediko jakindurian aditu direnen; śreṣṭhaḥ—gorena; bhagavān—agurgarria; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—beste batzuk; ca—eta; munayaḥ—jakintsu argituak; sūta—Oi Sūta; parāvara-vidaḥ—mundu ikusgaia eta Errealitate espiritual gorena ulertzen dituztenak; viduḥ—ulertzen dute.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Erabat jabetuta zaude Vediko ikuskarien artean gorenak, Maharṣi Bādarāyaṇa Vyāsa agurgarriak, ezagutzen duen guztiaz, baita mundu ikusgaia eta Errealitate espiritual gorena ezagutzen dituzten beste jakintsu argituen jakinduria sakonaz ere.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,20 +841,22 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        vettha—ezagutzen duzu; tvam—zuk; saumya—Oi jakintsu leun eta jatorra; tat sarvam—egia sakon horiek guztiak; tattvataḥ—benetan, beren barneko esentzian; tat-anugrahāt—zure prezeptoreen grazia eta bedeinkapenez; brūyuḥ—naturalki ematen dituzte; snigdhasya—maitasunezko, zintzo eta bihotz-garbi bati; śiṣyasya—diziplina; guravaḥ—maitasunezko prezeptore espiritualak; guhyam—konfidentzialak eta sekretuak diren errealizazioak; api—ere; uta—izan ere.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—ezagutzen duzu; tvam—zuk; saumya—Oi jakintsu leun eta jatorra; tat sarvam—egia sakon horiek guztiak; tattvataḥ—benetan, beren barneko esentzian; tat-anugrahāt—zure prezeptoreen grazia eta bedeinkapenez; brūyuḥ—naturalki ematen dituzte; snigdhasya—maitasunezko, zintzo eta bihotz-garbi bati; śiṣyasya—diziplina; guravaḥ—maitasunezko prezeptore espiritualak; guhyam—konfidentzialak eta sekretuak diren errealizazioak; api—ere; uta—izan ere.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
-          Oi jakintsu leun eta jatorra, benetan ezagutzen duzu egia sakon horien guztien barneko esentzia zure prezeptoreen bedeinkapenez. Izan ere, maisu espiritual maitekorrek naturalki agerian uzten dituzte beren errealizazio gorde eta konfidentzialenak ere diziplina deboziozko eta bihotz-garbi bati.
+        <p class="translation-body font-normal sm:font-medium">
+          Oi jakintsu leun eta jatorra, benetan ezagutzen duzu egia sakon horien guztien barneko esentzia zure prezeptoreen bedeinkapenez. Izan ere, maisu espiritual maitekorrek naturalki agerian uzten dituzte beren errealizazio gorde eta konfidentzialenak ere ikasle deboziozko eta bihotz-garbi bati.
         </p>
       </div>
 
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        tatra tatra—idazki sakratu horietako bakoitzean; añjasā—argi eta erabakigarri; āyuṣman—Oi bizitza luzeaz bedeinkatua; bhavatā—zure izate onak; yat—zein; viniścitam—ziurtasunez finkatua; puṁsām—gizateria osoarentzat; ekāntataḥ—absolutua, baldintzarik gabea; śreyaḥ—ongizate espiritual gorena; tat—hori; naḥ—guri; śaṁsitum arhasi—atsegin handiz agerian utzi beharko zenuke.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—idazki sakratu horietako bakoitzean; añjasā—argi eta erabakigarri; āyuṣman—Oi bizitza luzeaz bedeinkatua; bhavatā—zure izate onak; yat—zein; viniścitam—ziurtasunez finkatua; puṁsām—gizateria osoarentzat; ekāntataḥ—absolutua, baldintzarik gabea; śreyaḥ—ongizate espiritual gorena; tat—hori; naḥ—guri; śaṁsitum arhasi—atsegin handiz agerian utzi beharko zenuke.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Horregatik, oi bizitza luzeaz bedeinkatutako agurgarria, biziki eskatzen dizugu argi eta garbi agerian utz diezaguzula gizateriaren arimarentzat azken, baldintzarik gabeko ongia (śreyas) dela ziurtasunez finkatu duzuna.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,19 +949,21 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        prāyeṇa—gehienetan; alpa-āyuṣaḥ—bizitza laburrekoak; sabhya—Oi jakintsu noblea; kalau—Kali-ren burdin aro honetan; asmin—honetan; yuge—aroan; janāḥ—jendea; mandāḥ—geldoak eta bizitza espiritualerako asmorik gabeak; sumanda-matayaḥ—intelektuan oker eta nahasiak; manda-bhāgyāḥ—espiritu aldetik zoritxarrekoak; hi—zalantzarik gabe; upadrutāḥ—etengabe antsietate eta asaldurez jota.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—gehienetan; alpa-āyuṣaḥ—bizitza laburrekoak; sabhya—Oi jakintsu noblea; kalau—Kali-ren burdin aro honetan; asmin—honetan; yuge—aroan; janāḥ—jendea; mandāḥ—geldoak eta bizitza espiritualerako asmorik gabeak; sumanda-matayaḥ—intelektuan oker eta nahasiak; manda-bhāgyāḥ—espiritu aldetik zoritxarrekoak; hi—zalantzarik gabe; upadrutāḥ—etengabe antsietate eta asaldurez jota.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Oi jakintsu noblea, Kali-ren egungo aro honetan, gizakiek bizitza laburra besterik ez dute. Jendea naturalki ezinegona da, bizitza espiritualerako geldoa, erraz okerbideratua, zoritxarrekoa, eta etengabe antsietate eta afekzioek tormentatua.
         </p>
       </div>
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,20 +1006,22 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        bhūrīṇi—kontagaitzak; bhūri-karmāṇi—betebehar anitzak agintzen dituztenak; śrotavyāni—aztertu eta entzutekoak; vibhāgaśaḥ—banaketa sistematikoaren bidez; ataḥ—horregatik; sādho—Oi jakintsu zintzo eta santua; atra—irakaskuntza hauetan; yat—zein; sāram—esentzia purua; samuddhṛtya—ateraz; manīṣayā—zure jakinduria argituaren bidez; brūhi—mesedez hitz egin; bhadrāya—ongizate zortezkoaren alde; bhūtānām—izaki bizidun guztien; yena—zeinaren bidez; ātmā—arima; samprasīdati—erabat lasai, pozik eta beteta geratzen den.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—kontagaitzak; bhūri-karmāṇi—betebehar anitzak agintzen dituztenak; śrotavyāni—aztertu eta entzutekoak; vibhāgaśaḥ—banaketa sistematikoaren bidez; ataḥ—horregatik; sādho—Oi jakintsu zintzo eta santua; atra—irakaskuntza hauetan; yat—zein; sāram—esentzia purua; samuddhṛtya—ateraz; manīṣayā—zure jakinduria argituaren bidez; brūhi—mesedez hitz egin; bhadrāya—ongizate zortezkoaren alde; bhūtānām—izaki bizidun guztien; yena—zeinaren bidez; ātmā—arima; samprasīdati—erabat lasai, pozik eta beteta geratzen den.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
-          Idazkiak zabalak dira eta ulertzeko eta praktikatzeko zailak diren betebehar anitzak agintzen dituzte. Horregatik, oi arima zintzoa, mesedez atera zure jakinduria argituaren bidez irakaskuntza guztien esentzia bera izaki guztien ongizate zortezkoaren alde, arimak bake eta betetasun osoa aurki dezan.
+        <p class="translation-body font-normal sm:font-medium">
+          Idazkiak zabalak dira eta ulertzeko eta praktikatzeko zailak diren betebehar anitzak agintzen dituzte. Horregatik, oi arima zintzoa, mesedez atera zure jakinduria argituaren bidez irakaskuntza guztien esentzia bera izaki guztien ongizate onuragarriaren alde, arimak bake eta betetasun osoa aurki dezan.
         </p>
       </div>
 
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1060,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        sūta—Oi Sūta; jānāsi—zuk badakizu; bhadram te—bedeinkapen on guztiak zuretzat izan bitez; bhagavān—Jaun Gorenak; sātvatām patiḥ—devotoen Jauna eta babeslea; devakyām—Devakī amaren sabeletik; vasudevasya—Vasudevarengandik; jātaḥ—agertu zen; yasya—zeinaren; cikīrṣayā—helburu jainkotiarrarekin, betetzeko.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—Oi Sūta; jānāsi—zuk badakizu; bhadram te—bedeinkapen on guztiak zuretzat izan bitez; bhagavān—Jaun Gorenak; sātvatām patiḥ—devotoen Jauna eta babeslea; devakyām—Devakī amaren sabeletik; vasudevasya—Vasudevarengandik; jātaḥ—agertu zen; yasya—zeinaren; cikīrṣayā—helburu jainkotiarrarekin, betetzeko.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Oi Sūta, bedeinkapen on guztiak zuretzat! Ziur aski badakizu zein helburu jainkotiarrekin agertu zen Bhagavān Śrī Kṛṣṇa, devotoen Jauna eta babeslea, Vasudevarengandik Devakī amaren sabeletik.
         </p>
       </div>
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        tat—hori; naḥ—guri; śuśrūṣamāṇānām—gogotsu entzun nahi dugunoi; arhasi—behar zenuke; aṅga—Oi jakintsu maitea; anuvarṇitum—sekuentzialki deskribatzeko; yasya—zeinaren; avatāraḥ—jainkozko jaitsiera eta haragitzea; bhūtānām—izaki guztien; kṣemāya—babes espiritualerako eta oparotasunerako; ca—eta; bhavāya—goratze eta askapenerako; ca—ere.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—hori; naḥ—guri; śuśrūṣamāṇānām—gogotsu entzun nahi dugunoi; arhasi—behar zenuke; aṅga—Oi jakintsu maitea; anuvarṇitum—sekuentzialki deskribatzeko; yasya—zeinaren; avatāraḥ—jainkozko jaitsiera eta haragitzea; bhūtānām—izaki guztien; kṣemāya—babes espiritualerako eta oparotasunerako; ca—eta; bhavāya—goratze eta askapenerako; ca—ere.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Gogotsu gaude hau entzuteko. Horregatik, jakintsu maitea, atsegin handiz konta iezaguzu Haren jainkozko jaitsieraren loria, izaki bizidun guztien babeserako, goratze espiritualerako eta azken askapenerako soilik gertatzen dena.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,20 +1168,22 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        āpannaḥ—erori dena; saṁsṛtim—jaiotza eta heriotzaren ozeanoan; ghorām—izugarria eta beldurgarria; yat-nāma—zeinaren izen santua; vivaśaḥ—nahigabe edo borondaterik gabe ere; gṛṇan—ahoskatuz edo kantatuz; tataḥ—hortik; sadyaḥ—berehala; vimucyeta—askatua eta liberatua geratzen da; yat—zeinaren; bibheti—beldurrez dardar egiten du; svayam—pertsonalki; bhayam—beldurra bera.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—erori dena; saṁsṛtim—jaiotza eta heriotzaren ozeanoan; ghorām—izugarria eta beldurgarria; yat-nāma—zeinaren izen santua; vivaśaḥ—nahigabe edo borondaterik gabe ere; gṛṇan—ahoskatuz edo kantatuz; tataḥ—hortik; sadyaḥ—berehala; vimucyeta—askatua eta liberatua geratzen da; yat—zeinaren; bibheti—beldurrez dardar egiten du; svayam—pertsonalki; bhayam—beldurra bera.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
-          Jaiotza eta heriotzaren ozeano beldurgarrian harrapatuta dagoen arima berehala askatzen da, nahigabe ere Jaunaren izen santua kantatzen badu —izan ere, beldurrak berak dardar egiten du Haren beldurrez.
+        <p class="translation-body font-normal sm:font-medium">
+          Jaiotza eta heriotzaren ozeano beldurgarrian harrapatuta dagoen arima berehala askatzen da, ezinik ere Jaunaren izen santua kantatzen badu —izan ere, beldurrak berak dardar egiten du Haren beldurrez.
         </p>
       </div>
 
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        yat-pāda-saṁśrayāḥ—zeinaren loto-oinetan babes osoa hartu dutenak; sūta—Oi Sūta; munayaḥ—devoto eta jakintsu santuak; praśama-ayanāḥ—bake espiritual sublimean bizi direnak; sadyaḥ—berehala; punanti—garbitzen dute; upaspṛṣṭāḥ—haien ukitu edo presentzia santuarekin soilik; svardhunī-āpaḥ—zeruko ibai jainkotiarraren (Gaṅgā) ur sakratuak; anusevayā—etengabeko bainu eta zerbitzuaren ondoren soilik.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—zeinaren loto-oinetan babes osoa hartu dutenak; sūta—Oi Sūta; munayaḥ—devoto eta jakintsu santuak; praśama-ayanāḥ—bake espiritual sublimean bizi direnak; sadyaḥ—berehala; punanti—garbitzen dute; upaspṛṣṭāḥ—haien ukitu edo presentzia santuarekin soilik; svardhunī-āpaḥ—zeruko ibai jainkotiarraren (Gaṅgā) ur sakratuak; anusevayā—etengabeko bainu eta zerbitzuaren ondoren soilik.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Oi Sūta, Jaunaren loto-oinetan babes osoa hartu duten devoto santuek bihotza garbitzen dute haien presentziara iristen den une berean, zeruko Gaṅgā ibaiaren ur sakratuek, berriz, bainu eta zerbitzu luzearen ondoren soilik garbitzen dute.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        kaḥ—nork; vā—benetan; bhagavataḥ—Jaun Gorenaren; tasya—Haren; puṇya-śloka-īḍya-karmaṇaḥ—zeinaren jainkozko egintzak himno santuetan goraipatzen dituzten devoto santuek; śuddhi-kāmoḥ—garbitasun espirituala irrikatzen duena; na śṛṇuyāt—inoiz nekatuko litzateke entzuteaz; yaśaḥ—ospe santutzailea; kali-mala-apaham—Kali aroko ezpurutasun guztiak ezabatzen dituena.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—nork; vā—benetan; bhagavataḥ—Jaun Gorenaren; tasya—Haren; puṇya-śloka-īḍya-karmaṇaḥ—zeinaren jainkozko egintzak himno santuetan goraipatzen dituzten devoto santuek; śuddhi-kāmoḥ—garbitasun espirituala irrikatzen duena; na śṛṇuyāt—inoiz nekatuko litzateke entzuteaz; yaśaḥ—ospe santutzailea; kali-mala-apaham—Kali aroko ezpurutasun guztiak ezabatzen dituena.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Nork, garbitasun espirituala benetan irrikatzen duenak, inoiz nekatuko litzateke Jaun Gorenaren loria santutzaileak entzuteaz, zeinaren egintzak arima santuenek ospatzen dituzten eta zeinaren ospe santuak Kali aroko ezpurutasun guztiak garbitzen dituen?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        tasya—Haren; karmāṇi—jainkozko jarduerak eta denborapasak; udārāṇi—eskuzabalak eta nobleak; parigītāni—maitasunez kantatuak; sūribhiḥ—ikuskari argituek; brūhi—mesedez konta iezaguzu; naḥ—guri; śraddadhānānām—bihotz leial eta devotoz entzuten dugunoi; līlayā—Haren jainkozko borondate jostalariaren bidez; dadhataḥ—adieraziz; kalāḥ—Haren jainkozko avatarak eta forma osoak.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Haren; karmāṇi—jainkozko jarduerak eta denborapasak; udārāṇi—eskuzabalak eta nobleak; parigītāni—maitasunez kantatuak; sūribhiḥ—ikuskari argituek; brūhi—mesedez konta iezaguzu; naḥ—guri; śraddadhānānām—bihotz leial eta devotoz entzuten dugunoi; līlayā—Haren jainkozko borondate jostalariaren bidez; dadhataḥ—adieraziz; kalāḥ—Haren jainkozko avatarak eta forma osoak.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Haren egintza noble eta eskuzabalak beti maitasunez kantatzen dituzte ikuskari argituek. Mesedez, konta iezaguzu horiek, bihotz leial eta irekiz entzuten dugunoi, Jaunak nola adierazten dituen Haren jainkozko avatarak.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,19 +1384,21 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        atha—orain; ākhyāhi—kontatu; hareḥ—Śrī Hari Jaunaren; dhīman—Oi jakintsu eta zuhurra; avatāra-kathāḥ—avatar transzendentalen kontakizunak; śubhāḥ—guztiz onuragarriak; līlāḥ—jainkozko denborapasak; vidadhataḥ—egiten dituenak; svairam—Haren borondate independente gorenaren arabera; īśvarasya—Subirano Gorenaren; ātma-māyayā—Haren potentzia espiritual eta jainkotiar propioaren bidez.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—orain; ākhyāhi—kontatu; hareḥ—Śrī Hari Jaunaren; dhīman—Oi jakintsu eta zuhurra; avatāra-kathāḥ—avatar transzendentalen kontakizunak; śubhāḥ—guztiz onuragarriak; līlāḥ—jainkozko denborapasak; vidadhataḥ—egiten dituenak; svairam—Haren borondate independente gorenaren arabera; īśvarasya—Subirano Gorenaren; ātma-māyayā—Haren potentzia espiritual eta jainkotiar propioaren bidez.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Horregatik, oi jakintsu zuhurra, konta iezaguzu Śrī Hari Jaunaren haragitze transzendentalen denborapasa guztiz onuragarriak, zeinen bidez Jaun Gorenak Haren jainkozko jolasa burutzen duen Haren potentzia espiritual propioaren bidez.
         </p>
       </div>
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        vayam—gu; tu—benetan; na vitṛpyāmaḥ—ez gara inoiz asetzen; uttama-śloka-vikrame—Jaunaren denborapasa heroiko eta zoragarriak entzutean, aukeratutako himno jainkotiarrez goraipatuak; yat—zeinak; śṛṇvatām—etengabe entzuten dutenentzat; rasa-jñānām—nektar espirituala estimatzen dutenentzat; svādu svādu—gozoago eta gozoago dastatuz; pade pade—urrats bakoitzean.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—gu; tu—benetan; na vitṛpyāmaḥ—ez gara inoiz asetzen; uttama-śloka-vikrame—Jaunaren denborapasa heroiko eta zoragarriak entzutean, aukeratutako himno jainkotiarrez goraipatuak; yat—zeinak; śṛṇvatām—etengabe entzuten dutenentzat; rasa-jñānām—nektar espirituala estimatzen dutenentzat; svādu svādu—gozoago eta gozoago dastatuz; pade pade—urrats bakoitzean.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ez gara inoiz asetzen Jaunaren denborapasa sublime eta zoragarriak entzuteaz, himno jainkotiar gorenenez goraipatua dena. Nektar espiritualerako gosea dutenentzat, hitz bakoitzak gozoago eta freskoago dastatzen du urrats bakoitzean!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        kṛtavān—burutu zituen; atha—orduan; karmāṇi—egintzak; saha rāmeṇa—Balarāma Jaunarekin batera; keśavaḥ—Keśava Jaunak (Śrī Kṛṣṇa); ati-martyāni—hilkorren gaitasun guztiak gainditzen dituztenak; bhagavān—Jaun Gorenak; gūḍhaḥ—Haren jainkotasuna ezkutatuz; kapaṭa-mānuṣaḥ—gizaki itxuraz mozorrotuta.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—burutu zituen; atha—orduan; karmāṇi—egintzak; saha rāmeṇa—Balarāma Jaunarekin batera; keśavaḥ—Keśava Jaunak (Śrī Kṛṣṇa); ati-martyāni—hilkorren gaitasun guztiak gainditzen dituztenak; bhagavān—Jaun Gorenak; gūḍhaḥ—Haren jainkotasuna ezkutatuz; kapaṭa-mānuṣaḥ—gizaki itxuraz mozorrotuta.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Haren jainkotasun gorena ezkutatuz eta gure artean gizaki itxuraz mozorrotuta mugituz, Keśava Jaunak, Balarāma Jaunarekin batera, hilkorren ahalmen guztiak gainditzen zituzten egintza miragarriak burutu zituen.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        kalim—Kali aroa; āgatam—iritsi dela; ājñāya—ondo jakinda; kṣetre—santutegi sakratu honetan; asmin—honetan; vaiṣṇave—Viṣṇu Jaunarentzat sakratua; vayam—gu; āsīnāḥ—elkarrekin eserita; dīrgha-satreṇa—sakrifizio-zeremonia luze honetan; kathāyām—jainkozko denborapasei buruzko eztabaidetan; sa-kṣaṇāḥ—aisialdi eta aukera paregabearekin bedeinkatuak; hareḥ—Śrī Hari Jaunaren.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—Kali aroa; āgatam—iritsi dela; ājñāya—ondo jakinda; kṣetre—santutegi sakratu honetan; asmin—honetan; vaiṣṇave—Viṣṇu Jaunarentzat sakratua; vayam—gu; āsīnāḥ—elkarrekin eserita; dīrgha-satreṇa—sakrifizio-zeremonia luze honetan; kathāyām—jainkozko denborapasei buruzko eztabaidetan; sa-kṣaṇāḥ—aisialdi eta aukera paregabearekin bedeinkatuak; hareḥ—Śrī Hari Jaunaren.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kali aro iluna iritsi dela jakitun, Viṣṇu Jaunaren santutegi sakratu honetan bildu gara sakrifizio luze honetarako, gure burua bedeinkatutzat joz Śrī Hari Jaunaren loria jainkotiarretan gure bihotzak murgiltzeko denbora preziatu honekin.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        tvam—zu; naḥ—guri; sandarśitaḥ—gure ikusmenera ekarria; dhātrā—Jainkozko Probidentziaren bidez; dustaram—zeharkatzeko zailena; nistitīrṣatām—gainditu nahi dutenentzat; kalim—Kali aroa; sattva-haram—gizateriari bere ontasuna, bertutea eta argi espirituala lapurtzen diona; puṁsām—gizateriaren; karṇa-dhāraḥ—lemazain / kapitain aditu bat; iva—bezala; arṇavam—ozeano zabal eta arriskutsua.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—zu; naḥ—guri; sandarśitaḥ—gure ikusmenera ekarria; dhātrā—Jainkozko Probidentziaren bidez; dustaram—zeharkatzeko zailena; nistitīrṣatām—gainditu nahi dutenentzat; kalim—Kali aroa; sattva-haram—gizateriari bere ontasuna, bertutea eta argi espirituala lapurtzen diona; puṁsām—gizateriaren; karṇa-dhāraḥ—lemazain / kapitain aditu bat; iva—bezala; arṇavam—ozeano zabal eta arriskutsua.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Uste dugu Probidentziak ekarri zaituela guregana lemazain aditu bat bezala, Kali aro arriskutsu eta nahasia zeharkatu nahi dugunoi gidatzeko, gizateriari bere ontasuna, bertutea eta argi espirituala lapurtzen dion aroa baita.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hitzen Esanahiak:
         </span>
-        brūhi—esan iezaguzu; yoga-īśvare—yoga guztien Jaun Gorenak; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—jakinduria jainkotiarraren eta pietatearen babeslea; dharma-varmaṇi—Dharmaren ezkutu jainkotiarra; svām kāṣṭhām—Haren betiko egoitzara; adhunā—orain; apete—joan denean; dharmaḥ—zuzentasuna eta Dharma; kam—noren; śaraṇam—babesera; gataḥ—joan da.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—esan iezaguzu; yoga-īśvare—yoga guztien Jaun Gorenak; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—jakinduria jainkotiarraren eta pietatearen babeslea; dharma-varmaṇi—Dharmaren ezkutu jainkotiarra; svām kāṣṭhām—Haren betiko egoitzara; adhunā—orain; apete—joan denean; dharmaḥ—zuzentasuna eta Dharma; kam—noren; śaraṇam—babesera; gataḥ—joan da.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Itzulpena:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mesedez, esan iezaguzu, oi jakintsua: orain Śrī Kṛṣṇa, yoga guztien Jaun Gorena eta Dharmaren ezkutu jainkotiarra, Haren betiko egoitzara itzuli denean, noren babesera joan dira orain Dharmaren printzipioak?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_eu.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Hurrengo Kapitulua</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

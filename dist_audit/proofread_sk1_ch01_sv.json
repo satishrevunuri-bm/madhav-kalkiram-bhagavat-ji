@@ -1,0 +1,33 @@
+{
+  "language": "Swedish",
+  "lang_code": "sv",
+  "score": 85,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good but contains a few semantic nuances and untranslated terms that require correction for spiritual precision.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "våra ödmjuka bugningar",
+      "fix": "våra ödmjuka vördnadsbetygelser",
+      "short_note": "Casual term"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "kärleksfullt bunden",
+      "fix": "kärleksfullt dragen till",
+      "short_note": "Semantic nuance"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "välsignad med endast en kort livslängd",
+      "fix": "förunnad endast en kort livslängd",
+      "short_note": "Semantic blunder"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "spiritual nektar",
+      "fix": "andlig nektar",
+      "short_note": "Untranslated English"
+    }
+  ]
+}

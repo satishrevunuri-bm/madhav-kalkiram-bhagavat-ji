@@ -1,0 +1,63 @@
+{
+  "language": "Tajik",
+  "lang_code": "tg",
+  "score": 65,
+  "status": "MUST_FIX",
+  "summary": "The translation contains several untranslated English words and a significant semantic blunder regarding the lifespan in Kali-yuga.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "трансценденталии",
+      "fix": "фаротарӣ",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "трансценденталии",
+      "fix": "фаротарӣ",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "инсонҳо танҳо бо умри кӯтоҳ баракат ёфтаанд",
+      "fix": "инсонҳо танҳо умри кӯтоҳ доранд",
+      "short_note": "Semantic blunder: not a blessing"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "қабулкунанда",
+      "fix": "пазиро",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "трансценденталии",
+      "fix": "фаротарӣ",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "Лорд Шри Ҳариро",
+      "fix": "Парвардигор Шри Ҳариро",
+      "short_note": "Untranslated English 'Lord'"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "Лорд Кешава",
+      "fix": "Парвардигор Кешава",
+      "short_note": "Untranslated English 'Lord'"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "Лорд Баларама",
+      "fix": "Парвардигор Баларама",
+      "short_note": "Untranslated English 'Lord'"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "Лорд Вишну",
+      "fix": "Парвардигор Вишну",
+      "short_note": "Untranslated English 'Lord'"
+    }
+  ]
+}

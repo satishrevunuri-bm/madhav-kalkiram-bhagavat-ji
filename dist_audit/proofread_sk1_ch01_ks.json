@@ -1,0 +1,33 @@
+{
+  "language": "Kashmiri",
+  "lang_code": "ks",
+  "score": 84,
+  "status": "MUST_FIX",
+  "summary": "The translation contains several critical errors, including untranslated English and semantic blunders, requiring significant revision.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "बॊनद",
+      "fix": "आबद्ध",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "बेख़बर",
+      "fix": "हमेशा जागृत",
+      "short_note": "Semantic blunder: unaware"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "प्राय टेल अस, ओ वाइज वन: नाउ दैट श्री कृष्णा, द सुप्रीम मास्टर ऑफ ऑल योगा एंड द डिवाइन शील्ड ऑफ धर्मा, हैस रिटर्न टू हिस ओन एटरनल अबोडे, उनतो व्होस शेल्टर हैव द प्रिंसिपल्स ऑफ धर्मा नाउ टेकन रेफ्यूजी?",
+      "fix": "मेहरबानी कॗरिथ असि वॊनिव, हे अक़लमंद: अखन ज़ॖ श्री कृष्ण, यॊ सॖरिनी योगन हुंद परम मालिक तॖ धर्मच दिव्य ढाल छु, पनुनस अबदी मक़ामस वापस गॊमुत छु, अखन छुई धर्मच उसूल कॗमस पनाहस मंज़ गॊमॖतॖ?",
+      "short_note": "Entire verse untranslated English"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "पॆठुक पॆठुक पद्यच पॆठुक अध्याय",
+      "fix": "गॊडनुक स्कंधच गॊडनुक अध्याय",
+      "short_note": "Grammatical error/redundancy"
+    }
+  ]
+}

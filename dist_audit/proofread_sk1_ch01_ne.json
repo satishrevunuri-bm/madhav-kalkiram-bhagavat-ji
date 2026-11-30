@@ -1,0 +1,21 @@
+{
+  "language": "Nepali",
+  "lang_code": "ne",
+  "score": 92,
+  "status": "MUST_FIX",
+  "summary": "The translation is largely excellent, maintaining deep reverence and accuracy, but contains a critical semantic blunder and a minor textual insertion.",
+  "issues": [
+    {
+      "verse": "v10_translation",
+      "error": "मानव प्राणीहरूलाई छोटो आयु मात्र प्राप्त छ।",
+      "fix": "मानव प्राणीहरूको आयु छोटो हुन्छ।",
+      "short_note": "Avoid 'blessed' implication"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "भगवान्का चरणकमलमा पूर्ण आश्रय लिएका पवित्र भक्तहरूले, जसले उत्कृष्ट आध्यात्मिक शान्ति प्राप्त गरेका छन्, उनीहरूको उपस्थितिमा आउने बित्तिकै हृदयलाई शुद्ध पार्छन्",
+      "fix": "भगवान्का चरणकमलमा पूर्ण आश्रय लिएका पवित्र भक्तहरूले उनीहरूको उपस्थितिमा आउने बित्तिकै हृदयलाई शुद्ध पार्छन्",
+      "short_note": "Unnecessary phrase added"
+    }
+  ]
+}

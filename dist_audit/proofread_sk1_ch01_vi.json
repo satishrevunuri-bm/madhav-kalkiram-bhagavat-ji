@@ -1,0 +1,39 @@
+{
+  "language": "Vietnamese",
+  "lang_code": "vi",
+  "score": 81,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains a reverent tone but contains several semantic inaccuracies and one critical theological distortion that require correction.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "sự sáng tạo vật chất ba lần này",
+      "fix": "sự sáng tạo vật chất ba loại này",
+      "short_note": "Sai nghĩa 'threefold'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "những linh hồn chu đáo và sùng kính",
+      "fix": "những linh hồn sâu sắc và sùng kính",
+      "short_note": "Sai nghĩa 'thoughtful'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "chỉ được ban phước với tuổi thọ ngắn ngủi",
+      "fix": "chỉ có tuổi thọ ngắn ngủi",
+      "short_note": "Tuổi thọ ngắn không phải phước"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "những thú tiêu khiển đầy cát tường",
+      "fix": "những hoạt động thiêng liêng đầy cát tường",
+      "short_note": "Từ ngữ không trang trọng"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "những thú tiêu khiển siêu phàm, kỳ diệu",
+      "fix": "những hoạt động thiêng liêng siêu phàm, kỳ diệu",
+      "short_note": "Từ ngữ không trang trọng"
+    }
+  ]
+}

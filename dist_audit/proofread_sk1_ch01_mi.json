@@ -1,0 +1,33 @@
+{
+  "language": "Maori",
+  "lang_code": "mi",
+  "score": 84,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good but contains a few critical semantic errors that distort the sacred meaning.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "take kōhuru, tinihanga, me te rapu utu",
+      "fix": "take whaiaro, tinihanga, me te rapu utu",
+      "short_note": "Mistranslation of 'selfish'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "ngā whakataunga wairua o Te Ariki Śrī Hari",
+      "fix": "ngā whakaahua atua o Te Ariki Śrī Hari",
+      "short_note": "Mistranslation of 'incarnations'"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "tōna pai, tōna pai, me tōna māramatanga wairua",
+      "fix": "tōna pai, tōna hiranga, me tōna māramatanga wairua",
+      "short_note": "Missing 'virtue', repeated 'goodness'"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "Waiata Tuatahi",
+      "fix": "Wāhanga Tuatahi",
+      "short_note": "Mistranslation of 'Canto'"
+    }
+  ]
+}

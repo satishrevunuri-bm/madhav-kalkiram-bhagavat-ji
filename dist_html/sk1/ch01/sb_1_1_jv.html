@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,34 +173,53 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Penciptaan (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Penciptaan
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Bab 1 · 23 Shloka
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Bab 1: Pitakonan Para Resi
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Pitakonan Para Resi
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Ringkesan Bab</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
-        Ing wana suci lan luhur Naimiṣāraṇya, para resi ingkang kinurmatan ingkang dipunpandhegani dening Kulapati Śaunaka nindakaken kurban sewu taun kagem karaharjan jagad. Kanthi pakurmatan ingkang ageng, piyambakipun sami ngaturaken salam dhumateng Śrīla Sūta Gosvāmī ingkang mulya, lajeng ngaturaken enem pitakonan filosofis dhasar babagan takdir pungkasaning manungsa, intisari sedaya kitab suci ingkang sampun kawedhar, tujuan paling luhur saking rawuhipun Śrī Kṛṣṇa ingkang transendental, lan papan pangungsèn langgengipun Dharma nalika Gusti wangsul dhateng alamipun ingkang paling luhur.
+      <p class="overview-text">
+        Ing wana suci lan luhur Naimiṣāraṇya, para resi ingkang kinurmatan ingkang dipunpandhegani dening Kulapati Śaunaka nindakaken kurban sewu taun kagem karaharjan jagad. Kanthi pakurmatan ingkang ageng, piyambakipun sami ngaturaken pakurmatan dhumateng Śrīla Sūta Gosvāmī ingkang mulya, lajeng ngaturaken enem pitakonan filosofis dhasar babagan takdir pungkasaning manungsa, intisari sedaya kitab suci ingkang sampun kawedhar, tujuan paling luhur saking rawuhipun Śrī Kṛṣṇa ingkang transendental, lan papan pangungsèn langgengipun Dharma nalika Gusti wangsul dhateng alamipun ingkang paling luhur.
       </p>
     </div>
   </header>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        om—Dhuh Ingkang Maha Luhur; namaḥ—sujud lan pasrah kanthi andhap asor; bhagavate—dhateng (Bhagawān), Gusti Ingkang Maha Tresna; vāsudevāya—dhateng (Sri Wasudewa) (Sri Kresna, Jiwa ingkang manggen ing sedaya titah); janma-ādi—penciptaan, pangopènan, lan peleburan; asya—saking alam semesta punika; yataḥ—saking Panjenenganipun; anvayāt—langsung (minangka sumber kesadaran); itarataḥ—boten langsung (lumantar prinsip-prinsip kosmis); ca—lan; artheṣu—ing sedaya kasunyatan ingkang kawujud; abhijñaḥ—tansah maha nguningani lan ngertos; svarāṭ—sampurna mancaraken cahya piyambak lan mandiri; tene—maringaken wahyu; brahma—kawicaksanan Weda ingkang suci; hṛdā—lumantar manah; yaḥ—ingkang; ādi-kavaye—dhateng (Brahma); muhyanti—kebingungan; yat—ngengingi sinten; sūrayaḥ—para resi agung lan makhluk swarga; tejaḥ-vāri-mṛdām—saking geni (cahya), toya, lan siti; yathā—kados; vinimayaḥ—tumpang tindih lan ilusi bebarengan (kados fatamorgana ing ara-ara wedhi, utawi lantai kristal kinclong ingkang dipunanggep toya); yatra—ing pundi; tri-sargaḥ—titah kosmis tikel telu saking sipat-sipat materi; amṛṣā—katingal nyata, sanadyan mung sedhela; dhāmnā—kanthi papan dunungipun ingkang transendental lan kamulyan ilahi; svena—kagunganipun piyambak; sadā—langgeng; nirasta-kuhakam—tansah ngicalaken sedaya ilusi; satyam param—Kasunyatan Luhur (Saksat Parabrahma); dhīmahi—kita semedi.
+        <div class="verse-synonyms-body text-stone-700">
+          om—Dhuh Ingkang Maha Luhur; namaḥ—sujud lan pasrah kanthi andhap asor; bhagavate—dhateng (Bhagawān), Gusti Ingkang Maha Tresna; vāsudevāya—dhateng (Sri Wasudewa) (Sri Kresna, Jiwa ingkang manggen ing sedaya titah); janma-ādi—penciptaan, pangopènan, lan peleburan; asya—saking alam semesta punika; yataḥ—saking Panjenenganipun; anvayāt—langsung (minangka sumber kesadaran); itarataḥ—boten langsung (lumantar prinsip-prinsip kosmis); ca—lan; artheṣu—ing sedaya kasunyatan ingkang kawujud; abhijñaḥ—tansah maha nguningani lan ngertos; svarāṭ—sampurna mancaraken cahya piyambak lan mandiri; tene—maringaken wahyu; brahma—kawicaksanan Weda ingkang suci; hṛdā—lumantar manah; yaḥ—ingkang; ādi-kavaye—dhateng (Brahma); muhyanti—kebingungan; yat—ngengingi sinten; sūrayaḥ—para resi agung lan makhluk swarga; tejaḥ-vāri-mṛdām—saking geni (cahya), toya, lan siti; yathā—kados; vinimayaḥ—tumpang tindih lan ilusi bebarengan (kados fatamorgana ing ara-ara wedhi, utawi lantai kristal kinclong ingkang dipunanggep toya); yatra—ing pundi; tri-sargaḥ—titah kosmis tikel telu saking sipat-sipat materi; amṛṣā—katingal nyata, sanadyan mung sedhela; dhāmnā—kanthi papan dunungipun ingkang transendental lan kamulyan ilahi; svena—kagunganipun piyambak; sadā—langgeng; nirasta-kuhakam—tansah ngicalaken sedaya ilusi; satyam param—Kasunyatan Luhur (Saksat Parabrahma); dhīmahi—kita semedi.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
-          Om. Kanthi pakurmatan lan bhakti ingkang jero, kita ngaturaken sembah sujud ingkang andhap asor dhateng Sri (Wasudewa). Kita semedi dhumateng Kasunyatan Luhur, Transenden punika—sumber wiwitan saking ngendi dumadi penciptaan, pangopènan, lan peleburan alam semesta ingkang kawujud punika. Panjenenganipun langsung lan boten langsung nguningani sedaya ingkang wonten, tansah mancaraken cahya piyambak lan mandiri kanthi sampurna. Panjenenganipun ingkang, lumantar manah, maringaken wahyu kawicaksanan Weda ingkang suci dhateng—satunggaling misteri ingkang damel bingung para resi lan makhluk swarga ingkang paling wicaksana sekalipun. Kadosdene cahya, toya, lan siti nuwuhaken ilusi bebarengan—kados fatamorgana toya ingkang gumebyar ing ara-ara wedhi, utawi lantai kristal kinclong ingkang dipunanggep toya—mekaten ugi titah materi tikel telu punika katingal nyata namung kanthi kahanan lan kasunyatan ilahi Panjenenganipun. Langgeng mapan ing papan dunungipun ingkang transendental lan mancaraken cahya piyambak, tansah ngicalaken sedaya ilusi kosmis—dhumateng Kasunyatan Luhur punika ((Saksat Parabrahma)), kita semedi.
+        <p class="translation-body font-normal sm:font-medium">
+          Om. Kanthi pakurmatan lan bhakti ingkang jero, kita ngaturaken sembah sujud ingkang andhap asor dhateng Bhagavān Śrī (Vāsudeva). Kita semedi dhumateng Kasunyatan Luhur, Transenden punika—sumber wiwitan saking ngendi dumadi penciptaan, pangopènan, lan peleburan alam semesta ingkang kawujud punika. Panjenenganipun langsung lan boten langsung nguningani sedaya ingkang wonten, tansah mancaraken cahya piyambak lan mandiri kanthi sampurna. Panjenenganipun ingkang, lumantar manah, maringaken wahyu kawicaksanan Weda ingkang suci dhateng Brahmā—satunggaling misteri ingkang damel bingung para resi lan makhluk swarga ingkang paling wicaksana sekalipun. Kadosdene cahya, toya, lan siti nuwuhaken ilusi bebarengan—kados fatamorgana toya ingkang gumebyar ing ara-ara wedhi, utawi lantai kristal kinclong ingkang dipunanggep toya—mekaten ugi titah materi tikel telu punika katingal nyata namung kanthi kahanan lan kasunyatan ilahi Panjenenganipun. Langgeng mapan ing papan dunungipun ingkang transendental lan mancaraken cahya piyambak, tansah ngicalaken sedaya ilusi kosmis—dhumateng Kasunyatan Luhur punika (Saksat Parabrahma), kita semedi.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,20 +515,22 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        dharmaḥ—dharma spiritual ingkang murni; projjhita—sampun dipunbuwang lan dipunbucal; kaitavaḥ—dipunmotivasi dening cidra, ambisi donya, utawi kepinginan kagem kamardikan; atra—ing ngriki (ing kitab suci punika); paramaḥ—ingkang paling luhur lan tanpa campuran; nirmatsarāṇām—saking tiyang-tiyang ingkang sampurna tanpa drengki; satām—saking jiwa-jiwa ingkang mulya, suci manahipun; vedyam—saged dipunmangertosi lan dipunmangertosi; vāstavam—nyata lan langgeng; atra—ing ngriki; vastu—Substansi Paling Luhur; śivadam—maringi karaharjan lan sih-rahmat paling luhur; tāpa-traya-unmūlanam—ngicalaken telung jinis kasangsaran eksistensi; śrīmad-bhāgavate—ing Śrīmad Bhāgavata Mahāpurāṇa ingkang agung; mahā-muni-kṛte—dipunkumpulaken dening Maharṣi Vedavyāsa ingkang mulya; kim vā—punapa malih ingkang dipunbetahaken; paraiḥ—kaliyan kitab suci sanesipun; īśvaraḥ—Gusti Paling Luhur; sadyaḥ—sanalika; hṛdi—ing salebeting manah; avarudhyate—dados kaiket kanthi tresna lan kawujud; atra—ing ngriki; kṛtibhiḥ—dening jiwa-jiwa ingkang saleh lan bhakti; śuśrūṣubhiḥ—dening tiyang-tiyang ingkang kepingin mirengaken kanthi pakurmatan; tat-kṣaṇāt—sanalika punika.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma spiritual ingkang murni; projjhita—sampun dipunbuwang lan dipunbucal; kaitavaḥ—dipunmotivasi dening cidra, ambisi donya, utawi kepinginan kagem kamardikan; atra—ing ngriki (ing kitab suci punika); paramaḥ—ingkang paling luhur lan tanpa campuran; nirmatsarāṇām—saking tiyang-tiyang ingkang sampurna tanpa drengki; satām—saking jiwa-jiwa ingkang mulya, suci manahipun; vedyam—saged dipunmangertosi lan dipunmangertosi; vāstavam—nyata lan langgeng; atra—ing ngriki; vastu—Substansi Paling Luhur; śivadam—maringi karaharjan lan sih-rahmat paling luhur; tāpa-traya-unmūlanam—ngicalaken telung jinis kasangsaran eksistensi; śrīmad-bhāgavate—ing Śrīmad Bhāgavata Mahāpurāṇa ingkang agung; mahā-muni-kṛte—dipunkumpulaken dening Maharṣi Vedavyāsa ingkang mulya; kim vā—punapa malih ingkang dipunbetahaken; paraiḥ—kaliyan kitab suci sanesipun; īśvaraḥ—Gusti Paling Luhur; sadyaḥ—sanalika; hṛdi—ing salebeting manah; avarudhyate—dados kaiket kanthi tresna lan kawujud; atra—ing ngriki; kṛtibhiḥ—dening jiwa-jiwa ingkang saleh lan bhakti; śuśrūṣubhiḥ—dening tiyang-tiyang ingkang kepingin mirengaken kanthi pakurmatan; tat-kṣaṇāt—sanalika punika.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
-          Kanthi sampurna nyingkiraken sedaya motif ingkang egois, cidra, lan ngupados ganjaran, Śrīmad-Bhāgavatam ingkang agung punika ngumumaken Dharma spiritual ingkang paling luhur lan tanpa cacat. Kasunyatan langgeng punika dipuntujokaken kagem jiwa-jiwa suci, para suci ingkang sampurna tanpa drengki. Ing ngriki kawedharaken Kasunyatan pungkasan ingkang maringi karaharjan absolut lan kanthi permanen ngicalaken telung jinis kasangsaran eksistensi material. Dipunkumpulaken dening Maharṣi Vedavyāsa ing puncak realisasi spiritualipun, punapa malih ingkang dipunbetahaken saking kitab suci sanesipun? Sanalika jiwa ingkang tulus mirengaken pesen ilahi punika kanthi pakurmatan ingkang tresna, Gusti Paling Luhur dados kaiket kanthi tresna lan kawujud ing salebeting manah.
+        <p class="translation-body font-normal sm:font-medium">
+          Kanthi sampurna nyingkiraken sedaya motif ingkang egois, cidra, lan ngupados ganjaran, Śrīmad-Bhāgavatam ingkang agung punika ngumumaken Dharma spiritual ingkang paling luhur lan tanpa cacat. Kasunyatan langgeng punika dipuntujokaken kagem jiwa-jiwa suci, para suci ingkang sampurna tanpa drengki. Ing ngriki kawedharaken Kasunyatan pungkasan ingkang maringi karaharjan absolut lan kanthi permanen ngicalaken telung jinis kasangsaran eksistensi material. Dipunkumpulaken dening Maharṣi (Bādarāyaṇa Vyāsa) ing puncak realisasi spiritualipun, punapa malih ingkang dipunbetahaken saking kitab suci sanesipun? Sanalika jiwa ingkang tulus mirengaken pesen ilahi punika kanthi pakurmatan ingkang tresna, Gusti Paling Luhur dados kaiket kanthi tresna lan kawujud ing salebeting manah.
         </p>
       </div>
 
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,19 +569,21 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        nigama-kalpa-taroḥ—saking wit kepinginan sedaya kawicaksanan Veda; galitam phalam—woh ingkang sampun mateng, manis; śuka-mukhāt—saking lathi suci resi ingkang sampun mardika Śrī Śukadeva; amṛta-drava-saṁyutam—kebak kaliyan cairan nektar kalanggengan lan katresnan ilahi; pibata—ngombe kanthi jero lan nikmati; bhāgavatam—ambrosia Bhāgavatam; rasam—intisari emosi spiritual; ālayam—ngantos kamardikan, utawi tanpa mandheg; muhuḥ—bola-bali; aho—Dhuh!; rasikāḥ—para ahli nektar ilahi; bhuvi—ing bumi punika; bhāvukāḥ—jiwa-jiwa ingkang mikir lan bhakti.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—saking wit kepinginan sedaya kawicaksanan Veda; galitam phalam—woh ingkang sampun mateng, manis; śuka-mukhāt—saking lathi suci resi ingkang sampun mardika Śrī Śukadeva; amṛta-drava-saṁyutam—kebak kaliyan cairan nektar kalanggengan lan katresnan ilahi; pibata—ngombe kanthi jero lan nikmati; bhāgavatam—ambrosia Bhāgavatam; rasam—intisari emosi spiritual; ālayam—ngantos kamardikan, utawi tanpa mandheg; muhuḥ—bola-bali; aho—Dhuh!; rasikāḥ—para ahli nektar ilahi; bhuvi—ing bumi punika; bhāvukāḥ—jiwa-jiwa ingkang mikir lan bhakti.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Dhuh para ahli nektar ilahi, dhuh jiwa-jiwa ingkang mikir lan bhakti ing bumi, ngombea kanthi jero lan tanpa mandheg ambrosia manis Śrīmad-Bhāgavatam! Punika woh ingkang sampun mateng ingkang dhawah saking wit kepinginan Veda. Sampun mili saking lathi suci resi ingkang luhur Śrī Śukadeva, punika sampun dados langkung manis transendental, luber kaliyan eliksir kalanggengan katresnan murni dhumateng Bhagavān.
         </p>
       </div>
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        naimiṣe—ing wana suci Naimiṣāraṇya; animiṣa-kṣetre—ing alam suci ingkang tansah dipuntresnani dening Gusti Viṣṇu ingkang tansah waspada; ṛṣayaḥ—para resi ingkang mulya; śaunaka-ādayaḥ—dipunpandhegani dening Kulapati Śaunaka; satram—upacara kurban ageng; svargāya lokāya—kagem karaharjan spiritual lan kamulyan sedaya alam; sahasra-samam—mlampah sewu taun; āsata—nindakaken lan nglampahi.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—ing wana suci Naimiṣāraṇya; animiṣa-kṣetre—ing alam suci ingkang tansah dipuntresnani dening Gusti Viṣṇu ingkang tansah waspada; ṛṣayaḥ—para resi ingkang mulya; śaunaka-ādayaḥ—dipunpandhegani dening Kulapati Śaunaka; satram—upacara kurban ageng; svargāya lokāya—kagem karaharjan spiritual lan kamulyan sedaya alam; sahasra-samam—mlampah sewu taun; āsata—nindakaken lan nglampahi.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Sawijining wekdal, ing wana suci Naimiṣāraṇya—satunggaling alam suci ingkang tansah dipuntresnani dening Gusti Viṣṇu ingkang tansah waspada—para resi agung ingkang dipunpandhegani dening Kulapati Śaunaka sami kempal kagem nindakaken kurban ageng ingkang mlampah sewu taun, dipuntujokaken kagem karaharjan spiritual lan kamulyan sedaya alam.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        te—piyambakipun (para resi); ekadā—sawijining enjing; tu—lajeng; munayaḥ—para resi; prātaḥ—nalika subuh; huta-huta-agnayaḥ—sampun kanthi pakurmatan ngrampungaken persembahanipun dhateng geni kurban ingkang suci; sat-kṛtam—dipunkurmati kanthi anget lan pakurmatan; sūtam—Śrīla Sūta Gosvāmī; āsīnam—lenggah kanthi nyaman ing papan pakurmatan ingkang inggil; papracchuḥ—nyuwun pirsa; idam—punika; ādarāt—kanthi pakurmatan lan andhap asor ingkang jero.
+        <div class="verse-synonyms-body text-stone-700">
+          te—piyambakipun (para resi); ekadā—sawijining enjing; tu—lajeng; munayaḥ—para resi; prātaḥ—nalika subuh; huta-huta-agnayaḥ—sampun kanthi pakurmatan ngrampungaken persembahanipun dhateng geni kurban ingkang suci; sat-kṛtam—dipunkurmati kanthi anget lan pakurmatan; sūtam—Śrīla Sūta Gosvāmī; āsīnam—lenggah kanthi nyaman ing papan pakurmatan ingkang inggil; papracchuḥ—nyuwun pirsa; idam—punika; ādarāt—kanthi pakurmatan lan andhap asor ingkang jero.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Sawijining enjing, sasampunipun kanthi pakurmatan ngrampungaken persembahanipun dhateng geni kurban ingkang suci, para resi ngaturaken papan pakurmatan ingkang inggil dhumateng Śrīla Sūta Gosvāmī ingkang wicaksana lan, kanthi manah ingkang kebak andhap asor lan pakurmatan, ngendika dhumateng piyambakipun kanthi pakurmatan ingkang jero.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        ṛṣayaḥ ūcuḥ—para resi ingkang mulya ngendika; tvayā—dening panjenengan; khalu—pancen; purāṇāni—sedaya Purāṇa suci kuna; sa-itihāsāni—kaliyan epos lan sejarah ilahi; ca—lan; anagha—Dhuh ingkang tanpa dosa lan suci; ākhyātāni—sampun dipunwedharaken kanthi setya; api—ugi; adhītāni—dipunsinaoni lan dipunlampahi kanthi sregep; dharma-śāstrāṇi—kode-kode langgeng tumindak ingkang leres; yāni—ingkang; uta—salajengipun.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—para resi ingkang mulya ngendika; tvayā—dening panjenengan; khalu—pancen; purāṇāni—sedaya Purāṇa suci kuna; sa-itihāsāni—kaliyan epos lan sejarah ilahi; ca—lan; anagha—Dhuh ingkang tanpa dosa lan suci; ākhyātāni—sampun dipunwedharaken kanthi setya; api—ugi; adhītāni—dipunsinaoni lan dipunlampahi kanthi sregep; dharma-śāstrāṇi—kode-kode langgeng tumindak ingkang leres; yāni—ingkang; uta—salajengipun.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Para resi ngendika: Dhuh Sūta ingkang tanpa dosa lan kinurmatan, panjenengan sampun kanthi setya nyinaoni, nglampahi, lan mewedharaken sedaya Purāṇa suci, epos kuna, lan kode-kode Dharma ingkang langgeng.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        yāni—ingkang; veda-vidām—saking tiyang-tiyang ingkang ahli ing kawruh Veda ingkang suci; śreṣṭhaḥ—ingkang paling utama; bhagavān—ingkang mulya; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—sanesipun; ca—lan; munayaḥ—para resi ingkang sampun tercerahkan; sūta—Dhuh Sūta; parāvara-vidaḥ—tiyang-tiyang ingkang mangertos alam ingkang katingal lan Kasunyatan spiritual paling luhur; viduḥ—mangertos.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—ingkang; veda-vidām—saking tiyang-tiyang ingkang ahli ing kawruh Veda ingkang suci; śreṣṭhaḥ—ingkang paling utama; bhagavān—ingkang mulya; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—sanesipun; ca—lan; munayaḥ—para resi ingkang sampun tercerahkan; sūta—Dhuh Sūta; parāvara-vidaḥ—tiyang-tiyang ingkang mangertos alam ingkang katingal lan Kasunyatan spiritual paling luhur; viduḥ—mangertos.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Panjenengan sampun mangertos kanthi sampurna sedaya ingkang dipunmangertosi dening ingkang paling utama ing antawisipun para resi Veda, Maharṣi Bādarāyaṇa Vyāsa ingkang mulya, ugi kawicaksanan jero saking para resi sanesipun ingkang sampun tercerahkan ingkang mangertos alam ingkang katingal lan Kasunyatan spiritual paling luhur.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +841,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        vettha—panjenengan ngertos; tvam—panjenengan; saumya—Dhuh resi ingkang alus lan welas asih; tat sarvam—sedaya kasunyatan ingkang jero punika; tattvataḥ—saestu, ing intisari paling jero; tat-anugrahāt—kanthi sih-rahmat lan berkah saking guru-guru panjenengan; brūyuḥ—piyambakipun kanthi alami maringi; snigdhasya—dhumateng murid ingkang tresna, tulus, lan suci manahipun; śiṣyasya—murid; guravaḥ—guru spiritual ingkang tresna; guhyam—realisasi rahasia lan pribadi; api—ugi; uta—pancen.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—panjenengan ngertos; tvam—panjenengan; saumya—Dhuh resi ingkang alus lan welas asih; tat sarvam—sedaya kasunyatan ingkang jero punika; tattvataḥ—saestu, ing intisari paling jero; tat-anugrahāt—kanthi sih-rahmat lan berkah saking guru-guru panjenengan; brūyuḥ—piyambakipun kanthi alami maringi; snigdhasya—dhumateng murid ingkang tresna, tulus, lan suci manahipun; śiṣyasya—murid; guravaḥ—guru spiritual ingkang tresna; guhyam—realisasi rahasia lan pribadi; api—ugi; uta—pancen.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Dhuh resi ingkang alus lan welas asih, panjenengan saestu ngertos intisari paling jero saking sedaya kasunyatan ingkang jero punika lumantar berkah saking guru-guru panjenengan. Amargi guru spiritual ingkang tresna kanthi alami mewedharaken realisasi ingkang paling rahasia lan pribadi sekalipun dhumateng murid ingkang bhakti lan suci manahipun.
         </p>
       </div>
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        tatra tatra—ing saben kitab suci punika; añjasā—kanthi cetha lan konklusif; āyuṣman—Dhuh ingkang dipunberkahi umur panjang; bhavatā—dening panjenengan piyambak; yat—ingkang; viniścitam—dipunmestekaken kanthi yakin; puṁsām—kagem sedaya umat manungsa; ekāntataḥ—ingkang absolut, tanpa syarat; śreyaḥ—kabecikan spiritual paling luhur; tat—punika; naḥ—dhumateng kita; śaṁsitum arhasi—panjenengan kedahipun kersa mewedharaken.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—ing saben kitab suci punika; añjasā—kanthi cetha lan konklusif; āyuṣman—Dhuh ingkang dipunberkahi umur panjang; bhavatā—dening panjenengan piyambak; yat—ingkang; viniścitam—dipunmestekaken kanthi yakin; puṁsām—kagem sedaya umat manungsa; ekāntataḥ—ingkang absolut, tanpa syarat; śreyaḥ—kabecikan spiritual paling luhur; tat—punika; naḥ—dhumateng kita; śaṁsitum arhasi—panjenengan kedahipun kersa mewedharaken.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mila, dhuh ingkang mulya ingkang dipunberkahi umur panjang, kita kanthi tulus nyuwun supados panjenengan kanthi cetha mewedharaken dhumateng kita punapa ingkang sampun panjenengan mestekaken kanthi yakin minangka kabecikan pungkasan, tanpa syarat (śreyas) kagem jiwa manungsa.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,19 +949,21 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        prāyeṇa—umume; alpa-āyuṣaḥ—umur cekak; sabhya—Dhuh resi ingkang mulya; kalau—ing jaman wesi Kali punika; asmin—ing punika; yuge—jaman; janāḥ—tiyang-tiyang; mandāḥ—lesu lan boten gadhah semangat dhumateng gesang spiritual; sumanda-matayaḥ—pikiranipun kesasar lan bingung; manda-bhāgyāḥ—boten bejo sacara spiritual; hi—pancen; upadrutāḥ—tansah dipunsiksa dening kuatir lan gangguan.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—umume; alpa-āyuṣaḥ—umur cekak; sabhya—Dhuh resi ingkang mulya; kalau—ing jaman wesi Kali punika; asmin—ing punika; yuge—jaman; janāḥ—tiyang-tiyang; mandāḥ—lesu lan boten gadhah semangat dhumateng gesang spiritual; sumanda-matayaḥ—pikiranipun kesasar lan bingung; manda-bhāgyāḥ—boten bejo sacara spiritual; hi—pancen; upadrutāḥ—tansah dipunsiksa dening kuatir lan gangguan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Dhuh resi ingkang mulya, ing jaman Kali punika, manungsa namung dipunberkahi umur cekak. Tiyang-tiyang kanthi alami boten tenang, lesu dhumateng gesang spiritual, gampil kesasar, boten bejo, lan tansah dipunsiksa dening kuatir lan kasangsaran.
         </p>
       </div>
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        bhūrīṇi—kathah sanget; bhūri-karmāṇi—netepaken tugas ingkang maneka warna; śrotavyāni—kedah dipunsinaoni lan dipunmirengaken; vibhāgaśaḥ—kanthi pembagian sistematis; ataḥ—mila; sādho—Dhuh resi ingkang berbudi luhur lan suci; atra—ing piwulang punika; yat—ingkang; sāram—intisari murni; samuddhṛtya—mendhet; manīṣayā—kanthi kawicaksanan panjenengan ingkang tercerahkan; brūhi—kersaa ngendika; bhadrāya—kagem karaharjan ingkang sae; bhūtānām—saking sedaya makhluk gesang; yena—kanthi punika; ātmā—jiwa; samprasīdati—dados tentrem, bungah, lan kapenuhan kanthi sampurna.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—kathah sanget; bhūri-karmāṇi—netepaken tugas ingkang maneka warna; śrotavyāni—kedah dipunsinaoni lan dipunmirengaken; vibhāgaśaḥ—kanthi pembagian sistematis; ataḥ—mila; sādho—Dhuh resi ingkang berbudi luhur lan suci; atra—ing piwulang punika; yat—ingkang; sāram—intisari murni; samuddhṛtya—mendhet; manīṣayā—kanthi kawicaksanan panjenengan ingkang tercerahkan; brūhi—kersaa ngendika; bhadrāya—kagem karaharjan ingkang sae; bhūtānām—saking sedaya makhluk gesang; yena—kanthi punika; ātmā—jiwa; samprasīdati—dados tentrem, bungah, lan kapenuhan kanthi sampurna.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kitab-kitab suci punika wiyar lan netepaken tugas ingkang maneka warna ingkang angel dipunmangertosi lan dipunlampahi. Mila, dhuh jiwa ingkang berbudi luhur, kersaa mendhet kanthi kawicaksanan panjenengan ingkang tercerahkan intisari saking sedaya piwulang kagem karaharjan sedaya makhluk, supados jiwa saged manggihaken katentreman lan kapenuhan ingkang sampurna.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,20 +1060,22 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        sūta—Dhuh Sūta; jānāsi—panjenengan pirsa; bhadram te—mugi-mugi sedaya kabegjan lumintu dhumateng panjenengan; bhagavān—Gusti Ingkang Maha Agung; sātvatām patiḥ—Gusti lan pangayoman para bhakta; devakyām—ing guwa garbanipun ibu Devakī; vasudevasya—saking Vasudeva; jātaḥ—miyos; yasya—saking Panjenenganipun; cikīrṣayā—kanthi kersa suci kang badhe kaleksanan.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—Dhuh Sūta; jānāsi—panjenengan pirsa; bhadram te—mugi-mugi sedaya kabegjan lumintu dhumateng panjenengan; bhagavān—Gusti Ingkang Maha Agung; sātvatām patiḥ—Gusti lan pangayoman para bhakta; devakyām—ing guwa garbanipun ibu Devakī; vasudevasya—saking Vasudeva; jātaḥ—miyos; yasya—saking Panjenenganipun; cikīrṣayā—kanthi kersa suci kang badhe kaleksanan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
-          Dhuh Sūta, mugi-mugi sedaya kabegjan lumintu dhumateng panjenengan! Panjenengan mesthi pirsa kersa suci punapa ingkang njalari Bhagavān Śrī Kṛṣṇa, Gusti lan pangayoman para bhakta, miyos saking Vasudeva ing guwa garbanipun ibu Devakī.
+        <p class="translation-body font-normal sm:font-medium">
+          Dhuh Sūta, mugi-mugi sedaya kabegjan lumintu dhumateng panjenengan! Panjenengan mesthi pirsa kersa suci punapa ingkang njalari Bhagavān Śrī Kṛṣṇa, Gusti lan pangayoman para bhakta, miyos minangka putranipun Vasudeva ing guwa garbanipun ibu Devakī.
         </p>
       </div>
 
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        tat—punika; naḥ—dhumateng kula panjenengan sedaya; śuśrūṣamāṇānām—ingkang sanget kepingin mirengaken; arhasi—panjenengan kedah; aṅga—Dhuh mahamuni ingkang kinasih; anuvarṇitum—nyariosaken kanthi runtut; yasya—saking Panjenenganipun; avatāraḥ—tedhak-tumurun lan inkarnasi suci; bhūtānām—saking sedaya titah; kṣemāya—kangge pangayoman spiritual lan kamakmuran; ca—lan; bhavāya—kangge ngangkat lan mardikakaken; ca—ugi.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—punika; naḥ—dhumateng kula panjenengan sedaya; śuśrūṣamāṇānām—ingkang sanget kepingin mirengaken; arhasi—panjenengan kedah; aṅga—Dhuh mahamuni ingkang kinasih; anuvarṇitum—nyariosaken kanthi runtut; yasya—saking Panjenenganipun; avatāraḥ—tedhak-tumurun lan inkarnasi suci; bhūtānām—saking sedaya titah; kṣemāya—kangge pangayoman spiritual lan kamakmuran; ca—lan; bhavāya—kangge ngangkat lan mardikakaken; ca—ugi.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kula panjenengan sedaya sanget kepingin mirengaken bab punika. Pramila, dhuh mahamuni ingkang kinasih, mugi kersa nyariosaken dhumateng kula panjenengan sedaya kamulyan tedhak-tumurunipun Panjenenganipun ingkang suci, ingkang kaleksanan namung kangge pangayoman, pambangkitan spiritual, lan kamardikan pungkasan sedaya titah.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        āpannaḥ—dhawah ing; saṁsṛtim—samodra lair lan mati; ghorām—nggegirisi lan medeni; yat-nāma—asma suci Panjenenganipun; vivaśaḥ—sanajan tanpa daya utawi boten sengaja; gṛṇan—ngucapaken utawi nyebut; tataḥ—saking punika; sadyaḥ—sanalika; vimucyeta—dados kaentasaken lan mardika; yat—saking Panjenenganipun; bibheti—gumeter amargi ajrih; svayam—piyambak; bhayam—rasa ajrih punika piyambak.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—dhawah ing; saṁsṛtim—samodra lair lan mati; ghorām—nggegirisi lan medeni; yat-nāma—asma suci Panjenenganipun; vivaśaḥ—sanajan tanpa daya utawi boten sengaja; gṛṇan—ngucapaken utawi nyebut; tataḥ—saking punika; sadyaḥ—sanalika; vimucyeta—dados kaentasaken lan mardika; yat—saking Panjenenganipun; bibheti—gumeter amargi ajrih; svayam—piyambak; bhayam—rasa ajrih punika piyambak.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Jiwa ingkang kajarat ing samodra lair lan mati ingkang nggegirisi, sanalika kaentasaken menawi piyambakipun sanajan tanpa daya nyebut asma suci Gusti—amargi rasa ajrih punika piyambak gumeter ajrih dhumateng Panjenenganipun.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        yat-pāda-saṁśrayāḥ—tiyang-tiyang ingkang sampun nyuwun pangayoman jangkep ing padmasana suci Panjenenganipun; sūta—Dhuh Sūta; munayaḥ—para bhakta suci lan mahamuni; praśama-ayanāḥ—manggen ing katentreman spiritual ingkang luhur; sadyaḥ—sanalika; punanti—nyucekaken; upaspṛṣṭāḥ—namung kanthi sentuhan suci utawi kahananipun; svardhunī-āpaḥ—toya suci saking lepen swarga (Gangga (Gaṅgā)); anusevayā—namung sasampunipun adus lan ngabdi kanthi terus-terusan.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—tiyang-tiyang ingkang sampun nyuwun pangayoman jangkep ing padmasana suci Panjenenganipun; sūta—Dhuh Sūta; munayaḥ—para bhakta suci lan mahamuni; praśama-ayanāḥ—manggen ing katentreman spiritual ingkang luhur; sadyaḥ—sanalika; punanti—nyucekaken; upaspṛṣṭāḥ—namung kanthi sentuhan suci utawi kahananipun; svardhunī-āpaḥ—toya suci saking lepen swarga (Gangga (Gaṅgā)); anusevayā—namung sasampunipun adus lan ngabdi kanthi terus-terusan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Dhuh Sūta, para bhakta suci ingkang sampun nyuwun pangayoman jangkep ing padmasana suci Gusti, nyucekaken manah sanalika nalika tiyang dumugi ing ngarsanipun, dene toya suci saking Gangga swarga namung nyucekaken sasampunipun adus lan ngabdi kanthi dangu.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        kaḥ—sinten; vā—pancen; bhagavataḥ—saking Gusti Ingkang Maha Agung; tasya—saking Panjenenganipun; puṇya-śloka-īḍya-karmaṇaḥ—ingkang pakaryan sucinipun kaalem ing kidung-kidung suci dening para bhakta; śuddhi-kāmo—tiyang ingkang ngidam-idamaken kasucian spiritual; na śṛṇuyāt—badhe bosen mirengaken; yaśaḥ—kamulyan ingkang nyucekaken; kali-mala-apaham—ingkang ngicalaken sedaya rereged jaman Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—sinten; vā—pancen; bhagavataḥ—saking Gusti Ingkang Maha Agung; tasya—saking Panjenenganipun; puṇya-śloka-īḍya-karmaṇaḥ—ingkang pakaryan sucinipun kaalem ing kidung-kidung suci dening para bhakta; śuddhi-kāmo—tiyang ingkang ngidam-idamaken kasucian spiritual; na śṛṇuyāt—badhe bosen mirengaken; yaśaḥ—kamulyan ingkang nyucekaken; kali-mala-apaham—ingkang ngicalaken sedaya rereged jaman Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Sinten ingkang saestu ngidam-idamaken kasucian spiritual badhe bosen mirengaken kamulyan Gusti Ingkang Maha Agung ingkang nyucekaken, ingkang pakaryanipun kaalem dening para jiwa suci, lan ingkang asma sucinipun ngresiki sedaya rereged jaman Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        tasya—Pakaryanipun; karmāṇi—pakaryan suci lan leela; udārāṇi—agung lan luhur; parigītani—kakidungaken kanthi katresnan; sūribhiḥ—dening para wicaksana ingkang sampun mangertos; brūhi—mugi kersa nyariosaken; naḥ—dhumateng kula panjenengan sedaya; śraddadhānānām—ingkang mirengaken kanthi manah ingkang setya lan bhakti; līlayā—kanthi kersa leela suci Panjenenganipun; dadhataḥ—mujudi; kalāḥ—avatara suci lan wujud jangkep Panjenenganipun.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Pakaryanipun; karmāṇi—pakaryan suci lan leela; udārāṇi—agung lan luhur; parigītani—kakidungaken kanthi katresnan; sūribhiḥ—dening para wicaksana ingkang sampun mangertos; brūhi—mugi kersa nyariosaken; naḥ—dhumateng kula panjenengan sedaya; śraddadhānānām—ingkang mirengaken kanthi manah ingkang setya lan bhakti; līlayā—kanthi kersa leela suci Panjenenganipun; dadhataḥ—mujudi; kalāḥ—avatara suci lan wujud jangkep Panjenenganipun.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Pakaryanipun ingkang luhur lan agung tansah kakidungaken kanthi katresnan dening para wicaksana ingkang sampun mangertos. Mugi kersa nyariosaken dhumateng kula panjenengan sedaya, ingkang mirengaken kanthi manah ingkang setya lan nampi, nggambaraken kados pundi Gusti mujudi avatara suci Panjenenganipun.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,19 +1384,21 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        atha—sapunika; ākhyāhi—cariyosaken; hareḥ—saking Gusti Śrī Hari; dhīman—Dhuh mahamuni ingkang wicaksana lan wasis; avatāra-kathāḥ—cariyos-cariyos avatara transendental; śubhāḥ—sedaya kabegjan; līlāḥ—leela suci; vidadhataḥ—nglampahi; svairam—kanthi kersa mandiri Panjenenganipun ingkang paling luhur; īśvarasya—saking Panguwasa Agung; ātma-māyayā—kanthi kakuwatan spiritual lan suci Panjenenganipun piyambak.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—sapunika; ākhyāhi—cariyosaken; hareḥ—saking Gusti Śrī Hari; dhīman—Dhuh mahamuni ingkang wicaksana lan wasis; avatāra-kathāḥ—cariyos-cariyos avatara transendental; śubhāḥ—sedaya kabegjan; līlāḥ—leela suci; vidadhataḥ—nglampahi; svairam—kanthi kersa mandiri Panjenenganipun ingkang paling luhur; īśvarasya—saking Panguwasa Agung; ātma-māyayā—kanthi kakuwatan spiritual lan suci Panjenenganipun piyambak.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Pramila, dhuh mahamuni ingkang wicaksana, mugi kersa nyariosaken dhumateng kula panjenengan sedaya leela suci ingkang mbekta kabegjan saking inkarnasi transendental Gusti Śrī Hari, ingkang lumantar punika Gusti Ingkang Maha Agung nglampahi leela suci Panjenenganipun kanthi kakuwatan spiritual Panjenenganipun piyambak.
         </p>
       </div>
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        vayam—kula panjenengan sedaya; tu—pancen; na vitṛpyāmaḥ—boten saged kraos wareg; uttama-śloka-vikrame—ing mirengaken leela ingkang gagah prakosa lan ngédab-édabi saking Gusti ingkang kaalem dening kidung-kidung suci pilihan; yat—ingkang; śṛṇvatām—kangge tiyang-tiyang ingkang terus-terusan mirengaken; rasa-jñānām—ingkang ngraosaken rasa spiritual; svādu svādu—saya manis lan saya seger; pade pade—ing saben langkah salajengipun.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—kula panjenengan sedaya; tu—pancen; na vitṛpyāmaḥ—boten saged kraos wareg; uttama-śloka-vikrame—ing mirengaken leela ingkang gagah prakosa lan ngédab-édabi saking Gusti ingkang kaalem dening kidung-kidung suci pilihan; yat—ingkang; śṛṇvatām—kangge tiyang-tiyang ingkang terus-terusan mirengaken; rasa-jñānām—ingkang ngraosaken rasa spiritual; svādu svādu—saya manis lan saya seger; pade pade—ing saben langkah salajengipun.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kula panjenengan sedaya boten saged kraos wareg mirengaken leela Gusti ingkang luhur lan ngédab-édabi, ingkang kaalem dening kidung-kidung suci ingkang paling luhur. Kangge tiyang-tiyang ingkang gadhah kepinginan dhumateng rasa spiritual, saben tembung kraos saya manis lan saya seger ing saben langkah!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        kṛtavān—nglampahi; atha—lajeng; karmāṇi—pakaryan; saha rāmeṇa—sesarengan kaliyan Gusti Balarāma; keśavaḥ—Gusti Keśava (Śrī Kṛṣṇa); ati-martyāni—nglangkungi sedaya kemampuan manungsa; bhagavān—Gusti Ingkang Maha Agung; gūḍhaḥ—ndhelikaken kailahian Panjenenganipun; kapaṭa-mānuṣaḥ—nyamar ing wujud kados manungsa.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—nglampahi; atha—lajeng; karmāṇi—pakaryan; saha rāmeṇa—sesarengan kaliyan Gusti Balarāma; keśavaḥ—Gusti Keśava (Śrī Kṛṣṇa); ati-martyāni—nglangkungi sedaya kemampuan manungsa; bhagavān—Gusti Ingkang Maha Agung; gūḍhaḥ—ndhelikaken kailahian Panjenenganipun; kapaṭa-mānuṣaḥ—nyamar ing wujud kados manungsa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ndelikaken kailahianipun ingkang paling luhur lan lumampah ing antawisipun kula panjenengan sedaya kanthi nyamar dados manungsa, Gusti Keśava, sesarengan kaliyan Gusti Balarāma, nglampahi pakaryan-pakaryan mukjizat ingkang nglangkungi sedaya kakuwatan manungsa.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        kalim—jaman Kali; āgatam—sampun dumugi; ājñāya—mangertos kanthi sae; kṣetre—ing papan suci punika; asmin—ing punika; vaiṣṇave—suci kangge Gusti Viṣṇu; vayam—kula panjenengan sedaya; āsīnāḥ—linggih sesarengan; dīrgha-satreṇa—ing upacara yajna ingkang dangu punika; kathāyām—ing pirembagan leela suci; sa-kṣaṇāḥ—kaberkahan kanthi wekdal luang lan kesempatan emas; hareḥ—saking Gusti Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—jaman Kali; āgatam—sampun dumugi; ājñāya—mangertos kanthi sae; kṣetre—ing papan suci punika; asmin—ing punika; vaiṣṇave—suci kangge Gusti Viṣṇu; vayam—kula panjenengan sedaya; āsīnāḥ—linggih sesarengan; dīrgha-satreṇa—ing upacara yajna ingkang dangu punika; kathāyām—ing pirembagan leela suci; sa-kṣaṇāḥ—kaberkahan kanthi wekdal luang lan kesempatan emas; hareḥ—saking Gusti Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mangertos bilih jaman Kali ingkang peteng sampun dumugi, kula panjenengan sedaya sampun kempal ing papan suci Gusti Viṣṇu punika kangge yajna ingkang dangu punika, ngraosaken kaberkahan kanthi wekdal ingkang aji punika kangge nyelupaken manah kula panjenengan sedaya ing kamulyan suci Śrī Hari.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        tvam—panjenengan; naḥ—dhumateng kula panjenengan sedaya; sandarśitaḥ—dipun tampi ing paningal kula panjenengan sedaya; dhātrā—dening Kawicaksanan Ilahi; dustaram—paling angel dipun sebrangi; nistitīrṣatām—kepingin ngatasi; kalim—jaman Kali; sattva-haram—ingkang ngrampas kamanungsan saking kasaenan, kautaman, lan cahya spiritualipun; puṁsām—saking manungsa; karṇa-dhāraḥ—juragan kapal / kapten ingkang ahli; iva—kados; arṇavam—samodra ingkang wiyar lan mbebayani.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—panjenengan; naḥ—dhumateng kula panjenengan sedaya; sandarśitaḥ—dipun tampi ing paningal kula panjenengan sedaya; dhātrā—dening Kawicaksanan Ilahi; dustaram—paling angel dipun sebrangi; nistitīrṣatām—kepingin ngatasi; kalim—jaman Kali; sattva-haram—ingkang ngrampas kamanungsan saking kasaenan, kautaman, lan cahya spiritualipun; puṁsām—saking manungsa; karṇa-dhāraḥ—juragan kapal / kapten ingkang ahli; iva—kados; arṇavam—samodra ingkang wiyar lan mbebayani.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kula panjenengan sedaya pitados bilih Kawicaksanan Ilahi sampun mbekta panjenengan dhumateng kula panjenengan sedaya kados juragan kapal ingkang ahli kangge nuntun kula panjenengan sedaya ingkang ngidam-idamaken nyabrang samodra Kali ingkang mbebayani lan nggegirisi, jaman ingkang ngrampas kamanungsan saking kasaenan, kautaman, lan cahya spiritualipun.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Teges Tembung:
         </span>
-        brūhi—cariyosaken dhumateng kula panjenengan sedaya; yoga-īśvare—nalika Gusti Ingkang Maha Agung saking sedaya yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—pangayoman kawicaksanan suci lan kesucian; dharma-varmaṇi—tameng suci Dharma; svām kāṣṭhām—dhumateng papan langgeng Panjenenganipun piyambak; adhunā—sapunika; apete—sampun tindak; dharmaḥ—kabeneran lan Dharma; kam—sinten; śaraṇam—pangayoman; gataḥ—sampun tindak.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—cariyosaken dhumateng kula panjenengan sedaya; yoga-īśvare—nalika Gusti Ingkang Maha Agung saking sedaya yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—pangayoman kawicaksanan suci lan kesucian; dharma-varmaṇi—tameng suci Dharma; svām kāṣṭhām—dhumateng papan langgeng Panjenenganipun piyambak; adhunā—sapunika; apete—sampun tindak; dharmaḥ—kabeneran lan Dharma; kam—sinten; śaraṇam—pangayoman; gataḥ—sampun tindak.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mugi kersa nyariosaken dhumateng kula panjenengan sedaya, dhuh tiyang ingkang wicaksana: sapunika bilih Śrī Kṛṣṇa, Gusti Ingkang Maha Agung saking sedaya yoga lan tameng suci Dharma, sampun kondur dhumateng papan langgeng Panjenenganipun piyambak, dhumateng pangayoman sinten prinsip-prinsip Dharma punika sapunika nyuwun pangayoman?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_jv.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Bab Salajengipun</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

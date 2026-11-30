@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,34 +173,53 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ 1শুবা কাণ্ড · সৃষ্টি (অধিকার-লীলা)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ 1শুবা কাণ্ড · সৃষ্টি
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         1শুবা অধ্যায় · 23 শ্লোক
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      1শুবা অধ্যায়: ঋষিসিংগী অহল্লমশিং
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      ঋষিসিংগী অহল্লমশিং
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>অধ্যায়গী মতাংদা</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
-        পবিত্র অমসুং অলোক্তা লৈবা নৈমিষারণ্যগী লমজিংদা, কুলপতি শৌনক মহোদয়না লুচিংবা মহর্ষিশিংনা লমদম পুম্নমক্কী মঙ্গালগীদমক লিশিংগী য়জ্ঞ অমা পাংথোকখি। মহাক্না মহাত্মা শ্রীলা সূত গোস্বামীদা চাউনা ইকাই খুম্নবা উৎলগা, মীয়ামগী অরোইবা মফম, থোনখিবা শাস্ত্র পুম্নমক্কী মরম, শ্রী কৃষ্ণগী অলোক্তা লৈবা লীলশিংগী অহানবা পান্দম, অমসুং মহাক্কী অরোইবা ধামদা হল্লকপদা ধর্মগী অনাদি মফমগী মতাংদা অহানবা দর্শনগী অহল্লম তরুক অমা থমখি।
+      <p class="overview-text">
+        পবিত্র অমসুং অলোক্তা লৈবা নৈমিষারণ্যগী লমজিংদা, কুলপতি শৌনক মহোদয়না লুচিংবা মহর্ষিশিংনা লমদম পুম্নমক্কী মঙ্গালগীদমক লিশিংগী য়জ্ঞ অমা পাংথোকখি। মখোয়না মহাত্মা শ্রীলা সূত গোস্বামীদা চাউনা ইকাই খুম্নবা উৎলগা, মীয়ামগী অরোইবা মফম, থোনখিবা শাস্ত্র পুম্নমক্কী মরম, শ্রী কৃষ্ণগী অলোক্তা লৈবা লীলশিংগী অহানবা পান্দম, অমসুং মহাক্কী অরোইবা ধামদা হল্লকপদা ধর্মগী অনাদি মফমগী মতাংদা অহানবা দর্শনগী অহল্লম তরুক অমা থমখি।
       </p>
     </div>
   </header>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -374,32 +446,27 @@
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
-तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
-तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
-धाम्ना स्वेन सदा निरस्तकुहकं सत्यं परं धीमहि ॥ १ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        ওম্—হে পরম ব্রহ্ম; নমঃ—শ্রদ্ধা সহিৎ খুরুমজবা অমদি নিংথিজনা কৎথোকপা; ভগবতে—ভগবান্দা, পুম্নমকপু নুংশিবা পরম ঈশ্বরদা; বাসুদেবায়—শ্রী বাসুদেবদা (শ্রী কৃষ্ণদা, পুম্নমক্কী থৱায় ওইরিবা); জন্ম-আদি—শেম্বা, ঙাকপা অমদি মংহনবা; অস্য—মসিগী ব্রহ্মাণ্ডগী; যতঃ—মহাক্কী মফমদগী; অন্বয়াত্—নিংথিজনা (জ্ঞানগী মফম ওইনা); ইতরতঃ—অনিংথিজনা (ব্রহ্মাণ্ডগী ৱাহৈশিংগী মফমদগী); চ—অমদি; অর্থেষু—পুম্নমক উবা ঙম্বা অৱাস্তবতাশিংদা; অভিজ্ঞঃ—পুম্নমক খঙবা অমদি জ্ঞান লৈবা; স্বরাট্—মনিজৌবা অমদি মীয়ামগী মখাদা লৈদবা; তেনে—ফোংদোকখি; ব্রহ্ম—পবিত্র বেদগী জ্ঞান; হৃদা—থৱায়গী মফমদগী; যঃ—কনাগুম্বা; আদি-কবয়ে—ব্রহ্মাদা; মুহ্যন্তি—লান্থোকই; যৎ—মহাক্কী মতাংদা; সূরয়ঃ—মহা ঋষি অমদি স্বর্গগী মীয়াম; তেজঃ-ৱারি-মৃদাম্—মৈ (চিং), ঈশিং, অমদি লমগী; যথা—অদুগুম্না; বিনিময়ঃ—অমগা অমগা মথক্তা থম্লগা লান্থোকপা অমদি মায়া (মরুফমদা ঈশিংগী মায়া উবগুম, নত্ত্রগা কাচিনগী ফ্লোরবু ঈশিং ওইনা লান্থোকপগুম); যত্র—কদাইদা; ত্রি-সর্গঃ—গুণ অহুমগী ব্রহ্মাণ্ডগী শেম্বা; অমৃষা—অৱাস্তব ওইরবসু অৱাস্তব ওইনা উবা; ধাম্না—মহাক্কী অতীন্দ্রিয় লৈবাক অমদি ঐশ্বরিক মমিংনা; স্বেন—মহাক্কী; সদা—চিংথংনা; নিরস্ত-কুহকম্—চিংথংনা মায়া পুম্নমক মংহনবা; সত্যম্ পরম্—পরম সত্য (সাক্ষাৎ পরমব্রহ্ম); ধীমহি—ঐখোয়না ধ্যান তৌই।
+        <div class="verse-synonyms-body text-stone-700">
+          ওম্—হে পরম ব্রহ্ম; নমঃ—শ্রদ্ধা সহিৎ খুরুমজবা অমদি নিংথিজনা কৎথোকপা; ভগবতে—ভগবান্দা, পুম্নমকপু নুংশিবা পরম ঈশ্বরদা; বাসুদেবায়—শ্রী বাসুদেবদা (শ্রী কৃষ্ণদা, পুম্নমক্কী থৱায় ওইরিবা); জন্ম-আদি—শেম্বা, ঙাকপা অমদি মংহনবা; অস্য—মসিগী ব্রহ্মাণ্ডগী; যতঃ—মহাক্কী মফমদগী; অন্বয়াত্—নিংথিজনা (জ্ঞানগী মফম ওইনা); ইতরতঃ—অনিংথিজনা (ব্রহ্মাণ্ডগী ৱাহৈশিংগী মফমদগী); চ—অমদি; অর্থেষু—পুম্নমক উবা ঙম্বা অৱাস্তবতাশিংদা; অভিজ্ঞঃ—পুম্নমক খঙবা অমদি জ্ঞান লৈবা; স্বরাট্—মনিজৌবা অমদি মীয়ামগী মখাদা লৈদবা; তেনে—ফোংদোকখি; ব্রহ্ম—পবিত্র বেদগী জ্ঞান; হৃদা—থৱায়গী মফমদগী; যঃ—কনাগুম্বা; আদি-কবয়ে—ব্রহ্মাদা; মুহ্যন্তি—লান্থোকই; যৎ—মহাক্কী মতাংদা; সূরয়ঃ—মহা ঋষি অমদি স্বর্গগী মীয়াম; তেজঃ-ৱারি-মৃদাম্—মৈ (চিং), ঈশিং, অমদি লমগী; যথা—অদুগুম্না; বিনিময়ঃ—অমগা অমগা মথক্তা থম্লগা লান্থোকপা অমদি মায়া (মরুফমদা ঈশিংগী মায়া উবগুম, নত্ত্রগা কাচিনগী ফ্লোরবু ঈশিং ওইনা লান্থোকপগুম); যত্র—কদাইদা; ত্রি-সর্গঃ—গুণ অহুমগী ব্রহ্মাণ্ডগী শেম্বা; অমৃষা—অৱাস্তব ওইরবসু অৱাস্তব ওইনা উবা; ধাম্না—মহাক্কী অতীন্দ্রিয় লৈবাক অমদি ঐশ্বরিক মমিংনা; স্বেন—মহাক্কী; সদা—চিংথংনা; নিরস্ত-কুহকম্—চিংথংনা মায়া পুম্নমক মংহনবা; সত্যম্ পরম্—পরম সত্য (সাক্ষাৎ পরমব্রহ্ম); ধীমহি—ঐখোয়না ধ্যান তৌই।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
-          ওম্। অচৌবা শ্রদ্ধা অমদি ভক্তিগা লোইননা, ঐখোয়না ভগবান শ্রী বাসুদেবদা ঐখোয়গী নিংথিজনা খুরুমজরি। ঐখোয়না অদু পরম, অতীন্দ্রিয় সত্যদা—মসিগী উবা ঙম্বা ব্রহ্মাণ্ডগী শেম্বা, ঙাকপা অমদি মংহনবা হৌরক্লিবা অহানবা মফম অদুদা ধ্যান তৌই। মহাক্না পুম্নমক লৈরিবা অদু নিংথিজনা অমদি অনিংথিজনা খঙই, চিংথংনা মনিজৌবা অমদি মীয়ামগী মখাদা লৈদবা। মহাক্না থৱায়গী মফমদগী ব্রহ্মাদা পবিত্র বেদগী জ্ঞান ফোংদোকখি—মসিগী মতাংদা মহা ঋষি অমদি স্বর্গগী মীয়ামসু লান্থোকই। মৈ (চিং), ঈশিং, অমদি লম্না অমগা অমগা মায়া পীরিবগুম্না—মরুফমদা ঈশিংগী মায়া উবগুম, নত্ত্রগা কাচিনগী ফ্লোরবু ঈশিং ওইনা লান্থোকপগুম—অদুগুম্না গুণ অহুমগী মসিগী ব্রহ্মাণ্ডগী শেম্বা অসি মহাক্কী ঐশ্বরিক মমিং অমদি অৱাস্তবতাগী মফমদগী খক্তা অৱাস্তব ওইনা উবা। মহাক্কী মনিজৌবা অতীন্দ্রিয় লৈবাক্তা চিংথংনা লৈরিবা, চিংথংনা ব্রহ্মাণ্ডগী মায়া পুম্নমক মংহনবা—অদু পরম সত্যদা (সাক্ষাৎ পরমব্রহ্মদা), ঐখোয়না ধ্যান তৌই।
+        <p class="translation-body font-normal sm:font-medium">
+          ওম্। অচৌবা শ্রদ্ধা অমদি ভক্তিগা লোইননা, ঐখোয়না ভগবান শ্রী বাসুদেবদা ঐখোয়গী নিংথিজনা খুরুমজরি। ঐখোয়না অদু পরম, অতীন্দ্রিয় সত্যদা—মসিগী উবা ঙম্বা ব্রহ্মাণ্ডগী শেম্বা, ঙাকপা অমদি মংহনবা হৌরক্লিবা অহানবা মফম অদুদা ধ্যান তৌই। মহাক্না পুম্নমক লৈরিবা অদু নিংথিজনা অমদি অনিংথিজনা খঙই, চিংথংনা মনিজৌবা অমদি মীয়ামগী মখাদা লৈদবা। মহাক্না থৱায়গী মফমদগী ব্রহ্মাদা পবিত্র বেদগী জ্ঞান ফোংদোকখি—মসিগী মতাংদা মহা ঋষি অমদি স্বর্গগী মীয়ামসু লান্থোকই। মৈরা, ঈশিং, অমদি লম্না অমগা অমগা মায়া পীরিবগুম্না—মরুফমদা ঈশিংগী মায়া উবগুম, নত্ত্রগা কাচিনগী ফ্লোরবু ঈশিং ওইনা লান্থোকপগুম—অদুগুম্না গুণ অহুমগী মসিগী ব্রহ্মাণ্ডগী শেম্বা অসি মহাক্কী ঐশ্বরিক মমিং অমদি মহাক্কী ঐশ্বরিক মমিং অমদি অরিবা ওইনা খক্তা অরিবা ওইনা উবা। মহাক্কী মনিজৌবা অতীন্দ্রিয় লৈবাক্তা চিংথংনা লৈরিবা, চিংথংনা ব্রহ্মাণ্ডগী মায়া পুম্নমক মংহনবা—অদু পরম সত্যদা (সাক্ষাৎ পরমব্রহ্মদা), ঐখোয়না ধ্যান তৌই।
         </p>
       </div>
 
@@ -419,7 +486,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -428,31 +495,26 @@
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
-वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
-श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
-सद्यो हृद्यवरुध्यतेऽत्र कृतिभिः शुश्रूषोभिस्तत्क्षणात् ॥ २ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        ধর্মঃ—চিংনদবা আত্মিক ধর্ম; প্রোজ্ঝিত—মপুংফানা লান্থোকখি অমসুং কোক্থোকখি; কৈতবঃ—মায়থিবা, লমদমগী ইচ্চা, নত্ত্রগা মুক্তিগী ইচ্চাগী মখাদা লৈবা; অত্র—মসিদা (মসিগী শাস্ত্রদা); পরমঃ—পরম অমসুং চিংনদবা; নির্মত্সরাণাম্—ইনাফম লৈতবা মীয়ামগী; সতাম্—চিংনদবা, থৱায় চিংনদবা মীয়ামগী; বেদ্যম্—খঙবা য়াবা অমসুং খঙবা; বাস্তবম্—অরিবা অমসুং অনাদি; অত্র—মসিদা; বস্তু—পরম বস্তু; শিবদম্—পরম মঙ্গাল অমসুং নুংঙাইবা পীরিবা; তাপ-ত্রয়-উন্মূলনম্—হিংবগী অহুমশুবা অৱাবশিং কোক্থোকপা; শ্রীমদ্-ভাগবতে—মমিং লৈরবা শ্রীমদ্ভাগবত মহাপুরানদা; মহা-মুনি-কৃতে—মহাত্মা মহর্ষি বেদব্যাসনা পুথোকখিবা; কিম্ বা—কনাগী মথৌ তাই; পরৈঃ—অতোপ্পা শাস্ত্রশিংগা; ঈশ্বরঃ—পরমেশ্বর; সদ্যঃ—চিংনদনা; হৃদি—থৱায়গী মনুংদা; অবরুদ্ধ্যতে—নুংশিনবা অমসুং খঙবা ওই; অত্র—মসিদা; কৃতিভিঃ—পবিত্র অমসুং ভক্তি লৈবা মীয়ামগী; শুশ্রূষুভিঃ—ইকাই খুম্নবাগা লোইননা তানিংবা মীয়ামগী; তত্-ক্ষণাত্—অদুমাংদা।
+        <div class="verse-synonyms-body text-stone-700">
+          ধর্মঃ—চিংনদবা আত্মিক ধর্ম; প্রোজ্ঝিত—মপুংফানা লান্থোকখি অমসুং কোক্থোকখি; কৈতবঃ—মায়থিবা, লমদমগী ইচ্চা, নত্ত্রগা মুক্তিগী ইচ্চাগী মখাদা লৈবা; অত্র—মসিদা (মসিগী শাস্ত্রদা); পরমঃ—পরম অমসুং চিংনদবা; নির্মত্সরাণাম্—ইনাফম লৈতবা মীয়ামগী; সতাম্—চিংনদবা, থৱায় চিংনদবা মীয়ামগী; বেদ্যম্—খঙবা য়াবা অমসুং খঙবা; বাস্তবম্—অরিবা অমসুং অনাদি; অত্র—মসিদা; বস্তু—পরম বস্তু; শিবদম্—পরম মঙ্গাল অমসুং নুংঙাইবা পীরিবা; তাপ-ত্রয়-উন্মূলনম্—হিংবগী অহুমশুবা অৱাবশিং কোক্থোকপা; শ্রীমদ্-ভাগবতে—মমিং লৈরবা শ্রীমদ্ভাগবত মহাপুরানদা; মহা-মুনি-কৃতে—মহাত্মা মহর্ষি বেদব্যাসনা পুথোকখিবা; কিম্ বা—কনাগী মথৌ তাই; পরৈঃ—অতোপ্পা শাস্ত্রশিংগা; ঈশ্বরঃ—পরমেশ্বর; সদ্যঃ—চিংনদনা; হৃদি—থৱায়গী মনুংদা; অবরুদ্ধ্যতে—নুংশিনবা অমসুং খঙবা ওই; অত্র—মসিদা; কৃতিভিঃ—পবিত্র অমসুং ভক্তি লৈবা মীয়ামগী; শুশ্রূষুভিঃ—ইকাই খুম্নবাগা লোইননা তানিংবা মীয়ামগী; তত্-ক্ষণাত্—অদুমাংদা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           মশাগীদমক, মায়থিবা অমসুং ফল ফংনবা পাম্বা ইচ্চা পুম্নমক মপুংফানা কোক্থোক্লগা, মসি মমিং লৈরবা শ্রীমদ্ভাগবতম অসি পরম, চিংনদবা আত্মিক ধর্ম অদু লাউথোকই। মসি অনাদি সত্য অসি ইনাফম লৈতবা, থৱায় চিংনদবা, সাধু মীয়ামগীদমকনি। মসিদা পরম মঙ্গাল পীরিবা অমসুং বস্তু লৈহৌবগী অহুমশুবা অৱাবশিং মতম পুম্বদা কোক্থোক্লিবা অরোইবা অরিবা অদু উৎলি। মহাত্মা মহর্ষি বেদব্যাসনা মহাক্কী আত্মিক জ্ঞানগী মথক্কী মফমদা পুথোকখিবা মসিগী শাস্ত্র অসি লৈরবদি, অতোপ্পা শাস্ত্র কনাগী মথৌ তাই? নুংশিনবা অমসুং ইকাই খুম্নবাগা লোইননা মসি ঐশ্বরিক পাও অসি তাখিবা মতমদা, পরমেশ্বর অদু থৱায়গী মনুংদা নুংশিনবা অমসুং খঙবা ওই।
         </p>
       </div>
@@ -473,37 +535,34 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
-पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ ३ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        নিগম-কল্প-তরোঃ—বৈদিক জ্ঞান পুম্নমক্কী কল্প-বৃক্ষকী; গলিতম্ ফলম্—মপুংফানা পক্লবা, হিংচাবা মৈহৌ; শুক-মুখাত্—মুক্তি ফংলবা ঋষি শ্রী শুকদেবগী পবিত্র মখুৎকী মফমদগী; অমৃত-দ্রব-সংযুতম্—অমরত্ব অমসুং ঐশ্বরিক নুংশিবগী অমৃত-রসনা থল্লবা; পিবত—চাউনা থকউ অমসুং নুংঙাইবা ফংউ; ভাগবতম্—ভাগবতমগী অমৃত; রসম্—আত্মিক ইমোশনগী অহানবা মফম; আলয়ম্—মুক্তি ফংবা ফাওবা, নত্ত্রগা মতম পুম্বদা; মুহুঃ—হন্না হন্না; অহো—ও!; রসিকাঃ—ঐশ্বরিক অমৃতকী রসিকশিং; ভুবি—মসিগী পৃথ্বীদা; ভাবুকাঃ—ৱাখল লৈবা অমসুং ভক্তি লৈবা মীয়াম।
+        <div class="verse-synonyms-body text-stone-700">
+          নিগম-কল্প-তরোঃ—বৈদিক জ্ঞান পুম্নমক্কী কল্প-বৃক্ষকী; গলিতম্ ফলম্—মপুংফানা পক্লবা, হিংচাবা মৈহৌ; শুক-মুখাত্—মুক্তি ফংলবা ঋষি শ্রী শুকদেবগী পবিত্র মখুৎকী মফমদগী; অমৃত-দ্রব-সংযুতম্—অমরত্ব অমসুং ঐশ্বরিক নুংশিবগী অমৃত-রসনা থল্লবা; পিবত—চাউনা থকউ অমসুং নুংঙাইবা ফংউ; ভাগবতম্—ভাগবতমগী অমৃত; রসম্—আত্মিক ইমোশনগী অহানবা মফম; আলয়ম্—মুক্তি ফংবা ফাওবা, নত্ত্রগা মতম পুম্বদা; মুহুঃ—হন্না হন্না; অহো—ও!; রসিকাঃ—ঐশ্বরিক অমৃতকী রসিকশিং; ভুবি—মসিগী পৃথ্বীদা; ভাবুকাঃ—ৱাখল লৈবা অমসুং ভক্তি লৈবা মীয়াম।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
-          ও ঐশ্বরিক অমৃতকী রসিকশিং, ও মসিগী পৃথ্বীদা লৈরিবা ৱাখল লৈবা অমসুং ভক্তি লৈবা মীয়াম, শ্রীমদ্ভাগবতমগী হিংচাবা অমৃত অসি চাউনা অমসুং মতম পুম্বদা থকউ! মসি বেদশিংগী কল্প-বৃক্ষদগী পক্লগা থুংলবা মৈহৌনি। মহাত্মা ঋষি শ্রী শুকদেবগী পবিত্র মখুৎকী মফমদগী থোক্লগা, মসিদা অলোক্তা লৈবা হিংচাবা অমা হেন্না থল্লকখি, ভগবানগী চিংনদবা নুংশিবগী অমর অমৃতনা থল্লগা লৈরি।
+        <p class="translation-body font-normal sm:font-medium">
+          ও ঐশ্বরিক অমৃতকী রসিকশিং, ও মসিগী পৃথ্বীদা লৈরিবা ৱাখল লৈবা অমসুং ভক্তি লৈবা মীয়াম, শ্রীমদ্ভাগবতমগী হিংচাবা অমৃত অসি চাউনা অমসুং মতম পুম্বদা থকউ! মসি বেদশিংগী কল্প-বৃক্ষদগী পক্লগা থুংলবা মৈহৌনি। মহাত্মা ঋষি শ্রী শুকদেবগী পবিত্র মখাদা থোক্লগা, মসিদা অলোক্তা লৈবা হিংচাবা অমা হেন্না থল্লকখি, ভগবানগী চিংনদবা নুংশিবগী অমর অমৃতনা থল্লগা লৈরি।
         </p>
       </div>
 
@@ -523,36 +582,33 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
-सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ ४ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        নৈমিষে—পবিত্র নৈমিষারণ্যগী লমজিংদা; অনিমিষ-ক্ষেত্রে—অদু পবিত্র মফমদা, মতম পুম্বদা য়েংলিবা ভগবান বিষ্ণুগী নুংশিবা; ঋষয়ঃ—মহাত্মা ঋষিশিং; শৌনক-আদয়ঃ—কুলপতি শৌনকনা লুচিংবা; সত্রম্—চাউরবা য়জ্ঞ অমা; স্বর্গায় লোকায়—লমদম পুম্নমক্কী আত্মিক মঙ্গাল অমসুং মথক্কী মফমগীদমক; সহস্র-সমম্—লিশিংগী চহি লৈহৌবা; আসত—পাংথোকখি অমসুং তৌখি।
+        <div class="verse-synonyms-body text-stone-700">
+          নৈমিষে—পবিত্র নৈমিষারণ্যগী লমজিংদা; অনিমিষ-ক্ষেত্রে—অদু পবিত্র মফমদা, মতম পুম্বদা য়েংলিবা ভগবান বিষ্ণুগী নুংশিবা; ঋষয়ঃ—মহাত্মা ঋষিশিং; শৌনক-আদয়ঃ—কুলপতি শৌনকনা লুচিংবা; সত্রম্—চাউরবা য়জ্ঞ অমা; স্বর্গায় লোকায়—লমদম পুম্নমক্কী আত্মিক মঙ্গাল অমসুং মথক্কী মফমগীদমক; সহস্র-সমম্—লিশিংগী চহি লৈহৌবা; আসত—পাংথোকখি অমসুং তৌখি।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           অমাং-অতা লৈতবা নৈমিষারণ্যগী পবিত্র লমজিংদা—মতম পুম্বদা য়েংলিবা ভগবান বিষ্ণুগী নুংশিবা পবিত্র মফম অদুদা—কুলপতি শৌনকনা লুচিংবা মহাত্মা ঋষিশিংনা লমদম পুম্নমক্কী আত্মিক মঙ্গাল অমসুং মথক্কী মফমগীদমক লিশিংগী চহি লৈহৌবা চাউরবা য়জ্ঞ অমা পাংথোক্নবা পুনশিনখি।
         </p>
       </div>
@@ -573,37 +629,34 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
-सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ ५ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        তে—মখোয় (ঋষিশিং); একদা—নুমিৎ অমা; তু—অদুগা; মুনয়ঃ—ঋষিশিং; প্রাতঃ—অয়ুক্কী মতমদা; হুত-হুত-অগ্নয়ঃ—পবিত্র য়জ্ঞগী মৈদা মখোয়গী থৱায় থাদোরক্লবা মতুংদা; সত্-কৃতম্—চাউনা অমসুং ইকাই খুম্নবাগা লোইননা ইকাই খুম্নবা; সূতম্—শ্রীলা সূত গোস্বামী; আসীনম্—চাউরবা মফমদা ফম্লগা লৈবা; পপ্রচ্ছুঃ—হংখি; ইদম্—মসি; আদরাত্—চাউনা ইকাই খুম্নবা অমসুং নুংনমজবাগা লোইননা।
+        <div class="verse-synonyms-body text-stone-700">
+          তে—মখোয় (ঋষিশিং); একদা—নুমিৎ অমা; তু—অদুগা; মুনয়ঃ—ঋষিশিং; প্রাতঃ—অয়ুক্কী মতমদা; হুত-হুত-অগ্নয়ঃ—পবিত্র য়জ্ঞগী মৈদা মখোয়গী থৱায় থাদোরক্লবা মতুংদা; সত্-কৃতম্—চাউনা অমসুং ইকাই খুম্নবাগা লোইননা ইকাই খুম্নবা; সূতম্—শ্রীলা সূত গোস্বামী; আসীনম্—চাউরবা মফমদা ফম্লগা লৈবা; পপ্রচ্ছুঃ—হংখি; ইদম্—মসি; আদরাত্—চাউনা ইকাই খুম্নবা অমসুং নুংনমজবাগা লোইননা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
-          নুমিৎ অমা অয়ুক্কী মতমদা, পবিত্র য়জ্ঞগী মৈদা মখোয়গী থৱায় থাদোরক্লবা মতুংদা, ঋষিশিংনা জ্ঞান লৈবা শ্রীলা সূত গোস্বামীদা চাউরবা মফম অমা পীরগা, নুংনমজবা অমসুং ইকাই খুম্নবাগা লোইননা মহাকপু চাউনা ইকাই খুম্নখি।
+        <p class="translation-body font-normal sm:font-medium">
+          নুমিৎ অমা অয়ুক্কী মতমদা, পবিত্র য়জ্ঞগী মৈদা মখোয়গী অফারবা থাদোরক্লবা মতুংদা, ঋষিশিংনা জ্ঞান লৈবা শ্রীলা সূত গোস্বামীদা চাউরবা মফম অমা পীরগা, নুংনমজবা অমসুং ইকাই খুম্নবাগা লোইননা মহাকপু চাউনা ইকাই খুম্নখি।
         </p>
       </div>
 
@@ -623,7 +676,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -631,30 +684,26 @@
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-ऋषय ऊचुः
-त्वया खलु पुराणानि सेतिहासानि चानघ ।
-आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ ६ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        ঋষয়ঃ ঊচুঃ—মহাত্মা ঋষিশিংনা হায়খি; ত্বয়া—নখোয়না; খলু—অরিবা; পুরাণানি—অহানবা পবিত্র পুরাণ পুম্নমক; স-ইতিহাসানি—ঐশ্বরিক মহাকাব্য অমসুং ইতিহাসশিংগা লোইননা; চ—অমসুং; অনঘ—ও পাপ লৈতবা অমসুং চিংনদবা; আখ্যাদানি—চিংনদনা উৎখিবা; অপি—অমসুং; অধীতানি—চিংনদনা তমখিবা অমসুং হিংখিবা; ধর্ম-শাস্ত্রাণি—ধর্মগী অনাদি নিয়মশিং; যানি—কনাগুম্বা; উত—অমসুং।
+        <div class="verse-synonyms-body text-stone-700">
+          ঋষয়ঃ ঊচুঃ—মহাত্মা ঋষিশিংনা হায়খি; ত্বয়া—নখোয়না; খলু—অরিবা; পুরাণানি—অহানবা পবিত্র পুরাণ পুম্নমক; স-ইতিহাসানি—ঐশ্বরিক মহাকাব্য অমসুং ইতিহাসশিংগা লোইননা; চ—অমসুং; অনঘ—ও পাপ লৈতবা অমসুং চিংনদবা; আখ্যাদানি—চিংনদনা উৎখিবা; অপি—অমসুং; অধীতানি—চিংনদনা তমখিবা অমসুং হিংখিবা; ধর্ম-শাস্ত্রাণি—ধর্মগী অনাদি নিয়মশিং; যানি—কনাগুম্বা; উত—অমসুং।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ঋষিশিংনা হায়খি: ও পাপ লৈতবা অমসুং ইকাই খুম্নবা সূত, নখোয়না পবিত্র পুরাণ পুম্নমক, অহানবা মহাকাব্যশিং, অমসুং ধর্মগী অনাদি নিয়মশিং অদু চিংনদনা তমখি, হিংখি, অমসুং উৎখি।
         </p>
       </div>
@@ -675,36 +724,33 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
-अन्ये च मुनयः सूत परावरविदो विदुः ॥ ७ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        যানি—কনাগুম্বা; বেদ-বিদাম্—পবিত্র বৈদিক জ্ঞান খঙবা মীয়ামগী; শ্রেষ্ঠঃ—অহানবা; ভগবান্—মহাত্মা; বাদরায়ণঃ—মহর্ষি বেদব্যাস; অন্যে—অতোপ্পা; চ—অমসুং; মুনয়ঃ—জ্ঞান লৈবা ঋষিশিং; সূত—ও সূত; পরাবর-বিদঃ—উবা য়াবা লমদম অমসুং মথক্কী আত্মিক অরিবা অদু খঙবা মীয়াম; বিদুঃ—খঙই।
+        <div class="verse-synonyms-body text-stone-700">
+          যানি—কনাগুম্বা; বেদ-বিদাম্—পবিত্র বৈদিক জ্ঞান খঙবা মীয়ামগী; শ্রেষ্ঠঃ—অহানবা; ভগবান্—মহাত্মা; বাদরায়ণঃ—মহর্ষি বেদব্যাস; অন্যে—অতোপ্পা; চ—অমসুং; মুনয়ঃ—জ্ঞান লৈবা ঋষিশিং; সূত—ও সূত; পরাবর-বিদঃ—উবা য়াবা লমদম অমসুং মথক্কী আত্মিক অরিবা অদু খঙবা মীয়াম; বিদুঃ—খঙই।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           নখোয়না বৈদিক ঋষিশিংগী মনুংদা অহানবা, মহাত্মা মহর্ষি বাদরায়ণ ব্যাসনা খঙবা পুম্নমক, অমসুং উবা য়াবা লমদম অমসুং মথক্কী আত্মিক অরিবা অদু খঙবা অতোপ্পা জ্ঞান লৈবা ঋষিশিংগী অৱাংবা জ্ঞান অদু মপুংফানা খঙই।
         </p>
       </div>
@@ -725,36 +771,33 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
-ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ ८ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        বেত্থ—নখোয়না খঙই; ত্বম্—নখোয়; সৌম্য—ও নুংঙাইবা অমসুং নুংশিবা ঋষি; তত্ সর্বম্—অদু অৱাংবা সত্য পুম্নমক; তত্ত্বতঃ—অরিবা, মখোয়গী মনুংগী মরমদা; তত্-অনুগ্রহাত্—নখোয়গী গুরুশিংগী নুংঙাইবা অমসুং আশীর্বাদনা; ব্রূয়ুঃ—মখোয়না চিংনদনা পীরি; স্নিগ্ধস্য—নুংশিবা, চিংনদবা, অমসুং থৱায় চিংনদবা; শিষ্যস্য—শিষ্যদা; গুরবঃ—নুংশিবা আত্মিক গুরুশিং; গুহ্যম্—চিংনদবা অমসুং লুপ্পা জ্ঞান; অপি—ফাওবা; উত—অরিবা।
+        <div class="verse-synonyms-body text-stone-700">
+          বেত্থ—নখোয়না খঙই; ত্বম্—নখোয়; সৌম্য—ও নুংঙাইবা অমসুং নুংশিবা ঋষি; তত্ সর্বম্—অদু অৱাংবা সত্য পুম্নমক; তত্ত্বতঃ—অরিবা, মখোয়গী মনুংগী মরমদা; তত্-অনুগ্রহাত্—নখোয়গী গুরুশিংগী নুংঙাইবা অমসুং আশীর্বাদনা; ব্রূয়ুঃ—মখোয়না চিংনদনা পীরি; স্নিগ্ধস্য—নুংশিবা, চিংনদবা, অমসুং থৱায় চিংনদবা; শিষ্যস্য—শিষ্যদা; গুরবঃ—নুংশিবা আত্মিক গুরুশিং; গুহ্যম্—চিংনদবা অমসুং লুপ্পা জ্ঞান; অপি—ফাওবা; উত—অরিবা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ও নুংঙাইবা অমসুং নুংশিবা ঋষি, নখোয়না নখোয়গী গুরুশিংগী আশীর্বাদনা মসি অৱাংবা সত্য পুম্নমক্কী মনুংগী মরম অদু অরিবা ওইনা খঙই। নুংশিবা আত্মিক গুরুশিংনা মখোয়গী হেন্না লুপ্পা অমসুং চিংনদবা জ্ঞানশিং অদু ভক্তি লৈবা অমসুং থৱায় চিংনদবা শিষ্যদা চিংনদনা উৎই।
         </p>
       </div>
@@ -775,36 +818,33 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
-पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ ९ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        তত্র তত্র—অদু পবিত্র শাস্ত্র পুম্নমক্তা; অঞ্জসা—চিংনদনা অমসুং মপুংফানা; আয়ুষ্মন্—ও চহি কুইনা হিংবা ফংলবা; ভবতা—নখোয়গী মঙ্গাল লৈবা মশানা; যত্—কনাগুম্বা; বিনিশ্চিতম্—চিংনদনা খঙলবা; পুংসাম্—মীয়াম পুম্নমক্কীদমক; একান্ততঃ—মপুংফানা, শর্ত লৈতবা; শ্রেয়ঃ—পরম আত্মিক মঙ্গাল; তত্—অদু; নঃ—ঐখোয়দা; শংসিতুম্ অর্হসি—নখোয়না নুংঙাইনা উৎলবদি ফগনি।
+        <div class="verse-synonyms-body text-stone-700">
+          তত্র তত্র—অদু পবিত্র শাস্ত্র পুম্নমক্তা; অঞ্জসা—চিংনদনা অমসুং মপুংফানা; আয়ুষ্মন্—ও চহি কুইনা হিংবা ফংলবা; ভবতা—নখোয়গী মঙ্গাল লৈবা মশানা; যত্—কনাগুম্বা; বিনিশ্চিতম্—চিংনদনা খঙলবা; পুংসাম্—মীয়াম পুম্নমক্কীদমক; একান্ততঃ—মপুংফানা, শর্ত লৈতবা; শ্রেয়ঃ—পরম আত্মিক মঙ্গাল; তত্—অদু; নঃ—ঐখোয়দা; শংসিতুম্ অর্হসি—নখোয়না নুংঙাইনা উৎলবদি ফগনি।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           মরম অদুনা, ও চহি কুইনা হিংবা ফংলবা মহাত্মা, ঐখোয়না নখোয়দা নুংঙাইনা হায়জরি মদুদি নখোয়না মীয়ামগী থৱায়গীদমক অরোইবা, শর্ত লৈতবা মঙ্গাল (শ্রেয়স) ওইনা চিংনদনা খঙলবা অদু ঐখোয়দা চিংনদনা উৎলবদি ফগনি।
         </p>
       </div>
@@ -825,36 +865,33 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
-मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ १० ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        প্রায়েন—হেন্না; অল্প-আয়ুষঃ—হিংবগী মতম কুইদবা; সভ্য—ও মহাত্মা ঋষি; কলৌ—মসিগী কলি যুগ অসিদা; অস্মিন্—মসিদা; যুগে—যুগদা; জনাঃ—মীয়াম; মন্দাঃ—আত্মিক হিংবগীদমক থৱায় য়াওদবা অমসুং থৱায় লৈতবা; সুমন্দ-মতয়ঃ—ৱাখল লান্থোক্লবা অমসুং চিংনবা; মন্দ-ভাগ্যাঃ—আত্মিক ওইনা লায়থোকপা; হি—অরিবা; উপদ্রুতাঃ—মতম পুম্বদা চিংনবা অমসুং অৱাবশিংনা পীড়ন তৌবা।
+        <div class="verse-synonyms-body text-stone-700">
+          প্রায়েন—হেন্না; অল্প-আয়ুষঃ—হিংবগী মতম কুইদবা; সভ্য—ও মহাত্মা ঋষি; কলৌ—মসিগী কলি যুগ অসিদা; অস্মিন্—মসিদা; যুগে—যুগদা; জনাঃ—মীয়াম; মন্দাঃ—আত্মিক হিংবগীদমক থৱায় য়াওদবা অমসুং থৱায় লৈতবা; সুমন্দ-মতয়ঃ—ৱাখল লান্থোক্লবা অমসুং চিংনবা; মন্দ-ভাগ্যাঃ—আত্মিক ওইনা লায়থোকপা; হি—অরিবা; উপদ্রুতাঃ—মতম পুম্বদা চিংনবা অমসুং অৱাবশিংনা পীড়ন তৌবা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ও মহাত্মা ঋষি, মসিগী কলি যুগ অসিদা, মীয়ামশিংনা হিংবগী মতম কুইদবা ফংই। মীয়ামশিংনা চিংনদনা থৱায় য়াওদবা, আত্মিক হিংবগীদমক থৱায় লৈতবা, অয়াম্বা মতমদা লান্থোক্লবা, লায়থোকপা, অমসুং মতম পুম্বদা চিংনবা অমসুং অৱাবশিংনা পীড়ন তৌবা ওই।
         </p>
       </div>
@@ -875,7 +912,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -883,30 +920,26 @@
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
-भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
-अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
-ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ ११ ॥
-      </div>
-      
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        ভূরীণি—অসংখ্য; ভূরি-কর্মাণি—কয়ামরুম থবকশিংগী নিয়ম পীরিবা; শ্রোতব্যানি—তম্নবা অমসুং তাবনবা; বিভাগশঃ—নিয়মগা লোইননা খেন্নবা; অতঃ—মরম অদুনা; সাধো—ও গুণ লৈবা অমসুং সাধু ঋষি; অত্র—মসিগী শিক্ষশিংদা; যত্—কনাগুম্বা; সারম্—চিংনদবা মরম; সমুদ্ধৃত্য—পুথোক্লগা; মনীষয়া—নখোয়গী জ্ঞান লৈবা ৱাখলনা; ব্রূহি—নুংঙাইনা হায়বীয়ু; ভদ্রায়—মঙ্গাল লৈবা মঙ্গালগীদমক; ভূতানাং—হিংবা পুম্নমক্কী; যেন—কনাগুম্বা; আত্মা—থৱায়; সম্প্রসীদতি—মপুংফানা নুংঙাইবা, হরাওবা, অমসুং মপুংফানা ফংই।
+        <div class="verse-synonyms-body text-stone-700">
+          ভূরীণি—অসংখ্য; ভূরি-কর্মাণি—কয়ামরুম থবকশিংগী নিয়ম পীরিবা; শ্রোতব্যানি—তম্নবা অমসুং তাবনবা; বিভাগশঃ—নিয়মগা লোইননা খেন্নবা; অতঃ—মরম অদুনা; সাধো—ও গুণ লৈবা অমসুং সাধু ঋষি; অত্র—মসিগী শিক্ষশিংদা; যত্—কনাগুম্বা; সারম্—চিংনদবা মরম; সমুদ্ধৃত্য—পুথোক্লগা; মনীষয়া—নখোয়গী জ্ঞান লৈবা ৱাখলনা; ব্রূহি—নুংঙাইনা হায়বীয়ু; ভদ্রায়—মঙ্গাল লৈবা মঙ্গালগীদমক; ভূতানাং—হিংবা পুম্নমক্কী; যেন—কনাগুম্বা; আত্মা—থৱায়; সম্প্রসীদতি—মপুংফানা নুংঙাইবা, হরাওবা, অমসুং মপুংফানা ফংই।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           শাস্ত্রশিং অসি চাউনা লৈ অমসুং খঙবা অমসুং তৌবা ফাওবা ৱাৎলিবা কয়ামরুম থবকশিংগী নিয়ম পীরি। মরম অদুনা, ও গুণ লৈবা থৱায়, নখোয়গী জ্ঞান লৈবা ৱাখলনা হিংবা পুম্নমক্কী মঙ্গাল লৈবা মঙ্গালগীদমক শিক্ষশিং পুম্নমক্কী চিংনদবা মরম অদু পুথোক্লগা নুংঙাইনা হায়বীয়ু, মদুনা থৱায়না মপুংফানা নুংঙাইবা অমসুং মপুংফানা ফংবা য়াবগীদমক।
         </p>
       </div>
@@ -927,16 +960,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 সূত জানাশি ভাদ্রং তে ভগবান্ সাত্বতাং পতিঃ ।
 দেবক্যাং বসুদেবস্য জাতো যস্য চিকীর্ষয়া ॥ 12 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
-देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ १२ ॥
+देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
       
 
@@ -944,20 +977,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        সূত—ওহ সূত; জানাশি—মহাক্না খঙই; ভাদ্রং তে—অদোমদা য়াম্না ফবা থৌদোক পুম্নমক ওইরসনু; ভগবান—চিংমী ওইবা ঈশ্বর; সাত্বতাং পতিঃ—ভক্তশিংগী ঈশ্বর অমসুং ঙাকশেল; দেবক্যাং—দেবী দেবকীগী পোত্থোকতা; বসুদেবস্য—বসুদেবদগী; জাতঃ—ফোংদোকখি; যস্য—মহাক্কী; চিকীর্ষয়া—ঐশ্বরিক পান্দম অমা ফংনবা।
+        <div class="verse-synonyms-body text-stone-700">
+          সূত—ওহ সূত; জানাশি—মহাক্না খঙই; ভাদ্রং তে—অদোমদা য়াম্না ফবা থৌদোক পুম্নমক ওইরসনু; ভগবান—চিংমী ওইবা ঈশ্বর; সাত্বতাং পতিঃ—ভক্তশিংগী ঈশ্বর অমসুং ঙাকশেল; দেবক্যাং—দেবী দেবকীগী পোত্থোকতা; বসুদেবস্য—বসুদেবদগী; জাতঃ—ফোংদোকখি; যস্য—মহাক্কী; চিকীর্ষয়া—ঐশ্বরিক পান্দম অমা ফংনবা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
-          ওহ সূত, অদোমদা য়াম্না ফবা থৌদোক পুম্নমক ওইরসনু! অদোম্না খঙই মহাক্কী ঐশ্বরিক পান্দম অদু, মদুদি ভগবান শ্রী কৃষ্ণ, ভক্তশিংগী ঈশ্বর অমসুং ঙাকশেল, দেবী দেবকীগী পোত্থোকতা বসুদেবদগী করম্না ফোংদোকখিবা।
+        <p class="translation-body font-normal sm:font-medium">
+          ওহ সূত, অদোমদা য়াম্না ফবা থৌদোক পুম্নমক ওইরসনু! অদোম্না খঙই মহাক্কী ঐশ্বরিক পান্দম অদু, মদুদি ভগবান শ্রী কৃষ্ণ, ভক্তশিংগী ঈশ্বর অমসুং ঙাকশেল, দেবী দেবকীগী গর্ভদা বসুদেবদগী করম্না ফোংদোকখিবা।
         </p>
       </div>
 
@@ -977,16 +1012,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 তন্নঃ শুশ্রূষমাণানামর্হস্যঙ্গাসুবর্ণিতুম্ ।
 যস্যাবতারো ভূতানাং ক্ষেমায় চ ভবায় চ ॥ 13 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
-यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ १३ ॥
+यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
       
 
@@ -994,20 +1029,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        তং—মদু; নঃ—ঐখোয়দা; শুশ্রূষমাণানাং—মদু তারবা য়াম্না ইচম চম্না; অর্হসি—অদোম্না তৌগদবনি; অঙ্গ—ওহ নুংশিরবা ঋষি; অনুবর্ণিতুম—চিংমী ওইবা মওংদা ফোংদোক্নবা; যস্য—মহাক্কী; অবতারঃ—ঐশ্বরিক থোরকপা অমসুং অবতার; ভূতানাং—পুম্নমক্কী; ক্ষেমায়—আত্মিক ঙাকশেল অমসুং চাউখৎনবা; চ—অমসুং; ভবায়—চাউখৎনবা অমসুং মুক্তি ফংনবা; চ—অমসুং।
+        <div class="verse-synonyms-body text-stone-700">
+          তং—মদু; নঃ—ঐখোয়দা; শুশ্রূষমাণানাং—মদু তারবা য়াম্না ইচম চম্না; অর্হসি—অদোম্না তৌগদবনি; অঙ্গ—ওহ নুংশিরবা ঋষি; অনুবর্ণিতুম—চিংমী ওইবা মওংদা ফোংদোক্নবা; যস্য—মহাক্কী; অবতারঃ—ঐশ্বরিক থোরকপা অমসুং অবতার; ভূতানাং—পুম্নমক্কী; ক্ষেমায়—আত্মিক ঙাকশেল অমসুং চাউখৎনবা; চ—অমসুং; ভবায়—চাউখৎনবা অমসুং মুক্তি ফংনবা; চ—অমসুং।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
-          ঐখোয়না মসি তারবা য়াম্না ইচম চম্না লৈ। মরম অদুনা, নুংশিরবা ঋষি, ঐখোয়দা মহাক্কী ঐশ্বরিক থোরকপগী মমিং চৎপশিং অদু কুপ্না ফোংদোকপীয়ু, মদুদি পুম্নমক্কী ঙাকশেল, আত্মিক চাউখৎনবা অমসুং অরোইবা মুক্তি ফংনবা ওইনা থোকপা।
+        <p class="translation-body font-normal sm:font-medium">
+          ঐখোয়না মসি তারবা য়াম্না য়াম্না পাম্মি। মরম অদুনা, নুংশিরবা ঋষি, ঐখোয়দা মহাক্কী ঐশ্বরিক থোরকপগী মমিং চৎপশিং অদু কুপ্না ফোংদোকপীয়ু, মদুদি পুম্নমক্কী ঙাকশেল, আত্মিক চাউখৎনবা অমসুং অরোইবা মুক্তি ফংনবা ওইনা থোকপা।
         </p>
       </div>
 
@@ -1027,16 +1064,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 আপন্নঃ সংহৃতিং ঘোরাং যন্নাম বিবশো গৃণন্ ।
 ততঃ সদ্যো বিমুচ্যেত যদ্বিভেতি স্বয়ং ভয়ম্ ॥ 14 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
-ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ १४ ॥
+ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
       
 
@@ -1044,20 +1081,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        আপন্নঃ—তোকখিবা; সংহৃতিং—পোকপা অমসুং শিবগী সমুদ্র; ঘোরাং—কয়াম্না কাইথোকপা অমসুং কিবা; যৎ-নাম—মহাক্কী অমাংবা মমিং; বিবশঃ—অঙকপা মওংদা নত্ত্রগা অঙকপা মওংদা; গৃণন—ফোংদোকপা নত্ত্রগা জপ তৌবা; ততঃ—মদুদগী; সদ্যঃ—খংহৌদনা; বিমুচ্যেত—মুক্তি ফংই অমসুং থাদোকই; যৎ—মহাক্কী; বিভেতি—কিবনা ঙাংই; স্বয়ং—মহাক মশানা; ভয়ং—কিবা মশানা।
+        <div class="verse-synonyms-body text-stone-700">
+          আপন্নঃ—তোকখিবা; সংহৃতিং—পোকপা অমসুং শিবগী সমুদ্র; ঘোরাং—কয়াম্না কাইথোকপা অমসুং কিবা; যৎ-নাম—মহাক্কী অমাংবা মমিং; বিবশঃ—অঙকপা মওংদা নত্ত্রগা অঙকপা মওংদা; গৃণন—ফোংদোকপা নত্ত্রগা জপ তৌবা; ততঃ—মদুদগী; সদ্যঃ—খংহৌদনা; বিমুচ্যেত—মুক্তি ফংই অমসুং থাদোকই; যৎ—মহাক্কী; বিভেতি—কিবনা ঙাংই; স্বয়ং—মহাক মশানা; ভয়ং—কিবা মশানা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
-          পোকপা অমসুং শিবগী কাইথোকপা সমুদ্রদা ফাওবা অঙকপা মওংদা লৈরিবা আত্মানা ঈশ্বরগী অমাংবা মমিং জপ তৌবদা খংহৌদনা মুক্তি ফংই—মরমদি কিবা মশানা মহাক্কী কিবনা ঙাংই।
+        <p class="translation-body font-normal sm:font-medium">
+          পোকপা অমসুং শিবগী কাইথোকপা সমুদ্রদা ফাওবা ফাওরিবা আত্মানা ঈশ্বরগী অমাংবা মমিং জপ তৌবদা খংহৌদনা মুক্তি ফংই—মরমদি কিবা মশানা মহাক্কী কিবনা য়ুংই।
         </p>
       </div>
 
@@ -1077,16 +1116,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 যৎপাদসংশ্রয়াঃ সূত মুনয়ঃ প্রশমায়নাঃ ।
 সদ্যঃ পুনন্ত্যুপস্পৃষ্টাঃ স্বর্ধুন্যাপোঽনুসেবয়া ॥ 15 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
-सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ १५ ॥
+सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
       
 
@@ -1094,20 +1133,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        যৎ-পাদ-সংশ্রয়াঃ—মহাক্কী লোটাস খুৎশিনদা পুম্নমক য়ুম্ফম লৌরবশিং; সূত—ওহ সূত; মুনয়ঃ—অমাংবা ভক্তশিং অমসুং ঋষিশিং; প্রশম-অয়নাঃ—চাউখৎপা আত্মিক শান্তিদা লৈবা; সদ্যঃ—খংহৌদনা; পুনন্তি—শুদ্ধ তৌই; উপস্পৃষ্টাঃ—মহাক্কী অমাংবা খুৎশিন নত্ত্রগা লৈবনা; স্বর্ধুনী-আপঃ—স্বর্গগী ঐশ্বরিক ইশিং (গঙ্গা); অনুসেবয়া—কুপ্না লু-নাঞ্চবা অমসুং সেবা তৌরবা মতুংদা খক্তা।
+        <div class="verse-synonyms-body text-stone-700">
+          যৎ-পাদ-সংশ্রয়াঃ—মহাক্কী লোটাস খুৎশিনদা পুম্নমক য়ুম্ফম লৌরবশিং; সূত—ওহ সূত; মুনয়ঃ—অমাংবা ভক্তশিং অমসুং ঋষিশিং; প্রশম-অয়নাঃ—চাউখৎপা আত্মিক শান্তিদা লৈবা; সদ্যঃ—খংহৌদনা; পুনন্তি—শুদ্ধ তৌই; উপস্পৃষ্টাঃ—মহাক্কী অমাংবা খুৎশিন নত্ত্রগা লৈবনা; স্বর্ধুনী-আপঃ—স্বর্গগী ঐশ্বরিক ইশিং (গঙ্গা); অনুসেবয়া—কুপ্না লু-নাঞ্চবা অমসুং সেবা তৌরবা মতুংদা খক্তা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
-          ওহ সূত, ঈশ্বরগী লোটাস খুৎশিনদা পুম্নমক য়ুম্ফম লৌরবা অমাংবা ভক্তশিংনা মহাক্কী মফমদা লাকপদা খংহৌদনা থমোই শুদ্ধ তৌই, অদুগা স্বর্গগী গঙ্গা ইশিংনা কুপ্না লু-নাঞ্চবা অমসুং সেবা তৌরবা মতুংদা খক্তা শুদ্ধ তৌই।
+        <p class="translation-body font-normal sm:font-medium">
+          ওহ সূত, ঈশ্বরগী লোটাস খুৎফমদা পুম্নমক য়ুম্ফম লৌরবা অমাংবা ভক্তশিংনা মহাক্কী মফমদা লাকপদা খংহৌদনা থমোই শুদ্ধ তৌই, অদুগা স্বর্গগী গঙ্গা ইশিংনা কুপ্না লু-নাঞ্চবা অমসুং সেবা তৌরবা মতুংদা খক্তা শুদ্ধ তৌই।
         </p>
       </div>
 
@@ -1127,16 +1168,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 কো বা ভগবতস্তস্য পুণ্যশ্লোকেড্যকর্মণঃ ।
 শুদ্ধিকামো ন শৃণুয়াদ যশঃ কলিমলাপহম্ ॥ 16 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
-शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ १६ ॥
+शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
       
 
@@ -1144,20 +1185,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        কঃ—কনা; বা—মসি; ভগবত—চিংমী ওইবা ঈশ্বরগী; তস্য—মহাক্কী; পুণ্য-শ্লোক-ঈড্য-কর্মণঃ—মহাক্কী ঐশ্বরিক থবকশিং অমাংবা ভক্তশিংনা অমাংবা শ্লোকশিংদা থাগৎপা; শুদ্ধি-কামঃ—আত্মিক শুদ্ধি ফংনবা ইচম চম্না লৈবা অমা; ন শৃণুয়াত—তারবা মতুংদা কনাগুম্বা অমা থোকপা ঙম্লোই; যশঃ—শুদ্ধ তৌবা মমিং; কলি-মল-অপহম—কলি যুগ্কী অমাং-অতা পুম্নমক মুত্থৎপা।
+        <div class="verse-synonyms-body text-stone-700">
+          কঃ—কনা; বা—মসি; ভগবত—চিংমী ওইবা ঈশ্বরগী; তস্য—মহাক্কী; পুণ্য-শ্লোক-ঈড্য-কর্মণঃ—মহাক্কী ঐশ্বরিক থবকশিং অমাংবা ভক্তশিংনা অমাংবা শ্লোকশিংদা থাগৎপা; শুদ্ধি-কামঃ—আত্মিক শুদ্ধি ফংনবা ইচম চম্না লৈবা অমা; ন শৃণুয়াত—তারবা মতুংদা কনাগুম্বা অমা থোকপা ঙম্লোই; যশঃ—শুদ্ধ তৌবা মমিং; কলি-মল-অপহম—কলি যুগ্কী অমাং-অতা পুম্নমক মুত্থৎপা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
-          আত্মিক শুদ্ধি ফংনবা ইচম চম্না লৈবা কনানা চিংমী ওইবা ঈশ্বরগী শুদ্ধ তৌবা মমিং চৎপশিং অদু তারবা মতুংদা কনাগুম্বা অমা থোকপা ঙম্লোই, মহাক্কী থবকশিং অদু অমাংবা আত্মশিংনা থাগৎপা অমসুং মহাক্কী অমাংবা মমিংনা কলি যুগ্কী অমাং-অতা পুম্নমক মুত্থৎপা?
+        <p class="translation-body font-normal sm:font-medium">
+          আত্মিক শুদ্ধি ফংনবা ইচম চম্না পাম্বা কনানা ঈশ্বরগী শুদ্ধ তৌবা মমিং চৎপশিং অদু তারবা মতুংদা কনাগুম্বা অমা থোকপা ঙম্লোই, মহাক্কী থবকশিং অদু অমাংবা আত্মশিংনা থাগৎপা অমসুং মহাক্কী অমাংবা মমিংনা কলি যুগ্কী অমাং-অতা পুম্নমক মুত্থৎপা?
         </p>
       </div>
 
@@ -1177,16 +1220,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 তস্য কর্মাণ্যুদারাণি পরিগীতানি সূরিভিঃ ।
 ব্রূহি নঃ শ্রদ্দধানাানাং লীলয়া দধতঃ কলাঃ ॥ 17 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
-ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ १७ ॥
+ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
       
 
@@ -1194,20 +1237,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        তস্য—মহাক্কী; কর্মাণি—ঐশ্বরিক থবকশিং অমসুং লীলাশিং; উদারানি—চাউখৎপা অমসুং ফবা; পরিগীতানি—নুংশিবগা লোইননা শক্লোন; সূরিভিঃ—জ্ঞান ফংলবা ঋষিশিংনা; ব্রূহি—কুপ্না ফোংদোকপীয়ু; নঃ—ঐখোয়দা; শ্রদ্ধধানানাং—থাজবগা লোইননা অমসুং ভক্তিবান থমোইগা লোইননা তারবশিং; লীলায়া—মহাক্কী ঐশ্বরিক লীলাগী মওংদা; দধতঃ—ফোংদোকপা; কলাঃ—মহাক্কী ঐশ্বরিক অবতারশিং অমসুং পুম্নমক ফমশিং।
+        <div class="verse-synonyms-body text-stone-700">
+          তস্য—মহাক্কী; কর্মাণি—ঐশ্বরিক থবকশিং অমসুং লীলাশিং; উদারানি—চাউখৎপা অমসুং ফবা; পরিগীতানি—নুংশিবগা লোইননা শক্লোন; সূরিভিঃ—জ্ঞান ফংলবা ঋষিশিংনা; ব্রূহি—কুপ্না ফোংদোকপীয়ু; নঃ—ঐখোয়দা; শ্রদ্ধধানানাং—থাজবগা লোইননা অমসুং ভক্তিবান থমোইগা লোইননা তারবশিং; লীলায়া—মহাক্কী ঐশ্বরিক লীলাগী মওংদা; দধতঃ—ফোংদোকপা; কলাঃ—মহাক্কী ঐশ্বরিক অবতারশিং অমসুং পুম্নমক ফমশিং।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
-          মহাক্কী ফবা অমসুং চাউখৎপা থবকশিং অদু জ্ঞান ফংলবা ঋষিশিংনা নুংশিবগা লোইননা শক্লোন। ঐখোয়দা মদু কুপ্না ফোংদোকপীয়ু, ঐখোয়না থাজবগা লোইননা অমসুং য়াম্না য়াম্না থমোইগা লোইননা তারবশিং, ঈশ্বরনা মহাক্কী ঐশ্বরিক অবতারশিং করম্না ফোংদোকপা অদু ফোংদোকপীয়ু।
+        <p class="translation-body font-normal sm:font-medium">
+          মহাক্কী ফবা অমসুং চাউখৎপা থবকশিং অদু জ্ঞান ফংলবা ঋষিশিংনা নুংশিবগা লোইননা শক্লোন তৌরি। ঐখোয়দা মদু কুপ্না ফোংদোকপীয়ু, ঐখোয়না থাজবগা লোইননা অমসুং থাজবগা লোইননা অমসুং য়াম্না থমোইগা লোইননা তারবশিং, ঈশ্বরনা মহাক্কী ঐশ্বরিক অবতারশিং করম্না ফোংদোকপা অদু ফোংদোকপীয়ু।
         </p>
       </div>
 
@@ -1227,16 +1272,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 অথাখ্যাহি হরের্ধীমন্নবতারকথাঃ শুভাঃ ।
 লীলা বিদধতঃ স্বৈরমীশ্বরস্যাত্মমায়য়া ॥ 18 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
-लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ १८ ॥
+लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
       
 
@@ -1244,19 +1289,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        অথ—হৌজিক; আখ্যাহি—কুপ্না ফোংদোকপীয়ু; হরেঃ—ঈশ্বর শ্রী হরিগী; ধীমন—ওহ জ্ঞানবান অমসুং খঙবা ঋষি; অবতার-কথাঃ—ঐশ্বরিক অবতারশিংগী ৱারীশিং; শুভাঃ—পুম্নমক ফবা; লীলাঃ—ঐশ্বরিক লীলাশিং; বিদধতঃ—তৌবা; স্বৈরম—মহাক্কী অরোইবা ইনিং-তম্বা মওংদা; ঈশ্বরস্য—অরোইবা ঈশ্বরগী; আত্ম-মায়য়া—মহাক্কী মশাগী আত্মিক অমসুং ঐশ্বরিক শক্তিদা।
+        <div class="verse-synonyms-body text-stone-700">
+          অথ—হৌজিক; আখ্যাহি—কুপ্না ফোংদোকপীয়ু; হরেঃ—ঈশ্বর শ্রী হরিগী; ধীমন—ওহ জ্ঞানবান অমসুং খঙবা ঋষি; অবতার-কথাঃ—ঐশ্বরিক অবতারশিংগী ৱারীশিং; শুভাঃ—পুম্নমক ফবা; লীলাঃ—ঐশ্বরিক লীলাশিং; বিদধতঃ—তৌবা; স্বৈরম—মহাক্কী অরোইবা ইনিং-তম্বা মওংদা; ঈশ্বরস্য—অরোইবা ঈশ্বরগী; আত্ম-মায়য়া—মহাক্কী মশাগী আত্মিক অমসুং ঐশ্বরিক শক্তিদা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           মরম অদুনা, ওহ জ্ঞানবান ঋষি, ঐখোয়দা ঈশ্বর শ্রী হরিগী ঐশ্বরিক অবতারশিংগী পুম্নমক ফবা লীলাশিং অদু কুপ্না ফোংদোকপীয়ু, মদুদি অরোইবা ঈশ্বরনা মহাক্কী মশাগী আত্মিক শক্তিদা মহাক্কী ঐশ্বরিক লীলা তৌবা।
         </p>
       </div>
@@ -1277,16 +1324,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 বয়ং তু ন বিতৃপ্যাম উত্তমশ্লোকবিক্রমে ।
 যচ্ছৃণ্বতাং রসজ্ঞানাং স্বাদু স্বাদু পদে পদে ॥ 19 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
-यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ १९ ॥
+यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
       
 
@@ -1294,19 +1341,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        বয়ং—ঐখোয়; তু—মসি; ন বিতৃপ্যামঃ—কনাগুম্বা অমা থোকপা ঙম্লোই; উত্তম-শ্লোক-বিক্রমে—ঈশ্বরগী অমাংবা শ্লোকশিংনা থাগৎপা অমাংবা অমসুং অঙকপা লীলাশিং তারবদা; যৎ—মদু; শৃণ্বতাং—কুপ্না তারবশিংগী; রস-জ্ঞানানাং—আত্মিক রস ফংলবশিং; স্বাদু স্বাদু—য়াম্না য়াম্না হিংবা; পদে পদে—খুদিংমক খোংথাংদা।
+        <div class="verse-synonyms-body text-stone-700">
+          বয়ং—ঐখোয়; তু—মসি; ন বিতৃপ্যামঃ—কনাগুম্বা অমা থোকপা ঙম্লোই; উত্তম-শ্লোক-বিক্রমে—ঈশ্বরগী অমাংবা শ্লোকশিংনা থাগৎপা অমাংবা অমসুং অঙকপা লীলাশিং তারবদা; যৎ—মদু; শৃণ্বতাং—কুপ্না তারবশিংগী; রস-জ্ঞানানাং—আত্মিক রস ফংলবশিং; স্বাদু স্বাদু—য়াম্না য়াম্না হিংবা; পদে পদে—খুদিংমক খোংথাংদা।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ঐখোয়না ঈশ্বরগী অমাংবা, অঙকপা লীলাশিং অদু তারবদা কনাগুম্বা অমা থোকপা ঙম্লোই, মহাক অদু অরোইবা ঐশ্বরিক শ্লোকশিংনা থাগৎপা। আত্মিক রস ফংনবা ইচম চম্না লৈবশিংগীদমক, খুদিংমক ৱাহৈনা খুদিংমক খোংথাংদা য়াম্না হিংবা অমসুং অমাংবা ওই।
         </p>
       </div>
@@ -1327,16 +1376,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 কৃতবানথ কর্মাণি সহ রামেণ কেশবঃ ।
 অতিমর্ত্যানি ভগবান্ গূঢ়ঃ কপটমানুষঃ ॥ 20 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 कृतवानथ कर्माणि सह रामेण केशवः ।
-अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ २० ॥
+अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
       
 
@@ -1344,19 +1393,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        কৃতবান—তৌখি; অথ—মদুগী মতুংদা; কর্মাণি—থবকশিং; সহ রামেণ—ঈশ্বর বলরামগা লোইননা; কেশবঃ—ঈশ্বর কেশব (শ্রী কৃষ্ণ); অতি-মর্ত্যানি—পুম্নমক মর্ত্যগী ঙমখৈদগী হেন্না; ভগবান—চিংমী ওইবা ঈশ্বর; গূঢ়ঃ—মহাক্কী ঐশ্বরিকতা লুপ্না; কপট-মানুষঃ—মানুষগী মওংদা লুপ্না।
+        <div class="verse-synonyms-body text-stone-700">
+          কৃতবান—তৌখি; অথ—মদুগী মতুংদা; কর্মাণি—থবকশিং; সহ রামেণ—ঈশ্বর বলরামগা লোইননা; কেশবঃ—ঈশ্বর কেশব (শ্রী কৃষ্ণ); অতি-মর্ত্যানি—পুম্নমক মর্ত্যগী ঙমখৈদগী হেন্না; ভগবান—চিংমী ওইবা ঈশ্বর; গূঢ়ঃ—মহাক্কী ঐশ্বরিকতা লুপ্না; কপট-মানুষঃ—মানুষগী মওংদা লুপ্না।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           মহাক্কী অরোইবা ঐশ্বরিকতা লুপ্না অমসুং ঐখোয়গী মরক্তা মানুষগী মওংদা লুপ্না লৈবদা, ঈশ্বর কেশব, ঈশ্বর বলরামগা লোইননা, পুম্নমক মর্ত্যগী ঙমখৈদগী হেন্না অঙকপা থবকশিং তৌখি।
         </p>
       </div>
@@ -1377,16 +1428,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 কলিমাগতমাজ্ঞায় ক্ষেত্রেঽস্মিন বৈষ্ণবে বয়ম্ ।
 আসীনা দীর্ঘসত্রেণ কথায়াং সক্ষণা হরেঃ ॥ 21 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
-आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ २१ ॥
+आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
       
 
@@ -1394,19 +1445,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        কলিং—কলি যুগ; আগতম—লাকখি; আজ্ঞায়—ফত্তবা খঙনা; ক্ষেত্রে—মসিগী অমাংবা মফমদা; অস্মিন—মসিগী; বৈষ্ণবে—ঈশ্বর বিষ্ণুগী অমাংবা; বয়ং—ঐখোয়; আসীনাঃ—চিংমী ওইনা ফমখি; দীর্ঘ-সত্রেণ—মসিগী য়াম্না চাউবা যজ্ঞদা; কথায়াং—ঐশ্বরিক লীলাশিংগী ৱারীশিংদা; স-ক্ষণাঃ—ফবা মতম অমসুং অমাংবা খুদোংচাবা ফংলবা; হরেঃ—ঈশ্বর শ্রী হরিগী।
+        <div class="verse-synonyms-body text-stone-700">
+          কলিং—কলি যুগ; আগতম—লাকখি; আজ্ঞায়—ফত্তবা খঙনা; ক্ষেত্রে—মসিগী অমাংবা মফমদা; অস্মিন—মসিগী; বৈষ্ণবে—ঈশ্বর বিষ্ণুগী অমাংবা; বয়ং—ঐখোয়; আসীনাঃ—চিংমী ওইনা ফমখি; দীর্ঘ-সত্রেণ—মসিগী য়াম্না চাউবা যজ্ঞদা; কথায়াং—ঐশ্বরিক লীলাশিংগী ৱারীশিংদা; স-ক্ষণাঃ—ফবা মতম অমসুং অমাংবা খুদোংচাবা ফংলবা; হরেঃ—ঈশ্বর শ্রী হরিগী।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           কলি যুগ্কী অমাংবা মতম লাকখিবা খঙনা, ঐখোয়না ঈশ্বর বিষ্ণুগী মসিগী অমাংবা মফমদা মসিগী য়াম্না চাউবা যজ্ঞগীদমক চিংমী ওইনা ফমখি, ঐখোয়না মসিগী অমাংবা মতম অসি শ্রী হরিগী ঐশ্বরিক মমিং চৎপশিংদা ঐখোয়য়গী থমোই পুম্নমক থাদোক্নবা ফবা মতম ওইনা খল্লি।
         </p>
       </div>
@@ -1427,16 +1480,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ত্বং নঃ সন্দর্শিতো ধাত্রা দুস্তরং নিস্তিতীর্ষতাম্ ।
 কলিং সত্ত্বহরং পুংসাং কর্ণধার ইবার্ণবম্ ॥ 22 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
-कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ २२ ॥
+कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
       
 
@@ -1444,19 +1497,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        ত্বং—অদোম; নঃ—ঐখোয়দা; সন্দর্শিতঃ—ঐখোয়গী মমাংদা পুরকখি; ধাত্রা—ঐশ্বরিক থৌদোক্না; দুস্তরং—য়াম্না য়াম্না কাইথোকপা; নিস্তিতীর্ষতাং—কাইথোক্নবা ইচম চম্না লৈবা; কলিং—কলি যুগ; সত্ত্ব-হরম—মানুষকী ফবশিং, গুণশিং অমসুং আত্মিক মৈরাশিং লৌরবা; পুংসাং—মানুষকী; কর্ণ-ধারঃ—অমাংবা হেল্মসম্যান / কেপ্টেন; ইব—কুম্না; অর্ণবম—য়াম্না চাউবা অমসুং কাইথোকপা সমুদ্র।
+        <div class="verse-synonyms-body text-stone-700">
+          ত্বং—অদোম; নঃ—ঐখোয়দা; সন্দর্শিতঃ—ঐখোয়গী মমাংদা পুরকখি; ধাত্রা—ঐশ্বরিক থৌদোক্না; দুস্তরং—য়াম্না য়াম্না কাইথোকপা; নিস্তিতীর্ষতাং—কাইথোক্নবা ইচম চম্না লৈবা; কলিং—কলি যুগ; সত্ত্ব-হরম—মানুষকী ফবশিং, গুণশিং অমসুং আত্মিক মৈরাশিং লৌরবা; পুংসাং—মানুষকী; কর্ণ-ধারঃ—অমাংবা হেল্মসম্যান / কেপ্টেন; ইব—কুম্না; অর্ণবম—য়াম্না চাউবা অমসুং কাইথোকপা সমুদ্র।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ঐখোয়না থাজৈ মদুদি ঐশ্বরিক থৌদোক্না অদোম ঐখোয়দা পুরকখি, কলি যুগ্কী কাইথোকপা, য়াম্না কাইথোকপা সমুদ্র অদু কাইথোক্নবা ইচম চম্না লৈবশিং অদু লম্বী তাক্নবা অমাংবা হেল্মসম্যান অমা কুম্না, মদুদি মানুষকী ফবশিং, গুণশিং অমসুং আত্মিক মৈরাশিং লৌরবা যুগ অমা।
         </p>
       </div>
@@ -1477,16 +1532,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ব্রূহি যোগেশ্বরে কৃষ্ণে ব্রহ্মণ্যে ধর্মবর্মণি ।
 স্বাং কাষ্ঠামধুনাপেতে ধর্মঃ কং শরণং গতঃ ॥ 23 ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
-स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ २३ ॥
+स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
       
 
@@ -1494,19 +1549,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ৱাহৈগী অর্থশিং:
         </span>
-        ব্রূহি—ঐখোয়দা হায়বীয়ু; যোগ-ঈশ্বরে—পুম্নমক যোগগী অরোইবা ঈশ্বর; কৃষ্ণে—শ্রী কৃষ্ণ; ব্রহ্মণ্যে—ঐশ্বরিক জ্ঞান অমসুং ভক্তিবানগী ঙাকশেল; ধর্ম-বর্মণি—ধর্মগী ঐশ্বরিক ঙাকশেল; স্বাং কাষ্ঠাং—মহাক্কী মশাগী অরোইবা মফমদা; অধুনা—হৌজিক; অপেতে—থোকখিবা; ধর্মঃ—ফবশিং অমসুং ধর্ম; কং—কনাগুম্বাগী; শরণম—য়ুম্ফম; গতঃ—চৎখি।
+        <div class="verse-synonyms-body text-stone-700">
+          ব্রূহি—ঐখোয়দা হায়বীয়ু; যোগ-ঈশ্বরে—পুম্নমক যোগগী অরোইবা ঈশ্বর; কৃষ্ণে—শ্রী কৃষ্ণ; ব্রহ্মণ্যে—ঐশ্বরিক জ্ঞান অমসুং ভক্তিবানগী ঙাকশেল; ধর্ম-বর্মণি—ধর্মগী ঐশ্বরিক ঙাকশেল; স্বাং কাষ্ঠাং—মহাক্কী মশাগী অরোইবা মফমদা; অধুনা—হৌজিক; অপেতে—থোকখিবা; ধর্মঃ—ফবশিং অমসুং ধর্ম; কং—কনাগুম্বাগী; শরণম—য়ুম্ফম; গতঃ—চৎখি।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           অর্থ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ওহ জ্ঞানবান, ঐখোয়দা হায়বীয়ু: হৌজিক শ্রী কৃষ্ণ, পুম্নমক যোগগী অরোইবা ঈশ্বর অমসুং ধর্মগী ঐশ্বরিক ঙাকশেল, মহাক্কী মশাগী অরোইবা মফমদা হল্লক্লবা মতুংদা, ধর্মগী ৱাখলশিং অদু হৌজিক কনাগুম্বাগী য়ুম্ফমদা লৈরি?
         </p>
       </div>
@@ -1532,11 +1589,10 @@
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_mni.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>মতুংগী অধ্যায়</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

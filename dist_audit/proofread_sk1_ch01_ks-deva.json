@@ -1,0 +1,51 @@
+{
+  "language": "Kashmiri with Devanagari Script",
+  "lang_code": "ks-deva",
+  "score": 73,
+  "status": "MUST_FIX",
+  "summary": "The translation generally conveys the spiritual message well, but several semantic inaccuracies and vocabulary choices require correction for precision and reverence.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "गॊडॖरॖवॖनॖ",
+      "fix": "गहन",
+      "short_note": "Profound reverence"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "बॊडॖ ऋषि",
+      "fix": "ज्ञानी ऋषि",
+      "short_note": "Wisest seers"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "गऺछ्य पान करव",
+      "fix": "गहनता स्यठ पान करव",
+      "short_note": "Drink deeply"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "बेख़बर",
+      "fix": "सतर्क",
+      "short_note": "Sleeplessly watchful"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "बेगुनाह",
+      "fix": "निष्पाप",
+      "short_note": "Sinless, elevated term"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "व बाक़ी प्रबुद्ध ऋषिन्दन गहरी ज्ञानस स्यठ जानिम छु",
+      "fix": "व बाक़ी प्रबुद्ध ऋषिन्दन स्यठ, यिम गहरी ज्ञानस स्यठ जानन छि",
+      "short_note": "Grammar, clarity"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "इंसानन सिर्फ़ यॆक कम उम्र छु",
+      "fix": "इंसानन सिर्फ़ यॆक कम उम्रस स्यठ नवाज़िम छि",
+      "short_note": "Blessed with lifespan"
+    }
+  ]
+}

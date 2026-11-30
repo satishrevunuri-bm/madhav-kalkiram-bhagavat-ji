@@ -1,0 +1,21 @@
+{
+  "language": "Afrikaans",
+  "lang_code": "af",
+  "score": 90,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally accurate and reverent, with minor critical issues regarding untranslated English and a theological nuance.",
+  "issues": [
+    {
+      "verse": "v10_translation",
+      "error": "geseënd met slegs 'n kort lewensduur",
+      "fix": "toegedeel met slegs 'n kort lewensduur",
+      "short_note": "Theological distortion"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Pray tell us",
+      "fix": "Vertel ons asseblief",
+      "short_note": "Untranslated English"
+    }
+  ]
+}

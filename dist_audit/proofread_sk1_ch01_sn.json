@@ -1,0 +1,111 @@
+{
+  "language": "Shona (sn)",
+  "lang_code": "sn",
+  "score": 35,
+  "status": "MUST_FIX",
+  "summary": "The translation contains several semantic blunders, theological distortions, and untranslated terms that require correction.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "rukudzo rwedu rwakaderera",
+      "fix": "kupfugamira kwedu kwakaderera",
+      "short_note": "More reverential term"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "chinyorwa chekutanga",
+      "fix": "chibviro chekutanga",
+      "short_note": "Semantic blunder: 'source'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "chinhu chose chiri muchadenga chino",
+      "fix": "chadenga chino chakaonekwa",
+      "short_note": "More precise: 'manifested universe'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "vanyori vakachenjera kwazvo",
+      "fix": "vaoni vakachenjera kwazvo",
+      "short_note": "Semantic blunder: 'seers'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "runako rwakakwana",
+      "fix": "rombo rakanaka rakakwana",
+      "short_note": "Semantic blunder: 'auspiciousness'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "vanyanzvi vemuti wedenga",
+      "fix": "vanyanzvi veduva remweya",
+      "short_note": "Semantic blunder: 'divine nectar'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ambrosia",
+      "fix": "duva remweya",
+      "short_note": "Untranslated English term"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "muti usingafi werudo rwakachena",
+      "fix": "mushonga usingafi werudo rwakachena",
+      "short_note": "Semantic blunder: 'elixir'"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "vanyori veVeda",
+      "fix": "vaoni veVeda",
+      "short_note": "Semantic blunder: 'seers'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "muhupenyu huno hweKali",
+      "fix": "munguva ino yeKali",
+      "short_note": "Semantic blunder: 'age'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "vanokomborerwa nehupenyu hupfupi chete",
+      "fix": "vanhu vane hupenyu hupfupi chete",
+      "short_note": "Theological distortion: 'blessed'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "vanowanzoita ruzha",
+      "fix": "vanowanzoita kusagadzikana",
+      "short_note": "Semantic blunder: 'restless'"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "ngakuve nerombo rakanaka rose kwauri!",
+      "fix": "ngakuve nemakomborero ose akanaka kwauri!",
+      "short_note": "More precise: 'blessings'"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "muprofita anodiwa",
+      "fix": "muchenjeri anodiwa",
+      "short_note": "Semantic blunder: 'sage'"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "usingazivi",
+      "fix": "asina rubatsiro",
+      "short_note": "Semantic blunder: 'helplessly'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "muprofita akachenjera",
+      "fix": "muchenjeri akachenjera",
+      "short_note": "Semantic blunder: 'sage'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "kuzvarwa patsva",
+      "fix": "kuzviratidza kutsvene",
+      "short_note": "Semantic blunder: 'incarnations'"
+    }
+  ]
+}

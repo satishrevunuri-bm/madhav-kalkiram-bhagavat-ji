@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,34 +173,53 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Kev Tsim (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Kev Tsim
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Tshooj 1 · 23 Shlokas
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Tshooj 1: Cov Txwj Laug Nug
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Cov Txwj Laug Nug
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Saib Xyuas Tshooj</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
-        Hauv hav zoov dawb huv thiab tshaj lij ntawm Naimiṣāraṇya, cov txwj laug uas muaj koob meej, coj los ntawm Kulapati Śaunaka, tau ua ib qho kev fij dawb huv rau kev noj qab nyob zoo thoob ntiaj teb uas kav ntev txog ib txhiab xyoo. Lawv tau txais tos tus txwj laug Śrīla Sūta Gosvāmī nrog kev hwm loj heev, lawv tau nug rau lub ntsiab lus tseem ceeb ntawm kev xav txog tib neeg txoj hmoo kawg, lub ntsiab lus tseem ceeb ntawm txhua phau Vaj Lug Kub uas tau qhia tawm, lub hom phiaj siab tshaj plaws ntawm Śrī Kṛṣṇa txoj kev los tshwm sim saum ntuj ceeb tsheej, thiab Dharma qhov chaw nkaum nyob mus ib txhis thaum tus Tswv rov qab mus rau Nws lub nceeg vaj siab tshaj plaws.
+      <p class="overview-text">
+        Hauv hav zoov dawb huv thiab tshaj lij ntawm Naimiṣāraṇya, cov txwj laug uas muaj koob meej, coj los ntawm Kulapati Śaunaka, tau ua ib qho kev fij dawb huv rau kev noj qab nyob zoo thoob ntiaj teb uas kav ntev txog ib txhiab xyoo. Lawv tau txais tos tus txwj laug Śrīla Sūta Gosvāmī nrog kev hwm loj heev, lawv tau nug rau lub ntsiab lus tseem ceeb ntawm kev xav txog tib neeg txoj hmoo kawg, lub ntsiab lus tseem ceeb ntawm txhua phau Vaj Lug Kub uas tau qhia tawm, lub hom phiaj siab tshaj plaws ntawm Śrī Kṛṣṇa txoj kev los tshwm sim tshaj lij, thiab Dharma qhov chaw nkaum nyob mus ib txhis thaum tus Tswv rov qab mus rau Nws lub nceeg vaj siab tshaj plaws.
       </p>
     </div>
   </header>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        om—Au tus Tswv Ntuj Tshaj Plaws; namaḥ—kev pe hawm thiab kev tso siab rau tus Tswv; bhagavate—rau Bhagavān, tus Tswv Tshaj Plaws uas muaj kev hlub tag nrho; vāsudevāya—rau Śrī Vāsudeva (Śrī Kṛṣṇa, tus Ntsuj Plig nyob hauv txhua yam tsim); janma-ādi—kev tsim, kev txhawb nqa, thiab kev rhuav tshem; asya—ntawm lub ntiaj teb no; yataḥ—los ntawm leej twg; anvayāt—ncaj qha (raws li qhov chaw paub); itarataḥ—tsis ncaj qha (los ntawm cov ntsiab cai hauv ntiaj teb); ca—thiab; artheṣu—hauv txhua yam muaj tiag; abhijñaḥ—paub txhua yam thiab nco ntsoov txhua yam; svarāṭ—ci ntsa iab los ntawm nws tus kheej thiab ywj siab; tene—qhia tawm; brahma—txoj kev txawj ntse dawb huv ntawm Vedas; hṛdā—dhau ntawm lub siab; yaḥ—leej twg; ādi-kavaye—rau Brahmā; muhyanti—tsis meej pem; yat—hais txog leej twg; sūrayaḥ—cov neeg pom kev zoo thiab cov neeg saum ntuj; tejaḥ-vāri-mṛdām—ntawm hluav taws (teeb), dej, thiab av; yathā—ib yam li; vinimayaḥ—kev sib tshooj thiab kev dag (xws li dej tsis muaj tseeb saum suab puam, lossis ib lub plag tsev iav ci ntsa iab uas yuam kev tias yog dej); yatra—qhov twg; tri-sargaḥ—kev tsim peb yam ntawm lub ntiaj teb; amṛṣā—zoo li muaj tseeb, txawm tias tsis nyob ruaj khov; dhāmnā—los ntawm Nws lub chaw nyob saum ntuj ceeb tsheej thiab Nws lub hwj chim; svena—Nws tus kheej; sadā—mus ib txhis; nirasta-kuhakam—ib txhis tshem tawm txhua yam kev dag; satyam param—Qhov Tseeb Tshaj Plaws (Sākṣāt Parabrahma); dhīmahi—peb xav txog.
+        <div class="verse-synonyms-body text-stone-700">
+          om—Au tus Tswv Ntuj Tshaj Plaws; namaḥ—kev pe hawm thiab kev tso siab rau tus Tswv; bhagavate—rau Bhagavān, tus Tswv Tshaj Plaws uas muaj kev hlub tag nrho; vāsudevāya—rau Śrī Vāsudeva (Śrī Kṛṣṇa, tus Ntsuj Plig nyob hauv txhua yam tsim); janma-ādi—kev tsim, kev txhawb nqa, thiab kev rhuav tshem; asya—ntawm lub ntiaj teb no; yataḥ—los ntawm leej twg; anvayāt—ncaj qha (raws li qhov chaw paub); itarataḥ—tsis ncaj qha (los ntawm cov ntsiab cai hauv ntiaj teb); ca—thiab; artheṣu—hauv txhua yam muaj tiag; abhijñaḥ—paub txhua yam thiab nco ntsoov txhua yam; svarāṭ—ci ntsa iab los ntawm nws tus kheej thiab ywj siab; tene—qhia tawm; brahma—txoj kev txawj ntse dawb huv ntawm Vedas; hṛdā—dhau ntawm lub siab; yaḥ—leej twg; ādi-kavaye—rau Brahmā; muhyanti—tsis meej pem; yat—hais txog leej twg; sūrayaḥ—cov neeg pom kev zoo thiab cov neeg saum ntuj; tejaḥ-vāri-mṛdām—ntawm hluav taws (teeb), dej, thiab av; yathā—ib yam li; vinimayaḥ—kev sib tshooj thiab kev dag (xws li dej tsis muaj tseeb saum suab puam, lossis ib lub plag tsev iav ci ntsa iab uas yuam kev tias yog dej); yatra—qhov twg; tri-sargaḥ—kev tsim peb yam ntawm lub ntiaj teb; amṛṣā—zoo li muaj tseeb, txawm tias tsis nyob ruaj khov; dhāmnā—los ntawm Nws lub chaw nyob saum ntuj ceeb tsheej thiab Nws lub hwj chim; svena—Nws tus kheej; sadā—mus ib txhis; nirasta-kuhakam—ib txhis tshem tawm txhua yam kev dag; satyam param—Qhov Tseeb Tshaj Plaws (Sākṣāt Parabrahma); dhīmahi—peb xav txog.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. Nrog kev hwm thiab kev mob siab rau heev, peb thov pe hawm rau Bhagavān Śrī Vāsudeva. Peb xav txog Qhov Tseeb Tshaj Plaws—tus pib chiv keeb uas tsim, txhawb nqa, thiab rhuav tshem lub ntiaj teb no. Nws paub ncaj qha thiab tsis ncaj qha txhua yam uas muaj, ci ntsa iab los ntawm nws tus kheej mus ib txhis thiab ywj siab tag nrho. Nws yog tus uas, dhau ntawm lub siab, qhia tawm txoj kev txawj ntse dawb huv ntawm Vedas rau Brahmā—ib qho lus zais uas ua rau cov neeg pom kev txawj ntse tshaj plaws thiab cov neeg saum ntuj tsis meej pem. Ib yam li lub teeb, dej, thiab av ua rau muaj kev dag ntxias sib tshooj—xws li dej tsis muaj tseeb ci ntsa iab saum suab puam, lossis ib lub plag tsev iav ci ntsa iab uas yuam kev tias yog dej—ib yam li ntawd, kev tsim peb yam ntawm lub ntiaj teb no zoo li muaj tseeb tsuas yog los ntawm Nws lub xub ntiag dawb huv thiab qhov tseeb. Nyob ruaj khov mus ib txhis hauv Nws lub chaw nyob saum ntuj ceeb tsheej uas ci ntsa iab los ntawm nws tus kheej, ib txhis tshem tawm txhua yam kev dag ntxias hauv ntiaj teb—peb xav txog Qhov Tseeb Tshaj Plaws.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. Nrog kev hwm thiab kev mob siab rau heev, peb thov pe hawm rau Bhagavān Śrī Vāsudeva. Peb xav txog Qhov Tseeb Tshaj Plaws—tus pib chiv keeb uas tsim, txhawb nqa, thiab rhuav tshem lub qab ntuj khwb no. Nws paub ncaj qha thiab tsis ncaj qha txhua yam uas muaj, ci ntsa iab los ntawm nws tus kheej mus ib txhis thiab ywj siab tag nrho. Nws yog tus uas, dhau ntawm lub siab, qhia tawm txoj kev txawj ntse dawb huv ntawm Vedas rau Brahmā—ib qho lus zais uas ua rau cov neeg pom kev txawj ntse tshaj plaws thiab cov neeg saum ntuj tsis meej pem. Ib yam li lub teeb, dej, thiab av ua rau muaj kev dag ntxias sib tshooj—xws li dej tsis muaj tseeb ci ntsa iab saum suab puam, lossis ib lub plag tsev iav ci ntsa iab uas yuam kev tias yog dej—ib yam li ntawd, kev tsim peb yam ntawm lub qab ntuj khwb no zoo li muaj tseeb tsuas yog los ntawm Nws lub xub ntiag dawb huv thiab qhov tseeb. Nyob ruaj khov mus ib txhis hauv Nws lub chaw nyob tshaj lij uas ci ntsa iab los ntawm nws tus kheej, ib txhis tshem tawm txhua yam kev dag ntxias thoob plaws lub qab ntuj khwb—peb xav txog Qhov Tseeb Tshaj Plaws.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,20 +515,22 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        dharmaḥ—dharma dawb huv; projjhita—raug tsis lees paub thiab muab pov tseg tag nrho; kaitavaḥ—tsav los ntawm kev dag, kev ntshaw hauv ntiaj teb, lossis kev ntshaw kev ywj pheej; atra—hauv no (hauv phau Vaj Lug Kub no); paramaḥ—qhov siab tshaj plaws thiab tsis muaj qhov sib xyaw; nirmatsarāṇām—ntawm cov uas tsis muaj kev khib siab; satām—ntawm cov neeg siab zoo, siab dawb paug; vedyam—nkag siab thiab paub; vāstavam—muaj tseeb thiab nyob mus ib txhis; atra—ntawm no; vastu—Qhov Tseeb Siab Tshaj Plaws; śivadam—muab kev zoo siab thiab kev hlub tshua siab tshaj plaws; tāpa-traya-unmūlanam—rhuav tshem peb yam kev txom nyem ntawm lub neej; śrīmad-bhāgavate—hauv phau Śrīmad Bhāgavata Mahāpurāṇa uas muaj koob meej; mahā-muni-kṛte—sau los ntawm tus txwj laug Maharṣi Vedavyāsa; kim vā—yuav tsum muaj dab tsi; paraiḥ—nrog lwm phau Vaj Lug Kub; īśvaraḥ—Tus Tswv Siab Tshaj Plaws; sadyaḥ—tam sim ntawd; hṛdi—hauv lub siab; avarudhyate—dhau los ua kev hlub thiab paub; atra—hauv no; kṛtibhiḥ—los ntawm cov neeg ntseeg thiab mob siab rau; śuśrūṣubhiḥ—los ntawm cov uas xav hnov nrog kev hwm; tat-kṣaṇāt—lub sijhawm ntawd.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma dawb huv; projjhita—raug tsis lees paub thiab muab pov tseg tag nrho; kaitavaḥ—tsav los ntawm kev dag, kev ntshaw hauv ntiaj teb, lossis kev ntshaw kev ywj pheej; atra—hauv no (hauv phau Vaj Lug Kub no); paramaḥ—qhov siab tshaj plaws thiab tsis muaj qhov sib xyaw; nirmatsarāṇām—ntawm cov uas tsis muaj kev khib siab; satām—ntawm cov neeg siab zoo, siab dawb paug; vedyam—nkag siab thiab paub; vāstavam—muaj tseeb thiab nyob mus ib txhis; atra—ntawm no; vastu—Qhov Tseeb Siab Tshaj Plaws; śivadam—muab kev zoo siab thiab kev hlub tshua siab tshaj plaws; tāpa-traya-unmūlanam—rhuav tshem peb yam kev txom nyem ntawm lub neej; śrīmad-bhāgavate—hauv phau Śrīmad Bhāgavata Mahāpurāṇa uas muaj koob meej; mahā-muni-kṛte—sau los ntawm tus txwj laug Maharṣi Vedavyāsa; kim vā—yuav tsum muaj dab tsi; paraiḥ—nrog lwm phau Vaj Lug Kub; īśvaraḥ—Tus Tswv Siab Tshaj Plaws; sadyaḥ—tam sim ntawd; hṛdi—hauv lub siab; avarudhyate—dhau los ua kev hlub thiab paub; atra—hauv no; kṛtibhiḥ—los ntawm cov neeg ntseeg thiab mob siab rau; śuśrūṣubhiḥ—los ntawm cov uas xav hnov nrog kev hwm; tat-kṣaṇāt—lub sijhawm ntawd.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Tshem tawm tag nrho cov kev ntshaw, kev dag, thiab kev nrhiav txiaj ntsig, phau Śrīmad-Bhāgavatam no tshaj tawm txoj Dharma dawb huv, tsis muaj qhov tsis zoo. Qhov tseeb nyob mus ib txhis no yog rau cov neeg siab dawb paug, cov neeg dawb huv uas tsis muaj kev khib siab. Hauv no tau qhia tawm qhov tseeb kawg uas muab kev zoo siab tag nrho thiab rhuav tshem peb yam kev txom nyem ntawm lub neej. Sau los ntawm tus txwj laug Maharṣi Vedavyāsa thaum nws tau txais kev paub sab ntsuj plig siab tshaj plaws, yuav tsum muaj dab tsi ntxiv rau lwm phau Vaj Lug Kub? Lub sijhawm uas ib tus neeg mob siab rau hnov cov lus dawb huv no nrog kev hwm thiab kev hlub, Tus Tswv Siab Tshaj Plaws yuav dhau los ua kev hlub thiab paub hauv lub siab.
+        <p class="translation-body font-normal sm:font-medium">
+          Tshem tawm tag nrho cov kev ntshaw, kev dag, thiab kev nrhiav txiaj ntsig, phau Śrīmad-Bhāgavatam no tshaj tawm txoj Dharma dawb huv siab tshaj plaws, tsis muaj qhov tsis zoo. Qhov tseeb nyob mus ib txhis no yog rau cov neeg siab dawb paug, cov neeg dawb huv uas tsis muaj kev khib siab. Hauv no tau qhia tawm qhov tseeb kawg uas muab kev zoo tag nrho thiab rhuav tshem peb yam kev txom nyem ntawm lub neej hauv ntiaj teb. Sau los ntawm tus txwj laug Maharṣi Vedavyāsa thaum nws tau txais kev paub sab ntsuj plig siab tshaj plaws, yuav tsum muaj dab tsi ntxiv rau lwm phau Vaj Lug Kub? Lub sijhawm uas ib tus neeg mob siab rau hnov cov lus dawb huv no nrog kev hwm thiab kev hlub, Tus Tswv Siab Tshaj Plaws yuav dhau los ua tus uas raug khi los ntawm kev hlub thiab paub hauv lub siab.
         </p>
       </div>
 
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        nigama-kalpa-taroḥ—ntawm tsob ntoo xav tau ntawm txhua txoj kev txawj ntse Vedic; galitam phalam—cov txiv hmab txiv ntoo siav, qab zib; śuka-mukhāt—los ntawm daim di ncauj dawb huv ntawm tus txwj laug Śrī Śukadeva uas tau dim; amṛta-drava-saṁyutam—puv nrog cov kua dej qab zib ntawm kev tsis txawj tuag thiab kev hlub dawb huv; pibata—haus kom ntau thiab txaus siab; bhāgavatam—cov dej qab zib ntawm Bhāgavatam; rasam—lub ntsiab lus tseem ceeb ntawm kev xav sab ntsuj plig; ālayam—txog thaum dim, lossis tsis tu ncua; muhuḥ—dua thiab dua; aho—Au!; rasikāḥ—cov neeg paub txog cov dej qab zib dawb huv; bhuvi—hauv ntiaj teb no; bhāvukāḥ—cov neeg xav thiab mob siab rau.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—ntawm tsob ntoo xav tau ntawm txhua txoj kev txawj ntse Vedic; galitam phalam—cov txiv hmab txiv ntoo siav, qab zib; śuka-mukhāt—los ntawm daim di ncauj dawb huv ntawm tus txwj laug Śrī Śukadeva uas tau dim; amṛta-drava-saṁyutam—puv nrog cov kua dej qab zib ntawm kev tsis txawj tuag thiab kev hlub dawb huv; pibata—haus kom ntau thiab txaus siab; bhāgavatam—cov dej qab zib ntawm Bhāgavatam; rasam—lub ntsiab lus tseem ceeb ntawm kev xav sab ntsuj plig; ālayam—txog thaum dim, lossis tsis tu ncua; muhuḥ—dua thiab dua; aho—Au!; rasikāḥ—cov neeg paub txog cov dej qab zib dawb huv; bhuvi—hauv ntiaj teb no; bhāvukāḥ—cov neeg xav thiab mob siab rau.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Au cov neeg paub txog cov dej qab zib dawb huv, au cov neeg xav thiab mob siab rau hauv ntiaj teb, haus kom ntau thiab tsis tu ncua cov dej qab zib ntawm Śrīmad-Bhāgavatam! Nws yog cov txiv hmab txiv ntoo siav uas poob los ntawm tsob ntoo xav tau ntawm Vedas. Thaum nws tau ntws los ntawm daim di ncauj dawb huv ntawm tus txwj laug Śrī Śukadeva, nws tau dhau los ua qab zib dua, puv nrog cov dej qab zib tsis txawj tuag ntawm kev hlub dawb huv rau Bhagavān.
+        <p class="translation-body font-normal sm:font-medium">
+          Au cov neeg txawj saj dej qab zib dawb huv, au cov neeg xav thiab mob siab rau hauv ntiaj teb, haus kom ntau thiab tsis tu ncua cov dej qab zib ntawm Śrīmad-Bhāgavatam! Nws yog cov txiv hmab txiv ntoo siav uas poob los ntawm tsob ntoo xav tau ntawm Vedas. Thaum nws tau ntws los ntawm daim di ncauj dawb huv ntawm tus txwj laug Śrī Śukadeva, nws tau dhau los ua qab zib tshaj lij dua, puv nrog cov dej qab zib tsis txawj tuag ntawm kev hlub dawb huv rau Bhagavān.
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,20 +623,22 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        naimiṣe—hauv hav zoov dawb huv ntawm Naimiṣāraṇya; animiṣa-kṣetre—hauv qhov chaw dawb huv ntawd uas tus Tswv Viṣṇu uas tsis pw tsaug zog hlub tshua; ṛṣayaḥ—cov txwj laug uas muaj koob meej; śaunaka-ādayaḥ—coj los ntawm Kulapati Śaunaka; satram—ib qho kev fij dawb huv loj; svargāya lokāya—rau kev noj qab nyob zoo sab ntsuj plig thiab kev nce qib ntawm txhua lub ntiaj teb; sahasra-samam—kav ntev txog ib txhiab xyoo; āsata—tau ua thiab ua tiav.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—hauv hav zoov dawb huv ntawm Naimiṣāraṇya; animiṣa-kṣetre—hauv qhov chaw dawb huv ntawd uas tus Tswv Viṣṇu uas tsis pw tsaug zog hlub tshua; ṛṣayaḥ—cov txwj laug uas muaj koob meej; śaunaka-ādayaḥ—coj los ntawm Kulapati Śaunaka; satram—ib qho kev fij dawb huv loj; svargāya lokāya—rau kev noj qab nyob zoo sab ntsuj plig thiab kev nce qib ntawm txhua lub ntiaj teb; sahasra-samam—kav ntev txog ib txhiab xyoo; āsata—tau ua thiab ua tiav.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Ib zaug, hauv hav zoov dawb huv ntawm Naimiṣāraṇya—ib qho chaw dawb huv uas tus Tswv Viṣṇu uas tsis pw tsaug zog hlub tshua—cov txwj laug loj coj los ntawm Kulapati Śaunaka tau sib sau ua ke los ua ib qho kev fij dawb huv loj uas kav ntev txog ib txhiab xyoo, mob siab rau kev noj qab nyob zoo sab ntsuj plig thiab kev nce qib ntawm txhua lub ntiaj teb.
+        <p class="translation-body font-normal sm:font-medium">
+          Ib zaug, hauv hav zoov dawb huv ntawm Naimiṣāraṇya—ib qho chaw dawb huv uas tus Tswv Viṣṇu uas tsis pw tsaug zog saib xyuas—cov txwj laug loj coj los ntawm Kulapati Śaunaka tau sib sau ua ke los ua ib qho kev fij dawb huv loj uas kav ntev txog ib txhiab xyoo, mob siab rau kev noj qab nyob zoo sab ntsuj plig thiab kev nce qib ntawm txhua lub ntiaj teb.
         </p>
       </div>
 
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        te—lawv (cov txwj laug); ekadā—ib tag kis; tu—ces; munayaḥ—cov txwj laug; prātaḥ—thaum kaj ntug; huta-huta-agnayaḥ—tau ua tiav lawv cov khoom fij rau hauv cov hluav taws fij dawb huv; sat-kṛtam—tau hwm zoo thiab mob siab rau; sūtam—Śrīla Sūta Gosvāmī; āsīnam—zaum zoo ntawm lub rooj zaum siab ntawm kev hwm; papracchuḥ—tau nug; idam—qhov no; ādarāt—nrog kev hwm thiab kev txo hwj chim.
+        <div class="verse-synonyms-body text-stone-700">
+          te—lawv (cov txwj laug); ekadā—ib tag kis; tu—ces; munayaḥ—cov txwj laug; prātaḥ—thaum kaj ntug; huta-huta-agnayaḥ—tau ua tiav lawv cov khoom fij rau hauv cov hluav taws fij dawb huv; sat-kṛtam—tau hwm zoo thiab mob siab rau; sūtam—Śrīla Sūta Gosvāmī; āsīnam—zaum zoo ntawm lub rooj zaum siab ntawm kev hwm; papracchuḥ—tau nug; idam—qhov no; ādarāt—nrog kev hwm thiab kev txo hwj chim.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ib tag kis, thaum lawv tau ua tiav lawv cov khoom fij rau hauv cov hluav taws fij dawb huv, cov txwj laug tau muab lub rooj zaum siab ntawm kev hwm rau tus txawj ntse Śrīla Sūta Gosvāmī thiab, nrog lub siab puv nrog kev txo hwj chim thiab kev hwm, lawv tau hais rau nws nrog kev hwm loj.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        ṛṣayaḥ ūcuḥ—cov txwj laug uas muaj koob meej tau hais; tvayā—los ntawm koj; khalu—tiag tiag; purāṇāni—tag nrho cov Purāṇas dawb huv thaum ub; sa-itihāsāni—nrog rau cov dab neeg thiab keeb kwm dawb huv; ca—thiab; anagha—Au tus tsis muaj kev txhaum thiab dawb huv; ākhyātāni—tau piav qhia ncaj ncees; api—tseem; adhītāni—tau kawm thiab ua neej nyob mob siab; dharma-śāstrāṇi—cov cai nyob mus ib txhis ntawm kev coj ncaj ncees; yāni—uas; uta—tseem ntxiv.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—cov txwj laug uas muaj koob meej tau hais; tvayā—los ntawm koj; khalu—tiag tiag; purāṇāni—tag nrho cov Purāṇas dawb huv thaum ub; sa-itihāsāni—nrog rau cov dab neeg thiab keeb kwm dawb huv; ca—thiab; anagha—Au tus tsis muaj kev txhaum thiab dawb huv; ākhyātāni—tau piav qhia ncaj ncees; api—tseem; adhītāni—tau kawm thiab ua neej nyob mob siab; dharma-śāstrāṇi—cov cai nyob mus ib txhis ntawm kev coj ncaj ncees; yāni—uas; uta—tseem ntxiv.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Cov txwj laug tau hais: Au tus Sūta uas tsis muaj kev txhaum thiab muaj koob meej, koj tau kawm, ua neej nyob, thiab piav qhia ncaj ncees tag nrho cov Purāṇas dawb huv, cov dab neeg thaum ub, thiab cov cai nyob mus ib txhis ntawm Dharma.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        yāni—uas; veda-vidām—ntawm cov uas paub txog cov lus Vedic dawb huv; śreṣṭhaḥ—tus thawj; bhagavān—tus txwj laug; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—lwm tus; ca—thiab; munayaḥ—cov txwj laug uas tau pom kev; sūta—Au Sūta; parāvara-vidaḥ—cov uas nkag siab txog lub ntiaj teb pom thiab qhov tseeb sab ntsuj plig siab tshaj plaws; viduḥ—nkag siab.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—uas; veda-vidām—ntawm cov uas paub txog cov lus Vedic dawb huv; śreṣṭhaḥ—tus thawj; bhagavān—tus txwj laug; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—lwm tus; ca—thiab; munayaḥ—cov txwj laug uas tau pom kev; sūta—Au Sūta; parāvara-vidaḥ—cov uas nkag siab txog lub ntiaj teb pom thiab qhov tseeb sab ntsuj plig siab tshaj plaws; viduḥ—nkag siab.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Koj paub tag nrho txhua yam uas paub los ntawm tus thawj ntawm cov neeg pom Vedic, tus txwj laug Maharṣi Bādarāyaṇa Vyāsa, nrog rau txoj kev txawj ntse tob ntawm lwm cov txwj laug uas tau pom kev uas paub txog lub ntiaj teb pom thiab qhov tseeb sab ntsuj plig siab tshaj plaws.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +841,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        vettha—koj paub; tvam—koj; saumya—Au tus txwj laug uas siab zoo thiab muaj kev hlub; tat sarvam—tag nrho cov lus tseeb tob ntawd; tattvataḥ—tiag tiag, hauv lawv lub ntsiab lus tseem ceeb tshaj plaws; tat-anugrahāt—los ntawm kev hlub thiab koob hmoov ntawm koj cov xib hwb; brūyuḥ—lawv ib txwm qhia; snigdhasya—rau tus neeg hlub, ncaj ncees, thiab siab dawb paug; śiṣyasya—tub kawm; guravaḥ—cov xib hwb sab ntsuj plig uas hlub; guhyam—kev paub zais cia thiab tsis pub leej twg paub; api—txawm; uta—tiag tiag.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—koj paub; tvam—koj; saumya—Au tus txwj laug uas siab zoo thiab muaj kev hlub; tat sarvam—tag nrho cov lus tseeb tob ntawd; tattvataḥ—tiag tiag, hauv lawv lub ntsiab lus tseem ceeb tshaj plaws; tat-anugrahāt—los ntawm kev hlub thiab koob hmoov ntawm koj cov xib hwb; brūyuḥ—lawv ib txwm qhia; snigdhasya—rau tus neeg hlub, ncaj ncees, thiab siab dawb paug; śiṣyasya—tub kawm; guravaḥ—cov xib hwb sab ntsuj plig uas hlub; guhyam—kev paub zais cia thiab tsis pub leej twg paub; api—txawm; uta—tiag tiag.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Au tus txwj laug uas siab zoo thiab muaj kev hlub, koj paub tiag tiag lub ntsiab lus tseem ceeb tshaj plaws ntawm tag nrho cov lus tseeb tob no los ntawm koob hmoov ntawm koj cov xib hwb. Rau cov xib hwb sab ntsuj plig uas hlub ib txwm qhia txawm tias lawv cov kev paub zais cia tshaj plaws rau tus tub kawm uas mob siab rau thiab siab dawb paug.
         </p>
       </div>
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,20 +895,22 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        tatra tatra—hauv txhua phau Vaj Lug Kub dawb huv ntawd; añjasā—kom meej thiab xaus lus; āyuṣman—Au tus tau koob hmoov nrog lub neej ntev; bhavatā—los ntawm koj tus kheej zoo; yat—uas; viniścitam—tau txiav txim siab nrog kev ntseeg siab; puṁsām—rau tag nrho tib neeg; ekāntataḥ—qhov tseeb, tsis muaj mob; śreyaḥ—qhov zoo tshaj plaws sab ntsuj plig; tat—qhov ntawd; naḥ—rau peb; śaṁsitum arhasi—koj yuav tsum ua siab zoo qhia tawm.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—hauv txhua phau Vaj Lug Kub dawb huv ntawd; añjasā—kom meej thiab xaus lus; āyuṣman—Au tus tau koob hmoov nrog lub neej ntev; bhavatā—los ntawm koj tus kheej zoo; yat—uas; viniścitam—tau txiav txim siab nrog kev ntseeg siab; puṁsām—rau tag nrho tib neeg; ekāntataḥ—qhov tseeb, tsis muaj mob; śreyaḥ—qhov zoo tshaj plaws sab ntsuj plig; tat—qhov ntawd; naḥ—rau peb; śaṁsitum arhasi—koj yuav tsum ua siab zoo qhia tawm.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Yog li ntawd, au tus txwj laug uas tau koob hmoov nrog lub neej ntev, peb thov kom koj qhia tawm kom meej rau peb qhov uas koj tau txiav txim siab nrog kev ntseeg siab tias yog qhov zoo tshaj plaws, tsis muaj mob (śreyas) rau tib neeg tus ntsuj plig.
+        <p class="translation-body font-normal sm:font-medium">
+          Yog li ntawd, au tus txwj laug uas tau koob hmoov nrog lub neej ntev, peb thov kom koj qhia tawm kom meej rau peb qhov uas koj tau txiav txim siab nrog kev ntseeg siab tias yog qhov zoo tshaj plaws uas tsis muaj kev mob, tsis muaj kev txwv (śreyas) rau tib neeg tus ntsuj plig.
         </p>
       </div>
 
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        prāyeṇa—feem ntau; alpa-āyuṣaḥ—lub neej luv; sabhya—Au tus txwj laug zoo; kalau—hauv lub sijhawm hlau no ntawm Kali; asmin—hauv qhov no; yuge—sijhawm; janāḥ—tib neeg; mandāḥ—qeeb thiab tsis xav tau lub neej sab ntsuj plig; sumanda-matayaḥ—yuam kev thiab tsis meej pem hauv kev txawj ntse; manda-bhāgyāḥ—tsis muaj hmoo sab ntsuj plig; hi—yeej; upadrutāḥ—raug kev txom nyem tas li los ntawm kev txhawj xeeb thiab kev cuam tshuam.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—feem ntau; alpa-āyuṣaḥ—lub neej luv; sabhya—Au tus txwj laug zoo; kalau—hauv lub sijhawm hlau no ntawm Kali; asmin—hauv qhov no; yuge—sijhawm; janāḥ—tib neeg; mandāḥ—qeeb thiab tsis xav tau lub neej sab ntsuj plig; sumanda-matayaḥ—yuam kev thiab tsis meej pem hauv kev txawj ntse; manda-bhāgyāḥ—tsis muaj hmoo sab ntsuj plig; hi—yeej; upadrutāḥ—raug kev txom nyem tas li los ntawm kev txhawj xeeb thiab kev cuam tshuam.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Au tus txwj laug zoo, hauv lub sijhawm Kali no, tib neeg tsuas muaj lub neej luv xwb. Tib neeg ib txwm tsis nyob twj ywm, qeeb rau lub neej sab ntsuj plig, yooj yim yuam kev, tsis muaj hmoo, thiab raug kev txom nyem tas li los ntawm kev txhawj xeeb thiab kev mob.
+        <p class="translation-body font-normal sm:font-medium">
+          Au tus txwj laug siab zoo, hauv lub sijhawm Kali no, tib neeg tau koob hmoov nrog lub neej luv xwb. Tib neeg ib txwm tsis nyob twj ywm, qeeb rau lub neej sab ntsuj plig, yooj yim yuam kev, tsis muaj hmoo, thiab raug kev txom nyem tas li los ntawm kev txhawj xeeb thiab kev mob.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,20 +1006,22 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        bhūrīṇi—txhiab txhiab; bhūri-karmāṇi—qhia ntau yam haujlwm; śrotavyāni—yuav tsum kawm thiab hnov; vibhāgaśaḥ—los ntawm kev faib ua ntu zus; ataḥ—yog li ntawd; sādho—Au tus txwj laug zoo thiab dawb huv; atra—hauv cov lus qhia no; yat—uas; sāram—lub ntsiab lus tseem ceeb; samuddhṛtya—rho tawm; manīṣayā—los ntawm koj txoj kev txawj ntse; brūhi—thov hais; bhadrāya—rau kev noj qab nyob zoo; bhūtānām—ntawm txhua tus tsiaj muaj txoj sia; yena—los ntawm qhov twg; ātmā—tus ntsuj plig; samprasīdati—dhau los ua nyob kaj siab lug, zoo siab, thiab ua tiav.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—txhiab txhiab; bhūri-karmāṇi—qhia ntau yam haujlwm; śrotavyāni—yuav tsum kawm thiab hnov; vibhāgaśaḥ—los ntawm kev faib ua ntu zus; ataḥ—yog li ntawd; sādho—Au tus txwj laug zoo thiab dawb huv; atra—hauv cov lus qhia no; yat—uas; sāram—lub ntsiab lus tseem ceeb; samuddhṛtya—rho tawm; manīṣayā—los ntawm koj txoj kev txawj ntse; brūhi—thov hais; bhadrāya—rau kev noj qab nyob zoo; bhūtānām—ntawm txhua tus tsiaj muaj txoj sia; yena—los ntawm qhov twg; ātmā—tus ntsuj plig; samprasīdati—dhau los ua nyob kaj siab lug, zoo siab, thiab ua tiav.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Cov Vaj Lug Kub muaj ntau heev thiab qhia ntau yam haujlwm uas nyuaj rau nkag siab thiab ua. Yog li ntawd, au tus neeg zoo, thov rho tawm los ntawm koj txoj kev txawj ntse lub ntsiab lus tseem ceeb ntawm txhua yam lus qhia rau kev noj qab nyob zoo ntawm txhua tus tsiaj, kom tus ntsuj plig thiaj li nrhiav tau kev thaj yeeb thiab kev ua tiav.
+        <p class="translation-body font-normal sm:font-medium">
+          Cov Vaj Lug Kub muaj ntau heev thiab qhia ntau yam haujlwm uas nyuaj rau nkag siab thiab ua. Yog li ntawd, au tus ntsuj plig zoo, thov rho tawm los ntawm koj txoj kev txawj ntse ci ntsa iab lub ntsiab lus tseem ceeb ntawm txhua yam lus qhia rau kev noj qab nyob zoo thiab vam meej ntawm txhua tus neeg muaj txoj sia, kom tus ntsuj plig thiaj li nrhiav tau kev thaj yeeb thiab kev ua tiav.
         </p>
       </div>
 
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1060,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        sūta—Au Sūta; jānāsi—koj paub; bhadram te—thov kom txhua yam koob hmoov zoo tshaj plaws los rau koj; bhagavān—Tus Tswv Siab Tshaj Plaws; sātvatām patiḥ—Tus Tswv thiab tus tiv thaiv cov neeg pe hawm; devakyām—hauv niam Devakī lub plab; vasudevasya—los ntawm Vasudeva; jātaḥ—tau tshwm sim; yasya—ntawm leej twg; cikīrṣayā—nrog lub hom phiaj dawb huv los ua kom tiav.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—Au Sūta; jānāsi—koj paub; bhadram te—thov kom txhua yam koob hmoov zoo tshaj plaws los rau koj; bhagavān—Tus Tswv Siab Tshaj Plaws; sātvatām patiḥ—Tus Tswv thiab tus tiv thaiv cov neeg pe hawm; devakyām—hauv niam Devakī lub plab; vasudevasya—los ntawm Vasudeva; jātaḥ—tau tshwm sim; yasya—ntawm leej twg; cikīrṣayā—nrog lub hom phiaj dawb huv los ua kom tiav.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Au Sūta, thov kom txhua yam koob hmoov zoo tshaj plaws los rau koj! Koj yeej paub lub hom phiaj dawb huv uas Bhagavān Śrī Kṛṣṇa, Tus Tswv thiab tus tiv thaiv cov neeg pe hawm, tau tshwm sim los ntawm Vasudeva hauv niam Devakī lub plab.
         </p>
       </div>
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,20 +1114,22 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        tat—qhov ntawd; naḥ—rau peb; śuśrūṣamāṇānām—cov uas mob siab xav mloog; arhasi—koj yuav tsum; aṅga—Au tus paub tab uas peb hlub; anuvarṇitum—piav qhia ua ntu zus; yasya—leej twg; avatāraḥ—kev nqis los dawb huv thiab kev los yug; bhūtānām—ntawm txhua tus tsiaj; kṣemāya—rau kev tiv thaiv sab ntsuj plig thiab kev vam meej; ca—thiab; bhavāya—rau kev tsa siab thiab kev dim; ca—thiab.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—qhov ntawd; naḥ—rau peb; śuśrūṣamāṇānām—cov uas mob siab xav mloog; arhasi—koj yuav tsum; aṅga—Au tus paub tab uas peb hlub; anuvarṇitum—piav qhia ua ntu zus; yasya—leej twg; avatāraḥ—kev nqis los dawb huv thiab kev los yug; bhūtānām—ntawm txhua tus tsiaj; kṣemāya—rau kev tiv thaiv sab ntsuj plig thiab kev vam meej; ca—thiab; bhavāya—rau kev tsa siab thiab kev dim; ca—thiab.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Peb mob siab heev xav hnov txog qhov no. Yog li ntawd, au tus paub tab uas peb hlub, thov ua siab zoo piav qhia rau peb txog Nws txoj kev nqis los dawb huv, uas tshwm sim tsuas yog rau kev tiv thaiv, kev tsa siab sab ntsuj plig, thiab kev dim kawg nkaus ntawm txhua tus tsiaj.
+        <p class="translation-body font-normal sm:font-medium">
+          Peb mob siab heev xav hnov txog qhov no. Yog li ntawd, au tus paub tab uas peb hlub, thov ua siab zoo piav qhia rau peb txog Nws txoj kev nqis los dawb huv, uas tshwm sim tsuas yog rau kev tiv thaiv, kev tsa siab sab ntsuj plig, thiab kev dim kawg nkaus ntawm txhua tus neeg muaj txoj sia.
         </p>
       </div>
 
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        āpannaḥ—poob rau hauv; saṁsṛtim—dej hiav txwv ntawm kev yug thiab kev tuag; ghorām—txaus ntshai thiab ua rau ntshai; yat-nāma—leej twg lub npe dawb huv; vivaśaḥ—txawm tsis muaj zog los yog tsis paub; gṛṇan—hais los yog hu nkauj; tataḥ—los ntawm qhov ntawd; sadyaḥ—tam sim ntawd; vimucyeta—tau dim thiab tau ywj pheej; yat—ntawm leej twg; bibheti—ntshai tshee hnyo; svayam—tus kheej; bhayam—kev ntshai nws tus kheej.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—poob rau hauv; saṁsṛtim—dej hiav txwv ntawm kev yug thiab kev tuag; ghorām—txaus ntshai thiab ua rau ntshai; yat-nāma—leej twg lub npe dawb huv; vivaśaḥ—txawm tsis muaj zog los yog tsis paub; gṛṇan—hais los yog hu nkauj; tataḥ—los ntawm qhov ntawd; sadyaḥ—tam sim ntawd; vimucyeta—tau dim thiab tau ywj pheej; yat—ntawm leej twg; bibheti—ntshai tshee hnyo; svayam—tus kheej; bhayam—kev ntshai nws tus kheej.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ib tus ntsuj plig uas raug daig hauv dej hiav txwv txaus ntshai ntawm kev yug thiab kev tuag yuav tau dim tam sim ntawd yog tias nws txawm tsis muaj zog hu Tus Tswv lub npe dawb huv—vim kev ntshai nws tus kheej tseem ntshai Nws.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        yat-pāda-saṁśrayāḥ—cov uas tau nkaum tag nrho ntawm Nws txhais taw paj; sūta—Au Sūta; munayaḥ—cov neeg pe hawm dawb huv thiab cov paub tab; praśama-ayanāḥ—nyob hauv kev thaj yeeb sab ntsuj plig zoo tshaj plaws; sadyaḥ—tam sim ntawd; punanti—huv si; upaspṛṣṭāḥ—tsuas yog los ntawm lawv txoj kev kov dawb huv los yog kev nyob ntawd; svardhunī-āpaḥ—cov dej dawb huv ntawm tus dej saum ntuj ceeb tsheej (Gaṅgā); anusevayā—tsuas yog tom qab da dej thiab ua hauj lwm tas li.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—cov uas tau nkaum tag nrho ntawm Nws txhais taw paj; sūta—Au Sūta; munayaḥ—cov neeg pe hawm dawb huv thiab cov paub tab; praśama-ayanāḥ—nyob hauv kev thaj yeeb sab ntsuj plig zoo tshaj plaws; sadyaḥ—tam sim ntawd; punanti—huv si; upaspṛṣṭāḥ—tsuas yog los ntawm lawv txoj kev kov dawb huv los yog kev nyob ntawd; svardhunī-āpaḥ—cov dej dawb huv ntawm tus dej saum ntuj ceeb tsheej (Gaṅgā); anusevayā—tsuas yog tom qab da dej thiab ua hauj lwm tas li.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Au Sūta, cov neeg pe hawm dawb huv uas tau nkaum tag nrho ntawm Tus Tswv txhais taw paj yuav ua kom lub siab huv si tam sim ntawd thaum ib tug neeg los nyob hauv lawv lub xub ntiag, hos cov dej dawb huv ntawm tus dej saum ntuj ceeb tsheej Gaṅgā tsuas yog ua kom huv si tom qab da dej thiab ua hauj lwm ntev ntev.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        kaḥ—leej twg; vā—yeej; bhagavataḥ—ntawm Tus Tswv Siab Tshaj Plaws; tasya—Nws; puṇya-śloka-īḍya-karmaṇaḥ—leej twg txoj hauj lwm dawb huv raug qhuas hauv zaj nkauj dawb huv los ntawm cov neeg pe hawm dawb huv; śuddhi-kāmo—ib tug neeg uas nrhiav kev huv sab ntsuj plig; na śṛṇuyāt—yuav tsis dhuav mloog; yaśaḥ—lub koob meej uas ua kom huv si; kali-mala-apaham—uas tshem tawm txhua yam qias neeg ntawm lub sij hawm Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—leej twg; vā—yeej; bhagavataḥ—ntawm Tus Tswv Siab Tshaj Plaws; tasya—Nws; puṇya-śloka-īḍya-karmaṇaḥ—leej twg txoj hauj lwm dawb huv raug qhuas hauv zaj nkauj dawb huv los ntawm cov neeg pe hawm dawb huv; śuddhi-kāmo—ib tug neeg uas nrhiav kev huv sab ntsuj plig; na śṛṇuyāt—yuav tsis dhuav mloog; yaśaḥ—lub koob meej uas ua kom huv si; kali-mala-apaham—uas tshem tawm txhua yam qias neeg ntawm lub sij hawm Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Leej twg uas yeej nrhiav kev huv sab ntsuj plig yuav dhuav mloog Tus Tswv Siab Tshaj Plaws txoj kev qhuas uas ua kom huv si, uas Nws txoj hauj lwm raug qhuas los ntawm cov neeg dawb huv tshaj plaws thiab Nws lub koob meej dawb huv ntxuav tawm txhua yam qias neeg ntawm lub sij hawm Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,20 +1330,22 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        tasya—Nws; karmāṇi—kev ua hauj lwm dawb huv thiab kev ua si; udārāṇi—siab dav thiab zoo; parigītāni—hu nkauj nrog kev hlub; sūribhiḥ—los ntawm cov neeg pom kev; brūhi—thov piav qhia; naḥ—rau peb; śraddadhānānām—cov uas mloog nrog lub siab ntseeg thiab mob siab; līlayā—los ntawm Nws txoj kev ua si dawb huv; dadhataḥ—qhia tawm; kalāḥ—Nws cov avataras dawb huv thiab cov duab tag nrho.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Nws; karmāṇi—kev ua hauj lwm dawb huv thiab kev ua si; udārāṇi—siab dav thiab zoo; parigītāni—hu nkauj nrog kev hlub; sūribhiḥ—los ntawm cov neeg pom kev; brūhi—thov piav qhia; naḥ—rau peb; śraddadhānānām—cov uas mloog nrog lub siab ntseeg thiab mob siab; līlayā—los ntawm Nws txoj kev ua si dawb huv; dadhataḥ—qhia tawm; kalāḥ—Nws cov avataras dawb huv thiab cov duab tag nrho.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Nws txoj hauj lwm zoo thiab siab dav raug hu nkauj nrog kev hlub los ntawm cov neeg pom kev. Thov piav qhia rau peb, cov uas mloog nrog lub siab ntseeg thiab txais tos, piav qhia tias Tus Tswv qhia tawm Nws cov avataras dawb huv li cas.
+        <p class="translation-body font-normal sm:font-medium">
+          Nws txoj hauj lwm siab zoo thiab siab dav raug hu nkauj nrog kev hlub los ntawm cov neeg pom kev uas tau pom kev. Thov piav qhia rau peb, cov uas mloog nrog lub siab ntseeg thiab txais tos, piav qhia tias Tus Tswv qhia tawm Nws cov avataras dawb huv li cas.
         </p>
       </div>
 
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,20 +1384,22 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        atha—tam sim no; ākhyāhi—rov qab piav qhia; hareḥ—ntawm Tus Tswv Śrī Hari; dhīman—Au tus paub tab thiab txawj ntse; avatāra-kathāḥ—cov dab neeg ntawm cov avataras transcendental; śubhāḥ—txhua yam zoo; līlāḥ—kev ua si dawb huv; vidadhataḥ—ua; svairam—los ntawm Nws txoj kev ywj pheej siab tshaj plaws; īśvarasya—ntawm Tus Tswv Siab Tshaj Plaws; ātma-māyayā—los ntawm Nws tus kheej lub zog sab ntsuj plig thiab dawb huv.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—tam sim no; ākhyāhi—rov qab piav qhia; hareḥ—ntawm Tus Tswv Śrī Hari; dhīman—Au tus paub tab thiab txawj ntse; avatāra-kathāḥ—cov dab neeg ntawm cov avataras transcendental; śubhāḥ—txhua yam zoo; līlāḥ—kev ua si dawb huv; vidadhataḥ—ua; svairam—los ntawm Nws txoj kev ywj pheej siab tshaj plaws; īśvarasya—ntawm Tus Tswv Siab Tshaj Plaws; ātma-māyayā—los ntawm Nws tus kheej lub zog sab ntsuj plig thiab dawb huv.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Yog li ntawd, au tus paub tab, thov rov qab piav qhia rau peb txog Tus Tswv Śrī Hari cov kev ua si dawb huv uas muaj koob hmoov zoo, los ntawm qhov uas Tus Tswv Siab Tshaj Plaws ua Nws txoj kev ua si dawb huv los ntawm Nws tus kheej lub zog sab ntsuj plig.
+        <p class="translation-body font-normal sm:font-medium">
+          Yog li ntawd, au tus paub tab, thov rov qab piav qhia rau peb txog Tus Tswv Śrī Hari cov kev ua si dawb huv uas muaj koob hmoov zoo los ntawm Nws cov kev los tshwm sim tshaj lij, los ntawm qhov uas Tus Tswv Siab Tshaj Plaws ua Nws txoj kev ua si dawb huv los ntawm Nws tus kheej lub zog sab ntsuj plig.
         </p>
       </div>
 
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        vayam—peb; tu—yeej; na vitṛpyāmaḥ—tsis tuaj yeem txaus siab; uttama-śloka-vikrame—hauv kev mloog Tus Tswv txoj kev ua si zoo thiab txuj ci tseem ceeb uas raug qhuas los ntawm zaj nkauj dawb huv; yat—uas; śṛṇvatām—rau cov uas mloog tas li; rasa-jñānām—cov uas txaus siab rau cov kua txiv sab ntsuj plig; svādu svādu—qab zib zuj zus; pade pade—ntawm txhua kauj ruam tom ntej.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—peb; tu—yeej; na vitṛpyāmaḥ—tsis tuaj yeem txaus siab; uttama-śloka-vikrame—hauv kev mloog Tus Tswv txoj kev ua si zoo thiab txuj ci tseem ceeb uas raug qhuas los ntawm zaj nkauj dawb huv; yat—uas; śṛṇvatām—rau cov uas mloog tas li; rasa-jñānām—cov uas txaus siab rau cov kua txiv sab ntsuj plig; svādu svādu—qab zib zuj zus; pade pade—ntawm txhua kauj ruam tom ntej.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Peb yeej tsis tuaj yeem txaus siab mloog Tus Tswv txoj kev ua si zoo thiab txuj ci tseem ceeb, uas raug qhuas los ntawm zaj nkauj dawb huv siab tshaj plaws. Rau cov uas muaj lub siab xav rau cov kua txiv sab ntsuj plig, txhua lo lus qab zib thiab tshiab zuj zus ntawm txhua kauj ruam!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,20 +1492,22 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        kṛtavān—tau ua; atha—ces; karmāṇi—kev ua; saha rāmeṇa—nrog Tus Tswv Balarāma; keśavaḥ—Tus Tswv Keśava (Śrī Kṛṣṇa); ati-martyāni—tshaj txhua tus neeg txoj kev muaj peev xwm; bhagavān—Tus Tswv Siab Tshaj Plaws; gūḍhaḥ—zais Nws txoj kev dawb huv; kapaṭa-mānuṣaḥ—hloov ua ib tug neeg zoo li tib neeg.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—tau ua; atha—ces; karmāṇi—kev ua; saha rāmeṇa—nrog Tus Tswv Balarāma; keśavaḥ—Tus Tswv Keśava (Śrī Kṛṣṇa); ati-martyāni—tshaj txhua tus neeg txoj kev muaj peev xwm; bhagavān—Tus Tswv Siab Tshaj Plaws; gūḍhaḥ—zais Nws txoj kev dawb huv; kapaṭa-mānuṣaḥ—hloov ua ib tug neeg zoo li tib neeg.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
-          Zais Nws txoj kev dawb huv siab tshaj plaws thiab nyob nrog peb hloov ua ib tug neeg, Tus Tswv Keśava, nrog Tus Tswv Balarāma, tau ua tej hauj lwm txuj ci tseem ceeb uas tshaj txhua tus neeg txoj kev muaj peev xwm.
+        <p class="translation-body font-normal sm:font-medium">
+          Zais Nws txoj kev dawb huv siab tshaj plaws thiab nyob nrog peb zais ntsej zais muag ua ib tug neeg, Tus Tswv Keśava, nrog Tus Tswv Balarāma, tau ua tej hauj lwm txuj ci tseem ceeb uas tshaj txhua tus neeg txoj kev muaj peev xwm.
         </p>
       </div>
 
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        kalim—lub sij hawm Kali; āgatam—tau los txog; ājñāya—paub zoo; kṣetre—hauv qhov chaw dawb huv no; asmin—hauv qhov no; vaiṣṇave—dawb huv rau Tus Tswv Viṣṇu; vayam—peb; āsīnāḥ—zaum ua ke; dīrgha-satreṇa—hauv qhov kev fij ntev no; kathāyām—hauv kev sib tham txog kev ua si dawb huv; sa-kṣaṇāḥ—tau koob hmoov nrog lub sij hawm so thiab lub sij hawm kub; hareḥ—ntawm Tus Tswv Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—lub sij hawm Kali; āgatam—tau los txog; ājñāya—paub zoo; kṣetre—hauv qhov chaw dawb huv no; asmin—hauv qhov no; vaiṣṇave—dawb huv rau Tus Tswv Viṣṇu; vayam—peb; āsīnāḥ—zaum ua ke; dīrgha-satreṇa—hauv qhov kev fij ntev no; kathāyām—hauv kev sib tham txog kev ua si dawb huv; sa-kṣaṇāḥ—tau koob hmoov nrog lub sij hawm so thiab lub sij hawm kub; hareḥ—ntawm Tus Tswv Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Paub tias lub sij hawm tsaus ntuj ntawm Kali tau los txog, peb tau sib sau ua ke ntawm no hauv qhov chaw dawb huv ntawm Tus Tswv Viṣṇu rau qhov kev fij ntev no, suav tias peb tau koob hmoov nrog lub sij hawm muaj nuj nqis no los raus peb lub siab rau hauv Śrī Hari txoj kev qhuas dawb huv.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        tvam—koj; naḥ—rau peb; sandarśitaḥ—coj los rau peb pom; dhātrā—los ntawm Vajtswv txoj kev npaj; dustaram—nyuaj heev hla; nistitīrṣatām—xav kov yeej; kalim—lub sij hawm Kali; sattva-haram—uas nyiag tib neeg txoj kev zoo, kev ncaj ncees, thiab lub teeb sab ntsuj plig; puṁsām—ntawm tib neeg; karṇa-dhāraḥ—ib tus kws tsav nkoj / tus thawj coj; iva—zoo li; arṇavam—dej hiav txwv loj thiab txaus ntshai.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—koj; naḥ—rau peb; sandarśitaḥ—coj los rau peb pom; dhātrā—los ntawm Vajtswv txoj kev npaj; dustaram—nyuaj heev hla; nistitīrṣatām—xav kov yeej; kalim—lub sij hawm Kali; sattva-haram—uas nyiag tib neeg txoj kev zoo, kev ncaj ncees, thiab lub teeb sab ntsuj plig; puṁsām—ntawm tib neeg; karṇa-dhāraḥ—ib tus kws tsav nkoj / tus thawj coj; iva—zoo li; arṇavam—dej hiav txwv loj thiab txaus ntshai.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Peb ntseeg tias Vajtswv txoj kev npaj tau coj koj los rau peb zoo li ib tus kws tsav nkoj los coj peb cov uas nrhiav kev hla dej hiav txwv txaus ntshai, tsis ruaj khov ntawm Kali, lub sij hawm uas nyiag tib neeg txoj kev zoo, kev ncaj ncees, thiab lub teeb sab ntsuj plig.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Lub Ntsiab Lus ntawm Lo Lus:
         </span>
-        brūhi—qhia peb; yoga-īśvare—thaum Tus Tswv Siab Tshaj Plaws ntawm txhua yam yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—tus tiv thaiv kev txawj ntse dawb huv thiab kev ntseeg; dharma-varmaṇi—Dharma tus tiv thaiv dawb huv; svām kāṣṭhām—rau Nws tus kheej lub chaw nyob mus ib txhis; adhunā—tam sim no; apete—tau tawm mus; dharmaḥ—kev ncaj ncees thiab Dharma; kam—leej twg; śaraṇam—chaw nkaum; gataḥ—tau mus.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—qhia peb; yoga-īśvare—thaum Tus Tswv Siab Tshaj Plaws ntawm txhua yam yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—tus tiv thaiv kev txawj ntse dawb huv thiab kev ntseeg; dharma-varmaṇi—Dharma tus tiv thaiv dawb huv; svām kāṣṭhām—rau Nws tus kheej lub chaw nyob mus ib txhis; adhunā—tam sim no; apete—tau tawm mus; dharmaḥ—kev ncaj ncees thiab Dharma; kam—leej twg; śaraṇam—chaw nkaum; gataḥ—tau mus.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Txhais Lus:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Thov qhia peb, au tus paub tab: tam sim no uas Śrī Kṛṣṇa, Tus Tswv Siab Tshaj Plaws ntawm txhua yam yoga thiab Dharma tus tiv thaiv dawb huv, tau rov qab mus rau Nws tus kheej lub chaw nyob mus ib txhis, Dharma cov hauv paus ntsiab lus tau mus nkaum rau leej twg?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_hmn.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Tshooj Tom Ntej</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

@@ -1,0 +1,135 @@
+{
+  "language": "Kurdish (Sorani - Arabic Script)",
+  "lang_code": "ckb",
+  "score": 65,
+  "status": "MUST_FIX",
+  "summary": "The translation contains several semantic inaccuracies, untranslated English words, and a critical theological distortion regarding lifespan in Kali-yuga.",
+  "issues": [
+    {
+      "verse": "chapter_title",
+      "error": "موقەدەسەکان",
+      "fix": "حەکیمەکان",
+      "short_note": "Better term for 'sages'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "موقەدەسە بەڕێزەکان",
+      "fix": "حەکیمە بەڕێزەکان",
+      "short_note": "Better term for 'sages'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "کڕنۆشی بێگەردی خۆمان پێشکەش دەکەین",
+      "fix": "کڕنۆشی پڕ لە خاکی خۆمان پێشکەش دەکەین",
+      "short_note": "More reverent for obeisances"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "ئەوە ئەوە کە",
+      "fix": "ئەوەیە کە",
+      "short_note": "Smoother phrasing"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "بیر لێدەکەینەوە",
+      "fix": "تێڕادەمێنین",
+      "short_note": "More precise for 'meditate'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "خۆشییەکی ڕەها دەبەخشێت",
+      "fix": "ئاسوودەییەکی ڕەها دەبەخشێت",
+      "short_note": "More precise for 'auspiciousness'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "پەرستراوەکان",
+      "fix": "پەرستکارەکان",
+      "short_note": "More precise for 'devoted'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "موقەدەسی بەرز",
+      "fix": "حەکیمی بەرز",
+      "short_note": "Better term for 'sage'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ئێلێکسیر (elixir)",
+      "fix": "شەرابە نەمرییەکەی",
+      "short_note": "Untranslated English"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "موقەدەسە گەورەکان",
+      "fix": "حەکیمە گەورەکان",
+      "short_note": "Better term for 'sages'"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "موقەدەسەکان",
+      "fix": "حەکیمەکان",
+      "short_note": "Better term for 'sages'"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "بێگەردی",
+      "fix": "خاکی",
+      "short_note": "Semantic blunder"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "موقەدەسەکان وتیان",
+      "fix": "حەکیمەکان وتیان",
+      "short_note": "Better term for 'sages'"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "موقەدەسە ڕۆشنبیرەکانی تر",
+      "fix": "حەکیمە ڕۆشنبیرەکانی تر",
+      "short_note": "Better term for 'sages'"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "موقەدەسی نەرم و نیان و بەخشندە",
+      "fix": "حەکیمی نەرم و نیان و بەخشندە",
+      "short_note": "Better term for 'sage'"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "قوتابییەکی پەرستراو",
+      "fix": "قوتابییەکی پەرستکار",
+      "short_note": "More precise for 'devoted'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "تەنها بە تەمەنێکی کورت بەرەکەتدار کراون.",
+      "fix": "تەنها تەمەنێکی کورتیان هەیە.",
+      "short_note": "Theological distortion"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "وەرگرەوە",
+      "fix": "کراوە",
+      "short_note": "Untranslated English"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "چیرۆکی لیلا",
+      "fix": "لیلا",
+      "short_note": "Redundant word"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "پرای تێڵ ئەس",
+      "fix": "تکایە پێمان بڵێ",
+      "short_note": "Untranslated English"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "موقەدەسەکان",
+      "fix": "حەکیمەکان",
+      "short_note": "Better term for 'sages'"
+    }
+  ]
+}

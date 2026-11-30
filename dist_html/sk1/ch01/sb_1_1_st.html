@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,52 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Kanto ea 1 · Tlholeho (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Kanto ea 1 · Tlholeho
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Khaolo ea 1 · Lishloka tse 23
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Khaolo ea 1: Lipotso tsa Bahlale ba Halalelang
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Lipotso tsa Bahlale ba Halalelang
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Kakaretso ea Khaolo</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         Ka har'a moru o halalelang le o phahameng oa Naimiṣāraṇya, bahlale ba hlomphehang ba etelletsoeng pele ke Kulapati Śaunaka ba etsa sehlabelo se halalelang sa lilemo tse sekete bakeng sa boiketlo ba bokahohle. Ha ba lumelisa Śrīla Sūta Gosvāmī ea hlomphehang ka tlhompho e tebileng, ba ile ba hlahisa lipotso tse tšeletseng tsa motheo tsa filosofi tse mabapi le qetello ea ho qetela ea botho, moelelo oa mangolo ohle a senotsoeng, morero o phahameng oa ho tla ha Śrī Kṛṣṇa ho phahameng, le setšabelo sa ka ho sa feleng sa Dharma ha Morena a khutlela sebakeng sa Hae se phahameng.
       </p>
     </div>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        om—O Phethahetseng ka ho Fetisisa; namaḥ—ho inama ka tlhompho le ho inehela ka boikokobetso; bhagavate—ho Bhagavān, Morena e Moholo ka ho Fetisisa ea Lerato Lohle; vāsudevāya—ho Śrī Vāsudeva (Śrī Kṛṣṇa, Moea o Ahileng ka Hare ho Popo Eohle); janma-ādi—tlholeho, tlhokomelo, le timetso; asya—ea bokahohle bona ba leholimo; yataḥ—ho tsoa ho Eena; anvayāt—ka ho toba (joalo ka mohloli o nang le kelello); itarataḥ—ka mokhoa o sa tobang (ka melao-motheo ea bokahohle); ca—le; artheṣu—nthong eohle e bonahalang; abhijñaḥ—ea tsebang tsohle le ea nang le temoho kamehla; svarāṭ—ea khanyang ka boeena le ea ikemetseng ka botlalo; tene—o senotse; brahma—bohlale bo halalelang ba Vedic; hṛdā—ka pelo; yaḥ—ea; ādi-kavaye—ho Brahmā; muhyanti—ba ferekane; yat—mabapi le Eena; sūrayaḥ—bahloli ba baholo le libopuoa tsa leholimo; tejaḥ-vāri-mṛdām—ea mollo (leseli), metsi, le lefatshe; yathā—joalo ka ha; vinimayaḥ—ho beoa holim'a tse ling le thetso (joalo ka seriti sa metsi lehoatateng, kapa fatše le benyang la kristale le nkoang e le metsi); yatra—moo; tri-sargaḥ—tlholeho e meraro ea bokahohle ea mekhoa ea lintho tse bonahalang; amṛṣā—e bonahala e le ea nnete, leha e le ea nakoana; dhāmnā—ka sebaka sa Hae sa leholimo le khanya ea bomolimo; svena—ea Hae; sadā—ka ho sa feleng; nirasta-kuhakam—e felisa thetso eohle ka ho sa feleng; satyam param—Nnete e Phahameng ka ho Fetisisa (Sākṣāt Parabrahma); dhīmahi—re thuisa ka eona.
+        <div class="verse-synonyms-body text-stone-700">
+          om—O Phethahetseng ka ho Fetisisa; namaḥ—ho inama ka tlhompho le ho inehela ka boikokobetso; bhagavate—ho Bhagavān, Morena e Moholo ka ho Fetisisa ea Lerato Lohle; vāsudevāya—ho Śrī Vāsudeva (Śrī Kṛṣṇa, Moea o Ahileng ka Hare ho Popo Eohle); janma-ādi—tlholeho, tlhokomelo, le timetso; asya—ea bokahohle bona ba leholimo; yataḥ—ho tsoa ho Eena; anvayāt—ka ho toba (joalo ka mohloli o nang le kelello); itarataḥ—ka mokhoa o sa tobang (ka melao-motheo ea bokahohle); ca—le; artheṣu—nthong eohle e bonahalang; abhijñaḥ—ea tsebang tsohle le ea nang le temoho kamehla; svarāṭ—ea khanyang ka boeena le ea ikemetseng ka botlalo; tene—o senotse; brahma—bohlale bo halalelang ba Vedic; hṛdā—ka pelo; yaḥ—ea; ādi-kavaye—ho Brahmā; muhyanti—ba ferekane; yat—mabapi le Eena; sūrayaḥ—bahloli ba baholo le libopuoa tsa leholimo; tejaḥ-vāri-mṛdām—ea mollo (leseli), metsi, le lefatshe; yathā—joalo ka ha; vinimayaḥ—ho beoa holim'a tse ling le thetso (joalo ka seriti sa metsi lehoatateng, kapa fatše le benyang la kristale le nkoang e le metsi); yatra—moo; tri-sargaḥ—tlholeho e meraro ea bokahohle ea mekhoa ea lintho tse bonahalang; amṛṣā—e bonahala e le ea nnete, leha e le ea nakoana; dhāmnā—ka sebaka sa Hae sa leholimo le khanya ea bomolimo; svena—ea Hae; sadā—ka ho sa feleng; nirasta-kuhakam—e felisa thetso eohle ka ho sa feleng; satyam param—Nnete e Phahameng ka ho Fetisisa (Sākṣāt Parabrahma); dhīmahi—re thuisa ka eona.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. Ka tlhompho e tebileng le boinehelo, re inamela ka boikokobetso ho Bhagavān Śrī Vāsudeva. Re thuisa ka Nnete eo e Phahameng ka ho Fetisisa, e Fetang Tsohle—mohloli oa pele-pele oo ho oona ho tsoang tlholeho, tlhokomelo, le timetso ea bokahohle bona bo bonahalang. Ke Eena ea tsebang ka ho toba le ka mokhoa o sa tobang tsohle tse teng, ea khanyang ka boeena kamehla le ea ikemetseng ka botlalo. Ke Eena ea ileng a senola, ka pelo, bohlale bo halalelang ba Vedic ho Brahmā—sephiri se ferekanyang le bahloli ba bohlale ka ho fetisisa le libopuoa tsa leholimo. Feela joalokaha leseli, metsi, le lefatshe li baka thetso e tšoanang—joalo ka seriti sa metsi se benyang lehoatateng, kapa fatše le benyang la kristale le nkoang e le metsi—ka mokhoa o tšoanang tlholeho ena e meraro ea lintho tse bonahalang e bonahala e le ea nnete feela ka boteng ba Hae ba bomolimo le bonnete ba Hae. E thehiloe ka ho sa feleng sebakeng sa Hae sa leholimo se khanyang ka boeena, e felisa thetso eohle ea bokahohle ka ho sa feleng—ka Nnete eo e Phahameng ka ho Fetisisa, re thuisa.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. Ka tlhompho e tebileng le boinehelo, re inamela ka boikokobetso ho Bhagavān Śrī Vāsudeva. Re thuisa ka Nnete eo e Phahameng ka ho Fetisisa, e Fetang Tsohle—mohloli oa pele-pele oo ho oona ho tsoang tlholeho, tlhokomelo, le timetso ea bokahohle bona bo bonahalang. Ke Eena ea tsebang ka ho toba le ka mokhoa o sa tobang tsohle tse teng, ea khanyang ka boeena kamehla le ea ikemetseng ka botlalo. Ke Eena ea ileng a senola, ka pelo, bohlale bo halalelang ba Vedic ho Brahmā—sephiri se ferekanyang le bahlale ba bonang ka ho fetisisa le libopuoa tsa leholimo. Feela joalokaha leseli, metsi, le lefatshe li baka thetso e tšoanang—joalo ka seriti sa metsi se benyang lehoatateng, kapa fatše le benyang la kristale le nkoang e le metsi—ka mokhoa o tšoanang tlholeho ena e meraro ea lintho tse bonahalang e bonahala e le ea nnete feela ka boteng ba Hae ba bomolimo le bonnete ba Hae. E thehiloe ka ho sa feleng sebakeng sa Hae sa leholimo se khanyang ka boeena, e felisa thetso eohle ea bokahohle ka ho sa feleng—ka Nnete eo e Phahameng ka ho Fetisisa, re thuisa.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,19 +515,21 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        dharmaḥ—dharma e hloekileng ea moea; projjhita—e lahliloe ka ho feletseng le ho lahleloa ka thoko; kaitavaḥ—e susumetsoa ke thetso, takatso ea lefatše, kapa takatso ea tokoloho; atra—mona (lengolong lena); paramaḥ—e phahameng le e sa tsoakaneng; nirmatsarāṇām—ea ba se nang mohono ka ho feletseng; satām—ea meea e hlomphehang, e hloekileng lipelo; vedyam—e utloisisoang le e tsejoang; vāstavam—ea 'nete le ea ka ho sa feleng; atra—mona; vastu—Ntho e Phahameng; śivadam—e fanang ka mahlohonolo a phahameng le mohau; tāpa-traya-unmūlanam—e felisa mahlomola a mararo a bophelo; śrīmad-bhāgavate—ho Śrīmad Bhāgavata Mahāpurāṇa e khanyang; mahā-muni-kṛte—e hlophisitsoe ke Maharṣi Vedavyāsa ea hlomphehang; kim vā—ho na le tlhokahalo efe; paraiḥ—ka mangolo a mang; īśvaraḥ—Morena e Moholo-holo; sadyaḥ—hang-hang; hṛdi—ka pelong; avarudhyate—e fetoha e tlamiloe ka lerato le e hlokomelehang; atra—mona; kṛtibhiḥ—ke meea e hlomphehang le e inehetseng; śuśrūṣubhiḥ—ke ba labalabelang ho utloa ka tlhompho; tat-kṣaṇāt—ka nako eo.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma e hloekileng ea moea; projjhita—e lahliloe ka ho feletseng le ho lahleloa ka thoko; kaitavaḥ—e susumetsoa ke thetso, takatso ea lefatše, kapa takatso ea tokoloho; atra—mona (lengolong lena); paramaḥ—e phahameng le e sa tsoakaneng; nirmatsarāṇām—ea ba se nang mohono ka ho feletseng; satām—ea meea e hlomphehang, e hloekileng lipelo; vedyam—e utloisisoang le e tsejoang; vāstavam—ea 'nete le ea ka ho sa feleng; atra—mona; vastu—Ntho e Phahameng; śivadam—e fanang ka mahlohonolo a phahameng le mohau; tāpa-traya-unmūlanam—e felisa mahlomola a mararo a bophelo; śrīmad-bhāgavate—ho Śrīmad Bhāgavata Mahāpurāṇa e khanyang; mahā-muni-kṛte—e hlophisitsoe ke Maharṣi Vedavyāsa ea hlomphehang; kim vā—ho na le tlhokahalo efe; paraiḥ—ka mangolo a mang; īśvaraḥ—Morena e Moholo-holo; sadyaḥ—hang-hang; hṛdi—ka pelong; avarudhyate—e fetoha e tlamiloe ka lerato le e hlokomelehang; atra—mona; kṛtibhiḥ—ke meea e hlomphehang le e inehetseng; śuśrūṣubhiḥ—ke ba labalabelang ho utloa ka tlhompho; tat-kṣaṇāt—ka nako eo.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ka ho lahla ka ho feletseng merero eohle ea boithati, e thetsang, le e batlang moputso, Śrīmad-Bhāgavatam ena e khanyang e phatlalatsa Dharma e phahameng, e se nang letheba ea moea. 'Nete ena ea ka ho sa feleng e etselitsoe meea e hloekileng lipelo, e halalelang, e se nang mohono ka ho feletseng. Mona ho senoloa 'Nete ea ho qetela e fanang ka mahlohonolo a felletseng le ho felisa ka ho sa feleng mahlomola a mararo a bophelo ba lintho tse bonahalang. E hlophisitsoe ke Maharṣi Vedavyāsa ea hlomphehang sehlohlolong sa temoho ea hae ea moea, ho na le tlhokahalo efe bakeng sa lengolo leha e le lefe le leng? Hang feela ha moea o tiileng o utloa molaetsa ona oa bomolimo ka tlhompho e lerato, Morena e Moholo-holo o fetoha ea tlamiloe ka lerato le ea hlokomelehang ka pelong.
         </p>
       </div>
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        nigama-kalpa-taroḥ—ea sefate sa litakatso sa bohlale bohle ba Vedic; galitam phalam—tholoana e butsoitseng ka ho feletseng, e monate; śuka-mukhāt—ho tsoa melomong e halalelang ea mohale ea lokolohileng Śrī Śukadeva; amṛta-drava-saṁyutam—e kolobisitsoe ka mokelikeli o monate oa ho se shoe le lerato la bomolimo; pibata—noa ka botebo 'me u natefeloe; bhāgavatam—ambrosia ea Bhāgavatam; rasam—moelelo oa maikutlo a moea; ālayam—ho fihlela tokoloho, kapa ka ho sa khaotse; muhuḥ—hape le hape; aho—O!; rasikāḥ—litsebi tsa lero la bomolimo; bhuvi—lefatšeng lena; bhāvukāḥ—meea e nahanang le e inehetseng.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—ea sefate sa litakatso sa bohlale bohle ba Vedic; galitam phalam—tholoana e butsoitseng ka ho feletseng, e monate; śuka-mukhāt—ho tsoa melomong e halalelang ea mohale ea lokolohileng Śrī Śukadeva; amṛta-drava-saṁyutam—e kolobisitsoe ka mokelikeli o monate oa ho se shoe le lerato la bomolimo; pibata—noa ka botebo 'me u natefeloe; bhāgavatam—ambrosia ea Bhāgavatam; rasam—moelelo oa maikutlo a moea; ālayam—ho fihlela tokoloho, kapa ka ho sa khaotse; muhuḥ—hape le hape; aho—O!; rasikāḥ—litsebi tsa lero la bomolimo; bhuvi—lefatšeng lena; bhāvukāḥ—meea e nahanang le e inehetseng.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
-          O litsebi tsa lero la bomolimo, O meea e nahanang le e inehetseng lefatšeng, noang ka botebo le ka ho sa khaotse ambrosia e monate ea Śrīmad-Bhāgavatam! Ke tholoana e butsoitseng ka ho feletseng e oeleng sefateng sa litakatso sa Vedas. Kaha e tsoile melomong e halalelang ea mohale ea phahameng Śrī Śukadeva, e se e tletse monate o moholo le ho feta o phahameng, e tletse elixir e sa shoeng ea lerato le hloekileng bakeng sa Bhagavān.
+        <p class="translation-body font-normal sm:font-medium">
+          O litsebi tsa lero la bomolimo, O meea e nahanang le e inehetseng lefatšeng, noang ka botebo le ka ho sa khaotse ambrosia e monate ea Śrīmad-Bhāgavatam! Ke tholoana e butsoitseng ka ho feletseng e oeleng sefateng sa litakatso sa Vedas. Kaha e tsoile melomong e halalelang ea mohlale ea phahameng Śrī Śukadeva, e se e tletse monate o moholo le ho feta o phahameng, e tletse elixir e sa shoeng ea lerato le hloekileng bakeng sa Bhagavān.
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        naimiṣe—ka har'a moru o halalelang oa Naimiṣāraṇya; animiṣa-kṣetre—sebaka seo se halalelitsoeng se ratoang kamehla ke Morena Viṣṇu ea lebelletseng ka ho sa khaotse; ṛṣayaḥ—bahlale ba hlomphehang; śaunaka-ādayaḥ—ba etelletsoeng pele ke Kulapati Śaunaka; satram—mokete o moholo oa sehlabelo; svargāya lokāya—bakeng sa boiketlo ba moea le phahamiso ea mafatše ohle; sahasra-samam—e nkileng lilemo tse sekete; āsata—ba ile ba etsa le ho phetha.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—ka har'a moru o halalelang oa Naimiṣāraṇya; animiṣa-kṣetre—sebaka seo se halalelitsoeng se ratoang kamehla ke Morena Viṣṇu ea lebelletseng ka ho sa khaotse; ṛṣayaḥ—bahlale ba hlomphehang; śaunaka-ādayaḥ—ba etelletsoeng pele ke Kulapati Śaunaka; satram—mokete o moholo oa sehlabelo; svargāya lokāya—bakeng sa boiketlo ba moea le phahamiso ea mafatše ohle; sahasra-samam—e nkileng lilemo tse sekete; āsata—ba ile ba etsa le ho phetha.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ka letsatsi le leng, ka har'a moru o halalelang oa Naimiṣāraṇya—sebaka se halalelitsoeng se ratoang kamehla ke Morena Viṣṇu ea lebelletseng ka ho sa khaotse—bahlale ba baholo ba etelletsoeng pele ke Kulapati Śaunaka ba ile ba bokana ho etsa sehlabelo se seholo se nkileng lilemo tse sekete, se nehetsoeng boiketlong ba moea le phahamisong ea mafatše ohle.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        te—bona (bahlale); ekadā—hoseng ho hong; tu—joale; munayaḥ—bahlale; prātaḥ—ka mafube; huta-huta-agnayaḥ—ba qetile ka tlhompho linyehelo tsa bona mollong o halalelang oa sehlabelo; sat-kṛtam—ba hlomphehile ka mofuthu le ka tlhompho; sūtam—Śrīla Sūta Gosvāmī; āsīnam—a lutse hantle setulong se phahameng sa tlhompho; papracchuḥ—ba botsa; idam—sena; ādarāt—ka tlhompho e tebileng le boikokobetso.
+        <div class="verse-synonyms-body text-stone-700">
+          te—bona (bahlale); ekadā—hoseng ho hong; tu—joale; munayaḥ—bahlale; prātaḥ—ka mafube; huta-huta-agnayaḥ—ba qetile ka tlhompho linyehelo tsa bona mollong o halalelang oa sehlabelo; sat-kṛtam—ba hlomphehile ka mofuthu le ka tlhompho; sūtam—Śrīla Sūta Gosvāmī; āsīnam—a lutse hantle setulong se phahameng sa tlhompho; papracchuḥ—ba botsa; idam—sena; ādarāt—ka tlhompho e tebileng le boikokobetso.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Hoseng ho hong, ba qetile ka tlhompho linyehelo tsa bona mollong o halalelang oa sehlabelo, bahlale ba ile ba fa Śrīla Sūta Gosvāmī ea rutehileng setulo se phahameng sa tlhompho, 'me, ka lipelo tse tletseng boikokobetso le tlhompho, ba mo buisa ka tlhompho e tebileng.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        ṛṣayaḥ ūcuḥ—bahlale ba hlomphehang ba re; tvayā—ke uena; khalu—ka 'nete; purāṇāni—lipurāṇa tsohle tsa khale tse halalelang; sa-itihāsāni—hammoho le lipale le histori tsa bomolimo; ca—le; anagha—O ea se nang sebe le ea hloekileng; ākhyātāni—e hlalositsoe ka botšepehi; api—hape; adhītāni—e ithutoa le ho pheloa ka mafolofolo; dharma-śāstrāṇi—melao ea ka ho sa feleng ea boitšoaro bo nepahetseng; yāni—e leng; uta—ho feta moo.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—bahlale ba hlomphehang ba re; tvayā—ke uena; khalu—ka 'nete; purāṇāni—lipurāṇa tsohle tsa khale tse halalelang; sa-itihāsāni—hammoho le lipale le histori tsa bomolimo; ca—le; anagha—O ea se nang sebe le ea hloekileng; ākhyātāni—e hlalositsoe ka botšepehi; api—hape; adhītāni—e ithutoa le ho pheloa ka mafolofolo; dharma-śāstrāṇi—melao ea ka ho sa feleng ea boitšoaro bo nepahetseng; yāni—e leng; uta—ho feta moo.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Bahlale ba re: O Sūta ea se nang sebe le ea hlomphehang, u ithutile, u phetse, 'me u hlalositse ka botšepehi lipurāṇa tsohle tse halalelang, lipale tsa khale, le melao ea ka ho sa feleng ea Dharma.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        yāni—e leng; veda-vidām—ea ba tsebang bohlale bo halalelang ba Vedic; śreṣṭhaḥ—ea ka sehloohong; bhagavān—ea hlomphehang; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—ba bang; ca—le; munayaḥ—bahlale ba khantšitsoeng; sūta—O Sūta; parāvara-vidaḥ—ba utloisisang lefatše le bonahalang le 'Nete e phahameng ka ho fetisisa ea moea; viduḥ—ba utloisisa.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—e leng; veda-vidām—ea ba tsebang bohlale bo halalelang ba Vedic; śreṣṭhaḥ—ea ka sehloohong; bhagavān—ea hlomphehang; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—ba bang; ca—le; munayaḥ—bahlale ba khantšitsoeng; sūta—O Sūta; parāvara-vidaḥ—ba utloisisang lefatše le bonahalang le 'Nete e phahameng ka ho fetisisa ea moea; viduḥ—ba utloisisa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           U tseba ka botlalo ntho e 'ngoe le e 'ngoe e tsejoang ke ea ka sehloohong har'a bahlale ba Vedic, Maharṣi Bādarāyaṇa Vyāsa ea hlomphehang, hammoho le bohlale bo tebileng ba bahlale ba bang ba khantšitsoeng ba tsebang lefatše le bonahalang le 'Nete e phahameng ka ho fetisisa ea moea.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,20 +841,22 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        vettha—ua tseba; tvam—uena; saumya—O mohale ea bonolo le ea mosa; tat sarvam—linnete tseo tsohle tse tebileng; tattvataḥ—ka 'nete, moelelong oa tsona o ka hare-hare; tat-anugrahāt—ka mohau le litlhohonolofatso tsa baruti ba hao; brūyuḥ—ba fana ka tlhaho; snigdhasya—ho ea lerato, ea tšepahalang, le ea hloekileng lipelo; śiṣyasya—morutuoa; guravaḥ—baruti ba moea ba lerato; guhyam—temoho ea lekunutu le ea sephiri; api—esita le; uta—ka 'nete.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—ua tseba; tvam—uena; saumya—O mohale ea bonolo le ea mosa; tat sarvam—linnete tseo tsohle tse tebileng; tattvataḥ—ka 'nete, moelelong oa tsona o ka hare-hare; tat-anugrahāt—ka mohau le litlhohonolofatso tsa baruti ba hao; brūyuḥ—ba fana ka tlhaho; snigdhasya—ho ea lerato, ea tšepahalang, le ea hloekileng lipelo; śiṣyasya—morutuoa; guravaḥ—baruti ba moea ba lerato; guhyam—temoho ea lekunutu le ea sephiri; api—esita le; uta—ka 'nete.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
-          O mohale ea bonolo le ea mosa, u tseba ka 'nete moelelo o ka hare-hare oa linnete tsena tsohle tse tebileng ka litlhohonolofatso tsa baruti ba hao. Hobane baruti ba moea ba lerato ba senola ka tlhaho le temoho ea bona e sirelelitsoeng ka ho fetisisa le ea lekunutu ho morutuoa ea inehetseng le ea hloekileng lipelo.
+        <p class="translation-body font-normal sm:font-medium">
+          O mohlale ea bonolo le ea mosa, u tseba ka 'nete moelelo o ka hare-hare oa linnete tsena tsohle tse tebileng ka litlhohonolofatso tsa baruti ba hao. Hobane baruti ba moea ba lerato ba senola ka tlhaho le temoho ea bona e sirelelitsoeng ka ho fetisisa le ea lekunutu ho morutuoa ea inehetseng le ea hloekileng lipelo.
         </p>
       </div>
 
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        tatra tatra—lengolong le leng le le leng la halalelang; añjasā—ka ho hlaka le ka ho qetela; āyuṣman—O ea hlohonolofalitsoeng ka bophelo bo bolelele; bhavatā—ke uena; yat—e leng; viniścitam—e netefalitsoe ka bonnete; puṁsām—bakeng sa batho bohle; ekāntataḥ—e felletseng, e se nang maemo; śreyaḥ—molemo o phahameng oa moea; tat—seo; naḥ—ho rona; śaṁsitum arhasi—u lokela ho senola ka mosa.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—lengolong le leng le le leng la halalelang; añjasā—ka ho hlaka le ka ho qetela; āyuṣman—O ea hlohonolofalitsoeng ka bophelo bo bolelele; bhavatā—ke uena; yat—e leng; viniścitam—e netefalitsoe ka bonnete; puṁsām—bakeng sa batho bohle; ekāntataḥ—e felletseng, e se nang maemo; śreyaḥ—molemo o phahameng oa moea; tat—seo; naḥ—ho rona; śaṁsitum arhasi—u lokela ho senola ka mosa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ka hona, O ea hlomphehang ea hlohonolofalitsoeng ka bophelo bo bolelele, re rapela ka tieo hore u re senolele ka ho hlaka seo u se netefalitseng ka bonnete hore ke molemo oa ho qetela, o se nang maemo (śreyas) bakeng sa moea oa batho.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        prāyeṇa—haholo-holo; alpa-āyuṣaḥ—bophelo bo bokhutšoanyane; sabhya—O mohale ea hlomphehang; kalau—lekhulong lena la tšepe la Kali; asmin—lekhulong lena; yuge—lekhulong; janāḥ—batho; mandāḥ—ba botsoa le ba sa labalabeleng bophelo ba moea; sumanda-matayaḥ—ba fosahetseng le ba ferekane ke kelello; manda-bhāgyāḥ—ba sa lehlohonolo moeeng; hi—ka 'nete; upadrutāḥ—ba hlokofatsoa kamehla ke matšoenyeho le litšitiso.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—haholo-holo; alpa-āyuṣaḥ—bophelo bo bokhutšoanyane; sabhya—O mohale ea hlomphehang; kalau—lekhulong lena la tšepe la Kali; asmin—lekhulong lena; yuge—lekhulong; janāḥ—batho; mandāḥ—ba botsoa le ba sa labalabeleng bophelo ba moea; sumanda-matayaḥ—ba fosahetseng le ba ferekane ke kelello; manda-bhāgyāḥ—ba sa lehlohonolo moeeng; hi—ka 'nete; upadrutāḥ—ba hlokofatsoa kamehla ke matšoenyeho le litšitiso.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
-          O mohale ea hlomphehang, lekhulong lena la hajoale la Kali, batho ba hlohonolofalitsoe ka bophelo bo bokhutšoanyane feela. Batho ka tlhaho ha ba phomole, ba botsoa bophelong ba moea, ba fosahetse habonolo, ba sa lehlohonolo, 'me ba hlokofatsoa kamehla ke matšoenyeho le mahlomola.
+        <p class="translation-body font-normal sm:font-medium">
+          O mohlale ea hlomphehang, lekhulong lena la hajoale la Kali, batho ba na le bophelo bo bokhutšoanyane feela. Batho ka tlhaho ha ba phomole, ba botsoa bophelong ba moea, ba fosahetse habonolo, ba sa lehlohonolo, 'me ba hlokofatsoa kamehla ke matšoenyeho le mahlomola.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        bhūrīṇi—tse ngata haholo; bhūri-karmāṇi—e laela mesebetsi e mengata; śrotavyāni—e lokela ho ithutoa le ho utluoa; vibhāgaśaḥ—ka karohano e hlophisitsoeng; ataḥ—ka hona; sādho—O mohale ea molemo le ea halalelang; atra—lithutong tsena; yat—e leng; sāram—moelelo o hloekileng; samuddhṛtya—ho ntša; manīṣayā—ka bohlale ba hao bo khantšitsoeng; brūhi—ka kopo bua; bhadrāya—bakeng sa boiketlo bo botle; bhūtānām—ba libopuoa tsohle tse phelang; yena—ka seo; ātmā—moea; samprasīdati—o fetoha o khutsitseng ka ho feletseng, o thabileng, le o phethahetseng.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—tse ngata haholo; bhūri-karmāṇi—e laela mesebetsi e mengata; śrotavyāni—e lokela ho ithutoa le ho utluoa; vibhāgaśaḥ—ka karohano e hlophisitsoeng; ataḥ—ka hona; sādho—O mohale ea molemo le ea halalelang; atra—lithutong tsena; yat—e leng; sāram—moelelo o hloekileng; samuddhṛtya—ho ntša; manīṣayā—ka bohlale ba hao bo khantšitsoeng; brūhi—ka kopo bua; bhadrāya—bakeng sa boiketlo bo botle; bhūtānām—ba libopuoa tsohle tse phelang; yena—ka seo; ātmā—moea; samprasīdati—o fetoha o khutsitseng ka ho feletseng, o thabileng, le o phethahetseng.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mangolo a maholo 'me a laela mesebetsi e mengata e thata ho e utloisisa le ho e etsa. Ka hona, O moea o molemo, ka kopo ntša ka bohlale ba hao bo khantšitsoeng moelelo oa lithuto tsohle bakeng sa boiketlo bo botle ba libopuoa tsohle, e le hore moea o fumane khotso e feletseng le phethahatso.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,20 +1060,22 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        sūta—O Sūta; jānāsi—u tseba; bhadram te—mahlohonolo ohle a matle a be ho uena; bhagavān—Morena ea Phahameng ka ho Fetisisa; sātvatām patiḥ—Morena le mosireletsi oa balateli; devakyām—ka popelong ea 'm'e Devakī; vasudevasya—ho tsoa ho Vasudeva; jātaḥ—o hlahile; yasya—oa mang; cikīrṣayā—ka morero o halalelang oa ho phethahatsa.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—O Sūta; jānāsi—u tseba; bhadram te—mahlohonolo ohle a matle a be ho uena; bhagavān—Morena ea Phahameng ka ho Fetisisa; sātvatām patiḥ—Morena le mosireletsi oa balateli; devakyām—ka popelong ea 'm'e Devakī; vasudevasya—ho tsoa ho Vasudeva; jātaḥ—o hlahile; yasya—oa mang; cikīrṣayā—ka morero o halalelang oa ho phethahatsa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
-          O Sūta, mahlohonolo ohle a matle a be ho uena! Ka 'nete u tseba morero o halalelang oo Bhagavān Śrī Kṛṣṇa, Morena le mosireletsi oa balateli, a hlahileng ka oona ho tsoa ho Vasudeva ka popelong ea 'm'e Devakī.
+        <p class="translation-body font-normal sm:font-medium">
+          O Sūta, mahlohonolo ohle a matle a be ho uena! Ka 'nete u tseba morero o halalelang oo Bhagavān Śrī Kṛṣṇa, Morena le mosireletsi oa bainehetseng, a hlahileng ka oona ho tsoa ho Vasudeva ka popelong ea 'm'e Devakī.
         </p>
       </div>
 
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        tat—seo; naḥ—ho rona; śuśrūṣamāṇānām—ba labalabelang ho mamela haholo; arhasi—u lokela; aṅga—O rishi ea ratoang; anuvarṇitum—ho hlalosa ka tatellano; yasya—oa mang; avatāraḥ—ho theoha ha bomolimo le ho iponahatsa; bhūtānām—ea libopuoa tsohle; kṣemāya—bakeng sa tšireletso ea moea le katleho; ca—le; bhavāya—bakeng sa phahamiso le tokoloho; ca—hape.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—seo; naḥ—ho rona; śuśrūṣamāṇānām—ba labalabelang ho mamela haholo; arhasi—u lokela; aṅga—O rishi ea ratoang; anuvarṇitum—ho hlalosa ka tatellano; yasya—oa mang; avatāraḥ—ho theoha ha bomolimo le ho iponahatsa; bhūtānām—ea libopuoa tsohle; kṣemāya—bakeng sa tšireletso ea moea le katleho; ca—le; bhavāya—bakeng sa phahamiso le tokoloho; ca—hape.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Re labalabela haholo ho utloa sena. Ka hona, rishi ea ratoang, ka mosa re phetelle khanya ea ho theoha ha Hae ha bomolimo, ho etsahalang feela bakeng sa tšireletso, phahamiso ea moea, le tokoloho ea ho qetela ea libopuoa tsohle tse phelang.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        āpannaḥ—o oetse ka; saṁsṛtim—leoatle la tsoalo le lefu; ghorām—e tšabehang le e nyarosang; yat-nāma—lebitso la hae le halalelang; vivaśaḥ—esita le ka ho hloka thuso kapa ka ho sa ikemela; gṛṇan—ho bua kapa ho bina; tataḥ—ho tsoa ho seo; sadyaḥ—hang-hang; vimucyeta—o lokolloa le ho lokoloha; yat—oa mang; bibheti—o thothomela ke tšabo; svayam—ka boeena; bhayam—tšabo ka boeona.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—o oetse ka; saṁsṛtim—leoatle la tsoalo le lefu; ghorām—e tšabehang le e nyarosang; yat-nāma—lebitso la hae le halalelang; vivaśaḥ—esita le ka ho hloka thuso kapa ka ho sa ikemela; gṛṇan—ho bua kapa ho bina; tataḥ—ho tsoa ho seo; sadyaḥ—hang-hang; vimucyeta—o lokolloa le ho lokoloha; yat—oa mang; bibheti—o thothomela ke tšabo; svayam—ka boeena; bhayam—tšabo ka boeona.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Moea o tšoasitsoeng leoatleng le tšabehang la tsoalo le lefu o lokolloa hang-hang haeba a bina lebitso le halalelang la Morena leha a hloka thuso—hobane tšabo ka boeona e thothomela ke tšabo ea Hae.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,20 +1222,22 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        yat-pāda-saṁśrayāḥ—ba ipatetseng ka ho feletseng maotong a hae a lothase; sūta—O Sūta; munayaḥ—balateli ba halalelang le bo-rishi; praśama-ayanāḥ—ba lulang khotsong e phahameng ea moea; sadyaḥ—hang-hang; punanti—ba hloekisa; upaspṛṣṭāḥ—ka ho ama kapa ho ba teng ha bona ho halalelang; svardhunī-āpaḥ—metsi a halalelang a noka ea leholimo (Gaṅgā); anusevayā—feela ka mor'a ho hlapa le ho sebeletsa ka ho tsoelang pele.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—ba ipatetseng ka ho feletseng maotong a hae a lothase; sūta—O Sūta; munayaḥ—balateli ba halalelang le bo-rishi; praśama-ayanāḥ—ba lulang khotsong e phahameng ea moea; sadyaḥ—hang-hang; punanti—ba hloekisa; upaspṛṣṭāḥ—ka ho ama kapa ho ba teng ha bona ho halalelang; svardhunī-āpaḥ—metsi a halalelang a noka ea leholimo (Gaṅgā); anusevayā—feela ka mor'a ho hlapa le ho sebeletsa ka ho tsoelang pele.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
-          O Sūta, balateli ba halalelang ba ipatetseng ka ho feletseng maotong a lothase a Morena ba hloekisa pelo hang feela ha motho a fihla boteng ba bona, ha metsi a halalelang a Gaṅgā ea leholimo a hloekisa feela ka mor'a ho hlapa le ho sebeletsa nako e telele.
+        <p class="translation-body font-normal sm:font-medium">
+          O Sūta, bainehetseng ba halalelang ba ipatetseng ka ho feletseng maotong a lothase a Morena ba hloekisa pelo hang feela ha motho a fihla boteng ba bona, ha metsi a halalelang a Gaṅgā ea leholimo a hloekisa feela ka mor'a ho hlapa le ho sebeletsa nako e telele.
         </p>
       </div>
 
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        kaḥ—mang; vā—ka 'nete; bhagavataḥ—oa Morena ea Phahameng ka ho Fetisisa; tasya—oa Hae; puṇya-śloka-īḍya-karmaṇaḥ—eo liketso tsa hae tsa bomolimo li rorisoang lipineng tse halalelang ke balateli ba halalelang; śuddhi-kāmaḥ—ea labalabelang bohloeki ba moea; na śṛṇuyāt—a ka khathala ke ho mamela; yaśaḥ—botumo bo halalelang; kali-mala-apaham—bo felisang litšila tsohle tsa mehla ea Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—mang; vā—ka 'nete; bhagavataḥ—oa Morena ea Phahameng ka ho Fetisisa; tasya—oa Hae; puṇya-śloka-īḍya-karmaṇaḥ—eo liketso tsa hae tsa bomolimo li rorisoang lipineng tse halalelang ke balateli ba halalelang; śuddhi-kāmaḥ—ea labalabelang bohloeki ba moea; na śṛṇuyāt—a ka khathala ke ho mamela; yaśaḥ—botumo bo halalelang; kali-mala-apaham—bo felisang litšila tsohle tsa mehla ea Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ke mang ea labalabelang bohloeki ba moea ea ka khathalang ke ho mamela khanya e halalelang ea Morena ea Phahameng ka ho Fetisisa, eo liketso tsa hae li rorisoang ke meea e halalelang ka ho fetisisa le eo botumo ba hae bo halalelang bo hlatsoang litšila tsohle tsa mehla ea Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        tasya—Liketso tsa Hae; karmāṇi—liketso tsa bomolimo le lipapali; udārāṇi—tse kholo le tse hlomphehang; parigītāni—li binoang ka lerato; sūribhiḥ—ke bo-rishi ba khantšitsoeng; brūhi—ka kopo phetela; naḥ—ho rona; śraddadhānānām—ba mamelang ka lipelo tse tšepahalang le tse inehetseng; līlayā—ka thato ea hae ea bomolimo ea lipapali; dadhataḥ—ho iponahatsa; kalāḥ—li-avatara tsa hae tsa bomolimo le libopeho tse feletseng.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Liketso tsa Hae; karmāṇi—liketso tsa bomolimo le lipapali; udārāṇi—tse kholo le tse hlomphehang; parigītāni—li binoang ka lerato; sūribhiḥ—ke bo-rishi ba khantšitsoeng; brūhi—ka kopo phetela; naḥ—ho rona; śraddadhānānām—ba mamelang ka lipelo tse tšepahalang le tse inehetseng; līlayā—ka thato ea hae ea bomolimo ea lipapali; dadhataḥ—ho iponahatsa; kalāḥ—li-avatara tsa hae tsa bomolimo le libopeho tse feletseng.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Liketso tsa Hae tse hlomphehang le tse kholo li lula li binoa ka lerato ke bo-rishi ba khantšitsoeng. Ka kopo re phetelle tsona, rona ba mamelang ka lipelo tse tšepahalang le tse amohelang, ho hlalosa kamoo Morena a iponahatsang li-avatara tsa Hae tsa bomolimo.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,19 +1384,21 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        atha—joale; ākhyāhi—phetela; hareḥ—ea Morena Śrī Hari; dhīman—O rishi ea bohlale le ea hlalefileng; avatāra-kathāḥ—lipale tsa li-avatara tsa bomolimo; śubhāḥ—tse nang le mahlohonolo ohle; līlāḥ—lipapali tsa bomolimo; vidadhataḥ—ho etsa; svairam—ka thato ea hae e phahameng e ikemetseng; īśvarasya—oa 'Musi ea Phahameng ka ho Fetisisa; ātma-māyayā—ka matla a hae a moea le a bomolimo.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—joale; ākhyāhi—phetela; hareḥ—ea Morena Śrī Hari; dhīman—O rishi ea bohlale le ea hlalefileng; avatāra-kathāḥ—lipale tsa li-avatara tsa bomolimo; śubhāḥ—tse nang le mahlohonolo ohle; līlāḥ—lipapali tsa bomolimo; vidadhataḥ—ho etsa; svairam—ka thato ea hae e phahameng e ikemetseng; īśvarasya—oa 'Musi ea Phahameng ka ho Fetisisa; ātma-māyayā—ka matla a hae a moea le a bomolimo.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ka hona, O rishi ea bohlale, re phetelle lipapali tse nang le mahlohonolo ohle tsa ho iponahatsa ha Morena Śrī Hari, tseo ka tsona Morena ea Phahameng ka ho Fetisisa a etsang papali ea Hae ea bomolimo ka matla a Hae a moea.
         </p>
       </div>
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        vayam—rona; tu—ka 'nete; na vitṛpyāmaḥ—re ke ke ra khotsofala; uttama-śloka-vikrame—ho mamela lipapali tsa bohale le tse hlollang tsa Morena tse rorisoang lipineng tsa bomolimo tse khethiloeng; yat—tseo; śṛṇvatām—bakeng sa ba mamelang ka ho tsoelang pele; rasa-jñānām—ba ananelang lero la moea; svādu svādu—e latsoeha monate le ho feta; pade pade—mohato o mong le o mong o latelang.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—rona; tu—ka 'nete; na vitṛpyāmaḥ—re ke ke ra khotsofala; uttama-śloka-vikrame—ho mamela lipapali tsa bohale le tse hlollang tsa Morena tse rorisoang lipineng tsa bomolimo tse khethiloeng; yat—tseo; śṛṇvatām—bakeng sa ba mamelang ka ho tsoelang pele; rasa-jñānām—ba ananelang lero la moea; svādu svādu—e latsoeha monate le ho feta; pade pade—mohato o mong le o mong o latelang.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Re ke ke ra khotsofala ho mamela lipapali tse phahameng, tse hlollang tsa Morena, ea rorisoang ke lipina tsa bomolimo tse phahameng ka ho fetisisa. Bakeng sa ba nang le takatso ea lero la moea, lentsoe le leng le le leng le latsoeha monate le ho feta mohato o mong le o mong!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        kṛtavān—o entse; atha—joale; karmāṇi—liketso; saha rāmeṇa—hammoho le Morena Balarāma; keśavaḥ—Morena Keśava (Śrī Kṛṣṇa); ati-martyāni—ho feta bokhoni bohle ba batho; bhagavān—Morena ea Phahameng ka ho Fetisisa; gūḍhaḥ—ho pata bomolimo ba hae; kapaṭa-mānuṣaḥ—a ipatile ka sebopeho se kang sa motho.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—o entse; atha—joale; karmāṇi—liketso; saha rāmeṇa—hammoho le Morena Balarāma; keśavaḥ—Morena Keśava (Śrī Kṛṣṇa); ati-martyāni—ho feta bokhoni bohle ba batho; bhagavān—Morena ea Phahameng ka ho Fetisisa; gūḍhaḥ—ho pata bomolimo ba hae; kapaṭa-mānuṣaḥ—a ipatile ka sebopeho se kang sa motho.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           A pata bomolimo ba Hae bo phahameng 'me a tsamaea har'a rona a ipatile e le motho, Morena Keśava, a tsamaea le Morena Balarāma, o entse liketso tse hlollang tse fetang matla ohle a batho.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        kalim—mehla ea Kali; āgatam—e fihlile; ājñāya—a tseba hantle; kṣetre—sebaka sena se halalelang; asmin—se; vaiṣṇave—halalelang ho Morena Viṣṇu; vayam—rona; āsīnāḥ—re lutse hammoho; dīrgha-satreṇa—moketeng ona o molelele oa sehlabelo; kathāyām—lipuisanong tsa lipapali tsa bomolimo; sa-kṣaṇāḥ—re hlohonolofalitsoe ka nako le monyetla oa khauta; hareḥ—oa Morena Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—mehla ea Kali; āgatam—e fihlile; ājñāya—a tseba hantle; kṣetre—sebaka sena se halalelang; asmin—se; vaiṣṇave—halalelang ho Morena Viṣṇu; vayam—rona; āsīnāḥ—re lutse hammoho; dīrgha-satreṇa—moketeng ona o molelele oa sehlabelo; kathāyām—lipuisanong tsa lipapali tsa bomolimo; sa-kṣaṇāḥ—re hlohonolofalitsoe ka nako le monyetla oa khauta; hareḥ—oa Morena Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Re tseba hore mehla e lefifi ea Kali e fihlile, re bokeletse mona sebakeng sena se halalelang sa Morena Viṣṇu bakeng sa sehlabelo sena se atolositsoeng, re ipala re hlohonolofalitsoe ka nako ena ea bohlokoa ho qoelisa lipelo tsa rona khanyeng ea bomolimo ea Śrī Hari.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        tvam—uena; naḥ—ho rona; sandarśitaḥ—o tlisitsoe ponong ea rona; dhātrā—ke Puso ea bomolimo; dustaram—ho thata haholo ho tšela; nistitīrṣatām—ba lakatsang ho hlola; kalim—mehla ea Kali; sattva-haram—e utsoetsang batho botle ba bona, bokhabane, le leseli la moea; puṁsām—ea batho; karṇa-dhāraḥ—motsamaisi oa sekepe ea hloahloa / mokapotene; iva—joaloka; arṇavam—leoatle le leholo le le kotsi.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—uena; naḥ—ho rona; sandarśitaḥ—o tlisitsoe ponong ea rona; dhātrā—ke Puso ea bomolimo; dustaram—ho thata haholo ho tšela; nistitīrṣatām—ba lakatsang ho hlola; kalim—mehla ea Kali; sattva-haram—e utsoetsang batho botle ba bona, bokhabane, le leseli la moea; puṁsām—ea batho; karṇa-dhāraḥ—motsamaisi oa sekepe ea hloahloa / mokapotene; iva—joaloka; arṇavam—leoatle le leholo le le kotsi.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Re lumela hore Puso ea bomolimo e u tlisitse ho rona joaloka motsamaisi oa sekepe ea hloahloa ho tataisa ba rona ba labalabelang ho tšela leoatle le kotsi, le ferekaneng la Kali, mehla e utsoetsang batho botle ba bona, bokhabane, le leseli la moea.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Moelelo oa Mantsoe:
         </span>
-        brūhi—re bolelle; yoga-īśvare—ha 'Mampoli ea Phahameng ka ho Fetisisa oa yoga eohle; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—mosireletsi oa bohlale ba bomolimo le borapeli; dharma-varmaṇi—thebe ea bomolimo ea Dharma; svām kāṣṭhām—sebaka sa hae sa ka ho sa feleng; adhunā—joale; apete—a se a tsamaile; dharmaḥ—ho loka le Dharma; kam—oa mang; śaraṇam—setšabelo; gataḥ—o ile.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—re bolelle; yoga-īśvare—ha 'Mampoli ea Phahameng ka ho Fetisisa oa yoga eohle; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—mosireletsi oa bohlale ba bomolimo le borapeli; dharma-varmaṇi—thebe ea bomolimo ea Dharma; svām kāṣṭhām—sebaka sa hae sa ka ho sa feleng; adhunā—joale; apete—a se a tsamaile; dharmaḥ—ho loka le Dharma; kam—oa mang; śaraṇam—setšabelo; gataḥ—o ile.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Phetolelo:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ka kopo re bolelle, O ea bohlale: joale kaha Śrī Kṛṣṇa, 'Mampoli ea Phahameng ka ho Fetisisa oa yoga eohle le thebe ea bomolimo ea Dharma, a khutletse sebakeng sa Hae sa ka ho sa feleng, melao-motheo ea Dharma e ipatetse setšabelong sa mang?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_st.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Khaolo e Latelang</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

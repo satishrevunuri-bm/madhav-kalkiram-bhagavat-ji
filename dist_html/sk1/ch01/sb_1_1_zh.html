@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,56 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ 第一篇 · 創世 (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        博伽梵往世书
+      </h2>
+      
+      <div class="text-xs sm:text-sm font-semibold text-amber-800/80 tracking-wider font-title mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </div>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ 第一篇 · 創世
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         第一章 · 23 詩節
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      第一章：聖哲們的提問
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      聖哲們的提問
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>章節概述</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         在神聖超凡的尼密沙森林 (Naimiṣāraṇya) 中，以庫拉帕提·肖納卡 (Kulapati Śaunaka) 為首的受人尊敬的聖哲們，為普世福祉舉行了一場為期千年的神聖祭祀。他們以崇高的敬意迎接了尊貴的聖典敘述者蘇塔·哥斯瓦米 (Śrīla Sūta Gosvāmī)，並提出了六個根本性的哲學問題，涉及人類的最終命運、所有啟示經典的精髓、薄伽梵 室利·奎師那 (Bhagavān Śrī Kṛṣṇa) 超越世俗的降臨之至高目的，以及主回歸其至尊領域後，永恆正法 (Dharma) 的歸宿。
       </p>
     </div>
@@ -365,7 +440,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +453,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +463,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        om—哦，至高无上的绝对者；namaḥ—恭敬的顶礼和谦卑的臣服；bhagavate—致予薄伽梵 (Bhagavān)，全爱至尊主；vāsudevāya—致予室利 瓦苏戴瓦 (Śrī Vāsudeva)（室利 克里希那 (Śrī Kṛṣṇa)，一切创造的内在灵魂）；janma-ādi—创造、维持和毁灭；asya—此宇宙的；yataḥ—源自祂；anvayāt—直接地（作为有意识的源头）；itarataḥ—间接地（通过宇宙法则）；ca—以及；artheṣu—在一切显现的实相中；abhijñaḥ—永远全知且有意识；svarāṭ—完全自性光明且独立；tene—揭示；brahma—神圣的吠陀智慧；hṛdā—通过心；yaḥ—祂；ādi-kavaye—致予梵天 (Brahmā)；muhyanti—感到困惑；yat—关于祂；sūrayaḥ—伟大的先知和天神；tejaḥ-vāri-mṛdām—火（光）、水和土的；yathā—正如；vinimayaḥ—相互叠加和幻觉（如同沙漠中的海市蜃楼，或将抛光的晶体地板误认为水）；yatra—其中；tri-sargaḥ—物质模式的三重宇宙创造；amṛṣā—看似真实，实则短暂；dhāmnā—凭借祂的超然居所和神圣荣耀；svena—祂自己的；sadā—永恒地；nirasta-kuhakam—永远驱散一切幻觉；satyam param—至高无上的真理 (萨克沙特 帕拉布拉玛 / Sākṣāt Parabrahma)；dhīmahi—我们冥想。
+        <div class="verse-synonyms-body text-stone-700">
+          om—哦，至高无上的绝对者；namaḥ—恭敬的顶礼和谦卑的臣服；bhagavate—致予薄伽梵 (Bhagavān)，全爱至尊主；vāsudevāya—致予室利 瓦苏戴瓦 (Śrī Vāsudeva)（室利 克里希那 (Śrī Kṛṣṇa)，一切创造的内在灵魂）；janma-ādi—创造、维持和毁灭；asya—此宇宙的；yataḥ—源自祂；anvayāt—直接地（作为有意识的源头）；itarataḥ—间接地（通过宇宙法则）；ca—以及；artheṣu—在一切显现的实相中；abhijñaḥ—永远全知且有意识；svarāṭ—完全自性光明且独立；tene—揭示；brahma—神圣的吠陀智慧；hṛdā—通过心；yaḥ—祂；ādi-kavaye—致予梵天 (Brahmā)；muhyanti—感到困惑；yat—关于祂；sūrayaḥ—伟大的先知和天神；tejaḥ-vāri-mṛdām—火（光）、水和土的；yathā—正如；vinimayaḥ—相互叠加和幻觉（如同沙漠中的海市蜃楼，或将抛光的晶体地板误认为水）；yatra—其中；tri-sargaḥ—物质模式的三重宇宙创造；amṛṣā—看似真实，实则短暂；dhāmnā—凭借祂的超然居所和神圣荣耀；svena—祂自己的；sadā—永恒地；nirasta-kuhakam—永远驱散一切幻觉；satyam param—至高无上的真理 (萨克沙特 帕拉布拉玛 / Sākṣāt Parabrahma)；dhīmahi—我们冥想。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
-          嗡 (Oṁ)。怀着深切的敬意与虔诚，我们致以我们谦卑的顶礼，致予薄伽梵 室利 瓦苏戴瓦。我们冥想那至高无上、超然的真理——祂是此显现宇宙之创造、维持与毁灭的原始源头。祂直接且间接地认知一切存在，永远自性光明且完全独立。正是祂，通过心，向梵天 揭示了神圣的吠陀智慧——这是一个连最睿智的先知和天神都感到困惑的奥秘。正如光、水和土会产生相互的幻觉——例如沙漠中海市蜃楼般的水光，或将抛光的晶体地板误认为水——同样，这三重物质创造也仅因祂的神圣存在和实相而显得真实。祂永恒地安住于其自性光明的超然居所，永远驱散一切宇宙幻觉——我们冥想那至高无上的真理。
+        <p class="translation-body font-normal sm:font-medium">
+          嗡 (Oṁ)。怀着深切的敬意与虔诚，我们致以我们谦卑的顶礼，致予薄伽梵 室利 瓦苏戴瓦。我们冥想那至高无上、超然的真理——祂是此显现宇宙之创造、维持与毁灭的原始源头。祂直接且间接地认知一切存在，永远自性光明且完全独立。正是祂，通过心，向梵天 揭示了神圣的吠陀智慧——这是一个连最睿智的先知和天神都感到困惑的奥秘。正如光、水和土会产生相互的幻觉——例如沙漠中海市蜃楼般的水光，或将抛光的晶体地板误认为水——同样，这三重物质创造也仅因祂的神圣存在和实相而显得真实。祂永恒地安住于其自性光明的超然居所，永远驱散一切宇宙幻觉——我们冥想那至高无上的真理 (Sākṣāt Parabrahma)。
         </p>
       </div>
 
@@ -420,7 +498,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +510,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,19 +519,21 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        dharmaḥ—純粹的靈性正法；projjhita—完全摒棄與拋開；kaitavaḥ—出於欺騙、世俗野心或解脫慾望的動機；atra—在此（此經典中）；paramaḥ—至高無上且純粹的；nirmatsarāṇām—完全沒有嫉妒之心的；satām—高尚、純潔之靈魂的；vedyam—可理解且可知曉的；vāstavam—真實且永恆的；atra—在此；vastu—至尊實體；śivadam—賜予至高吉祥與恩典的；tāpa-traya-unmūlanam—根除存在的三重苦難；śrīmad-bhāgavate—在光榮的《室利瑪德·薄伽梵往世書》中；mahā-muni-kṛte—由尊貴的大仙人維亞薩 (Maharṣi Vedavyāsa) 編纂；kim vā—還有什麼需要；paraiḥ—其他經典；īśvaraḥ—至尊主；sadyaḥ—立刻；hṛdi—在心中；avarudhyate—被愛意地束縛並證悟；atra—在此；kṛtibhiḥ—由虔誠與奉獻的靈魂；śuśrūṣubhiḥ—由那些渴望以敬意聆聽的人；tat-kṣaṇāt—那一刻。
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—純粹的靈性正法；projjhita—完全摒棄與拋開；kaitavaḥ—出於欺騙、世俗野心或解脫慾望的動機；atra—在此（此經典中）；paramaḥ—至高無上且純粹的；nirmatsarāṇām—完全沒有嫉妒之心的；satām—高尚、純潔之靈魂的；vedyam—可理解且可知曉的；vāstavam—真實且永恆的；atra—在此；vastu—至尊實體；śivadam—賜予至高吉祥與恩典的；tāpa-traya-unmūlanam—根除存在的三重苦難；śrīmad-bhāgavate—在光榮的《室利瑪德·薄伽梵往世書》中；mahā-muni-kṛte—由尊貴的大仙人維亞薩 (Maharṣi Vedavyāsa) 編纂；kim vā—還有什麼需要；paraiḥ—其他經典；īśvaraḥ—至尊主；sadyaḥ—立刻；hṛdi—在心中；avarudhyate—被愛意地束縛並證悟；atra—在此；kṛtibhiḥ—由虔誠與奉獻的靈魂；śuśrūṣubhiḥ—由那些渴望以敬意聆聽的人；tat-kṣaṇāt—那一刻。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           此光榮的《室利瑪德·薄伽梵往世書》(Śrīmad-Bhāgavatam) 完全摒棄一切自私、欺騙和追求回報的動機，宣揚至高無上、純潔無瑕的靈性正法。這永恆的真理是為那些純潔無私、完全沒有嫉妒之心的聖潔靈魂而設。其中揭示了賜予絕對吉祥並永久根除物質存在三重苦難的終極實相。此書由尊貴的大仙人維亞薩 在其靈性證悟的巔峰時期編纂而成，還有什麼其他經典是必需的呢？當一個真誠的靈魂以愛與敬意聆聽這神聖的訊息時，至尊主便會在那一刻被愛意地束縛並在心中被證悟。
         </p>
       </div>
@@ -474,7 +554,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +564,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,19 +573,21 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        nigama-kalpa-taroḥ—所有吠陀智慧的如意樹；galitam phalam—完全成熟的甜美果實；śuka-mukhāt—從解脫聖者室利·蘇卡戴瓦 (Śrī Śukadeva) 的聖口中；amṛta-drava-saṁyutam—飽含不朽甘露與神聖之愛的液體；pibata—深飲並品味；bhāgavatam—《薄伽梵往世書》的甘露；rasam—靈性情感的精髓；ālayam—直至解脫，或不間斷地；muhuḥ—一次又一次；aho—噢！；rasikāḥ—神聖甘露的鑑賞家；bhuvi—在此地球上；bhāvukāḥ—深思熟慮且虔誠的靈魂。
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—所有吠陀智慧的如意樹；galitam phalam—完全成熟的甜美果實；śuka-mukhāt—從解脫聖者室利·蘇卡戴瓦 (Śrī Śukadeva) 的聖口中；amṛta-drava-saṁyutam—飽含不朽甘露與神聖之愛的液體；pibata—深飲並品味；bhāgavatam—《薄伽梵往世書》的甘露；rasam—靈性情感的精髓；ālayam—直至解脫，或不間斷地；muhuḥ—一次又一次；aho—噢！；rasikāḥ—神聖甘露的鑑賞家；bhuvi—在此地球上；bhāvukāḥ—深思熟慮且虔誠的靈魂。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           噢，神聖甘露的鑑賞家們，噢，世間深思熟慮且虔誠的靈魂們，請深飲並不間斷地品味《室利瑪德·薄伽梵往世書》 的甜美甘露！它是從吠陀如意樹上墜落的完全成熟的果實。它從崇高聖者室利·蘇卡戴瓦 的聖口中流出，因此被賦予了更為超然的甜美，洋溢著對薄伽梵 純粹之愛的不朽瓊漿。
         </p>
       </div>
@@ -526,7 +608,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +618,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +627,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        naimiṣe—在神聖的尼密沙森林中；animiṣa-kṣetre—在那受神聖化、永遠為不眠不休的維施努 (Viṣṇu) 主所珍愛的領域；ṛṣayaḥ—尊貴的聖哲們；śaunaka-ādayaḥ—以庫拉帕提·肖納卡 為首；satram—一場盛大的祭祀儀式；svargāya lokāya—為了所有世界的靈性福祉與提升；sahasra-samam—持續一千年；āsata—承擔並舉行。
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—在神聖的尼密沙森林中；animiṣa-kṣetre—在那受神聖化、永遠為不眠不休的維施努 (Viṣṇu) 主所珍愛的領域；ṛṣayaḥ—尊貴的聖哲們；śaunaka-ādayaḥ—以庫拉帕提·肖納卡 為首；satram—一場盛大的祭祀儀式；svargāya lokāya—為了所有世界的靈性福祉與提升；sahasra-samam—持續一千年；āsata—承擔並舉行。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           曾有一次，在神聖的尼密沙森林 中——那是一個受神聖化、永遠為不眠不休的維施努 主所珍愛的領域——以庫拉帕提·肖納卡 為首的偉大聖哲們聚集一堂，舉行了一場為期千年的盛大祭祀，旨在為所有世界的靈性福祉與提升而奉獻。
         </p>
       </div>
@@ -578,7 +662,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +672,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,20 +681,22 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        te—他們（聖哲們）；ekadā—一天早上；tu—然後；munayaḥ—聖哲們；prātaḥ—黎明時分；huta-huta-agnayaḥ—已虔誠地完成向神聖祭火的供奉；sat-kṛtam—熱情且恭敬地款待；sūtam—室利拉·蘇塔·哥斯瓦米；āsīnam—舒適地坐於榮譽高座上；papracchuḥ—詢問；idam—此；ādarāt—以深切的敬意與謙卑。
+        <div class="verse-synonyms-body text-stone-700">
+          te—他們（聖哲們）；ekadā—一天早上；tu—然後；munayaḥ—聖哲們；prātaḥ—黎明時分；huta-huta-agnayaḥ—已虔誠地完成向神聖祭火的供奉；sat-kṛtam—熱情且恭敬地款待；sūtam—室利拉·蘇塔·哥斯瓦米；āsīnam—舒適地坐於榮譽高座上；papracchuḥ—詢問；idam—此；ādarāt—以深切的敬意與謙卑。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
-          一天早上，聖哲們虔誠地完成了向神聖祭火的供奉後，他們為博學的室利拉·蘇塔·哥斯瓦米 獻上榮譽高座，並以謙卑與敬意之心，向他深切地詢問。
+        <p class="translation-body font-normal sm:font-medium">
+          一天早上，聖哲們虔誠地完成了向神聖祭火的供奉後，他們為博學的室利拉·蘇塔·哥斯瓦米 獻上榮譽高座，並以謙卑與敬意之心，向他深切地說道。
         </p>
       </div>
 
@@ -630,7 +716,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +727,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +737,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        ṛṣayaḥ ūcuḥ—尊貴的聖哲們說；tvayā—由您；khalu—確實；purāṇāni—所有古老的聖典《往世書》；sa-itihāsāni—連同神聖的史詩與歷史；ca—以及；anagha—噢，無罪且純潔者；ākhyātāni—忠實地闡述；api—也；adhītāni—勤奮地學習與實踐；dharma-śāstrāṇi—永恆的正法典籍；yāni—哪些；uta—此外。
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—尊貴的聖哲們說；tvayā—由您；khalu—確實；purāṇāni—所有古老的聖典《往世書》；sa-itihāsāni—連同神聖的史詩與歷史；ca—以及；anagha—噢，無罪且純潔者；ākhyātāni—忠實地闡述；api—也；adhītāni—勤奮地學習與實踐；dharma-śāstrāṇi—永恆的正法典籍；yāni—哪些；uta—此外。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           聖哲們說：噢，無罪且受人尊敬的蘇塔，您已忠實地學習、實踐並闡述了所有神聖的《往世書》、古老的史詩以及永恆的正法典籍。
         </p>
       </div>
@@ -684,7 +772,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +782,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,20 +791,22 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        yāni—哪些；veda-vidām—精通神聖吠陀知識者；śreṣṭhaḥ—最傑出的；bhagavān—尊貴的；bādarāyaṇaḥ—大仙人維亞薩；anye—其他；ca—以及；munayaḥ—開悟的聖哲；sūta—噢，蘇塔；parāvara-vidaḥ—那些理解可見世界與最高靈性實相者；viduḥ—知曉。
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—哪些；veda-vidām—精通神聖吠陀知識者；śreṣṭhaḥ—最傑出的；bhagavān—尊貴的；bādarāyaṇaḥ—大仙人維亞薩；anye—其他；ca—以及；munayaḥ—開悟的聖哲；sūta—噢，蘇塔；parāvara-vidaḥ—那些理解可見世界與最高靈性實相者；viduḥ—知曉。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
-          您完全通曉所有吠陀先知中最傑出的尊貴大仙人巴達拉亞納·維亞薩 (Bhagavān Bādarāyaṇa Vyāsa) 所知的一切，以及其他開悟聖哲們的深奧智慧，他們通曉可見世界與最高的靈性實相。
+        <p class="translation-body font-normal sm:font-medium">
+          您完全通曉所有吠陀先知中最傑出的尊貴大仙人巴達拉亞納·維亞薩 (Bādarāyaṇa Vyāsa) 所知的一切，以及其他開悟聖哲們的深奧智慧，他們通曉可見世界與最高的靈性實相。
         </p>
       </div>
 
@@ -736,7 +826,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +836,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +845,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        vettha—您知曉；tvam—您；saumya—噢，溫和而仁慈的聖哲；tat sarvam—所有那些深奧的真理；tattvataḥ—真實地，在其最內在的本質上；tat-anugrahāt—藉由您上師的恩典與祝福；brūyuḥ—他們自然會傳授；snigdhasya—對於一個充滿愛心、真誠且純潔的；śiṣyasya—門徒；guravaḥ—慈愛的靈性上師；guhyam—機密且秘密的證悟；api—甚至；uta—確實。
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—您知曉；tvam—您；saumya—噢，溫和而仁慈的聖哲；tat sarvam—所有那些深奧的真理；tattvataḥ—真實地，在其最內在的本質上；tat-anugrahāt—藉由您上師的恩典與祝福；brūyuḥ—他們自然會傳授；snigdhasya—對於一個充滿愛心、真誠且純潔的；śiṣyasya—門徒；guravaḥ—慈愛的靈性上師；guhyam—機密且秘密的證悟；api—甚至；uta—確實。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           噢，溫和而仁慈的聖哲，您確實藉由您上師的恩典，知曉所有這些深奧真理的最內在精髓。因為慈愛的靈性導師自然會將他們最保守、最機密的證悟，揭示給一位虔誠且純潔的門徒。
         </p>
       </div>
@@ -788,7 +880,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +890,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +899,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        tatra tatra—在每一部神聖經典中；añjasā—清晰且確鑿地；āyuṣman—噢，蒙受長壽祝福者；bhavatā—由您本人；yat—哪些；viniścitam—確鑿無疑地確定；puṁsām—對於全人類；ekāntataḥ—絕對、無條件的；śreyaḥ—至高靈性福祉；tat—那；naḥ—給我們；śaṁsitum arhasi—您應當慈悲地揭示。
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—在每一部神聖經典中；añjasā—清晰且確鑿地；āyuṣman—噢，蒙受長壽祝福者；bhavatā—由您本人；yat—哪些；viniścitam—確鑿無疑地確定；puṁsām—對於全人類；ekāntataḥ—絕對、無條件的；śreyaḥ—至高靈性福祉；tat—那；naḥ—給我們；śaṁsitum arhasi—您應當慈悲地揭示。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           因此，噢，蒙受長壽祝福的尊者，我們懇切祈求您，將您在所有神聖經典中確鑿無疑地確定為人類靈魂的終極、無條件的福祉 (śreyas) 清晰地揭示給我們。
         </p>
       </div>
@@ -840,7 +934,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +944,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,19 +953,21 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        prāyeṇa—大多；alpa-āyuṣaḥ—壽命短暫的；sabhya—噢，高貴的聖哲；kalau—在此伽梨時代 (Kali Yuga)；asmin—在此；yuge—時代；janāḥ—人們；mandāḥ—遲鈍且對靈性生活不抱期望的；sumanda-matayaḥ—思想被誤導且混亂的；manda-bhāgyāḥ—靈性上不幸的；hi—確實；upadrutāḥ—不斷受到焦慮與困擾的折磨。
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—大多；alpa-āyuṣaḥ—壽命短暫的；sabhya—噢，高貴的聖哲；kalau—在此伽梨時代 (Kali Yuga)；asmin—在此；yuge—時代；janāḥ—人們；mandāḥ—遲鈍且對靈性生活不抱期望的；sumanda-matayaḥ—思想被誤導且混亂的；manda-bhāgyāḥ—靈性上不幸的；hi—確實；upadrutāḥ—不斷受到焦慮與困擾的折磨。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           噢，高貴的聖哲，在此伽梨時代，人類的壽命大多短暫。人們天性浮躁，對靈性生活遲鈍，容易被誤導，命運不濟，並不斷受到焦慮與苦難的折磨。
         </p>
       </div>
@@ -892,7 +988,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +999,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1010,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        bhūrīṇi—無數的；bhūri-karmāṇi—規定多種職責的；śrotavyāni—應當學習與聆聽的；vibhāgaśaḥ—透過系統的劃分；ataḥ—因此；sādho—噢，有德且聖潔的聖哲；atra—在這些教誨中；yat—哪些；sāram—純粹的精髓；samuddhṛtya—提煉出；manīṣayā—藉由您明智的智慧；brūhi—請說；bhadrāya—為了吉祥的福祉；bhūtānām—所有眾生；yena—藉此；ātmā—靈魂；samprasīdati—變得完全寧靜、喜悅與滿足。
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—無數的；bhūri-karmāṇi—規定多種職責的；śrotavyāni—應當學習與聆聽的；vibhāgaśaḥ—透過系統的劃分；ataḥ—因此；sādho—噢，有德且聖潔的聖哲；atra—在這些教誨中；yat—哪些；sāram—純粹的精髓；samuddhṛtya—提煉出；manīṣayā—藉由您明智的智慧；brūhi—請說；bhadrāya—為了吉祥的福祉；bhūtānām—所有眾生；yena—藉此；ātmā—靈魂；samprasīdati—變得完全寧靜、喜悅與滿足。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           經典浩瀚，規定了多種難以理解和實踐的職責。因此，噢，有德之士，請您以明智的智慧，為所有眾生的吉祥福祉提煉出所有教誨的精髓，以便靈魂能獲得完全的寧靜與滿足。
         </p>
       </div>
@@ -947,7 +1045,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1055,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1064,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        sūta—噢，蘇塔 (Sūta)；jānāsi—您知曉；bhadram te—願一切吉祥降臨於您；bhagavān—至尊主；sātvatām patiḥ—奉獻者的主宰與保護者；devakyām—在提婆吉 (Devakī) 母親的子宮中；vasudevasya—從瓦蘇戴瓦 (Vasudeva)；jātaḥ—降生；yasya—祂的；cikīrṣayā—以神聖的旨意來成就。
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—噢，蘇塔 (Sūta)；jānāsi—您知曉；bhadram te—願一切吉祥降臨於您；bhagavān—至尊主；sātvatām patiḥ—奉獻者的主宰與保護者；devakyām—在提婆吉 (Devakī) 母親的子宮中；vasudevasya—從瓦蘇戴瓦 (Vasudeva)；jātaḥ—降生；yasya—祂的；cikīrṣayā—以神聖的旨意來成就。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           噢，蘇塔！願一切吉祥降臨於您！您必定知曉至尊主 薄伽梵 室利·奎師那，這位奉獻者的主宰與保護者，是為了何等神聖的旨意，從瓦蘇戴瓦 經由提婆吉 母親的子宮降臨於世。
         </p>
       </div>
@@ -999,7 +1099,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1109,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1118,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        tat—那；naḥ—對我們；śuśrūṣamāṇānām—熱切渴望聆聽的；arhasi—您應當；aṅga—噢，親愛的聖者；anuvarṇitum—依序描述；yasya—祂的；avatāraḥ—神聖的降臨與化身；bhūtānām—所有眾生的；kṣemāya—為了靈性保護與繁榮；ca—以及；bhavāya—為了提升與解脫；ca—亦是。
+        <div class="verse-synonyms-body text-stone-700">
+          tat—那；naḥ—對我們；śuśrūṣamāṇānām—熱切渴望聆聽的；arhasi—您應當；aṅga—噢，親愛的聖者；anuvarṇitum—依序描述；yasya—祂的；avatāraḥ—神聖的降臨與化身；bhūtānām—所有眾生的；kṣemāya—為了靈性保護與繁榮；ca—以及；bhavāya—為了提升與解脫；ca—亦是。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           我們熱切渴望聆聽此事。因此，親愛的聖者，請您慈悲地為我們敘述祂神聖降臨的榮耀，這降臨純粹是為了所有眾生的保護、靈性提升以及最終的解脫。
         </p>
       </div>
@@ -1051,7 +1153,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1163,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1172,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        āpannaḥ—墮入；saṁsṛtim—生死輪迴的海洋；ghorām—可怖而令人恐懼的；yat-nāma—祂的聖名；vivaśaḥ—即使是無助地或無意中；gṛṇan—誦唸或唱誦；tataḥ—從那裡；sadyaḥ—立刻；vimucyeta—得以解脫與釋放；yat—祂；bibheti—顫抖恐懼；svayam—親自；bhayam—恐懼本身。
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—墮入；saṁsṛtim—生死輪迴的海洋；ghorām—可怖而令人恐懼的；yat-nāma—祂的聖名；vivaśaḥ—即使是無助地或無意中；gṛṇan—誦唸或唱誦；tataḥ—從那裡；sadyaḥ—立刻；vimucyeta—得以解脫與釋放；yat—祂；bibheti—顫抖恐懼；svayam—親自；bhayam—恐懼本身。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           一個被捲入可怖生死輪迴之海的靈魂，即使是無助地誦唸至尊主的聖名，也能立即獲得解脫——因為恐懼本身在祂面前也會顫抖。
         </p>
       </div>
@@ -1103,7 +1207,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1217,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1226,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        yat-pāda-saṁśrayāḥ—那些完全皈依於祂蓮花足下者；sūta—噢，蘇塔；munayaḥ—聖潔的奉獻者與聖哲；praśama-ayanāḥ—安住於崇高的靈性平和中；sadyaḥ—立刻；punanti—淨化；upaspṛṣṭāḥ—僅僅通過他們的聖潔接觸或存在；svardhunī-āpaḥ—天界聖河（恆河 (Gaṅgā)）的聖水；anusevayā—唯有經過持續的沐浴與服務之後。
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—那些完全皈依於祂蓮花足下者；sūta—噢，蘇塔；munayaḥ—聖潔的奉獻者與聖哲；praśama-ayanāḥ—安住於崇高的靈性平和中；sadyaḥ—立刻；punanti—淨化；upaspṛṣṭāḥ—僅僅通過他們的聖潔接觸或存在；svardhunī-āpaḥ—天界聖河（恆河 (Gaṅgā)）的聖水；anusevayā—唯有經過持續的沐浴與服務之後。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           噢，蘇塔！那些完全皈依於至尊主蓮花足下的聖潔奉獻者，僅僅是他們的臨在，就能立刻淨化人心；而天界恆河 的聖水，則需經過長時間的沐浴與服務方能淨化。
         </p>
       </div>
@@ -1155,7 +1261,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1271,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1280,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        kaḥ—誰；vā—確實；bhagavataḥ—至尊主的；tasya—祂的；puṇya-śloka-īḍya-karmaṇaḥ—其神聖事蹟被聖潔奉獻者以聖歌讚頌的；śuddhi-kāmaḥ—渴望靈性純潔者；na śṛṇuyāt—會厭倦聆聽；yaśaḥ—那淨化的聲譽；kali-mala-apaham—能消除卡利 (Kali) 時代一切不潔的。
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—誰；vā—確實；bhagavataḥ—至尊主的；tasya—祂的；puṇya-śloka-īḍya-karmaṇaḥ—其神聖事蹟被聖潔奉獻者以聖歌讚頌的；śuddhi-kāmaḥ—渴望靈性純潔者；na śṛṇuyāt—會厭倦聆聽；yaśaḥ—那淨化的聲譽；kali-mala-apaham—能消除卡利 (Kali) 時代一切不潔的。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           真正渴望靈性純潔之人，誰會厭倦聆聽至尊主那淨化一切的榮耀呢？祂的事蹟被最聖潔的靈魂所歌頌，祂的聖名能洗滌卡利 時代的一切不潔。
         </p>
       </div>
@@ -1207,7 +1315,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1325,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,20 +1334,22 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        tasya—祂的；karmāṇi—神聖的活動與逍遙時光；udārāṇi—慷慨而崇高的；parigītāni—被歌頌著愛；sūribhiḥ—由開悟的聖哲；brūhi—請敘述；naḥ—對我們；śraddadhānānām—以虔誠和奉獻之心聆聽的；līlayā—藉由祂神聖的遊戲意志；dadhataḥ—顯現；kalāḥ—祂的神聖化身與圓滿形相。
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—祂的；karmāṇi—神聖的活動與逍遙時光；udārāṇi—慷慨而崇高的；parigītāni—被歌頌著愛；sūribhiḥ—由開悟的聖哲；brūhi—請敘述；naḥ—對我們；śraddadhānānām—以虔誠和奉獻之心聆聽的；līlayā—藉由祂神聖的遊戲意志；dadhataḥ—顯現；kalāḥ—祂的神聖化身與圓滿形相。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
-          祂那崇高而慷慨的神聖事蹟，被開悟的聖哲們以愛歌頌。請您向我們這些以虔誠和 receptive 之心聆聽的人敘述，至尊主如何以祂神聖的遊戲意志顯現其神聖化身。
+        <p class="translation-body font-normal sm:font-medium">
+          祂那崇高而慷慨的神聖事蹟，被開悟的聖哲們以愛歌頌。請您向我們這些以虔誠和受持之心聆聽的人敘述，至尊主如何顯現祂的神聖化身。
         </p>
       </div>
 
@@ -1259,7 +1369,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1379,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,20 +1388,22 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        atha—現在；ākhyāhi—請講述；hareḥ—主室利·哈瑞 (Śrī Hari) 的；dhīman—噢，智慧而明辨的聖者；avatāra-kathāḥ—超然化身的故事；śubhāḥ—一切吉祥的；līlāḥ—神聖的逍ya遙時光；vidadhataḥ—表演；svairam—以祂至高無上的獨立意志；īśvarasya—至尊主宰的；ātma-māyayā—藉由祂自身的靈性與神聖能量。
+        <div class="verse-synonyms-body text-stone-700">
+          atha—現在；ākhyāhi—請講述；hareḥ—主室利·哈瑞 (Śrī Hari) 的；dhīman—噢，智慧而明辨的聖者；avatāra-kathāḥ—超然化身的故事；śubhāḥ—一切吉祥的；līlāḥ—神聖的逍ya遙時光；vidadhataḥ—表演；svairam—以祂至高無上的獨立意志；īśvarasya—至尊主宰的；ātma-māyayā—藉由祂自身的靈性與神聖能量。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
-          因此，噢，智慧的聖者，請您向我們講述主室利·哈瑞 超然化身的一切吉祥逍遙時光，至尊主藉由祂自身的靈性神聖能量，以其至高無上的獨立意志展現祂的神聖遊戲。
+        <p class="translation-body font-normal sm:font-medium">
+          因此，噢，智慧的聖者，請您向我們講述主室利·哈瑞 超然化身的一切吉祥逍遙時光，至尊主藉由祂自身的靈性神聖能量展現祂的神聖遊戲。
         </p>
       </div>
 
@@ -1311,7 +1423,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1433,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1442,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        vayam—我們；tu—確實；na vitṛpyāmaḥ—永不感到滿足；uttama-śloka-vikrame—聆聽至尊主那被精選神聖讚歌所讚頌的英雄而奇妙的逍遙時光；yat—那；śṛṇvatām—對於那些持續聆聽者；rasa-jñānām—懂得欣賞靈性甘露者；svādu svādu—越來越甜美；pade pade—在每一步。
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—我們；tu—確實；na vitṛpyāmaḥ—永不感到滿足；uttama-śloka-vikrame—聆聽至尊主那被精選神聖讚歌所讚頌的英雄而奇妙的逍遙時光；yat—那；śṛṇvatām—對於那些持續聆聽者；rasa-jñānām—懂得欣賞靈性甘露者；svādu svādu—越來越甜美；pade pade—在每一步。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           我們永遠無法滿足於聆聽至尊主那被最高神聖讚歌所歌頌的崇高而奇妙的逍遙時光。對於那些懂得欣賞靈性甘露的人來說，每聽一句，在每一步都品嚐到越來越甜美、越來越新鮮的滋味！
         </p>
       </div>
@@ -1363,7 +1477,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1487,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1496,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        kṛtavān—執行；atha—然後；karmāṇi—事蹟；saha rāmeṇa—與主巴拉茹阿瑪 (Balarāma) 一同；keśavaḥ—主凱薩瓦 (Keśava)（室利·奎師那）；ati-martyāni—超越所有凡人能力；bhagavān—至尊主；gūḍhaḥ—隱藏祂的神性；kapaṭa-mānuṣaḥ—偽裝成人類形相。
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—執行；atha—然後；karmāṇi—事蹟；saha rāmeṇa—與主巴拉茹阿瑪 (Balarāma) 一同；keśavaḥ—主凱薩瓦 (Keśava)（室利·奎師那）；ati-martyāni—超越所有凡人能力；bhagavān—至尊主；gūḍhaḥ—隱藏祂的神性；kapaṭa-mānuṣaḥ—偽裝成人類形相。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           至尊主凱薩瓦 隱藏了祂至高無上的神性，偽裝成人類，與主巴拉茹阿瑪 一同，行使了遠超凡人能力的神奇事蹟。
         </p>
       </div>
@@ -1415,7 +1531,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1541,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1550,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        kalim—卡利 時代；āgatam—已到來；ājñāya—深知；kṣetre—在這神聖的聖地；asmin—在這；vaiṣṇave—獻給主維施努 的聖地；vayam—我們；āsīnāḥ—聚集而坐；dīrgha-satreṇa—在這漫長的祭祀儀式中；kathāyām—在神聖逍遙時光的討論中；sa-kṣaṇāḥ—有幸獲得閒暇與黃金機會；hareḥ—主室利·哈瑞 的。
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—卡利 時代；āgatam—已到來；ājñāya—深知；kṣetre—在這神聖的聖地；asmin—在這；vaiṣṇave—獻給主維施努 的聖地；vayam—我們；āsīnāḥ—聚集而坐；dīrgha-satreṇa—在這漫長的祭祀儀式中；kathāyām—在神聖逍遙時光的討論中；sa-kṣaṇāḥ—有幸獲得閒暇與黃金機會；hareḥ—主室利·哈瑞 的。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           深知黑暗的卡利 時代已然降臨，我們聚集在這獻給主維施努 的神聖聖地，舉行這漫長的祭祀，並認為自己有幸獲得這寶貴的時光，將心靈沉浸於室利·哈瑞 的神聖榮耀之中。
         </p>
       </div>
@@ -1467,7 +1585,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1595,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1604,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        tvam—您；naḥ—對我們；sandarśitaḥ—被引導到我們面前；dhātrā—由神聖天意；dustaram—最難以跨越的；nistitīrṣatām—渴望克服的；kalim—卡利 時代；sattva-haram—它剝奪了人類的善良、美德和靈性之光；puṁsām—人類的；karṇa-dhāraḥ—一位熟練的舵手/船長；iva—如同；arṇavam—浩瀚而危險的海洋。
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—您；naḥ—對我們；sandarśitaḥ—被引導到我們面前；dhātrā—由神聖天意；dustaram—最難以跨越的；nistitīrṣatām—渴望克服的；kalim—卡利 時代；sattva-haram—它剝奪了人類的善良、美德和靈性之光；puṁsām—人類的；karṇa-dhāraḥ—一位熟練的舵手/船長；iva—如同；arṇavam—浩瀚而危險的海洋。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           我們相信，神聖天意將您帶到我們面前，如同將一位熟練的舵手引導給那些渴望穿越卡利 時代這片危險而洶湧海洋的人們——這個時代剝奪了人類的善良、美德和靈性之光。
         </p>
       </div>
@@ -1519,7 +1639,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1649,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,20 +1658,22 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           詞義:
         </span>
-        brūhi—請告訴我們；yoga-īśvare—當所有瑜伽的至尊主宰；kṛṣṇe—室利·奎師那；brahmaṇye—神聖智慧與虔誠的保護者；dharma-varmaṇi—達爾瑪 的神聖盾牌；svām kāṣṭhām—回到祂自己的永恆居所；adhunā—現在；apete—已離去；dharmaḥ—正法與達爾瑪；kam—誰的；śaraṇam—庇護；gataḥ—已去。
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—請告訴我們；yoga-īśvare—當所有瑜伽的至尊主宰；kṛṣṇe—室利·奎師那；brahmaṇye—神聖智慧與虔誠的保護者；dharma-varmaṇi—達爾瑪 的神聖盾牌；svām kāṣṭhām—回到祂自己的永恆居所；adhunā—現在；apete—已離去；dharmaḥ—正法與達爾瑪；kam—誰的；śaraṇam—庇護；gataḥ—已去。
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           譯文:
         </span>
-        <p class="font-medium text-stone-800">
-          請告訴我們，噢，智者：既然室利·奎師那，這位所有瑜伽的至尊主宰、神聖智慧與虔誠的保護者、達爾瑪 的神聖盾牌，如今已返回祂自己的永恆居所，那麼達爾瑪 的原則現在又歸於誰的庇護之下呢？
+        <p class="translation-body font-normal sm:font-medium">
+          請告訴我們，噢，智者：既然室利·奎師那，這位所有瑜伽的至尊主宰、達爾瑪 的神聖盾牌，如今已返回祂自己的永恆居所，那麼達爾瑪 的原則現在又歸於誰的庇護之下呢？
         </p>
       </div>
 
@@ -1576,11 +1698,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_zh.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>下一章</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

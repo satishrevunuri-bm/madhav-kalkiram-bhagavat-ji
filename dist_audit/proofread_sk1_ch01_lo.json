@@ -1,0 +1,27 @@
+{
+  "language": "Lao",
+  "lang_code": "lo",
+  "score": 75,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally reverent and flows well, but contains a few critical semantic errors and a mandatory omission.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "ການສະເດັດມາຂອງ ພຣະສີ ກຣິສະນະ (Śrī Kṛṣṇa) ຜູ້ຊົງລິດທິເດດ",
+      "fix": "ການສະເດັດມາອັນລໍ້າເລີດຂອງ ພຣະສີ ກຣິສະນະ (Śrī Kṛṣṇa)",
+      "short_note": "Better 'transcendental advent'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ພຣະທຳອັນສູງສຸດຂອງພຣະອົງ",
+      "fix": "ພຣະນິເວດອັນສູງສຸດຂອງພຣະອົງ",
+      "short_note": "Mistranslation of 'supreme realm'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "ພວກເຮົາພິຈາລະນາເຖິງຄວາມຈິງສູງສຸດ ນັ້ນ.",
+      "fix": "ພວກເຮົາພິຈາລະນາເຖິງຄວາມຈິງສູງສຸດ (Sākṣāt Parabrahma) ນັ້ນ.",
+      "short_note": "Missing mandatory IAST"
+    }
+  ]
+}

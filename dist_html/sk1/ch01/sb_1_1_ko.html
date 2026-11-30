@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,56 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ 칸토 1 · 창조 (아디카라-릴라)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        슈리마드 바가바타 마하푸라나
+      </h2>
+      
+      <div class="text-xs sm:text-sm font-semibold text-amber-800/80 tracking-wider font-title mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </div>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ 칸토 1 · 창조
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         제1장 · 23개 슐로카
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      제1장: 현자들의 질문
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      현자들의 질문
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>장 개요</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         신성하고 초월적인 나이미샤라냐 (Naimiṣāraṇya) 숲에서, 쿨라파티 샤우나카 (Śaunaka)를 필두로 한 존경받는 현자들이 우주적 복지를 위한 천 년 희생제를 거행합니다. 그들은 존경하는 스릴라 수타 고스와미 (Śrīla Sūta Gosvāmī)를 깊은 존경심으로 맞이하며, 인류의 궁극적인 운명, 모든 계시된 경전의 본질, 스리 크리슈나 (Śrī Kṛṣṇa)의 초월적 강림의 지고한 목적, 그리고 주님께서 그분의 지고한 영역으로 돌아가신 후 다르마 (Dharma)의 영원한 피난처에 관한 여섯 가지 근본적인 철학적 질문을 던집니다.
       </p>
     </div>
@@ -365,7 +440,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +453,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,19 +463,21 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        om—오 지고한 절대자여; namaḥ—경건한 절과 겸허한 항복; bhagavate—바가반(Bhagavān), 모든 것을 사랑하시는 지고한 주님께; vāsudevāya—스리 바수데바(Śrī Vāsudeva) (모든 창조물의 내재하는 영혼이신 스리 크리슈나)께; janma-ādi—창조, 유지, 소멸; asya—이 우주적 세계의; yataḥ—그분으로부터; anvayāt—직접적으로 (의식적인 근원으로서); itarataḥ—간접적으로 (우주적 원리를 통해); ca—그리고; artheṣu—모든 현현된 실재 속에서; abhijñaḥ—항상 전지하고 인식하는; svarāṭ—완전히 자광명하고 독립적인; tene—계시하셨습니다; brahma—신성한 베다(Veda) 지혜; hṛdā—마음을 통해; yaḥ—누구; ādi-kavaye—브라흐마(Brahmā)께; muhyanti—혼란스러워합니다; yat—그분에 관하여; sūrayaḥ—위대한 선지자들과 천상의 존재들; tejaḥ-vāri-mṛdām—불(빛), 물, 흙의; yathā—마치 ~처럼; vinimayaḥ—상호 중첩과 환상 (사막 모래 위의 신기루나 물로 착각되는 윤기 나는 수정 바닥처럼); yatra—그 안에서; tri-sargaḥ—물질적 양태의 삼중 우주 창조; amṛṣā—일시적이지만 실재처럼 보입니다; dhāmnā—그분의 초월적 거처와 신성한 영광에 의해; svena—그분 자신의; sadā—영원히; nirasta-kuhakam—모든 환상을 영원히 소멸시키는; satyam param—지고한 진리 (사크삿 파라브라흐마); dhīmahi—저희는 명상합니다.
+        <div class="verse-synonyms-body text-stone-700">
+          om—오 지고한 절대자여; namaḥ—경건한 절과 겸허한 항복; bhagavate—바가반(Bhagavān), 모든 것을 사랑하시는 지고한 주님께; vāsudevāya—스리 바수데바(Śrī Vāsudeva) (모든 창조물의 내재하는 영혼이신 스리 크리슈나)께; janma-ādi—창조, 유지, 소멸; asya—이 우주적 세계의; yataḥ—그분으로부터; anvayāt—직접적으로 (의식적인 근원으로서); itarataḥ—간접적으로 (우주적 원리를 통해); ca—그리고; artheṣu—모든 현현된 실재 속에서; abhijñaḥ—항상 전지하고 인식하는; svarāṭ—완전히 자광명하고 독립적인; tene—계시하셨습니다; brahma—신성한 베다(Veda) 지혜; hṛdā—마음을 통해; yaḥ—누구; ādi-kavaye—브라흐마(Brahmā)께; muhyanti—혼란스러워합니다; yat—그분에 관하여; sūrayaḥ—위대한 선지자들과 천상의 존재들; tejaḥ-vāri-mṛdām—불(빛), 물, 흙의; yathā—마치 ~처럼; vinimayaḥ—상호 중첩과 환상 (사막 모래 위의 신기루나 물로 착각되는 윤기 나는 수정 바닥처럼); yatra—그 안에서; tri-sargaḥ—물질적 양태의 삼중 우주 창조; amṛṣā—일시적이지만 실재처럼 보입니다; dhāmnā—그분의 초월적 거처와 신성한 영광에 의해; svena—그분 자신의; sadā—영원히; nirasta-kuhakam—모든 환상을 영원히 소멸시키는; satyam param—지고한 진리 (사크삿 파라브라흐마); dhīmahi—저희는 명상합니다.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           옴(Oṁ). 저희는 깊은 경외심과 헌신으로 바가반 스리 바수데바께 겸허히 경배를 올립니다. 저희는 이 현현된 우주의 창조, 유지, 소멸이 비롯되는 근원적인 원천이신 그 지고한 초월적 진리를 명상합니다. 그분은 존재하는 모든 것을 직접적으로나 간접적으로 인식하시며, 항상 스스로 빛나고 완전히 독립적이십니다. 그분은 마음을 통해 브라흐마께 신성한 베다 지혜를 계시하셨으니—이는 가장 현명한 선지자들과 천상의 존재들조차 혼란스럽게 하는 신비입니다. 빛, 물, 흙이 서로 착각을 일으키듯—사막 모래 위에서 아른거리는 신기루나 물로 착각되는 윤기 나는 수정 바닥처럼—이 삼중 물질 창조 또한 그분의 신성한 현존과 실재에 의해서만 실재처럼 보입니다. 그분의 자광명한 초월적 거처에 영원히 자리하시며, 모든 우주적 환상을 영원히 소멸시키시는—사크삿 파라브라흐마(Sākṣāt Parabrahma)이신 그 지고한 진리를 저희는 명상합니다.
         </p>
       </div>
@@ -420,7 +498,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +510,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,19 +519,21 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        dharmaḥ—순수한 영적 다르마; projjhita—완전히 거부되고 버려진; kaitavaḥ—기만, 세속적 야망, 또는 해탈에 대한 욕망에 의해 동기 부여된; atra—여기 (이 경전에서); paramaḥ—지고하고 순수한; nirmatsarāṇām—질투심이 전혀 없는 자들의; satām—고귀하고 순수한 마음을 가진 영혼들의; vedyam—이해할 수 있고 알 수 있는; vāstavam—실재하고 영원한; atra—여기; vastu—지고한 실체; śivadam—지고한 상서로움과 은총을 베푸는; tāpa-traya-unmūlanam—존재의 삼중 고통을 뿌리 뽑는; śrīmad-bhāgavate—영광스러운 스리마드 바가바탐 마하푸라나에서; mahā-muni-kṛte—존경하는 마하리쉬 베다비야사 (Maharṣi Vedavyāsa)에 의해 편찬된; kim vā—무슨 필요가 있는가; paraiḥ—다른 경전들과; īśvaraḥ—지고한 주님; sadyaḥ—즉시; hṛdi—마음속에; avarudhyate—사랑스럽게 묶이고 깨달아진다; atra—여기서; kṛtibhiḥ—경건하고 헌신적인 영혼들에 의해; śuśrūṣubhiḥ—경외심으로 듣기를 열망하는 자들에 의해; tat-kṣaṇāt—바로 그 순간.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—순수한 영적 다르마; projjhita—완전히 거부되고 버려진; kaitavaḥ—기만, 세속적 야망, 또는 해탈에 대한 욕망에 의해 동기 부여된; atra—여기 (이 경전에서); paramaḥ—지고하고 순수한; nirmatsarāṇām—질투심이 전혀 없는 자들의; satām—고귀하고 순수한 마음을 가진 영혼들의; vedyam—이해할 수 있고 알 수 있는; vāstavam—실재하고 영원한; atra—여기; vastu—지고한 실체; śivadam—지고한 상서로움과 은총을 베푸는; tāpa-traya-unmūlanam—존재의 삼중 고통을 뿌리 뽑는; śrīmad-bhāgavate—영광스러운 스리마드 바가바탐 마하푸라나에서; mahā-muni-kṛte—존경하는 마하리쉬 베다비야사 (Maharṣi Vedavyāsa)에 의해 편찬된; kim vā—무슨 필요가 있는가; paraiḥ—다른 경전들과; īśvaraḥ—지고한 주님; sadyaḥ—즉시; hṛdi—마음속에; avarudhyate—사랑스럽게 묶이고 깨달아진다; atra—여기서; kṛtibhiḥ—경건하고 헌신적인 영혼들에 의해; śuśrūṣubhiḥ—경외심으로 듣기를 열망하는 자들에 의해; tat-kṣaṇāt—바로 그 순간.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           모든 이기적이고 기만적이며 보상을 추구하는 동기를 완전히 버리고, 이 영광스러운 스리마드-바가바탐 (Śrīmad-Bhāgavatam)은 지고하고 흠 없는 영적 다르마를 선포합니다. 이 영원한 진리는 질투심에서 완전히 벗어난 순수한 마음을 가진 성스러운 영혼들을 위한 것입니다. 여기에는 절대적인 상서로움을 부여하고 물질적 존재의 삼중 고통을 영구히 뿌리 뽑는 궁극적인 실재가 계시되어 있습니다. 존경하는 마하리쉬 베다비야사가 그의 영적 깨달음의 정점에서 편찬한 이 경전이 있는데, 다른 어떤 경전이 더 필요하겠습니까? 진실한 영혼이 사랑스러운 경외심으로 이 신성한 메시지를 듣는 바로 그 순간, 지고한 주님께서는 마음속에 애정 어린 속박으로 묶여 깨달아지십니다.
         </p>
       </div>
@@ -474,7 +554,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +564,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,19 +573,21 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        nigama-kalpa-taroḥ—모든 베다 지혜의 소원 성취 나무의; galitam phalam—완전히 익은 달콤한 과일; śuka-mukhāt—해탈한 현자 스리 슈카데바 (Śrī Śukadeva)의 성스러운 입술로부터; amṛta-drava-saṁyutam—불멸과 신성한 사랑의 감로액으로 가득 찬; pibata—깊이 마시고 음미하라; bhāgavatam—바가바탐의 감로; rasam—영적 감정의 정수; ālayam—해탈할 때까지, 또는 끊임없이; muhuḥ—반복해서; aho—오!; rasikāḥ—신성한 감로의 감식가들; bhuvi—이 땅 위에서; bhāvukāḥ—사려 깊고 헌신적인 영혼들.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—모든 베다 지혜의 소원 성취 나무의; galitam phalam—완전히 익은 달콤한 과일; śuka-mukhāt—해탈한 현자 스리 슈카데바 (Śrī Śukadeva)의 성스러운 입술로부터; amṛta-drava-saṁyutam—불멸과 신성한 사랑의 감로액으로 가득 찬; pibata—깊이 마시고 음미하라; bhāgavatam—바가바탐의 감로; rasam—영적 감정의 정수; ālayam—해탈할 때까지, 또는 끊임없이; muhuḥ—반복해서; aho—오!; rasikāḥ—신성한 감로의 감식가들; bhuvi—이 땅 위에서; bhāvukāḥ—사려 깊고 헌신적인 영혼들.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           오, 신성한 감로의 감식가들이여, 오, 이 땅 위의 사려 깊고 헌신적인 영혼들이여, 스리마드-바가바탐의 달콤한 감로를 깊이, 그리고 끊임없이 마시십시오! 이것은 베다의 소원 성취 나무에서 떨어진 완전히 익은 과일입니다. 고귀한 현자 스리 슈카데바의 성스러운 입술에서 흘러나와, 바가반에 대한 순수한 사랑의 불멸의 영약으로 넘쳐흐르는 더욱 위대한 초월적 달콤함으로 가득 차게 되었습니다.
         </p>
       </div>
@@ -526,7 +608,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +618,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +627,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        naimiṣe—나이미샤라냐의 신성한 숲에서; animiṣa-kṣetre—밤낮없이 깨어 지켜보시는 비슈누 (Viṣṇu) 주님께 항상 소중한 그 성스러운 영역에서; ṛṣayaḥ—존경받는 현자들; śaunaka-ādayaḥ—쿨라파티 샤우나카 (Kulapati Śaunaka)를 필두로 한; satram—성대한 희생 의식; svargāya lokāya—모든 세계의 영적 복지와 고양을 위해; sahasra-samam—천 년 동안 지속되는; āsata—착수하고 거행했다.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—나이미샤라냐의 신성한 숲에서; animiṣa-kṣetre—밤낮없이 깨어 지켜보시는 비슈누 (Viṣṇu) 주님께 항상 소중한 그 성스러운 영역에서; ṛṣayaḥ—존경받는 현자들; śaunaka-ādayaḥ—쿨라파티 샤우나카 (Kulapati Śaunaka)를 필두로 한; satram—성대한 희생 의식; svargāya lokāya—모든 세계의 영적 복지와 고양을 위해; sahasra-samam—천 년 동안 지속되는; āsata—착수하고 거행했다.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           옛날, 밤낮없이 깨어 지켜보시는 비슈누 주님께 항상 소중한 성스러운 영역인 나이미샤라냐의 신성한 숲에서, 쿨라파티 샤우나카를 필두로 한 위대한 현자들이 모든 세계의 영적 복지와 고양을 위한 천 년간의 성대한 희생제를 거행하기 위해 모였습니다.
         </p>
       </div>
@@ -578,7 +662,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +672,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +681,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        te—그들 (현자들); ekadā—어느 날 아침; tu—그때; munayaḥ—현자들; prātaḥ—새벽에; huta-huta-agnayaḥ—신성한 희생 제단 불에 공물을 경건하게 바친 후; sat-kṛtam—따뜻하고 경건하게 존경받는; sūtam—스릴라 수타 고스와미; āsīnam—높은 명예로운 자리에 편안히 앉아 있는; papracchuḥ—질문했다; idam—이것을; ādarāt—깊은 경외심과 겸손함으로.
+        <div class="verse-synonyms-body text-stone-700">
+          te—그들 (현자들); ekadā—어느 날 아침; tu—그때; munayaḥ—현자들; prātaḥ—새벽에; huta-huta-agnayaḥ—신성한 희생 제단 불에 공물을 경건하게 바친 후; sat-kṛtam—따뜻하고 경건하게 존경받는; sūtam—스릴라 수타 고스와미; āsīnam—높은 명예로운 자리에 편안히 앉아 있는; papracchuḥ—질문했다; idam—이것을; ādarāt—깊은 경외심과 겸손함으로.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           어느 날 아침, 현자들은 신성한 희생 제단 불에 공물을 경건하게 바친 후, 박식한 스릴라 수타 고스와미에게 높은 명예로운 자리를 마련해 드리고, 겸손과 존경심으로 가득 찬 마음으로 깊은 경외심을 담아 그에게 말을 건넸습니다.
         </p>
       </div>
@@ -630,7 +716,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +727,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +737,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        ṛṣayaḥ ūcuḥ—존경받는 현자들이 말했다; tvayā—당신에 의해; khalu—참으로; purāṇāni—모든 고대 신성한 푸라나 (Purāṇa); sa-itihāsāni—신성한 서사시와 역사와 함께; ca—그리고; anagha—오, 죄 없고 순수한 이여; ākhyātāni—충실히 설명된; api—또한; adhītāni—부지런히 연구하고 실천한; dharma-śāstrāṇi—의로운 행위의 영원한 법전; yāni—어떤; uta—더욱이.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—존경받는 현자들이 말했다; tvayā—당신에 의해; khalu—참으로; purāṇāni—모든 고대 신성한 푸라나 (Purāṇa); sa-itihāsāni—신성한 서사시와 역사와 함께; ca—그리고; anagha—오, 죄 없고 순수한 이여; ākhyātāni—충실히 설명된; api—또한; adhītāni—부지런히 연구하고 실천한; dharma-śāstrāṇi—의로운 행위의 영원한 법전; yāni—어떤; uta—더욱이.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           현자들이 말했습니다: 오, 죄 없고 존경받는 수타 (Sūta)여, 당신은 모든 신성한 푸라나와 고대 서사시, 그리고 다르마의 영원한 법전들을 충실히 연구하고, 실천하며, 설명해 주셨습니다.
         </p>
       </div>
@@ -684,7 +772,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +782,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +791,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        yāni—어떤; veda-vidām—신성한 베다 지식에 정통한 자들 중; śreṣṭhaḥ—가장 뛰어난; bhagavān—존경하는; bādarāyaṇaḥ—마하리쉬 베다비야사; anye—다른; ca—그리고; munayaḥ—깨달은 현자들; sūta—오, 수타여; parāvara-vidaḥ—가시적인 세계와 가장 높은 영적 실재를 모두 이해하는 자들; viduḥ—이해한다.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—어떤; veda-vidām—신성한 베다 지식에 정통한 자들 중; śreṣṭhaḥ—가장 뛰어난; bhagavān—존경하는; bādarāyaṇaḥ—마하리쉬 베다비야사; anye—다른; ca—그리고; munayaḥ—깨달은 현자들; sūta—오, 수타여; parāvara-vidaḥ—가시적인 세계와 가장 높은 영적 실재를 모두 이해하는 자들; viduḥ—이해한다.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           당신은 베다 선견자들 중 가장 뛰어난 분이신 존경하는 마하리쉬 바다라야나 비야사 (Maharṣi Bādarāyaṇa Vyāsa)께서 아시는 모든 것과, 가시적인 세계와 가장 높은 영적 실재를 모두 아는 다른 깨달은 현자들의 깊은 지혜에 정통하십니다.
         </p>
       </div>
@@ -736,7 +826,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +836,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +845,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        vettha—당신은 아십니다; tvam—당신; saumya—오, 온화하고 자비로운 현자여; tat sarvam—그 모든 심오한 진리들을; tattvataḥ—진정으로, 그 가장 깊은 본질에서; tat-anugrahāt—당신의 스승들의 은총과 축복으로; brūyuḥ—그들은 자연스럽게 전수합니다; snigdhasya—애정 깊고 진실하며 순수한 마음을 가진; śiṣyasya—제자에게; guravaḥ—사랑하는 영적 스승들; guhyam—비밀스럽고 은밀한 깨달음; api—심지어; uta—참으로.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—당신은 아십니다; tvam—당신; saumya—오, 온화하고 자비로운 현자여; tat sarvam—그 모든 심오한 진리들을; tattvataḥ—진정으로, 그 가장 깊은 본질에서; tat-anugrahāt—당신의 스승들의 은총과 축복으로; brūyuḥ—그들은 자연스럽게 전수합니다; snigdhasya—애정 깊고 진실하며 순수한 마음을 가진; śiṣyasya—제자에게; guravaḥ—사랑하는 영적 스승들; guhyam—비밀스럽고 은밀한 깨달음; api—심지어; uta—참으로.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           오, 온화하고 자비로운 현자여, 당신은 스승들의 축복을 통해 이 모든 심오한 진리들의 가장 깊은 본질을 진정으로 알고 계십니다. 사랑하는 영적 스승들은 헌신적이고 순수한 마음을 가진 제자에게는 가장 은밀하고 비밀스러운 깨달음까지도 자연스럽게 드러내기 때문입니다.
         </p>
       </div>
@@ -788,7 +880,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +890,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +899,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        tatra tatra—각각의 신성한 경전에서; añjasā—명확하고 결정적으로; āyuṣman—오, 장수를 축복받은 이여; bhavatā—당신 자신에 의해; yat—어떤; viniścitam—확실하게 확인된; puṁsām—모든 인류를 위한; ekāntataḥ—절대적이고 무조건적인; śreyaḥ—지고한 영적 선; tat—그것을; naḥ—우리에게; śaṁsitum arhasi—친절하게 밝혀주셔야 합니다.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—각각의 신성한 경전에서; añjasā—명확하고 결정적으로; āyuṣman—오, 장수를 축복받은 이여; bhavatā—당신 자신에 의해; yat—어떤; viniścitam—확실하게 확인된; puṁsām—모든 인류를 위한; ekāntataḥ—절대적이고 무조건적인; śreyaḥ—지고한 영적 선; tat—그것을; naḥ—우리에게; śaṁsitum arhasi—친절하게 밝혀주셔야 합니다.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           그러므로 오, 장수를 축복받은 존경하는 분이시여, 당신께서 인류의 영혼을 위한 궁극적이고 무조건적인 선 (슈레야스, śreyas)이라고 확실하게 확증하신 것을 저희에게 명확히 밝혀주시기를 간절히 바랍니다.
         </p>
       </div>
@@ -840,7 +934,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +944,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,19 +953,21 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        prāyeṇa—대부분; alpa-āyuṣaḥ—수명이 짧은; sabhya—오, 고귀한 현자여; kalau—이 칼리 (Kali)의 철기 시대에; asmin—이; yuge—시대에; janāḥ—사람들은; mandāḥ—영적 삶에 대해 게으르고 열망이 없는; sumanda-matayaḥ—지적으로 잘못 인도되고 혼란스러운; manda-bhāgyāḥ—영적으로 불운한; hi—확실히; upadrutāḥ—끊임없이 불안과 혼란에 시달리는.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—대부분; alpa-āyuṣaḥ—수명이 짧은; sabhya—오, 고귀한 현자여; kalau—이 칼리 (Kali)의 철기 시대에; asmin—이; yuge—시대에; janāḥ—사람들은; mandāḥ—영적 삶에 대해 게으르고 열망이 없는; sumanda-matayaḥ—지적으로 잘못 인도되고 혼란스러운; manda-bhāgyāḥ—영적으로 불운한; hi—확실히; upadrutāḥ—끊임없이 불안과 혼란에 시달리는.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           오, 고귀한 현자여, 이 현재의 칼리 시대에는 인간의 수명이 짧습니다. 사람들은 본래 불안정하고 영적 삶에 게으르며, 쉽게 잘못 인도되고, 불운하며, 끊임없이 불안과 고통에 시달립니다.
         </p>
       </div>
@@ -892,7 +988,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +999,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1010,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        bhūrīṇi—수많은; bhūri-karmāṇi—다양한 의무를 규정하는; śrotavyāni—연구하고 들어야 할; vibhāgaśaḥ—체계적인 분류에 의해; ataḥ—그러므로; sādho—오, 덕스럽고 성스러운 현자여; atra—이 가르침들 중에서; yat—어떤; sāram—순수한 정수; samuddhṛtya—추출하여; manīṣayā—당신의 깨달은 지혜로; brūhi—말씀해 주십시오; bhadrāya—상서로운 복지를 위해; bhūtānām—모든 살아있는 존재들의; yena—그것에 의해; ātmā—영혼이; samprasīdati—완전히 평온하고, 기쁘고, 충족된다.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—수많은; bhūri-karmāṇi—다양한 의무를 규정하는; śrotavyāni—연구하고 들어야 할; vibhāgaśaḥ—체계적인 분류에 의해; ataḥ—그러므로; sādho—오, 덕스럽고 성스러운 현자여; atra—이 가르침들 중에서; yat—어떤; sāram—순수한 정수; samuddhṛtya—추출하여; manīṣayā—당신의 깨달은 지혜로; brūhi—말씀해 주십시오; bhadrāya—상서로운 복지를 위해; bhūtānām—모든 살아있는 존재들의; yena—그것에 의해; ātmā—영혼이; samprasīdati—완전히 평온하고, 기쁘고, 충족된다.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           경전들은 방대하며 이해하고 실천하기 어려운 다양한 의무들을 규정하고 있습니다. 그러므로 오, 덕스러운 영혼이시여, 당신의 깨달은 지혜로 모든 가르침의 정수를 추출하여 모든 존재의 상서로운 복지를 위해 말씀해 주십시오. 그리하여 영혼이 완전한 평화와 충족을 찾을 수 있도록 말입니다.
         </p>
       </div>
@@ -947,7 +1045,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1055,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1064,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        sūta—수타여—; jānāsi—당신은 아십니다—; bhadram te—모든 상서로운 축복이 당신에게 있기를—; bhagavān—지고한 주님—; sātvatām patiḥ—헌애자들의 주님이시자 보호자—; devakyām—데바키 (Devakī) 어머니의 태중에—; vasudevasya—바수데바 (Vasudeva)로부터—; jātaḥ—나타나셨습니다—; yasya—그분의—; cikīrṣayā—이루고자 하신 신성한 목적을 가지고.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—수타여—; jānāsi—당신은 아십니다—; bhadram te—모든 상서로운 축복이 당신에게 있기를—; bhagavān—지고한 주님—; sātvatām patiḥ—헌애자들의 주님이시자 보호자—; devakyām—데바키 (Devakī) 어머니의 태중에—; vasudevasya—바수데바 (Vasudeva)로부터—; jātaḥ—나타나셨습니다—; yasya—그분의—; cikīrṣayā—이루고자 하신 신성한 목적을 가지고.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           오 수타여, 모든 상서로운 축복이 당신에게 있기를! 당신은 헌애자들의 주님이시자 보호자이신 지고한 주님 바가반 스리 크리슈나께서 데바키 어머니의 태중에서 바수데바로부터 나타나신 신성한 목적을 분명히 아실 것입니다.
         </p>
       </div>
@@ -999,7 +1099,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1109,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1118,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        tat—그것을—; naḥ—저희에게—; śuśrūṣamāṇānām—간절히 듣고자 하는—; arhasi—당신은 마땅히—; aṅga—오 사랑하는 현자여—; anuvarṇitum—순서대로 묘사해야 합니다—; yasya—그분의—; avatāraḥ—신성한 강림과 화신—; bhūtānām—모든 존재들의—; kṣemāya—영적인 보호와 번영을 위해—; ca—그리고—; bhavāya—고양과 해탈을 위해—; ca—또한.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—그것을—; naḥ—저희에게—; śuśrūṣamāṇānām—간절히 듣고자 하는—; arhasi—당신은 마땅히—; aṅga—오 사랑하는 현자여—; anuvarṇitum—순서대로 묘사해야 합니다—; yasya—그분의—; avatāraḥ—신성한 강림과 화신—; bhūtānām—모든 존재들의—; kṣemāya—영적인 보호와 번영을 위해—; ca—그리고—; bhavāya—고양과 해탈을 위해—; ca—또한.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           저희는 이를 간절히 듣고자 합니다. 그러므로 사랑하는 현자여, 오직 모든 살아있는 존재들의 보호와 영적 고양, 그리고 궁극적인 해탈을 위해 일어나시는 그분의 신성한 강림의 영광을 저희에게 자비롭게 들려주소서.
         </p>
       </div>
@@ -1051,7 +1153,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1163,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1172,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        āpannaḥ—빠져든—; saṁsṛtim—생사의 바다—; ghorām—무시무시하고 두려운—; yat-nāma—그분의 거룩한 이름—; vivaśaḥ—심지어 무력하게 또는 무의식적으로—; gṛṇan—발음하거나 찬송하면—; tataḥ—그로부터—; sadyaḥ—즉시—; vimucyeta—구원받고 해탈합니다—; yat—그분을—; bibheti—두려워 떨다—; svayam—스스로—; bhayam—두려움 그 자체.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—빠져든—; saṁsṛtim—생사의 바다—; ghorām—무시무시하고 두려운—; yat-nāma—그분의 거룩한 이름—; vivaśaḥ—심지어 무력하게 또는 무의식적으로—; gṛṇan—발음하거나 찬송하면—; tataḥ—그로부터—; sadyaḥ—즉시—; vimucyeta—구원받고 해탈합니다—; yat—그분을—; bibheti—두려워 떨다—; svayam—스스로—; bhayam—두려움 그 자체.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           무시무시한 생사의 바다에 얽매인 영혼이라 할지라도, 주님의 거룩한 이름을 무력하게라도 찬송하면 즉시 구원받으니—두려움 그 자체가 그분을 두려워 떨기 때문입니다.
         </p>
       </div>
@@ -1103,7 +1207,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1217,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1226,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        yat-pāda-saṁśrayāḥ—그분의 연꽃 발에 온전히 귀의한 자들—; sūta—오 수타여—; munayaḥ—성스러운 헌애자들과 현자들—; praśama-ayanāḥ—숭고한 영적 평화 속에 머무는—; sadyaḥ—즉시—; punanti—정화합니다—; upaspṛṣṭāḥ—그들의 거룩한 접촉이나 존재만으로도—; svardhunī-āpaḥ—천상의 거룩한 강 (강가 (Gaṅgā))의 성스러운 물은—; anusevayā—지속적인 목욕과 봉사 후에야.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—그분의 연꽃 발에 온전히 귀의한 자들—; sūta—오 수타여—; munayaḥ—성스러운 헌애자들과 현자들—; praśama-ayanāḥ—숭고한 영적 평화 속에 머무는—; sadyaḥ—즉시—; punanti—정화합니다—; upaspṛṣṭāḥ—그들의 거룩한 접촉이나 존재만으로도—; svardhunī-āpaḥ—천상의 거룩한 강 (강가 (Gaṅgā))의 성스러운 물은—; anusevayā—지속적인 목욕과 봉사 후에야.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           오 수타여, 주님의 연꽃 발에 온전히 귀의한 성스러운 헌애자들은 그들의 존재 안에 들어서는 바로 그 순간 마음을 정화하지만, 천상의 강가 (Gaṅgā) 강물은 오랜 목욕과 봉사 후에야 정화합니다.
         </p>
       </div>
@@ -1155,7 +1261,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1271,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1280,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        kaḥ—누가—; vā—참으로—; bhagavataḥ—지고한 주님의—; tasya—그분의—; puṇya-śloka-īḍya-karmaṇaḥ—그분의 신성한 행위는 성스러운 헌애자들에 의해 거룩한 찬가로 찬양받습니다—; śuddhi-kāmaḥ—영적 순수함을 갈망하는 자—; na śṛṇuyāt—듣는 것을 결코 싫증 내지 않을 것입니다—; yaśaḥ—성화시키는 명성—; kali-mala-apaham—칼리 시대의 모든 불순물을 제거하는.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—누가—; vā—참으로—; bhagavataḥ—지고한 주님의—; tasya—그분의—; puṇya-śloka-īḍya-karmaṇaḥ—그분의 신성한 행위는 성스러운 헌애자들에 의해 거룩한 찬가로 찬양받습니다—; śuddhi-kāmaḥ—영적 순수함을 갈망하는 자—; na śṛṇuyāt—듣는 것을 결코 싫증 내지 않을 것입니다—; yaśaḥ—성화시키는 명성—; kali-mala-apaham—칼리 시대의 모든 불순물을 제거하는.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           진정으로 영적 순수함을 갈망하는 자라면 누가 지고한 주님의 성화시키는 영광을 듣는 것을 싫증 낼 수 있겠습니까? 그분의 행위는 가장 성스러운 영혼들에 의해 찬양받고, 그분의 거룩한 명성은 칼리 시대의 모든 불순물을 씻어냅니다.
         </p>
       </div>
@@ -1207,7 +1315,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1325,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1334,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        tasya—그분의—; karmāṇi—신성한 활동과 신성한 유희—; udārāṇi—관대하고 고귀한—; parigītāni—사랑으로 노래된—; sūribhiḥ—깨달은 선견자들에 의해—; brūhi—부디 들려주소서—; naḥ—저희에게—; śraddadhānānām—믿음과 헌신적인 마음으로 듣는—; līlayā—그분의 신성한 유희적 의지로—; dadhataḥ—나타내시는—; kalāḥ—그분의 신성한 아바타라 (avatāra)와 완전한 현현들.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—그분의—; karmāṇi—신성한 활동과 신성한 유희—; udārāṇi—관대하고 고귀한—; parigītāni—사랑으로 노래된—; sūribhiḥ—깨달은 선견자들에 의해—; brūhi—부디 들려주소서—; naḥ—저희에게—; śraddadhānānām—믿음과 헌신적인 마음으로 듣는—; līlayā—그분의 신성한 유희적 의지로—; dadhataḥ—나타내시는—; kalāḥ—그분의 신성한 아바타라 (avatāra)와 완전한 현현들.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           그분의 고귀하고 관대한 행위들은 깨달은 선견자들에 의해 언제나 사랑으로 노래됩니다. 주님께서 어떻게 그분의 신성한 아바타라들을 나타내시는지 묘사하시며, 믿음과 열린 마음으로 듣는 저희에게 그것들을 들려주소서.
         </p>
       </div>
@@ -1259,7 +1369,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1379,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,19 +1388,21 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        atha—이제—; ākhyāhi—이야기해 주소서—; hareḥ—스리 하리 (Śrī Hari) 주님의—; dhīman—오 현명하고 통찰력 있는 현자여—; avatāra-kathāḥ—초월적인 아바타라들의 이야기—; śubhāḥ—모든 상서로운—; līlāḥ—신성한 유희—; vidadhataḥ—행하시는—; svairam—그분의 지고한 독립적인 의지로—; īśvarasya—지고한 주권자의—; ātma-māyayā—그분 자신의 영적이고 신성한 잠재력으로.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—이제—; ākhyāhi—이야기해 주소서—; hareḥ—스리 하리 (Śrī Hari) 주님의—; dhīman—오 현명하고 통찰력 있는 현자여—; avatāra-kathāḥ—초월적인 아바타라들의 이야기—; śubhāḥ—모든 상서로운—; līlāḥ—신성한 유희—; vidadhataḥ—행하시는—; svairam—그분의 지고한 독립적인 의지로—; īśvarasya—지고한 주권자의—; ātma-māyayā—그분 자신의 영적이고 신성한 잠재력으로.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           그러므로 오 현명한 현자여, 스리 하리 주님의 초월적인 화신들의 모든 상서로운 신성한 유희들을 저희에게 이야기해 주소서. 이를 통해 지고한 주님께서는 그분 자신의 영적인 잠재력으로 신성한 유희를 펼치십니다.
         </p>
       </div>
@@ -1311,7 +1423,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1433,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1442,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        vayam—저희는—; tu—참으로—; na vitṛpyāmaḥ—결코 만족할 수 없습니다—; uttama-śloka-vikrame—선택된 신성한 찬가로 찬양받는 주님의 영웅적이고 경이로운 신성한 유희를 듣는 것에—; yat—그것은—; śṛṇvatām—계속해서 듣는 자들에게—; rasa-jñānām—영적인 감로를 이해하는 자들에게—; svādu svādu—점점 더 달콤하게 맛보이며—; pade pade—매 단계마다.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—저희는—; tu—참으로—; na vitṛpyāmaḥ—결코 만족할 수 없습니다—; uttama-śloka-vikrame—선택된 신성한 찬가로 찬양받는 주님의 영웅적이고 경이로운 신성한 유희를 듣는 것에—; yat—그것은—; śṛṇvatām—계속해서 듣는 자들에게—; rasa-jñānām—영적인 감로를 이해하는 자들에게—; svādu svādu—점점 더 달콤하게 맛보이며—; pade pade—매 단계마다.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           저희는 가장 숭고한 신성한 찬가로 영광 받으시는 주님의 숭고하고 경이로운 신성한 유희를 듣는 것에 결코 만족할 수 없습니다. 영적인 감로에 대한 갈망을 가진 이들에게는, 모든 말씀이 매 단계마다 더욱 달콤하고 신선하게 느껴집니다!
         </p>
       </div>
@@ -1363,7 +1477,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1487,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1496,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        kṛtavān—행하셨습니다—; atha—그때—; karmāṇi—행위들을—; saha rāmeṇa—발라라마 (Balarāma) 주님과 함께—; keśavaḥ—케샤바 (Keśava) 주님 (스리 크리슈나 (Śrī Kṛṣṇa))—; ati-martyāni—모든 필멸자의 능력을 초월하는—; bhagavān—지고한 주님—; gūḍhaḥ—그분의 신성을 감추고—; kapaṭa-mānuṣaḥ—인간과 같은 모습으로 변장한.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—행하셨습니다—; atha—그때—; karmāṇi—행위들을—; saha rāmeṇa—발라라마 (Balarāma) 주님과 함께—; keśavaḥ—케샤바 (Keśava) 주님 (스리 크리슈나 (Śrī Kṛṣṇa))—; ati-martyāni—모든 필멸자의 능력을 초월하는—; bhagavān—지고한 주님—; gūḍhaḥ—그분의 신성을 감추고—; kapaṭa-mānuṣaḥ—인간과 같은 모습으로 변장한.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           그분의 지고한 신성을 감추시고 인간의 모습으로 변장하여 저희 가운데 거하시면서, 케샤바 주님께서는 발라라마 주님과 함께 모든 필멸자의 힘을 훨씬 초월하는 기적적인 행위들을 행하셨습니다.
         </p>
       </div>
@@ -1415,7 +1531,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1541,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1550,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        kalim—칼리 시대—; āgatam—도래한—; ājñāya—잘 알고—; kṣetre—이 성스러운 성역에서—; asmin—이—; vaiṣṇave—비슈누 주님께 성스러운—; vayam—저희는—; āsīnāḥ—함께 앉아—; dīrgha-satreṇa—이 장기적인 희생 제의에서—; kathāyām—신성한 유희에 대한 논의에서—; sa-kṣaṇāḥ—여유와 황금 같은 기회를 축복받은—; hareḥ—스리 하리 주님의.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—칼리 시대—; āgatam—도래한—; ājñāya—잘 알고—; kṣetre—이 성스러운 성역에서—; asmin—이—; vaiṣṇave—비슈누 주님께 성스러운—; vayam—저희는—; āsīnāḥ—함께 앉아—; dīrgha-satreṇa—이 장기적인 희생 제의에서—; kathāyām—신성한 유희에 대한 논의에서—; sa-kṣaṇāḥ—여유와 황금 같은 기회를 축복받은—; hareḥ—스리 하리 주님의.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           암흑의 칼리 시대가 도래했음을 알고, 저희는 비슈누 주님의 이 성스러운 성역에 이 장기적인 희생 제의를 위해 모였습니다. 스리 하리의 신성한 영광에 저희 마음을 잠기게 할 이 귀한 시간을 축복으로 여기면서 말입니다.
         </p>
       </div>
@@ -1467,7 +1585,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1595,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1604,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        tvam—당신은—; naḥ—저희에게—; sandarśitaḥ—저희 시야에 들어오게 되었습니다—; dhātrā—신성한 섭리에 의해—; dustaram—건너기 가장 어려운—; nistitīrṣatām—극복하고자 하는—; kalim—칼리 시대—; sattva-haram—인류에게 선함, 미덕, 영적 빛을 빼앗는—; puṁsām—인류의—; karṇa-dhāraḥ—숙련된 키잡이 / 선장—; iva—~처럼—; arṇavam—광대하고 위험한 바다.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—당신은—; naḥ—저희에게—; sandarśitaḥ—저희 시야에 들어오게 되었습니다—; dhātrā—신성한 섭리에 의해—; dustaram—건너기 가장 어려운—; nistitīrṣatām—극복하고자 하는—; kalim—칼리 시대—; sattva-haram—인류에게 선함, 미덕, 영적 빛을 빼앗는—; puṁsām—인류의—; karṇa-dhāraḥ—숙련된 키잡이 / 선장—; iva—~처럼—; arṇavam—광대하고 위험한 바다.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           저희는 섭리가 당신을 저희에게 보내주셨다고 믿습니다. 인류에게 선함과 미덕, 영적인 빛을 빼앗는 칼리 시대의 위험하고 격동적인 바다를 건너고자 갈망하는 저희를 인도할 숙련된 키잡이처럼 말입니다.
         </p>
       </div>
@@ -1519,7 +1639,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1649,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1658,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           단어 의미:
         </span>
-        brūhi—저희에게 말씀해 주소서—; yoga-īśvare—모든 요가 (yoga)의 지고한 스승께서—; kṛṣṇe—스리 크리슈나께서—; brahmaṇye—신성한 지혜와 경건함의 보호자—; dharma-varmaṇi—다르마의 신성한 방패—; svām kāṣṭhām—그분 자신의 영원한 거처로—; adhunā—이제—; apete—떠나셨으니—; dharmaḥ—의로움과 다르마—; kam—누구의—; śaraṇam—피난처—; gataḥ—갔습니까.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—저희에게 말씀해 주소서—; yoga-īśvare—모든 요가 (yoga)의 지고한 스승께서—; kṛṣṇe—스리 크리슈나께서—; brahmaṇye—신성한 지혜와 경건함의 보호자—; dharma-varmaṇi—다르마의 신성한 방패—; svām kāṣṭhām—그분 자신의 영원한 거처로—; adhunā—이제—; apete—떠나셨으니—; dharmaḥ—의로움과 다르마—; kam—누구의—; śaraṇam—피난처—; gataḥ—갔습니까.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           번역:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           오 현명한 분이시여, 부디 저희에게 말씀해 주소서. 모든 요가의 지고한 스승이시며 다르마의 신성한 방패이신 스리 크리슈나께서 이제 그분 자신의 영원한 거처로 돌아가셨으니, 다르마의 원칙들은 이제 누구의 피난처로 들어갔습니까?
         </p>
       </div>
@@ -1576,11 +1698,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_ko.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>다음 장</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

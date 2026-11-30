@@ -1,0 +1,33 @@
+{
+  "language": "Latvian",
+  "lang_code": "lv",
+  "score": 78,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good but contains a few critical semantic blunders and areas where spiritual nuance is lost, requiring revision.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "pazemīgos paklanīšanās",
+      "fix": "pazemīgas godbijības izpausmes",
+      "short_note": "Elevate 'obeisances' term"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "cienīgi pabeiguši",
+      "fix": "godbijīgi pabeiguši",
+      "short_note": "More precise for 'reverently'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "cilvēkiem ir dots tikai īss mūža ilgums",
+      "fix": "cilvēkiem ir svētīts tikai īss mūža ilgums",
+      "short_note": "Missing 'blessed' nuance"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "atsaucīgām",
+      "fix": "uzņēmīgām",
+      "short_note": "Semantic blunder for 'receptive'"
+    }
+  ]
+}

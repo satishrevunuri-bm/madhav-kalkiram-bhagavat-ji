@@ -1,0 +1,27 @@
+{
+  "language": "Korean",
+  "lang_code": "ko",
+  "score": 88,
+  "status": "PASS",
+  "summary": "The translation is generally accurate and reverential, with minor improvements suggested for naturalness and nuance.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "애정 어린 속박으로 묶여",
+      "fix": "애정으로 맺어져",
+      "short_note": "부적절한 '속박' 표현"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "그들의 존재 안에 들어서는",
+      "fix": "그분들 앞에 나아가는",
+      "short_note": "부자연스러운 표현"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "인간의 모습으로 변장하여",
+      "fix": "인간의 모습을 취하시어",
+      "short_note": "'변장' 부적절한 뉘앙스"
+    }
+  ]
+}

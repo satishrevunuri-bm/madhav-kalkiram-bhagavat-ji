@@ -1,0 +1,21 @@
+{
+  "language": "Persian (fa)",
+  "lang_code": "fa",
+  "score": 92,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally accurate and reverent, with minor semantic and lexical corrections needed.",
+  "issues": [
+    {
+      "verse": "v10_translation",
+      "error": "برکت یافته‌اند",
+      "fix": "برخوردارند",
+      "short_note": "Short lifespan not blessing"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "پذیرا",
+      "fix": "پذیرنده",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kapitlu 1: Mistoqsijiet mis-Sjavi - Kantu 1: Ħolqien | Śrīmad Bhāgavata Mahāpurāṇa</title>
+  <title>Kapitlu 1: Mistoqsijiet mis-Għorrief - Kantu 1: Ħolqien | Śrīmad Bhāgavata Mahāpurāṇa</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,34 +173,53 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Kantu 1 · Ħolqien (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Kantu 1 · Ħolqien
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Kapitlu 1 · 23 Shloka
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Kapitlu 1: Mistoqsijiet mis-Sjavi
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Mistoqsijiet mis-Għorrief
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Ħarsa Ġenerali tal-Kapitlu</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
-        Fil-foresta sagra u traxxendentali ta' Naimiṣāraṇya, sjavi venerabbli mmexxija minn Kulapati Śaunaka jwettqu sagrifiċċju Vedic sagru ta' elf sena għall-benesseri universali. Isellmu lill-venerabbli Śrīla Sūta Gosvāmī b'rispett profond, huma ressqu sitt mistoqsijiet filosofiċi fundamentali dwar id-destin aħħari tal-umanità, l-essenza tal-iskritturi kollha rivelati, l-iskop suprem tal-miġja traxxendentali ta' Śrī Kṛṣṇa, u l-kenn etern tad-Dharma mar-ritorn tal-Mulej lejn ir-renju suprem Tiegħu.
+      <p class="overview-text">
+        Fil-foresta sagra u traxxendentali ta' Naimiṣāraṇya, għorrief venerabbli mmexxija minn Kulapati Śaunaka jwettqu sagrifiċċju Vediku sagru ta' elf sena għall-benesseri universali. Isellmu lill-venerabbli Śrīla Sūta Gosvāmī b'rispett profond, huma ressqu sitt mistoqsijiet filosofiċi fundamentali dwar id-destin aħħari tal-umanità, l-essenza tal-iskritturi kollha rivelati, l-iskop suprem tal-miġja traxxendentali ta' Śrī Kṛṣṇa, u l-kenn etern tad-Dharma mar-ritorn tal-Mulej lejn ir-renju suprem Tiegħu.
       </p>
     </div>
   </header>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        om—O Assolut Suprem; namaḥ—prostrazzjonijiet riverenti u sottomissjoni umli; bhagavate—lil Bhagavān, il-Mulej Suprem li Jħobb Kollox; vāsudevāya—lil Śrī Vāsudeva (Śrī Kṛṣṇa, ir-Ruħ li tgħammar f'kull ħolqien); janma-ādi—ħolqien, sostenn, u xoljiment; asya—ta' dan l-univers kożmiku; yataḥ—minn min; anvayāt—direttament (bħala s-sors konxju); itarataḥ—indirettament (permezz ta' prinċipji kożmiċi); ca—u; artheṣu—fir-realtà manifesta kollha; abhijñaḥ—dejjem omnixxenti u konxju; svarāṭ—kompletament jiddi waħdu u indipendenti; tene—żvela; brahma—l-għerf sagru Vediku; hṛdā—permezz tal-qalb; yaḥ—min; ādi-kavaye—lil Brahmā; muhyanti—huma mħawda; yat—dwar min; sūrayaḥ—viżjonarji kbar u bnedmin ċelestjali; tejaḥ-vāri-mṛdām—tan-nar (dawl), l-ilma, u l-art; yathā—bħalma; vinimayaḥ—superimpożizzjoni reċiproka u illużjoni (bħal miraġġ fuq ir-ramel tad-deżert, jew art tal-kristall illustrata meqjusa bħala ilma); yatra—fejn; tri-sargaḥ—il-ħolqien kożmiku bi tliet aspetti tal-modi materjali; amṛṣā—jidher reali, għalkemm temporanju; dhāmnā—bil-post trasċendentali u l-glorja divina Tiegħu; svena—Tiegħu stess; sadā—eternament; nirasta-kuhakam—dejjem ikeċċi kull illużjoni; satyam param—il-Verità Suprema (Sākṣāt Parabrahma); dhīmahi—nimmeditaw fuq.
+        <div class="verse-synonyms-body text-stone-700">
+          om—O Assolut Suprem; namaḥ—prostrazzjonijiet riverenti u sottomissjoni umli; bhagavate—lil Bhagavān, il-Mulej Suprem li Jħobb Kollox; vāsudevāya—lil Śrī Vāsudeva (Śrī Kṛṣṇa, ir-Ruħ li tgħammar f'kull ħolqien); janma-ādi—ħolqien, sostenn, u xoljiment; asya—ta' dan l-univers kożmiku; yataḥ—minn min; anvayāt—direttament (bħala s-sors konxju); itarataḥ—indirettament (permezz ta' prinċipji kożmiċi); ca—u; artheṣu—fir-realtà manifesta kollha; abhijñaḥ—dejjem omnixxenti u konxju; svarāṭ—kompletament jiddi waħdu u indipendenti; tene—żvela; brahma—l-għerf sagru Vediku; hṛdā—permezz tal-qalb; yaḥ—min; ādi-kavaye—lil Brahmā; muhyanti—huma mħawda; yat—dwar min; sūrayaḥ—viżjonarji kbar u bnedmin ċelestjali; tejaḥ-vāri-mṛdām—tan-nar (dawl), l-ilma, u l-art; yathā—bħalma; vinimayaḥ—superimpożizzjoni reċiproka u illużjoni (bħal miraġġ fuq ir-ramel tad-deżert, jew art tal-kristall illustrata meqjusa bħala ilma); yatra—fejn; tri-sargaḥ—il-ħolqien kożmiku bi tliet aspetti tal-modi materjali; amṛṣā—jidher reali, għalkemm temporanju; dhāmnā—bil-post trasċendentali u l-glorja divina Tiegħu; svena—Tiegħu stess; sadā—eternament; nirasta-kuhakam—dejjem ikeċċi kull illużjoni; satyam param—il-Verità Suprema (Sākṣāt Parabrahma); dhīmahi—nimmeditaw fuq.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. B'riverenza profonda u devozzjoni, noffru l-umli qima tagħna lil Bhagavān Śrī Vāsudeva. Nimmeditaw fuq dik il-Verità Suprema, Traxxendentali—is-sors primordjali minn fejn joriġinaw il-ħolqien, is-sostenn, u x-xoljiment ta' dan l-univers manifestat. Huwa konxju direttament u indirettament ta' dak kollu li jeżisti, dejjem jiddi waħdu u kompletament indipendenti. Huwa Hu li, permezz tal-qalb, żvela l-għerf sagru Vediku lil Brahmā—misteru li jħawwad anke l-aktar viżjonarji għorrief u l-bnedmin ċelestjali. Bħalma d-dawl, l-ilma, u l-art joħolqu illużjonijiet reċiproċi—bħal miraġġ ta' ilma jleqq fuq ir-ramel tad-deżert, jew art tal-kristall illustrata meqjusa bħala ilma—hekk ukoll dan il-ħolqien materjali bi tliet aspetti jidher reali biss bil-preżenza u r-realtà divina Tiegħu. Eternament stabbilit fil-post trasċendentali tiegħu li jiddi waħdu, dejjem ikeċċi kull illużjoni kożmika—fuq dik il-Verità Suprema, nimmeditaw.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. B'riverenza profonda u devozzjoni, noffru l-umli prostrazzjonijiet tagħna lil Bhagavān Śrī Vāsudeva. Nimmeditaw fuq dik il-Verità Suprema, Traxxendentali—is-sors primordjali minn fejn joriġinaw il-ħolqien, is-sostenn, u x-xoljiment ta' dan l-univers manifestat. Huwa konxju direttament u indirettament ta' dak kollu li jeżisti, dejjem jiddi waħdu u kompletament indipendenti. Huwa Hu li, permezz tal-qalb, żvela l-għerf sagru Vediku lil Brahmā—misteru li jħawwad anke l-aktar l-aktar għorrief u l-ħlejjaq ċelestjali. Bħalma d-dawl, l-ilma, u l-art joħolqu illużjonijiet reċiproċi—bħal miraġġ ta' ilma jleqq fuq ir-ramel tad-deżert, jew art tal-kristall illustrata meqjusa bħala ilma—hekk ukoll dan il-ħolqien materjali bi tliet aspetti jidher reali biss bil-preżenza u r-realtà divina Tiegħu. Eternament stabbilit fil-dimora trasċendentali Tiegħu li jiddi waħdu, dejjem ikeċċi kull illużjoni kożmika—fuq dik il-Verità Suprema, nimmeditaw.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,20 +515,22 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        dharmaḥ—dharma spiritwali pur; projjhita—kompletament miċħud u mwarrab; kaitavaḥ—immotivat minn qerq, ambizzjoni dinjija, jew xewqa għal-liberazzjoni; atra—hawnhekk (f'din l-iskrittura); paramaḥ—is-suprem u mhux imħallat; nirmatsarāṇām—ta' dawk kompletament ħielsa mill-għira; satām—ta' erwieħ nobbli u ta' qalb safja; vedyam—li jista' jinftiehem u jkun magħruf; vāstavam—reali u etern; atra—hawn; vastu—is-Sustanza Suprema; śivadam—li jagħti awspiċjużità u grazzja suprema; tāpa-traya-unmūlanam—li jaqla' l-miżerji triplu tal-eżistenza; śrīmad-bhāgavate—fil-glorjuż Śrīmad Bhāgavata Mahāpurāṇa; mahā-muni-kṛte—ikkumpilat mill-venerabbli Maharṣi Vedavyāsa; kim vā—x'bżonn hemm; paraiḥ—ma' skritturi oħra; īśvaraḥ—il-Mulej Suprem; sadyaḥ—minnufih; hṛdi—fil-qalb; avarudhyate—isir marbut bl-imħabba u realizzat; atra—hawnhekk; kṛtibhiḥ—minn erwieħ pijużi u devoti; śuśrūṣubhiḥ—minn dawk ħerqana li jisimgħu b'riverenza; tat-kṣaṇāt—dak il-mument stess.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma spiritwali pur; projjhita—kompletament miċħud u mwarrab; kaitavaḥ—immotivat minn qerq, ambizzjoni dinjija, jew xewqa għal-liberazzjoni; atra—hawnhekk (f'din l-iskrittura); paramaḥ—is-suprem u mhux imħallat; nirmatsarāṇām—ta' dawk kompletament ħielsa mill-għira; satām—ta' erwieħ nobbli u ta' qalb safja; vedyam—li jista' jinftiehem u jkun magħruf; vāstavam—reali u etern; atra—hawn; vastu—is-Sustanza Suprema; śivadam—li jagħti awspiċjużità u grazzja suprema; tāpa-traya-unmūlanam—li jaqla' l-miżerji triplu tal-eżistenza; śrīmad-bhāgavate—fil-glorjuż Śrīmad Bhāgavata Mahāpurāṇa; mahā-muni-kṛte—ikkumpilat mill-venerabbli Maharṣi Vedavyāsa; kim vā—x'bżonn hemm; paraiḥ—ma' skritturi oħra; īśvaraḥ—il-Mulej Suprem; sadyaḥ—minnufih; hṛdi—fil-qalb; avarudhyate—isir marbut bl-imħabba u realizzat; atra—hawnhekk; kṛtibhiḥ—minn erwieħ pijużi u devoti; śuśrūṣubhiḥ—minn dawk ħerqana li jisimgħu b'riverenza; tat-kṣaṇāt—dak il-mument stess.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          Wara li jwarrab kompletament kull motiv egoistiku, qarrieqi, u li jfittex premju, dan il-glorjuż Śrīmad-Bhāgavatam jipproklama d-Dharma spiritwali suprema u bla tebgħa. Din il-verità eterna hija maħsuba għal erwieħ ta' qalb safja, qaddisa, li huma kompletament ħielsa mill-għira. Hawnhekk hija rivelata r-Realtà aħħarija li tagħti awspiċjużità assoluta u taqla' b'mod permanenti l-miżerji triplu tal-eżistenza materjali. Ikkumpilat mill-venerabbli Maharṣi Vedavyāsa fl-aqwa tar-realizzazzjoni spiritwali tiegħu, x'bżonn hemm għal xi skrittura oħra? Fil-mument stess li ruħ sinċiera tisma' dan il-messaġġ divin b'riverenza ta' mħabba, il-Mulej Suprem isir marbut bl-affezzjoni u realizzat fil-qalb.
+        <p class="translation-body font-normal sm:font-medium">
+          Wara li jwarrab kompletament kull motiv egoistiku, qarrieqi, u li jfittex premju, dan il-glorjuż Śrīmad-Bhāgavatam jipproklama d-Dharma spiritwali suprema u bla tebgħa. Din il-verità eterna hija maħsuba għal erwieħ ta' qalb safja, qaddisa, li huma kompletament ħielsa mill-għira. Hawnhekk hija rivelata r-Realtà aħħarija li tagħti awspiċjużità assoluta u tneħħi b'mod permanenti l-miżerji triplu tal-eżistenza materjali. Ikkumpilat mill-venerabbli Maharṣi Vedavyāsa fl-aqwa tar-realizzazzjoni spiritwali tiegħu, x'bżonn hemm għal xi skrittura oħra? Fil-mument stess li ruħ sinċiera tisma' dan il-messaġġ divin b'riverenza ta' mħabba, il-Mulej Suprem isir marbut bl-affezzjoni u realizzat fil-qalb.
         </p>
       </div>
 
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        nigama-kalpa-taroḥ—tas-siġra tax-xewqat tal-għerf Vedic kollu; galitam phalam—il-frotta ħelwa, misjura għal kollox; śuka-mukhāt—minn xufftejn qaddisa tas-saġġ meħlus Śrī Śukadeva; amṛta-drava-saṁyutam—saturat bil-fluwidu nektarju tal-immortalità u l-imħabba divina; pibata—ixorbu fil-fond u gawdu; bhāgavatam—l-ambrosja tal-Bhāgavatam; rasam—il-kwintessenza tal-emozzjoni spiritwali; ālayam—sa l-liberazzjoni, jew bla waqfien; muhuḥ—għal darb'oħra u darb'oħra; aho—O!; rasikāḥ—konnoisseurs tan-nektar divin; bhuvi—fuq din l-art; bhāvukāḥ—erwieħ maħsuba u devoti.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—tas-siġra tax-xewqat tal-għerf Vedic kollu; galitam phalam—il-frotta ħelwa, misjura għal kollox; śuka-mukhāt—minn xufftejn qaddisa tas-saġġ meħlus Śrī Śukadeva; amṛta-drava-saṁyutam—saturat bil-fluwidu nektarju tal-immortalità u l-imħabba divina; pibata—ixorbu fil-fond u gawdu; bhāgavatam—l-ambrosja tal-Bhāgavatam; rasam—il-kwintessenza tal-emozzjoni spiritwali; ālayam—sa l-liberazzjoni, jew bla waqfien; muhuḥ—għal darb'oħra u darb'oħra; aho—O!; rasikāḥ—konnoisseurs tan-nektar divin; bhuvi—fuq din l-art; bhāvukāḥ—erwieħ maħsuba u devoti.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          O konnoisseurs tan-nektar divin, O erwieħ maħsuba u devoti fuq l-art, ixorbu fil-fond u bla waqfien mill-ambrosja ħelwa ta' Śrīmad-Bhāgavatam! Hija l-frotta misjura għal kollox li waqgħet mis-siġra li tagħti x-xewqat tal-Vedas. Wara li ħarġet minn xufftejn qaddisa tas-saġġ eżaltat Śrī Śukadeva, saret mimlija b'ħlewwa traxxendentali saħansitra akbar, tfur bl-elixir immortali ta' mħabba pura għal Bhagavān.
+        <p class="translation-body font-normal sm:font-medium">
+          O Għarfien tan-nektar divin, O erwieħ kontemplattivi u devoti fuq l-art, ixorbu fil-fond u bla waqfien mill-ambrosja ħelwa ta' Śrīmad-Bhāgavatam! Hija l-frotta misjura għal kollox li waqgħet mis-siġra li tagħti x-xewqat tal-Vedas. Wara li ħarġet minn xufftejn qaddisa tas-saġġ eżaltat Śrī Śukadeva, saret mimlija b'ħlewwa traxxendentali saħansitra akbar, tfur bl-elixir immortali ta' mħabba pura għal Bhagavān.
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,20 +623,22 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        naimiṣe—fil-foresta sagra ta' Naimiṣāraṇya; animiṣa-kṣetre—f'dak ir-renju mqaddes dejjem għażiż għall-Mulej Viṣṇu li jgħasses bla rqad; ṛṣayaḥ—sjavi venerabbli; śaunaka-ādayaḥ—immexxija minn Kulapati Śaunaka; satram—rit sagru ta' sagrifiċċju kbir; svargāya lokāya—għall-benesseri spiritwali u l-elevazzjoni tad-dinjiet kollha; sahasra-samam—li dam għal elf sena; āsata—bdew u wettqu.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—fil-foresta sagra ta' Naimiṣāraṇya; animiṣa-kṣetre—f'dak ir-renju mqaddes dejjem għażiż għall-Mulej Viṣṇu li jgħasses bla rqad; ṛṣayaḥ—sjavi venerabbli; śaunaka-ādayaḥ—immexxija minn Kulapati Śaunaka; satram—rit sagru ta' sagrifiċċju kbir; svargāya lokāya—għall-benesseri spiritwali u l-elevazzjoni tad-dinjiet kollha; sahasra-samam—li dam għal elf sena; āsata—bdew u wettqu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          Darba, fil-foresta sagra ta' Naimiṣāraṇya—renju mqaddes dejjem għażiż għall-Mulej Viṣṇu li jgħasses bla rqad—sjavi kbar immexxija minn Kulapati Śaunaka nġabru biex iwettqu sagrifiċċju kbir li dam elf sena, iddedikat għall-benesseri spiritwali u l-elevazzjoni tad-dinjiet kollha.
+        <p class="translation-body font-normal sm:font-medium">
+          Darba, fil-foresta sagra ta' Naimiṣāraṇya—renju mqaddes dejjem għażiż għall-Mulej Viṣṇu li jgħasses bla rqad—għorrief kbar immexxija minn Kulapati Śaunaka nġabru biex iwettqu sagrifiċċju kbir li dam elf sena, iddedikat għall-benesseri spiritwali u l-elevazzjoni tad-dinjiet kollha.
         </p>
       </div>
 
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,20 +677,22 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        te—huma (is-sjavi); ekadā—għodwa waħda; tu—imbagħad; munayaḥ—is-sjavi; prātaḥ—mas-sebħ; huta-huta-agnayaḥ—wara li temmew b'riverenza l-offerti tagħhom fin-nirien sagri tas-sagrifiċċju; sat-kṛtam—onorat b'mod sħun u reverenti; sūtam—Śrīla Sūta Gosvāmī; āsīnam—bilqiegħda komdu fuq siġġu elevat ta' unur; papracchuḥ—staqsew; idam—dan; ādarāt—b'riverenza profonda u umiltà.
+        <div class="verse-synonyms-body text-stone-700">
+          te—huma (is-sjavi); ekadā—għodwa waħda; tu—imbagħad; munayaḥ—is-sjavi; prātaḥ—mas-sebħ; huta-huta-agnayaḥ—wara li temmew b'riverenza l-offerti tagħhom fin-nirien sagri tas-sagrifiċċju; sat-kṛtam—onorat b'mod sħun u reverenti; sūtam—Śrīla Sūta Gosvāmī; āsīnam—bilqiegħda komdu fuq siġġu elevat ta' unur; papracchuḥ—staqsew; idam—dan; ādarāt—b'riverenza profonda u umiltà.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          Għodwa waħda, wara li temmew b'riverenza l-offerti tagħhom fin-nirien sagri tas-sagrifiċċju, is-sjavi offrew siġġu elevat ta' unur lil Śrīla Sūta Gosvāmī mgħallem u, bi qlub mimlija umiltà u rispett, indirizzawh b'riverenza profonda.
+        <p class="translation-body font-normal sm:font-medium">
+          Għodwa waħda, wara li temmew b'riverenza l-offerti tagħhom fin-nirien sagri tas-sagrifiċċju, l-għorrief offrew siġġu elevat ta' unur lil Śrīla Sūta Gosvāmī mgħallem u, bi qlub mimlija umiltà u rispett, indirizzawh b'riverenza profonda.
         </p>
       </div>
 
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,20 +733,22 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        ṛṣayaḥ ūcuḥ—is-sjavi venerabbli qalu; tvayā—minnek; khalu—tassew; purāṇāni—il-Purāṇas sagri antiki kollha; sa-itihāsāni—flimkien mal-epiki u l-istorji divini; ca—u; anagha—O bla dnub u pur; ākhyātāni—spjegati fedelment; api—ukoll; adhītāni—studjati u mgħejxa b'diliġenza; dharma-śāstrāṇi—il-kodiċi eterni ta' kondotta ġusta; yāni—li; uta—barra minn hekk.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—is-sjavi venerabbli qalu; tvayā—minnek; khalu—tassew; purāṇāni—il-Purāṇas sagri antiki kollha; sa-itihāsāni—flimkien mal-epiki u l-istorji divini; ca—u; anagha—O bla dnub u pur; ākhyātāni—spjegati fedelment; api—ukoll; adhītāni—studjati u mgħejxa b'diliġenza; dharma-śāstrāṇi—il-kodiċi eterni ta' kondotta ġusta; yāni—li; uta—barra minn hekk.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          Is-sjavi qalu: O Sūta bla dnub u venerat, int studjajt, għext, u spjegajt fedelment il-Purāṇas sagri kollha, l-epiki antiki, u l-kodiċi eterni tad-Dharma.
+        <p class="translation-body font-normal sm:font-medium">
+          L-għorrief qalu: O Sūta bla dnub u venerat, int studjajt, għext, u spjegajt fedelment il-Purāṇas sagri kollha, l-epiki antiki, u l-kodiċi eterni tad-Dharma.
         </p>
       </div>
 
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,20 +787,22 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        yāni—li; veda-vidām—ta' dawk imħarrġa fl-għerf Vedic sagru; śreṣṭhaḥ—l-aktar prominenti; bhagavān—il-venerabbli; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—oħrajn; ca—u; munayaḥ—sjavi illuminati; sūta—O Sūta; parāvara-vidaḥ—dawk li jifhmu kemm id-dinja viżibbli kif ukoll ir-Realtà spiritwali ogħla; viduḥ—jifhmu.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—li; veda-vidām—ta' dawk imħarrġa fl-għerf Vedic sagru; śreṣṭhaḥ—l-aktar prominenti; bhagavān—il-venerabbli; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—oħrajn; ca—u; munayaḥ—sjavi illuminati; sūta—O Sūta; parāvara-vidaḥ—dawk li jifhmu kemm id-dinja viżibbli kif ukoll ir-Realtà spiritwali ogħla; viduḥ—jifhmu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          Int konxju bis-sħiħ minn dak kollu li hu magħruf mill-aktar prominenti fost is-sjavi Vedic, il-venerabbli Maharṣi Bādarāyaṇa Vyāsa, kif ukoll l-għerf profond ta' sjavi illuminati oħra li jafu kemm id-dinja viżibbli kif ukoll ir-Realtà spiritwali ogħla.
+        <p class="translation-body font-normal sm:font-medium">
+          Int konxju bis-sħiħ minn dak kollu li hu magħruf mill-aktar prominenti fost l-għorrief Vedici, il-venerabbli Maharṣi Bādarāyaṇa Vyāsa, kif ukoll l-għerf profond ta' għorrief illuminati oħra li jafu kemm id-dinja viżibbli kif ukoll ir-Realtà spiritwali ogħla.
         </p>
       </div>
 
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,20 +841,22 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        vettha—int taf; tvam—int; saumya—O saġġ ġentili u grazzjuż; tat sarvam—dawk il-veritajiet profondi kollha; tattvataḥ—tassew, fl-essenza l-aktar profonda tagħhom; tat-anugrahāt—bil-grazzja u l-barkiet tal-preċetturi tiegħek; brūyuḥ—huma naturalment jagħtu; snigdhasya—lil wieħed affettiv, sinċier, u ta' qalb safja; śiṣyasya—dixxiplu; guravaḥ—preċetturi spiritwali li jħobbu; guhyam—realizzazzjonijiet kunfidenzjali u sigrieti; api—anki; uta—tassew.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—int taf; tvam—int; saumya—O saġġ ġentili u grazzjuż; tat sarvam—dawk il-veritajiet profondi kollha; tattvataḥ—tassew, fl-essenza l-aktar profonda tagħhom; tat-anugrahāt—bil-grazzja u l-barkiet tal-preċetturi tiegħek; brūyuḥ—huma naturalment jagħtu; snigdhasya—lil wieħed affettiv, sinċier, u ta' qalb safja; śiṣyasya—dixxiplu; guravaḥ—preċetturi spiritwali li jħobbu; guhyam—realizzazzjonijiet kunfidenzjali u sigrieti; api—anki; uta—tassew.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          O saġġ ġentili u grazzjuż, int tassew taf l-essenza l-aktar profonda ta' dawn il-veritajiet profondi kollha permezz tal-barkiet tal-preċetturi tiegħek. Għax il-masters spiritwali li jħobbu naturalment jirrivelaw anke r-realizzazzjonijiet l-aktar imħarsa u kunfidenzjali tagħhom lil dixxiplu devot u ta' qalb safja.
+        <p class="translation-body font-normal sm:font-medium">
+          O saġġ ġentili u grazzjuż, int tassew taf l-essenza l-aktar profonda ta' dawn il-veritajiet profondi kollha permezz tal-barkiet tal-preċetturi tiegħek. Għax il-imgħallmin spiritwali li jħobbu naturalment jirrivelaw anke r-realizzazzjonijiet l-aktar imħarsa u kunfidenzjali tagħhom lil dixxiplu devot u ta' qalb safja.
         </p>
       </div>
 
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        tatra tatra—f'kull waħda minn dawk l-iskritturi sagri; añjasā—b'mod ċar u konklussiv; āyuṣman—O mbierek b'ħajja twila; bhavatā—minnek innifsek; yat—li; viniścitam—aċċertat b'ċertezza; puṁsām—għall-umanità kollha; ekāntataḥ—l-assolut, inkondizzjonali; śreyaḥ—ġid spiritwali suprem; tat—dak; naḥ—lilna; śaṁsitum arhasi—għandek bil-ħlewwa tirrivela.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—f'kull waħda minn dawk l-iskritturi sagri; añjasā—b'mod ċar u konklussiv; āyuṣman—O mbierek b'ħajja twila; bhavatā—minnek innifsek; yat—li; viniścitam—aċċertat b'ċertezza; puṁsām—għall-umanità kollha; ekāntataḥ—l-assolut, inkondizzjonali; śreyaḥ—ġid spiritwali suprem; tat—dak; naḥ—lilna; śaṁsitum arhasi—għandek bil-ħlewwa tirrivela.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Għalhekk, O venerabbli mbierek b'ħajja twila, nitolbuk bil-ħerqa li tirrivela lilna b'mod ċar dak li int aċċertajt b'ċertezza li hu l-ġid aħħari, inkondizzjonali (śreyas) għar-ruħ tal-umanità.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        prāyeṇa—l-aktar; alpa-āyuṣaḥ—ta' ħajja qasira; sabhya—O saġġ nobbli; kalau—f'din l-età tal-ħadid ta' Kali; asmin—f'dan; yuge—żmien; janāḥ—nies; mandāḥ—għażżenin u bla aspirazzjoni lejn il-ħajja spiritwali; sumanda-matayaḥ—imqarrqa u konfużi fl-intellett; manda-bhāgyāḥ—spiritwalment sfortunati; hi—ċertament; upadrutāḥ—kostantement afflitti minn ansjetajiet u disturbi.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—l-aktar; alpa-āyuṣaḥ—ta' ħajja qasira; sabhya—O saġġ nobbli; kalau—f'din l-età tal-ħadid ta' Kali; asmin—f'dan; yuge—żmien; janāḥ—nies; mandāḥ—għażżenin u bla aspirazzjoni lejn il-ħajja spiritwali; sumanda-matayaḥ—imqarrqa u konfużi fl-intellett; manda-bhāgyāḥ—spiritwalment sfortunati; hi—ċertament; upadrutāḥ—kostantement afflitti minn ansjetajiet u disturbi.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          O saġġ nobbli, f'din l-età attwali ta' Kali, il-bnedmin huma mbierka b'ħajja qasira biss. In-nies huma naturalment bla kwiet, għażżenin lejn il-ħajja spiritwali, faċilment imqarrqa, sfortunati, u kostantement ittorturati minn ansjetajiet u tbatijiet.
+        <p class="translation-body font-normal sm:font-medium">
+          O saġġ nobbli, f'din l-età attwali ta' Kali, il-bnedmin għandhom ħajja qasira biss. In-nies huma naturalment bla kwiet, għażżenin lejn il-ħajja spiritwali, faċilment imqarrqa, sfortunati, u kostantement ittorturati minn ansjetajiet u tbatijiet.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        bhūrīṇi—bla għadd; bhūri-karmāṇi—li jippreskrivu dmirijiet varji; śrotavyāni—li għandhom jiġu studjati u mismugħa; vibhāgaśaḥ—b'diviżjoni sistematika; ataḥ—għalhekk; sādho—O saġġ virtuż u qaddis; atra—f'dawn it-tagħlimiet; yat—li; sāram—l-essenza pura; samuddhṛtya—estratt; manīṣayā—bl-għerf illuminat tiegħek; brūhi—jekk jogħġbok tkellem; bhadrāya—għall-benesseri awspiċjuż; bhūtānām—tal-ħlejjaq ħajjin kollha; yena—li bih; ātmā—ir-ruħ; samprasīdati—issir kompletament serena, ferħana, u sodisfatta.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—bla għadd; bhūri-karmāṇi—li jippreskrivu dmirijiet varji; śrotavyāni—li għandhom jiġu studjati u mismugħa; vibhāgaśaḥ—b'diviżjoni sistematika; ataḥ—għalhekk; sādho—O saġġ virtuż u qaddis; atra—f'dawn it-tagħlimiet; yat—li; sāram—l-essenza pura; samuddhṛtya—estratt; manīṣayā—bl-għerf illuminat tiegħek; brūhi—jekk jogħġbok tkellem; bhadrāya—għall-benesseri awspiċjuż; bhūtānām—tal-ħlejjaq ħajjin kollha; yena—li bih; ātmā—ir-ruħ; samprasīdati—issir kompletament serena, ferħana, u sodisfatta.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           L-iskritturi huma vasti u jippreskrivu dmirijiet varji li huma diffiċli biex jinftiehmu u jiġu pprattikati. Għalhekk, O ruħ virtuża, jekk jogħġbok estrai bl-għerf illuminat tiegħek l-essenza stess tat-tagħlimiet kollha għall-benesseri awspiċjuż tal-ħlejjaq kollha, sabiex ir-ruħ issib paċi u sodisfazzjon sħiħ.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1060,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        sūta—O Sūta; jānāsi—int taf; bhadram te—jalla jkollok kull barka awspiċjuża; bhagavān—il-Mulej Suprem; sātvatām patiḥ—il-Mulej u protettur tad-devoti; devakyām—fil-ġuf ta' omm Devakī; vasudevasya—minn Vasudeva; jātaḥ—deher; yasya—tiegħu; cikīrṣayā—bl-iskop divin li jwettaq.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—O Sūta; jānāsi—int taf; bhadram te—jalla jkollok kull barka awspiċjuża; bhagavān—il-Mulej Suprem; sātvatām patiḥ—il-Mulej u protettur tad-devoti; devakyām—fil-ġuf ta' omm Devakī; vasudevasya—minn Vasudeva; jātaḥ—deher; yasya—tiegħu; cikīrṣayā—bl-iskop divin li jwettaq.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O Sūta, jalla jkollok kull barka awspiċjuża! Int żgur taf l-iskop divin li għalih Bhagavān Śrī Kṛṣṇa, il-Mulej u protettur tad-devoti, deher minn Vasudeva fil-ġuf ta' omm Devakī.
         </p>
       </div>
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        tat—dak; naḥ—lilna; śuśrūṣamāṇānām—li huma ħerqana ħafna li jisimgħu; arhasi—għandek; aṅga—O għaref maħbub; anuvarṇitum—biex tiddeskrivi b'mod sekwenzjali; yasya—li tiegħu; avatāraḥ—inżul divin u inkarnazzjoni; bhūtānām—tal-ħlejjaq kollha; kṣemāya—għall-protezzjoni spiritwali u l-prosperità; ca—u; bhavāya—għall-elevazzjoni u l-liberazzjoni; ca—ukoll.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—dak; naḥ—lilna; śuśrūṣamāṇānām—li huma ħerqana ħafna li jisimgħu; arhasi—għandek; aṅga—O għaref maħbub; anuvarṇitum—biex tiddeskrivi b'mod sekwenzjali; yasya—li tiegħu; avatāraḥ—inżul divin u inkarnazzjoni; bhūtānām—tal-ħlejjaq kollha; kṣemāya—għall-protezzjoni spiritwali u l-prosperità; ca—u; bhavāya—għall-elevazzjoni u l-liberazzjoni; ca—ukoll.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Aħna ħerqana ħafna li nisimgħu dwar dan. Għalhekk, O għaref maħbub, ġentilment irrakkontalna l-glorji tal-inżul divin Tiegħu, li jseħħ biss għall-protezzjoni, l-elevazzjoni spiritwali, u l-liberazzjoni aħħarija tal-ħlejjaq ħajjin kollha.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        āpannaḥ—waqa' fi; saṁsṛtim—l-oċean tat-twelid u l-mewt; ghorām—tal-biża' u tal-waħx; yat-nāma—li ismu qaddis; vivaśaḥ—anki bla saħħa jew involontarjament; gṛṇan—jippronunzja jew ikanta; tataḥ—minn dak; sadyaḥ—istantanjament; vimucyeta—jiġi meħlus u liberat; yat—li tiegħu; bibheti—jitriegħed bil-biża'; svayam—personalment; bhayam—il-biża' nnifisha.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—waqa' fi; saṁsṛtim—l-oċean tat-twelid u l-mewt; ghorām—tal-biża' u tal-waħx; yat-nāma—li ismu qaddis; vivaśaḥ—anki bla saħħa jew involontarjament; gṛṇan—jippronunzja jew ikanta; tataḥ—minn dak; sadyaḥ—istantanjament; vimucyeta—jiġi meħlus u liberat; yat—li tiegħu; bibheti—jitriegħed bil-biża'; svayam—personalment; bhayam—il-biża' nnifisha.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ruħ imħabbta fl-oċean tal-biża' tat-twelid u l-mewt tiġi meħlusa immedjatament jekk anki bla saħħa tkanta l-isem qaddis tal-Mulej—għax il-biża' nnifisha titriegħed bil-biża' minnu.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        yat-pāda-saṁśrayāḥ—dawk li ħadu kenn sħiħ f'riġlejn il-lotus tiegħu; sūta—O Sūta; munayaḥ—devoti qaddisin u għorrief; praśama-ayanāḥ—jgħixu fi paċi spiritwali sublimi; sadyaḥ—immedjatament; punanti—jippurifikaw; upaspṛṣṭāḥ—sempliċement bil-mess qaddis jew il-preżenza tagħhom; svardhunī-āpaḥ—l-ilmijiet sagri tax-xmara ċelestjali tas-sema (Gaṅgā); anusevayā—biss wara għawm u servizz kontinwu.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—dawk li ħadu kenn sħiħ f'riġlejn il-lotus tiegħu; sūta—O Sūta; munayaḥ—devoti qaddisin u għorrief; praśama-ayanāḥ—jgħixu fi paċi spiritwali sublimi; sadyaḥ—immedjatament; punanti—jippurifikaw; upaspṛṣṭāḥ—sempliċement bil-mess qaddis jew il-preżenza tagħhom; svardhunī-āpaḥ—l-ilmijiet sagri tax-xmara ċelestjali tas-sema (Gaṅgā); anusevayā—biss wara għawm u servizz kontinwu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O Sūta, devoti qaddisin li ħadu kenn sħiħ f'riġlejn il-lotus tal-Mulej jippurifikaw il-qalb fil-mument stess li wieħed jidħol fil-preżenza tagħhom, filwaqt li l-ilmijiet sagri tal-Gaṅgā ċelestjali jippurifikaw biss wara għawm u servizz fit-tul.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        kaḥ—min; vā—tassew; bhagavataḥ—tal-Mulej Suprem; tasya—Tiegħu; puṇya-śloka-īḍya-karmaṇaḥ—li l-għemejjel divini Tiegħu huma mfaħħra f'innijiet qaddisin minn devoti qaddisin; śuddhi-kāmoḥ—wieħed li jixxennaq għall-purità spiritwali; na śṛṇuyāt—qatt ma jgħejja jisma'; yaśaḥ—il-fama qaddisa; kali-mala-apaham—li teqred l-impuritajiet kollha tal-età ta' Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—min; vā—tassew; bhagavataḥ—tal-Mulej Suprem; tasya—Tiegħu; puṇya-śloka-īḍya-karmaṇaḥ—li l-għemejjel divini Tiegħu huma mfaħħra f'innijiet qaddisin minn devoti qaddisin; śuddhi-kāmoḥ—wieħed li jixxennaq għall-purità spiritwali; na śṛṇuyāt—qatt ma jgħejja jisma'; yaśaḥ—il-fama qaddisa; kali-mala-apaham—li teqred l-impuritajiet kollha tal-età ta' Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Min li tassew jixxennaq għall-purità spiritwali qatt ma jgħejja jisma' l-glorji qaddisin tal-Mulej Suprem, li l-għemejjel Tiegħu huma ċċelebrati mill-aktar erwieħ qaddisin u li l-fama qaddisa Tiegħu taħsel l-impuritajiet kollha tal-età ta' Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,20 +1330,22 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        tasya—Tiegħu; karmāṇi—attivitajiet divini u passatempi; udārāṇi—manjifiċi u nobbli; parigītāni—kantati bl-imħabba; sūribhiḥ—minn viżjonarji mdawlin; brūhi—jekk jogħġbok irrakkontalna; naḥ—lilna; śraddadhānānām—li nisimgħu bi qlub fidili u devoti; līlayā—bir-rieda divina sportiva Tiegħu; dadhataḥ—jimmanifesta; kalāḥ—l-avataras divini Tiegħu u l-forom plenarji.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Tiegħu; karmāṇi—attivitajiet divini u passatempi; udārāṇi—manjifiċi u nobbli; parigītāni—kantati bl-imħabba; sūribhiḥ—minn viżjonarji mdawlin; brūhi—jekk jogħġbok irrakkontalna; naḥ—lilna; śraddadhānānām—li nisimgħu bi qlub fidili u devoti; līlayā—bir-rieda divina sportiva Tiegħu; dadhataḥ—jimmanifesta; kalāḥ—l-avataras divini Tiegħu u l-forom plenarji.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
-          L-għemejjel nobbli u manjifiċi Tiegħu huma dejjem kantati bl-imħabba minn viżjonarji mdawlin. Jekk jogħġbok irrakkontahom lilna, li nisimgħu bi qlub fidili u riċettivi, u ddeskrivi kif il-Mulej jimmanifesta l-avataras divini Tiegħu.
+        <p class="translation-body font-normal sm:font-medium">
+          L-għemejjel nobbli u manjifiċi Tiegħu huma dejjem kantati bl-imħabba minn għorrief mdawlin. Jekk jogħġbok irrakkontahom lilna, li nisimgħu bi qlub fidili u akkoljenti, u ddeskrivi kif il-Mulej jimmanifesta l-avataras divini Tiegħu.
         </p>
       </div>
 
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,19 +1384,21 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        atha—issa; ākhyāhi—irrakkonta; hareḥ—tal-Mulej Śrī Hari; dhīman—O għaref għaqli u diskernenti; avatāra-kathāḥ—ir-rakkonti tal-avataras traxxendentali; śubhāḥ—kollha awspiċjużi; līlāḥ—il-passatempi divini; vidadhataḥ—jwettaq; svairam—bir-rieda suprema indipendenti Tiegħu; īśvarasya—tas-Sovran Suprem; ātma-māyayā—bil-potenza spiritwali u divina Tiegħu stess.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—issa; ākhyāhi—irrakkonta; hareḥ—tal-Mulej Śrī Hari; dhīman—O għaref għaqli u diskernenti; avatāra-kathāḥ—ir-rakkonti tal-avataras traxxendentali; śubhāḥ—kollha awspiċjużi; līlāḥ—il-passatempi divini; vidadhataḥ—jwettaq; svairam—bir-rieda suprema indipendenti Tiegħu; īśvarasya—tas-Sovran Suprem; ātma-māyayā—bil-potenza spiritwali u divina Tiegħu stess.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Għalhekk, O għaref għaqli, irrakkonta lilna l-passatempi kollha awspiċjużi tal-inkarnazzjonijiet traxxendentali tal-Mulej Śrī Hari, li permezz tagħhom il-Mulej Suprem iwettaq il-logħob divin Tiegħu bil-potenza spiritwali Tiegħu stess.
         </p>
       </div>
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        vayam—aħna; tu—tassew; na vitṛpyāmaḥ—qatt ma nistgħu nħossuna sodisfatti; uttama-śloka-vikrame—fis-smigħ tal-passatempi erojċi u mill-isbaħ tal-Mulej imfaħħra minn innijiet divini magħżula; yat—li; śṛṇvatām—għal dawk li jisimgħu kontinwament; rasa-jñānām—li japprezzaw in-nektar spiritwali; svādu svādu—togħma dejjem aktar ħelwa; pade pade—f'kull pass suċċessiv.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—aħna; tu—tassew; na vitṛpyāmaḥ—qatt ma nistgħu nħossuna sodisfatti; uttama-śloka-vikrame—fis-smigħ tal-passatempi erojċi u mill-isbaħ tal-Mulej imfaħħra minn innijiet divini magħżula; yat—li; śṛṇvatām—għal dawk li jisimgħu kontinwament; rasa-jñānām—li japprezzaw in-nektar spiritwali; svādu svādu—togħma dejjem aktar ħelwa; pade pade—f'kull pass suċċessiv.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Qatt ma nistgħu nħossuna sodisfatti nisimgħu l-passatempi sublimi u mill-isbaħ tal-Mulej, li huwa glorifikat mill-ogħla innijiet divini. Għal dawk li għandhom aptit għan-nektar spiritwali, kull kelma togħma dejjem aktar ħelwa u friska f'kull pass!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        kṛtavān—wettaq; atha—imbagħad; karmāṇi—għemejjel; saha rāmeṇa—flimkien mal-Mulej Balarāma; keśavaḥ—il-Mulej Keśava (Śrī Kṛṣṇa); ati-martyāni—jittraxxendu kull kapaċità mortali; bhagavān—il-Mulej Suprem; gūḍhaḥ—jaħbi d-divinità Tiegħu; kapaṭa-mānuṣaḥ—moħbi f'forma bħal tal-bniedem.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—wettaq; atha—imbagħad; karmāṇi—għemejjel; saha rāmeṇa—flimkien mal-Mulej Balarāma; keśavaḥ—il-Mulej Keśava (Śrī Kṛṣṇa); ati-martyāni—jittraxxendu kull kapaċità mortali; bhagavān—il-Mulej Suprem; gūḍhaḥ—jaħbi d-divinità Tiegħu; kapaṭa-mānuṣaḥ—moħbi f'forma bħal tal-bniedem.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Jaħbi d-divinità suprema Tiegħu u jimxi fostna moħbi bħala bniedem, il-Mulej Keśava, akkumpanjat mill-Mulej Balarāma, wettaq għemejjel mirakolużi li jittraxxendu bil-bosta l-poteri mortali kollha.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        kalim—l-età ta' Kali; āgatam—waslet; ājñāya—jaf sew; kṣetre—f'dan is-santwarju sagru; asmin—f'dan; vaiṣṇave—sagru għall-Mulej Viṣṇu; vayam—aħna; āsīnāḥ—bilqiegħda flimkien; dīrgha-satreṇa—f'din iċ-ċerimonja sagrifiċjali estiża; kathāyām—f'diskussjonijiet tal-passatempi divini; sa-kṣaṇāḥ—imberkin bil-ħin liberu u l-opportunità tad-deheb; hareḥ—tal-Mulej Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—l-età ta' Kali; āgatam—waslet; ājñāya—jaf sew; kṣetre—f'dan is-santwarju sagru; asmin—f'dan; vaiṣṇave—sagru għall-Mulej Viṣṇu; vayam—aħna; āsīnāḥ—bilqiegħda flimkien; dīrgha-satreṇa—f'din iċ-ċerimonja sagrifiċjali estiża; kathāyām—f'diskussjonijiet tal-passatempi divini; sa-kṣaṇāḥ—imberkin bil-ħin liberu u l-opportunità tad-deheb; hareḥ—tal-Mulej Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Konxji li waslet l-età mudlama ta' Kali, inġbarna hawn f'dan is-santwarju sagru tal-Mulej Viṣṇu għal dan is-sagrifiċċju estiż, u nqisu lilna nfusna mberkin b'dan iż-żmien prezzjuż biex ngħaddsu qlubna fil-glorji divini ta' Śrī Hari.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        tvam—int; naḥ—lilna; sandarśitaḥ—ġibt fil-vista tagħna; dhātrā—mill-Providenza divina; dustaram—diffiċli ħafna biex taqsam; nistitīrṣatām—ixxennaq biex jegħleb; kalim—l-età ta' Kali; sattva-haram—li tisraq lill-umanità t-tjubija, il-virtù, u d-dawl spiritwali tagħha; puṁsām—tal-umanità; karṇa-dhāraḥ—baħri espert / kaptan; iva—bħal; arṇavam—l-oċean vast u perikoluż.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—int; naḥ—lilna; sandarśitaḥ—ġibt fil-vista tagħna; dhātrā—mill-Providenza divina; dustaram—diffiċli ħafna biex taqsam; nistitīrṣatām—ixxennaq biex jegħleb; kalim—l-età ta' Kali; sattva-haram—li tisraq lill-umanità t-tjubija, il-virtù, u d-dawl spiritwali tagħha; puṁsām—tal-umanità; karṇa-dhāraḥ—baħri espert / kaptan; iva—bħal; arṇavam—l-oċean vast u perikoluż.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Nemmnu li l-Providenza ġabitkom lilna bħal baħri espert biex tiggwida lil dawk minna li jixxennqu biex jaqsmu l-oċean perikoluż u turbolenti ta' Kali, età li tisraq lill-umanità t-tjubija, il-virtù, u d-dawl spiritwali tagħha.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Tifsiriet tal-Kliem:
         </span>
-        brūhi—għidilna; yoga-īśvare—meta l-Imgħallem Suprem tal-yoga kollha; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—il-protettur tal-għerf divin u l-pietà; dharma-varmaṇi—it-tarka divina tad-Dharma; svām kāṣṭhām—lejn l-abitat etern Tiegħu stess; adhunā—issa; apete—wara li telaq; dharmaḥ—tjieba u Dharma; kam—ta' min; śaraṇam—kenn; gataḥ—mar.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—għidilna; yoga-īśvare—meta l-Imgħallem Suprem tal-yoga kollha; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—il-protettur tal-għerf divin u l-pietà; dharma-varmaṇi—it-tarka divina tad-Dharma; svām kāṣṭhām—lejn l-abitat etern Tiegħu stess; adhunā—issa; apete—wara li telaq; dharmaḥ—tjieba u Dharma; kam—ta' min; śaraṇam—kenn; gataḥ—mar.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Traduzzjoni:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Jekk jogħġbok għidilna, O għaref: issa li Śrī Kṛṣṇa, l-Imgħallem Suprem tal-yoga kollha u t-tarka divina tad-Dharma, reġa' lura lejn l-abitat etern Tiegħu stess, taħt il-kenn ta' min ħadu kenn issa l-prinċipji tad-Dharma?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_mt.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Kapitlu Li Jmiss</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>
@@ -1591,7 +1708,7 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
         ॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे प्रथमोऽध्यायः ॥
       </p>
       <p class="italic">
-        Hekk jintemm l-Ewwel Kapitlu tal-Ewwel Kantu tal-glorjuż Śrīmad Bhāgavata Mahāpurāṇa, intitolat "Mistoqsijiet mis-Sjavi."
+        Hekk jintemm l-Ewwel Kapitlu tal-Ewwel Kantu tal-glorjuż Śrīmad Bhāgavata Mahāpurāṇa, intitolat "Mistoqsijiet mill-Għorrief."
       </p>
     </div>
   </footer>

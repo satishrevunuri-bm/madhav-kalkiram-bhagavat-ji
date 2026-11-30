@@ -1,0 +1,21 @@
+{
+  "language": "Galician",
+  "lang_code": "gl",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, conveying the spiritual essence, but contains a semantic blunder and a term that could be more precise for devotional reverence.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "humildes homenaxes",
+      "fix": "humildes reverencias",
+      "short_note": "More precise for obeisances"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "están bendicidos cunha vida curta",
+      "fix": "teñen unha vida curta",
+      "short_note": "Short life is not blessing"
+    }
+  ]
+}

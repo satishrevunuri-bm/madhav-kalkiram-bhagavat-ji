@@ -1,0 +1,27 @@
+{
+  "language": "Lithuanian",
+  "lang_code": "lt",
+  "score": 82,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but contains a few critical errors including a missing sacred term, a semantic blunder, and a grammatical inaccuracy.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "į tą Aukščiausiąją Tiesą",
+      "fix": "į tą Aukščiausiąją Tiesą (Sākṣāt Parabrahma)",
+      "short_note": "Missing IAST transliteration"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "palaiminti tik trumpu gyvenimu",
+      "fix": "pasižymi tik trumpu gyvenimu",
+      "short_note": "Semantic blunder"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "švenčiausi sielos",
+      "fix": "švenčiausios sielos",
+      "short_note": "Grammatical error"
+    }
+  ]
+}

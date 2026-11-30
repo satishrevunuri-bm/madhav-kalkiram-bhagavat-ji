@@ -1,0 +1,27 @@
+{
+  "language": "Portuguese",
+  "lang_code": "pt",
+  "score": 88,
+  "status": "MUST_FIX",
+  "summary": "A tradução é geralmente boa, mas contém algumas imprecisões gramaticais e idiomáticas, e um erro semântico sobre a vida curta na era de Kali.",
+  "issues": [
+    {
+      "verse": "v10_translation",
+      "error": "abençoados com uma vida curta",
+      "fix": "possuem uma vida curta",
+      "short_note": "Vida curta não bênção"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "apareceu de Vasudeva",
+      "fix": "nasceu de Vasudeva",
+      "short_note": "Fraseado não idiomático"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "cuja santa renome",
+      "fix": "cujo santo renome",
+      "short_note": "Erro de concordância"
+    }
+  ]
+}

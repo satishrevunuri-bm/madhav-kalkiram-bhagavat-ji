@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ᱯᱩᱭᱞᱩ ᱪᱮᱯᱴᱟᱨ: ᱢᱩᱱᱤᱠᱚᱣᱟᱜ ᱠᱩᱠᱞᱤ - ᱯᱩᱭᱞᱩ ᱠᱟᱸᱰ: ᱥᱤᱨᱡᱚᱱ | Śrīmad Bhāgavata Mahāpurāṇa</title>
+  <title>ᱯᱩᱭᱞᱩ ᱚᱫᱷᱭᱟᱭ: ᱢᱩᱱᱤᱠᱚᱣᱟᱜ ᱠᱩᱠᱞᱤ - ᱯᱩᱭᱞᱩ ᱠᱟᱸᱰ: ᱥᱤᱨᱡᱚᱱ | Śrīmad Bhāgavata Mahāpurāṇa</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,52 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ ᱯᱩᱭᱞᱩ ᱠᱟᱸᱰ · ᱥᱤᱨᱡᱚᱱ (ᱟᱫᱷᱤᱠᱟᱨ-ᱞᱤᱞᱟ)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ᱚᱢ ᱱᱚᱢᱳ ᱵᱷᱚᱜᱚᱵᱚᱛᱮ ᱵᱟᱥᱩᱫᱮᱵᱟᱭ ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ ᱯᱩᱭᱞᱩ ᱠᱟᱸᱰ · ᱥᱤᱨᱡᱚᱱ
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         ᱯᱩᱭᱞᱩ ᱪᱮᱯᱴᱟᱨ · 23 ᱥᱞᱚᱠ
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      ᱯᱩᱭᱞᱩ ᱪᱮᱯᱴᱟᱨ: ᱢᱩᱱᱤᱠᱚᱣᱟᱜ ᱠᱩᱠᱞᱤ
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      ᱢᱩᱱᱤᱠᱚᱣᱟᱜ ᱠᱩᱠᱞᱤ
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>ᱪᱮᱯᱴᱟᱨ ᱨᱮᱭᱟᱜ ᱢᱩᱞ ᱵᱤᱪᱟᱨ</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         ᱱᱮᱢᱤᱥᱟᱨᱚᱱᱭᱚ ᱨᱮᱭᱟᱜ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱟᱨ ᱫᱤᱵᱭᱚ ᱡᱟᱹᱝᱜᱟᱹᱞ ᱨᱮ, ᱠᱩᱞᱚᱯᱚᱛᱤ ᱥᱚᱱᱚᱠ ᱢᱩᱱᱤ ᱟᱜᱩᱣᱟᱹᱱ ᱛᱮ ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤᱠᱚ ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮᱭᱟᱜ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱦᱟᱡᱟᱨ ᱥᱮᱨᱢᱟ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱢᱟᱨᱟᱝ ᱡᱚᱜᱽ ᱠᱚ ᱮᱛᱚᱦᱚᱵ ᱠᱮᱫᱟ᱾ ᱢᱟᱱᱚᱛᱟᱱ ᱥᱨᱤᱞᱟ ᱥᱩᱛᱚ ᱜᱚᱥᱣᱟᱢᱤ ᱠᱚ ᱢᱟᱱᱚᱛ ᱥᱟᱶᱛᱮ ᱠᱚ ᱥᱟᱨᱦᱟᱣ ᱠᱮᱫᱮᱭᱟ, ᱟᱨ ᱩᱱᱤ ᱴᱷᱮᱱ ᱢᱟᱱᱣᱟ ᱡᱤᱣᱚᱱ ᱨᱮᱭᱟᱜ ᱢᱩᱪᱟᱹᱫ ᱞᱟᱹᱠᱛᱤ, ᱥᱟᱱᱟᱢ ᱥᱟᱥᱛᱨᱚ ᱨᱮᱭᱟᱜ ᱢᱩᱞ ᱛᱚᱛᱚ, ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚᱣᱟᱜ ᱫᱤᱵᱭᱚ ᱡᱚᱱᱚᱢ ᱨᱮᱭᱟᱜ ᱢᱟᱨᱟᱝ ᱩᱫᱫᱮᱥᱭᱚ, ᱟᱨ ᱯᱨᱚᱵᱷᱩ ᱟᱡᱟᱜ ᱢᱟᱨᱟᱝ ᱫᱷᱟᱢ ᱛᱮ ᱨᱩᱣᱟᱹᱲ ᱮᱱ ᱛᱟᱭᱚᱢ ᱫᱷᱚᱨᱢᱚ ᱨᱮᱭᱟᱜ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱨᱮᱭᱟᱜ ᱟᱥᱨᱟ ᱵᱟᱵᱚᱫᱽ ᱨᱮ ᱛᱩᱨᱩᱭ ᱜᱚᱴᱟᱝ ᱢᱩᱞ ᱫᱟᱨᱥᱚᱱᱤᱠ ᱠᱩᱠᱞᱤ ᱠᱚ ᱫᱚᱦᱚ ᱠᱮᱫᱟ᱾
       </p>
     </div>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ᱚᱢ ᱱᱚᱢᱳ ᱵᱷᱚᱜᱚᱵᱚᱛᱮ ᱵᱟᱥᱩᱫᱮᱵᱟᱭ ॥
 ᱡᱚᱱᱢᱟᱫᱭᱚᱥᱭᱚ ᱭᱚᱛᱚऽᱱᱣᱚᱭᱟᱫᱤᱛᱚᱨᱚᱛᱚᱥᱪᱚᱨᱛᱷᱮᱥᱣᱚᱵᱷᱤᱡᱽᱱᱚᱦᱚ ᱥᱣᱚᱨᱟᱴ
 ᱛᱮᱱᱮ ᱵᱨᱚᱦᱢᱚ ᱦᱤᱨᱫᱚᱭᱟ ᱭᱚ ᱟᱫᱤᱠᱚᱵᱚᱭᱮ ᱢᱩᱦᱭᱚᱱᱛᱤ ᱭᱚᱛ ᱥᱩᱨᱚᱭᱚᱦᱚ ।
 ᱛᱮᱡᱚᱣᱟᱨᱤᱢᱨᱤᱫᱟᱢ ᱭᱚᱛᱷᱟ ᱵᱤᱱᱤᱢᱚᱭᱚ ᱭᱚᱛᱨᱚ ᱛᱨᱤᱥᱚᱨᱜᱚऽᱢᱨᱤᱥᱟ
@@ -374,11 +446,12 @@
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
-धाम्ना स्वेन सदा निरस्तकुहकं सत्यं परं धीमहि ॥ १ ॥
+धाम्ना स्वेन सदा निरस्तकुहकं सत्यं परं धीमहि ॥ 1 ॥
       </div>
       
 
@@ -386,20 +459,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱚᱢ—ᱦᱮ ᱥᱤᱨᱡᱚᱱᱤᱭᱟᱹ ᱯᱟᱨᱚᱢ ᱥᱟᱹᱨᱤ; ᱱᱚᱢᱚᱦ—ᱵᱚᱦᱚᱜ ᱞᱚᱴᱚᱢ ᱟᱨ ᱱᱤᱨᱢᱚᱞ ᱥᱚᱢᱚᱨᱯᱚᱱ; ᱵᱷᱚᱜᱚᱵᱚᱛᱮ—ᱵᱷᱚᱜᱚᱵᱟᱱ ᱴᱷᱮᱱ, ᱥᱟᱱᱟᱢ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱥᱤᱨᱢᱟᱹ ᱫᱷᱚᱱᱤ; ᱵᱟᱥᱩᱫᱮᱵᱟᱭᱚ—ᱥᱨᱤ ᱵᱟᱥᱩᱫᱮᱵ ᱴᱷᱮᱱ (ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ, ᱥᱟᱱᱟᱢ ᱥᱤᱨᱡᱚᱱ ᱨᱮᱱᱤᱡ ᱵᱷᱤᱛᱨᱤ ᱟᱛᱢᱟ); ᱡᱚᱱᱢᱚ-ᱟᱫᱤ—ᱥᱤᱨᱡᱚᱱ, ᱵᱟᱧᱪᱟᱣ, ᱟᱨ ᱢᱩᱪᱟᱹᱫ; ᱚᱥᱭᱚ—ᱱᱚᱣᱟ ᱵᱨᱚᱦᱢᱟᱱᱰ ᱨᱮᱱᱟᱜ; ᱭᱚᱛᱚᱦ—ᱚᱠᱚᱭ ᱠᱷᱚᱱ; ᱚᱱᱵᱚᱭᱟᱛ—ᱥᱤᱫᱷᱟᱹ (ᱪᱮᱛᱚᱱ ᱨᱮᱱᱟᱜ ᱢᱩᱞ ᱞᱮᱠᱟᱛᱮ); ᱤᱛᱚᱨᱚᱛᱚᱦ—ᱯᱚᱨᱚᱠᱷ (ᱵᱨᱚᱦᱢᱟᱱᱰᱤᱭᱚ ᱱᱤᱭᱚᱢ ᱛᱮ); ᱪᱚ—ᱟᱨ; ᱚᱨᱛᱷᱮᱥᱩ—ᱥᱟᱱᱟᱢ ᱯᱚᱨᱚᱜᱚᱴ ᱥᱟᱹᱨᱤ ᱨᱮ; ᱚᱵᱷᱤᱡᱽᱱᱚᱦ—ᱥᱟᱱᱟᱢ ᱡᱟᱬᱮ ᱟᱨ ᱵᱩᱡᱷᱟᱹᱣᱤᱭᱟᱹ; ᱥᱵᱚᱨᱟᱴ—ᱯᱩᱨᱟᱹ ᱛᱮᱡᱚᱢᱚᱭ ᱟᱨ ᱥᱣᱟᱫᱷᱤᱱ; ᱛᱮᱱᱮ—ᱯᱚᱨᱚᱜᱚᱴ ᱠᱮᱫᱟᱭ; ᱵᱨᱚᱦᱢᱚ—ᱯᱚᱵᱤᱛᱨᱚ ᱵᱮᱫᱤᱠ ᱡᱽᱧᱟᱱ; ᱦᱨᱤᱫᱟ—ᱟᱛᱢᱟ ᱛᱮ; ᱭᱚᱦ—ᱚᱠᱚᱭ; ᱟᱫᱤ-ᱠᱚᱵᱚᱭᱮ—ᱵᱨᱚᱦᱢᱟ ᱴᱷᱮᱱ; ᱢᱩᱦᱭᱚᱱᱛᱤ—ᱵᱷᱚᱨᱚᱢ ᱨᱮ ᱯᱟᱲᱟᱣᱟᱠᱟᱱᱟ; ᱭᱚᱛ—ᱚᱠᱚᱭ ᱵᱟᱵᱚᱫᱽ ᱛᱮ; ᱥᱩᱨᱚᱭᱚᱦ—ᱢᱟᱨᱟᱝ ᱧᱮᱞᱤᱭᱟᱹ ᱟᱨ ᱥᱤᱨᱢᱟᱹ ᱡᱤᱣᱤᱠᱚ; ᱛᱮᱡᱚᱦ-ᱵᱟᱨᱤ-ᱢᱨᱤᱫᱟᱢ—ᱥᱮᱸᱜᱮᱞ (ᱢᱚᱥᱟᱞ), ᱫᱟᱜ, ᱟᱨ ᱦᱟᱥᱟ ᱨᱮᱱᱟᱜ; ᱭᱚᱛᱷᱟ—ᱡᱮᱞᱠᱟ; ᱵᱤᱱᱤᱢᱚᱭᱚᱦ—ᱢᱤᱫ ᱫᱚᱥᱟᱨ ᱨᱮ ᱪᱟᱯᱟᱜ ᱟᱨ ᱵᱷᱚᱨᱚᱢ (ᱡᱮᱞᱠᱟ ᱵᱟᱞᱤ ᱨᱮ ᱫᱟᱜ ᱧᱮᱞᱚᱜ, ᱥᱮ ᱪᱚᱠᱪᱚᱠᱤᱭᱟᱹ ᱯᱷᱚᱨᱥ ᱫᱟᱜ ᱞᱮᱠᱟ ᱵᱩᱡᱷᱟᱹᱣ); ᱭᱚᱛᱨᱚ—ᱚᱠᱟᱨᱮ; ᱛᱨᱤ-ᱥᱚᱨᱜᱚᱦ—ᱯᱮ ᱞᱮᱠᱟᱱ ᱵᱨᱚᱦᱢᱟᱱᱰᱤᱭᱚ ᱥᱤᱨᱡᱚᱱ ᱯᱨᱚᱠᱨᱤᱛᱤ ᱨᱮᱱᱟᱜ; ᱚᱢᱨᱤᱥᱟ—ᱥᱟᱹᱨᱤ ᱞᱮᱠᱟ ᱧᱮᱞᱚᱜ, ᱢᱮᱱᱠᱷᱟᱱ ᱵᱟᱝ ᱛᱟᱦᱮᱱᱟ; ᱫᱷᱟᱢᱱᱟ—ᱩᱱᱤᱭᱟᱜ ᱯᱟᱨᱚᱢ ᱫᱷᱟᱢ ᱟᱨ ᱫᱤᱵᱭᱚ ᱢᱟᱦᱤᱢᱟ ᱛᱮ; ᱥᱵᱮᱱᱚ—ᱩᱱᱤᱭᱟᱜ ᱟᱛᱢᱟ; ᱥᱚᱫᱟ—ᱥᱟᱱᱟᱢ ᱫᱤᱱ; ᱱᱤᱨᱚᱥᱛᱚ-ᱠᱩᱦᱚᱠᱚᱢ—ᱥᱟᱱᱟᱢ ᱵᱷᱚᱨᱚᱢ ᱥᱟᱱᱟᱢ ᱫᱤᱱ ᱞᱟᱜᱟᱣ ᱠᱟᱛᱮ; ᱥᱚᱛᱭᱚᱢ ᱯᱚᱨᱚᱢ—ᱥᱤᱨᱢᱟᱹ ᱥᱟᱹᱨᱤ (ᱥᱟᱠᱥᱟᱛ ᱯᱚᱨᱚᱢᱵᱨᱚᱦᱢᱚ); ᱫᱷᱤᱢᱚᱦᱤ—ᱟᱞᱮ ᱫᱷᱭᱟᱱᱮᱫᱟᱞᱮ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱚᱢ—ᱦᱮ ᱥᱤᱨᱡᱚᱱᱤᱭᱟᱹ ᱯᱟᱨᱚᱢ ᱥᱟᱹᱨᱤ; ᱱᱚᱢᱚᱦ—ᱵᱚᱦᱚᱜ ᱞᱚᱴᱚᱢ ᱟᱨ ᱱᱤᱨᱢᱚᱞ ᱥᱚᱢᱚᱨᱯᱚᱱ; ᱵᱷᱚᱜᱚᱵᱚᱛᱮ—ᱵᱷᱚᱜᱚᱵᱟᱱ ᱴᱷᱮᱱ, ᱥᱟᱱᱟᱢ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱥᱤᱨᱢᱟᱹ ᱫᱷᱚᱱᱤ; ᱵᱟᱥᱩᱫᱮᱵᱟᱭᱚ—ᱥᱨᱤ ᱵᱟᱥᱩᱫᱮᱵ ᱴᱷᱮᱱ (ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ, ᱥᱟᱱᱟᱢ ᱥᱤᱨᱡᱚᱱ ᱨᱮᱱᱤᱡ ᱵᱷᱤᱛᱨᱤ ᱟᱛᱢᱟ); ᱡᱚᱱᱢᱚ-ᱟᱫᱤ—ᱥᱤᱨᱡᱚᱱ, ᱵᱟᱧᱪᱟᱣ, ᱟᱨ ᱢᱩᱪᱟᱹᱫ; ᱚᱥᱭᱚ—ᱱᱚᱣᱟ ᱵᱨᱚᱦᱢᱟᱱᱰ ᱨᱮᱱᱟᱜ; ᱭᱚᱛᱚᱦ—ᱚᱠᱚᱭ ᱠᱷᱚᱱ; ᱚᱱᱵᱚᱭᱟᱛ—ᱥᱤᱫᱷᱟᱹ (ᱪᱮᱛᱚᱱ ᱨᱮᱱᱟᱜ ᱢᱩᱞ ᱞᱮᱠᱟᱛᱮ); ᱤᱛᱚᱨᱚᱛᱚᱦ—ᱯᱚᱨᱚᱠᱷ (ᱵᱨᱚᱦᱢᱟᱱᱰᱤᱭᱚ ᱱᱤᱭᱚᱢ ᱛᱮ); ᱪᱚ—ᱟᱨ; ᱚᱨᱛᱷᱮᱥᱩ—ᱥᱟᱱᱟᱢ ᱯᱚᱨᱚᱜᱚᱴ ᱥᱟᱹᱨᱤ ᱨᱮ; ᱚᱵᱷᱤᱡᱽᱱᱚᱦ—ᱥᱟᱱᱟᱢ ᱡᱟᱬᱮ ᱟᱨ ᱵᱩᱡᱷᱟᱹᱣᱤᱭᱟᱹ; ᱥᱵᱚᱨᱟᱴ—ᱯᱩᱨᱟᱹ ᱛᱮᱡᱚᱢᱚᱭ ᱟᱨ ᱥᱣᱟᱫᱷᱤᱱ; ᱛᱮᱱᱮ—ᱯᱚᱨᱚᱜᱚᱴ ᱠᱮᱫᱟᱭ; ᱵᱨᱚᱦᱢᱚ—ᱯᱚᱵᱤᱛᱨᱚ ᱵᱮᱫᱤᱠ ᱡᱽᱧᱟᱱ; ᱦᱨᱤᱫᱟ—ᱟᱛᱢᱟ ᱛᱮ; ᱭᱚᱦ—ᱚᱠᱚᱭ; ᱟᱫᱤ-ᱠᱚᱵᱚᱭᱮ—ᱵᱨᱚᱦᱢᱟ ᱴᱷᱮᱱ; ᱢᱩᱦᱭᱚᱱᱛᱤ—ᱵᱷᱚᱨᱚᱢ ᱨᱮ ᱯᱟᱲᱟᱣᱟᱠᱟᱱᱟ; ᱭᱚᱛ—ᱚᱠᱚᱭ ᱵᱟᱵᱚᱫᱽ ᱛᱮ; ᱥᱩᱨᱚᱭᱚᱦ—ᱢᱟᱨᱟᱝ ᱧᱮᱞᱤᱭᱟᱹ ᱟᱨ ᱥᱤᱨᱢᱟᱹ ᱡᱤᱣᱤᱠᱚ; ᱛᱮᱡᱚᱦ-ᱵᱟᱨᱤ-ᱢᱨᱤᱫᱟᱢ—ᱥᱮᱸᱜᱮᱞ (ᱢᱚᱥᱟᱞ), ᱫᱟᱜ, ᱟᱨ ᱦᱟᱥᱟ ᱨᱮᱱᱟᱜ; ᱭᱚᱛᱷᱟ—ᱡᱮᱞᱠᱟ; ᱵᱤᱱᱤᱢᱚᱭᱚᱦ—ᱢᱤᱫ ᱫᱚᱥᱟᱨ ᱨᱮ ᱪᱟᱯᱟᱜ ᱟᱨ ᱵᱷᱚᱨᱚᱢ (ᱡᱮᱞᱠᱟ ᱵᱟᱞᱤ ᱨᱮ ᱫᱟᱜ ᱧᱮᱞᱚᱜ, ᱥᱮ ᱪᱚᱠᱪᱚᱠᱤᱭᱟᱹ ᱯᱷᱚᱨᱥ ᱫᱟᱜ ᱞᱮᱠᱟ ᱵᱩᱡᱷᱟᱹᱣ); ᱭᱚᱛᱨᱚ—ᱚᱠᱟᱨᱮ; ᱛᱨᱤ-ᱥᱚᱨᱜᱚᱦ—ᱯᱮ ᱞᱮᱠᱟᱱ ᱵᱨᱚᱦᱢᱟᱱᱰᱤᱭᱚ ᱥᱤᱨᱡᱚᱱ ᱯᱨᱚᱠᱨᱤᱛᱤ ᱨᱮᱱᱟᱜ; ᱚᱢᱨᱤᱥᱟ—ᱥᱟᱹᱨᱤ ᱞᱮᱠᱟ ᱧᱮᱞᱚᱜ, ᱢᱮᱱᱠᱷᱟᱱ ᱵᱟᱝ ᱛᱟᱦᱮᱱᱟ; ᱫᱷᱟᱢᱱᱟ—ᱩᱱᱤᱭᱟᱜ ᱯᱟᱨᱚᱢ ᱫᱷᱟᱢ ᱟᱨ ᱫᱤᱵᱭᱚ ᱢᱟᱦᱤᱢᱟ ᱛᱮ; ᱥᱵᱮᱱᱚ—ᱩᱱᱤᱭᱟᱜ ᱟᱛᱢᱟ; ᱥᱚᱫᱟ—ᱥᱟᱱᱟᱢ ᱫᱤᱱ; ᱱᱤᱨᱚᱥᱛᱚ-ᱠᱩᱦᱚᱠᱚᱢ—ᱥᱟᱱᱟᱢ ᱵᱷᱚᱨᱚᱢ ᱥᱟᱱᱟᱢ ᱫᱤᱱ ᱞᱟᱜᱟᱣ ᱠᱟᱛᱮ; ᱥᱚᱛᱭᱚᱢ ᱯᱚᱨᱚᱢ—ᱥᱤᱨᱢᱟᱹ ᱥᱟᱹᱨᱤ (ᱥᱟᱠᱥᱟᱛ ᱯᱚᱨᱚᱢᱵᱨᱚᱦᱢᱚ); ᱫᱷᱤᱢᱚᱦᱤ—ᱟᱞᱮ ᱫᱷᱭᱟᱱᱮᱫᱟᱞᱮ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱚᱢ᱾ ᱜᱟᱹᱦᱤᱨ ᱵᱷᱚᱠᱛᱤ ᱟᱨ ᱥᱚᱨᱫᱷᱟ ᱥᱟᱶᱛᱮ, ᱟᱞᱮ ᱟᱞᱮᱭᱟᱜ ᱱᱤᱨᱢᱚᱞ ᱵᱚᱦᱚᱜ ᱞᱚᱴᱚᱢ ᱵᱷᱚᱜᱚᱵᱟᱱ ᱥᱨᱤ ᱵᱟᱥᱩᱫᱮᱵ ᱴᱷᱮᱱ ᱟᱞᱮ ᱮᱢᱚᱜ ᱠᱟᱱᱟ᱾ ᱟᱞᱮ ᱩᱱᱤ ᱥᱤᱨᱢᱟᱹ, ᱯᱟᱨᱚᱢ ᱥᱟᱹᱨᱤ ᱨᱮ ᱫᱷᱭᱟᱱᱮᱫᱟᱞᱮ—ᱚᱠᱚᱭ ᱠᱷᱚᱱ ᱱᱚᱣᱟ ᱯᱚᱨᱚᱜᱚᱴ ᱵᱨᱚᱦᱢᱟᱱᱰ ᱨᱮᱱᱟᱜ ᱥᱤᱨᱡᱚᱱ, ᱵᱟᱧᱪᱟᱣ, ᱟᱨ ᱢᱩᱪᱟᱹᱫ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ, ᱩᱱᱤ ᱢᱩᱞ ᱢᱩᱞᱤᱭᱟᱹ᱾ ᱩᱱᱤ ᱥᱤᱫᱷᱟᱹ ᱟᱨ ᱯᱚᱨᱚᱠᱷ ᱛᱮ ᱥᱟᱱᱟᱢ ᱡᱤᱱᱤᱥ ᱵᱟᱵᱚᱫᱽ ᱛᱮ ᱵᱟᱰᱟᱭᱟ, ᱥᱟᱱᱟᱢ ᱫᱤᱱ ᱛᱮᱡᱚᱢᱚᱭ ᱟᱨ ᱯᱩᱨᱟᱹ ᱥᱣᱟᱫᱷᱤᱱ᱾ ᱩᱱᱤ ᱜᱮ ᱟᱛᱢᱟ ᱛᱮ ᱯᱚᱵᱤᱛᱨᱚ ᱵᱮᱫᱤᱠ ᱡᱽᱧᱟᱱ ᱵᱨᱚᱦᱢᱟ ᱴᱷᱮᱱ ᱯᱚᱨᱚᱜᱚᱴ ᱠᱮᱫᱟᱭ—ᱱᱚᱣᱟ ᱢᱤᱫ ᱜᱩᱯᱪᱩᱯ ᱠᱟᱛᱷᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱵᱩᱫᱷᱤᱢᱟᱱ ᱧᱮᱞᱤᱭᱟᱹ ᱟᱨ ᱥᱤᱨᱢᱟᱹ ᱡᱤᱣᱤᱠᱚ ᱦᱚᱸ ᱵᱷᱚᱨᱚᱢ ᱨᱮ ᱯᱟᱲᱟᱣ ᱠᱚᱣᱟ᱾ ᱡᱮᱞᱠᱟ ᱢᱚᱥᱟᱞ, ᱫᱟᱜ, ᱟᱨ ᱦᱟᱥᱟ ᱢᱤᱫ ᱫᱚᱥᱟᱨ ᱵᱷᱚᱨᱚᱢ ᱥᱤᱨᱡᱚᱱᱟ—ᱡᱮᱞᱠᱟ ᱵᱟᱞᱤ ᱨᱮ ᱫᱟᱜ ᱧᱮᱞᱚᱜ, ᱥᱮ ᱪᱚᱠᱪᱚᱠᱤᱭᱟᱹ ᱯᱷᱚᱨᱥ ᱫᱟᱜ ᱞᱮᱠᱟ ᱵᱩᱡᱷᱟᱹᱣ—ᱚᱱᱠᱟ ᱜᱮ ᱱᱚᱣᱟ ᱯᱮ ᱞᱮᱠᱟᱱ ᱯᱨᱚᱠᱨᱤᱛᱤ ᱥᱤᱨᱡᱚᱱ ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱛᱟᱦᱮᱱ ᱟᱨ ᱥᱟᱹᱨᱤ ᱛᱮᱜᱮ ᱥᱟᱹᱨᱤ ᱞᱮᱠᱟ ᱧᱮᱞᱚᱜᱼᱟ᱾ ᱩᱱᱤᱭᱟᱜ ᱛᱮᱡᱚᱢᱚᱭ ᱯᱟᱨᱚᱢ ᱫᱷᱟᱢ ᱨᱮ ᱥᱟᱱᱟᱢ ᱫᱤᱱ ᱛᱷᱤᱨ ᱛᱟᱦᱮᱱ ᱠᱟᱱᱟ, ᱥᱟᱱᱟᱢ ᱵᱨᱚᱦᱢᱟᱱᱰᱤᱭᱚ ᱵᱷᱚᱨᱚᱢ ᱥᱟᱱᱟᱢ ᱫᱤᱱ ᱞᱟᱜᱟᱣ ᱠᱟᱛᱮ—ᱩᱱᱤ ᱥᱤᱨᱢᱟᱹ ᱥᱟᱹᱨᱤ (ᱥᱟᱠᱥᱟᱛ ᱯᱚᱨᱚᱢᱵᱨᱚᱦᱢᱚ) ᱨᱮ, ᱟᱞᱮ ᱫᱷᱭᱟᱱᱮᱫᱟᱞᱮ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱚᱢ᱾ ᱜᱟᱹᱦᱤᱨ ᱵᱷᱚᱠᱛᱤ ᱟᱨ ᱥᱚᱨᱫᱷᱟ ᱥᱟᱶᱛᱮ, ᱟᱞᱮ ᱟᱞᱮᱭᱟᱜ ᱱᱚᱢᱨᱚ ᱯᱨᱚᱱᱟᱢ ᱵᱷᱚᱜᱚᱵᱟᱱ ᱥᱨᱤ ᱵᱟᱥᱩᱫᱮᱵ ᱴᱷᱮᱱ ᱟᱞᱮ ᱮᱢᱚᱜ ᱠᱟᱱᱟ᱾ ᱟᱞᱮ ᱩᱱᱤ ᱯᱚᱨᱚᱢ, ᱯᱟᱨᱚᱢ ᱥᱟᱹᱨᱤ ᱨᱮ ᱫᱷᱭᱟᱱᱮᱫᱟᱞᱮ—ᱚᱠᱚᱭ ᱠᱷᱚᱱ ᱱᱚᱣᱟ ᱯᱚᱨᱚᱜᱚᱴ ᱵᱨᱚᱦᱢᱟᱱᱰ ᱨᱮᱱᱟᱜ ᱥᱤᱨᱡᱚᱱ, ᱵᱟᱧᱪᱟᱣ, ᱟᱨ ᱢᱩᱪᱟᱹᱫ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ, ᱩᱱᱤ ᱢᱩᱞ ᱢᱩᱞᱤᱭᱟᱹ᱾ ᱩᱱᱤ ᱥᱤᱫᱷᱟᱹ ᱟᱨ ᱯᱚᱨᱚᱠᱷ ᱛᱮ ᱥᱟᱱᱟᱢ ᱡᱤᱱᱤᱥ ᱵᱟᱵᱚᱫᱽ ᱛᱮ ᱵᱟᱰᱟᱭᱟ, ᱥᱟᱱᱟᱢ ᱫᱤᱱ ᱛᱮᱡᱚᱢᱚᱭ ᱟᱨ ᱯᱩᱨᱟᱹ ᱥᱣᱟᱫᱷᱤᱱ᱾ ᱩᱱᱤ ᱜᱮ ᱦᱤᱨᱫᱚᱭ ᱛᱮ ᱯᱚᱵᱤᱛᱨᱚ ᱵᱮᱫᱤᱠ ᱡᱽᱧᱟᱱ ᱵᱨᱚᱦᱢᱟ ᱴᱷᱮᱱ ᱯᱚᱨᱚᱜᱚᱴ ᱠᱮᱫᱟᱭ—ᱱᱚᱣᱟ ᱢᱤᱫ ᱜᱩᱯᱪᱩᱯ ᱠᱟᱛᱷᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱵᱩᱫᱷᱤᱢᱟᱱ ᱧᱮᱞᱤᱭᱟᱹ ᱟᱨ ᱫᱮᱵᱽᱛᱟᱠᱚ ᱦᱚᱸ ᱵᱷᱚᱨᱚᱢ ᱨᱮ ᱯᱟᱲᱟᱣ ᱠᱚᱣᱟ᱾ ᱡᱮᱞᱠᱟ ᱟᱞᱚ, ᱫᱟᱜ, ᱟᱨ ᱦᱟᱥᱟ ᱢᱤᱫ ᱫᱚᱥᱟᱨ ᱵᱷᱚᱨᱚᱢ ᱥᱤᱨᱡᱚᱱᱟ—ᱡᱮᱞᱠᱟ ᱵᱟᱞᱤ ᱨᱮ ᱫᱟᱜ ᱧᱮᱞᱚᱜ, ᱥᱮ ᱪᱚᱠᱪᱚᱠᱤᱭᱟᱹ ᱯᱷᱟᱨᱥ ᱫᱟᱜ ᱞᱮᱠᱟ ᱵᱩᱡᱷᱟᱹᱣ—ᱚᱱᱠᱟ ᱜᱮ ᱱᱚᱣᱟ ᱯᱮ ᱞᱮᱠᱟᱱ ᱯᱨᱚᱠᱨᱤᱛᱤ ᱥᱤᱨᱡᱚᱱ ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱛᱟᱦᱮᱱ ᱟᱨ ᱥᱟᱹᱨᱤ ᱛᱮᱜᱮ ᱥᱟᱹᱨᱤ ᱞᱮᱠᱟ ᱧᱮᱞᱚᱜᱼᱟ᱾ ᱩᱱᱤᱭᱟᱜ ᱛᱮᱡᱚᱢᱚᱭ ᱯᱟᱨᱚᱢ ᱫᱷᱟᱢ ᱨᱮ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱛᱷᱤᱨ ᱛᱟᱦᱮᱱ ᱠᱟᱱᱟ, ᱥᱟᱱᱟᱢ ᱵᱨᱚᱦᱢᱟᱱᱰᱤᱭᱚ ᱵᱷᱚᱨᱚᱢ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱜᱟᱣ ᱠᱟᱛᱮ—ᱩᱱᱤ ᱯᱚᱨᱚᱢ ᱥᱟᱹᱨᱤ (ᱥᱟᱠᱥᱟᱛ ᱯᱚᱨᱚᱢᱵᱨᱚᱦᱢᱚ) ᱨᱮ, ᱟᱞᱮ ᱫᱷᱭᱟᱱᱮᱫᱟᱞᱮ᱾
         </p>
       </div>
 
@@ -419,7 +494,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱫᱷᱚᱨᱢᱚᱦᱚ ᱯᱨᱚᱡᱽᱡᱷᱤᱛᱚᱠᱚᱭᱛᱚᱵᱚऽᱛᱨᱚ ᱯᱚᱨᱚᱢᱚ ᱱᱤᱨᱢᱚᱛᱥᱚᱨᱟᱱᱟᱢ ᱥᱚᱛᱟᱢ
 ᱵᱮᱫᱭᱚᱢ ᱵᱟᱥᱛᱚᱵᱚᱢᱚᱛᱨᱚ ᱵᱚᱥᱛᱩ ᱥᱤᱵᱚᱫᱚᱢ ᱛᱟᱯᱚᱛᱨᱚᱭᱚᱱᱢᱩᱞᱚᱱᱚᱢ ।
 ᱥᱨᱤᱢᱚᱫᱽᱵᱷᱟᱜᱚᱵᱚᱛᱮ ᱢᱚᱦᱟᱢᱩᱱᱤᱠᱨᱤᱛᱮ ᱠᱤᱢ ᱵᱟ ᱯᱚᱨᱚᱭᱨᱤᱥᱣᱚᱨᱚᱦᱚ
@@ -428,11 +503,11 @@
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
-सद्यो हृद्यवरुध्यतेऽत्र कृतिभिः शुश्रूषोभिस्तत्क्षणात् ॥ २ ॥
+सद्यो हृद्यवरुध्यतेऽत्र कृतिभिः शुश्रूषोभिस्तत्क्षणात् ॥ 2 ॥
       </div>
       
 
@@ -440,20 +515,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        dharmaḥ—ᱥᱩᱫᱷᱚ ᱟᱛᱢᱤᱠ ᱫᱷᱚᱨᱢᱚ; projjhita—ᱯᱩᱨᱟᱹ ᱨᱟᱹᱫᱽ ᱟᱨ ᱵᱟᱦᱨᱮ ᱫᱚᱦᱚ ᱟᱠᱟᱱ; kaitavaḥ—ᱪᱷᱚᱞ, ᱥᱟᱸᱥᱟᱨᱤᱠ ᱞᱟᱞᱚᱪ, ᱥᱮ ᱢᱩᱠᱛᱤ ᱨᱮᱭᱟᱜ ᱤᱪᱷᱟ ᱛᱮ ᱪᱟᱞᱟᱣ ᱟᱠᱟᱱ; atra—ᱱᱚᱰᱮ (ᱱᱚᱣᱟ ᱥᱟᱥᱛᱨᱚ ᱨᱮ); paramaḥ—ᱯᱚᱨᱚᱢ ᱟᱨ ᱱᱤᱨᱢᱚᱞ; nirmatsarāṇām—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱯᱩᱨᱟᱹ ᱦᱤᱸᱥᱟᱹ ᱠᱷᱚᱱ ᱯᱷᱟᱨᱟᱠ ᱠᱚ ᱛᱟᱦᱮᱱᱟ; satām—ᱢᱟᱱᱚᱛᱟᱱ, ᱥᱩᱫᱷᱚ-ᱦᱤᱨᱫᱚᱭ ᱡᱤᱣᱤᱠᱚᱣᱟᱜ; vedyam—ᱵᱩᱡᱷᱟᱹᱣ ᱟᱨ ᱵᱟᱲᱟᱭ ᱞᱟᱹᱭᱟᱠᱟᱱ; vāstavam—ᱥᱚᱛᱭᱚ ᱟᱨ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱨᱮᱭᱟᱜ; atra—ᱱᱚᱰᱮ; vastu—ᱯᱚᱨᱚᱢ ᱛᱚᱛᱚ; śivadam—ᱯᱚᱨᱚᱢ ᱢᱚᱝᱜᱚᱞ ᱟᱨ ᱠᱨᱤᱯᱟ ᱮᱢᱚᱜᱤᱡ; tāpa-traya-unmūlanam—ᱡᱤᱣᱚᱱ ᱨᱮᱭᱟᱜ ᱛᱮᱭᱟᱜ ᱫᱩᱠᱷ ᱠᱷᱚᱱ ᱯᱷᱟᱨᱟᱠ; śrīmad-bhāgavate—ᱢᱚᱦᱤᱢᱟᱣᱟᱱ ᱥᱨᱤᱢᱚᱫᱽ ᱵᱷᱟᱜᱚᱵᱚᱛ ᱢᱚᱦᱟᱯᱩᱨᱟᱱ ᱨᱮ; mahā-muni-kṛte—ᱢᱟᱱᱚᱛᱟᱱ ᱢᱚᱦᱟᱨᱥᱤ ᱵᱮᱫᱵᱭᱟᱥ ᱛᱮ ᱥᱚᱝᱜᱨᱚᱦ ᱟᱠᱟᱱ; kim vā—ᱪᱮᱫ ᱞᱟᱹᱠᱛᱤ ᱢᱮᱱᱟᱜᱼᱟ; paraiḥ—ᱮᱴᱟᱜ ᱥᱟᱥᱛᱨᱚᱠᱚ ᱥᱟᱶ; īśvaraḥ—ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩ; sadyaḥ—ᱛᱩᱨᱩᱛ; hṛdi—ᱦᱤᱨᱫᱚᱭ ᱵᱷᱤᱛᱨᱤ ᱨᱮ; avarudhyate—ᱫᱩᱞᱟᱹᱲ ᱥᱟᱶ ᱵᱟᱸᱫᱷᱟᱣ ᱟᱨ ᱥᱚᱛᱭᱚ ᱦᱩᱭᱩᱜᱼᱟ; atra—ᱱᱚᱰᱮ; kṛtibhiḥ—ᱫᱷᱚᱨᱢᱤᱠ ᱟᱨ ᱵᱷᱚᱠᱛᱤᱣᱟᱱ ᱡᱤᱣᱤᱠᱚ ᱛᱮ; śuśrūṣubhiḥ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱟᱸᱡᱚᱢ ᱞᱟᱹᱜᱤᱫ ᱠᱚ ᱛᱟᱦᱮᱱᱟ; tat-kṣaṇāt—ᱩᱱᱤ ᱜᱮ ᱚᱠᱛᱚ ᱨᱮ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—ᱥᱩᱫᱷᱚ ᱟᱛᱢᱤᱠ ᱫᱷᱚᱨᱢᱚ; projjhita—ᱯᱩᱨᱟᱹ ᱨᱟᱹᱫᱽ ᱟᱨ ᱵᱟᱦᱨᱮ ᱫᱚᱦᱚ ᱟᱠᱟᱱ; kaitavaḥ—ᱪᱷᱚᱞ, ᱥᱟᱸᱥᱟᱨᱤᱠ ᱞᱟᱞᱚᱪ, ᱥᱮ ᱢᱩᱠᱛᱤ ᱨᱮᱭᱟᱜ ᱤᱪᱷᱟ ᱛᱮ ᱪᱟᱞᱟᱣ ᱟᱠᱟᱱ; atra—ᱱᱚᱰᱮ (ᱱᱚᱣᱟ ᱥᱟᱥᱛᱨᱚ ᱨᱮ); paramaḥ—ᱯᱚᱨᱚᱢ ᱟᱨ ᱱᱤᱨᱢᱚᱞ; nirmatsarāṇām—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱯᱩᱨᱟᱹ ᱦᱤᱸᱥᱟᱹ ᱠᱷᱚᱱ ᱯᱷᱟᱨᱟᱠ ᱠᱚ ᱛᱟᱦᱮᱱᱟ; satām—ᱢᱟᱱᱚᱛᱟᱱ, ᱥᱩᱫᱷᱚ-ᱦᱤᱨᱫᱚᱭ ᱡᱤᱣᱤᱠᱚᱣᱟᱜ; vedyam—ᱵᱩᱡᱷᱟᱹᱣ ᱟᱨ ᱵᱟᱲᱟᱭ ᱞᱟᱹᱭᱟᱠᱟᱱ; vāstavam—ᱥᱚᱛᱭᱚ ᱟᱨ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱨᱮᱭᱟᱜ; atra—ᱱᱚᱰᱮ; vastu—ᱯᱚᱨᱚᱢ ᱛᱚᱛᱚ; śivadam—ᱯᱚᱨᱚᱢ ᱢᱚᱝᱜᱚᱞ ᱟᱨ ᱠᱨᱤᱯᱟ ᱮᱢᱚᱜᱤᱡ; tāpa-traya-unmūlanam—ᱡᱤᱣᱚᱱ ᱨᱮᱭᱟᱜ ᱛᱮᱭᱟᱜ ᱫᱩᱠᱷ ᱠᱷᱚᱱ ᱯᱷᱟᱨᱟᱠ; śrīmad-bhāgavate—ᱢᱚᱦᱤᱢᱟᱣᱟᱱ ᱥᱨᱤᱢᱚᱫᱽ ᱵᱷᱟᱜᱚᱵᱚᱛ ᱢᱚᱦᱟᱯᱩᱨᱟᱱ ᱨᱮ; mahā-muni-kṛte—ᱢᱟᱱᱚᱛᱟᱱ ᱢᱚᱦᱟᱨᱥᱤ ᱵᱮᱫᱵᱭᱟᱥ ᱛᱮ ᱥᱚᱝᱜᱨᱚᱦ ᱟᱠᱟᱱ; kim vā—ᱪᱮᱫ ᱞᱟᱹᱠᱛᱤ ᱢᱮᱱᱟᱜᱼᱟ; paraiḥ—ᱮᱴᱟᱜ ᱥᱟᱥᱛᱨᱚᱠᱚ ᱥᱟᱶ; īśvaraḥ—ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩ; sadyaḥ—ᱛᱩᱨᱩᱛ; hṛdi—ᱦᱤᱨᱫᱚᱭ ᱵᱷᱤᱛᱨᱤ ᱨᱮ; avarudhyate—ᱫᱩᱞᱟᱹᱲ ᱥᱟᱶ ᱵᱟᱸᱫᱷᱟᱣ ᱟᱨ ᱥᱚᱛᱭᱚ ᱦᱩᱭᱩᱜᱼᱟ; atra—ᱱᱚᱰᱮ; kṛtibhiḥ—ᱫᱷᱚᱨᱢᱤᱠ ᱟᱨ ᱵᱷᱚᱠᱛᱤᱣᱟᱱ ᱡᱤᱣᱤᱠᱚ ᱛᱮ; śuśrūṣubhiḥ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱟᱸᱡᱚᱢ ᱞᱟᱹᱜᱤᱫ ᱠᱚ ᱛᱟᱦᱮᱱᱟ; tat-kṣaṇāt—ᱩᱱᱤ ᱜᱮ ᱚᱠᱛᱚ ᱨᱮ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱥᱟᱱᱟᱢ ᱥᱣᱟᱨᱛᱷᱤ, ᱪᱷᱚᱞᱤᱭᱟᱹ, ᱟᱨ ᱯᱷᱚᱞ ᱠᱷᱚᱡᱚᱜ ᱨᱮᱭᱟᱜ ᱩᱫᱫᱮᱥᱭᱚ ᱠᱚ ᱯᱩᱨᱟᱹ ᱨᱟᱹᱫᱽ ᱠᱟᱛᱮᱫ, ᱱᱚᱣᱟ ᱢᱚᱦᱤᱢᱟᱣᱟᱱ ᱥᱨᱤᱢᱚᱫᱽ-ᱵᱷᱟᱜᱚᱵᱚᱛᱚᱢ ᱫᱚ ᱯᱚᱨᱚᱢ, ᱱᱤᱨᱢᱚᱞ ᱟᱛᱢᱤᱠ ᱫᱷᱚᱨᱢᱚ ᱮ ᱜᱷᱚᱥᱚᱱᱟᱭᱮᱫᱟ᱾ ᱱᱚᱣᱟ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱨᱮᱭᱟᱜ ᱥᱚᱛᱭᱚ ᱫᱚ ᱥᱩᱫᱷᱚ-ᱦᱤᱨᱫᱚᱭ, ᱥᱟᱱᱛ ᱡᱤᱣᱤᱠᱚ ᱞᱟᱹᱜᱤᱫ ᱠᱟᱱᱟ ᱡᱟᱦᱟᱸᱭᱠᱚ ᱯᱩᱨᱟᱹ ᱦᱤᱸᱥᱟᱹ ᱠᱷᱚᱱ ᱯᱷᱟᱨᱟᱠ ᱠᱚ ᱛᱟᱦᱮᱱᱟ᱾ ᱱᱚᱰᱮ ᱫᱚ ᱢᱩᱪᱟᱹᱫ ᱥᱚᱛᱭᱚ ᱯᱨᱚᱠᱚᱴ ᱟᱠᱟᱱᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱯᱚᱨᱚᱢ ᱢᱚᱝᱜᱚᱞ ᱮ ᱮᱢᱚᱜᱼᱟ ᱟᱨ ᱯᱨᱚᱠᱨᱤᱛᱤᱠ ᱡᱤᱣᱚᱱ ᱨᱮᱭᱟᱜ ᱛᱮᱭᱟᱜ ᱫᱩᱠᱷ ᱠᱷᱚᱱ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱯᱷᱟᱨᱟᱠ ᱮᱫᱟ᱾ ᱢᱟᱱᱚᱛᱟᱱ ᱢᱚᱦᱟᱨᱥᱤ ᱵᱮᱫᱵᱭᱟᱥ ᱛᱮ ᱟᱡᱟᱜ ᱟᱛᱢᱤᱠ ᱡᱽᱧᱟᱱ ᱨᱮᱭᱟᱜ ᱪᱮᱛᱟᱱ ᱥᱛᱚᱨ ᱨᱮ ᱥᱚᱝᱜᱨᱚᱦ ᱟᱠᱟᱱ, ᱮᱴᱟᱜ ᱥᱟᱥᱛᱨᱚ ᱨᱮᱭᱟᱜ ᱪᱮᱫ ᱞᱟᱹᱠᱛᱤ ᱢᱮᱱᱟᱜᱼᱟ? ᱡᱮᱛᱮ ᱚᱠᱛᱚ ᱢᱤᱫ ᱥᱚᱪᱷᱟ ᱡᱤᱣᱤ ᱱᱚᱣᱟ ᱫᱤᱵᱭᱚ ᱥᱚᱸᱫᱮᱥ ᱫᱩᱞᱟᱹᱲ ᱟᱨ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱮ ᱟᱸᱡᱚᱢᱟ, ᱩᱱᱤ ᱜᱮ ᱚᱠᱛᱚ ᱨᱮ ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩ ᱫᱚ ᱦᱤᱨᱫᱚᱭ ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱫᱩᱞᱟᱹᱲ ᱥᱟᱶ ᱵᱟᱸᱫᱷᱟᱣ ᱟᱨ ᱥᱚᱛᱭᱚ ᱦᱩᱭᱩᱜᱼᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱥᱟᱱᱟᱢ ᱥᱣᱟᱨᱛᱷᱤ, ᱪᱷᱚᱞᱤᱭᱟᱹ, ᱟᱨ ᱯᱷᱚᱞ ᱠᱷᱚᱡᱚᱜ ᱨᱮᱭᱟᱜ ᱩᱫᱫᱮᱥᱭᱚ ᱠᱚ ᱯᱩᱨᱟᱹ ᱨᱟᱹᱫᱽ ᱠᱟᱛᱮᱫ, ᱱᱚᱣᱟ ᱢᱚᱦᱤᱢᱟᱣᱟᱱ ᱥᱨᱤᱢᱚᱫᱽ-ᱵᱷᱟᱜᱚᱵᱚᱛᱚᱢ ᱫᱚ ᱯᱚᱨᱚᱢ, ᱱᱤᱨᱢᱚᱞ ᱟᱛᱢᱤᱠ ᱫᱷᱚᱨᱢᱚ ᱮ ᱜᱷᱚᱥᱚᱱᱟᱭᱮᱫᱟ᱾ ᱱᱚᱣᱟ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱨᱮᱭᱟᱜ ᱥᱚᱛᱭᱚ ᱫᱚ ᱥᱩᱫᱷᱚ-ᱦᱤᱨᱫᱚᱭ, ᱥᱟᱱᱛ ᱡᱤᱣᱤᱠᱚ ᱞᱟᱹᱜᱤᱫ ᱠᱟᱱᱟ ᱡᱟᱦᱟᱸᱭᱠᱚ ᱯᱩᱨᱟᱹ ᱦᱤᱸᱥᱟᱹ ᱠᱷᱚᱱ ᱯᱷᱟᱨᱟᱠ ᱠᱚ ᱛᱟᱦᱮᱱᱟ᱾ ᱱᱚᱰᱮ ᱫᱚ ᱢᱩᱪᱟᱹᱫ ᱥᱚᱛᱭᱚ ᱯᱨᱚᱠᱚᱴ ᱟᱠᱟᱱᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱯᱚᱨᱚᱢ ᱢᱚᱝᱜᱚᱞ ᱮ ᱮᱢᱚᱜᱼᱟ ᱟᱨ ᱯᱨᱚᱠᱨᱤᱛᱤᱠ ᱡᱤᱣᱚᱱ ᱨᱮᱭᱟᱜ ᱛᱮᱭᱟᱜ ᱫᱩᱠᱷ ᱠᱷᱚᱱ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱩᱠᱷᱟᱹᱲ ᱮᱫᱟ᱾ ᱢᱟᱱᱚᱛᱟᱱ ᱢᱚᱦᱟᱨᱥᱤ ᱵᱮᱫᱵᱭᱟᱥ ᱛᱮ ᱟᱡᱟᱜ ᱟᱛᱢᱤᱠ ᱡᱽᱧᱟᱱ ᱨᱮᱭᱟᱜ ᱪᱚᱨᱚᱢ ᱥᱛᱚᱨ ᱨᱮ ᱥᱚᱝᱜᱨᱚᱦ ᱟᱠᱟᱱ, ᱮᱴᱟᱜ ᱥᱟᱥᱛᱨᱚ ᱨᱮᱭᱟᱜ ᱪᱮᱫ ᱞᱟᱹᱠᱛᱤ ᱢᱮᱱᱟᱜᱼᱟ? ᱡᱮᱛᱮ ᱚᱠᱛᱚ ᱢᱤᱫ ᱥᱚᱪᱷᱟ ᱡᱤᱣᱤ ᱱᱚᱣᱟ ᱫᱤᱵᱭᱚ ᱥᱚᱸᱫᱮᱥ ᱫᱩᱞᱟᱹᱲ ᱟᱨ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱮ ᱟᱸᱡᱚᱢᱟ, ᱩᱱᱤ ᱜᱮ ᱚᱠᱛᱚ ᱨᱮ ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩ ᱫᱚ ᱦᱤᱨᱫᱚᱭ ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱫᱩᱞᱟᱹᱲ ᱥᱟᱶ ᱵᱟᱸᱫᱷᱟᱣ ᱟᱨ ᱥᱟᱠᱥᱟᱛᱠᱟᱨ ᱦᱩᱭᱩᱜᱼᱟ᱾
         </p>
       </div>
 
@@ -473,16 +550,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱱᱤᱜᱚᱢᱚᱠᱚᱞᱯᱚᱛᱚᱨᱚᱨᱜᱚᱞᱤᱛᱚᱢ ᱯᱷᱚᱞᱚᱢ ᱥᱩᱠᱚᱢᱩᱠᱷᱟᱫᱚᱢᱨᱤᱛᱚᱫᱨᱚᱵᱚᱥᱚᱸᱭᱩᱛᱚᱢ ।
 ᱯᱤᱵᱚᱛᱚ ᱵᱷᱟᱜᱚᱵᱚᱛᱚᱢ ᱨᱚᱥᱚᱢᱟᱞᱚᱭᱚᱢ ᱢᱩᱦᱩᱨᱚᱦᱚ ᱨᱚᱥᱤᱠᱟ ᱵᱷᱩᱵᱤ ᱵᱷᱟᱵᱩᱠᱟᱦᱚ ॥ ᱓ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
-पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ ३ ॥
+पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
       
 
@@ -490,20 +567,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        nigama-kalpa-taroḥ—ᱥᱟᱱᱟᱢ ᱵᱮᱫᱤᱠ ᱡᱽᱧᱟᱱ ᱨᱮᱭᱟᱜ ᱤᱪᱷᱟ-ᱫᱟᱨᱮ ᱨᱮᱭᱟᱜ; galitam phalam—ᱯᱩᱨᱟᱹ ᱯᱟᱠᱟᱣ ᱟᱠᱟᱱ, ᱦᱚᱲᱢᱚ ᱡᱚ; śuka-mukhāt—ᱢᱩᱠᱛᱚ ᱢᱩᱱᱤ ᱥᱨᱤ ᱥᱩᱠᱚᱫᱮᱵ ᱨᱮᱭᱟᱜ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱢᱚᱪᱟ ᱠᱷᱚᱱ; amṛta-drava-saṁyutam—ᱟᱢᱨᱤᱛ ᱟᱨ ᱫᱤᱵᱭᱚ ᱫᱩᱞᱟᱹᱲ ᱨᱮᱭᱟᱜ ᱨᱚᱥ ᱛᱮ ᱯᱩᱨᱟᱹ ᱵᱷᱚᱨᱚᱣ ᱟᱠᱟᱱ; pibata—ᱜᱚᱦᱤᱨ ᱛᱮ ᱧᱩᱭ ᱟᱨ ᱨᱚᱥᱚᱜ; bhāgavatam—ᱵᱷᱟᱜᱚᱵᱚᱛᱚᱢ ᱨᱮᱭᱟᱜ ᱟᱢᱨᱤᱛ; rasam—ᱟᱛᱢᱤᱠ ᱵᱷᱟᱵᱚᱱᱟ ᱨᱮᱭᱟᱜ ᱢᱩᱞ ᱛᱚᱛᱚ; ālayam—ᱢᱩᱠᱛᱤ ᱦᱟᱹᱵᱤᱡ, ᱥᱮ ᱵᱟᱝ ᱛᱷᱤᱨᱟᱹᱣ ᱠᱟᱛᱮᱫ; muhuḥ—ᱟᱨᱦᱚᱸ ᱟᱨᱦᱚᱸ; aho—ᱦᱮ!; rasikāḥ—ᱫᱤᱵᱭᱚ ᱟᱢᱨᱤᱛ ᱨᱮᱭᱟᱜ ᱨᱚᱥᱤᱠᱚ; bhuvi—ᱱᱚᱣᱟ ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮ; bhāvukāḥ—ᱵᱤᱪᱟᱨᱣᱟᱱ ᱟᱨ ᱵᱷᱚᱠᱛᱤᱣᱟᱱ ᱡᱤᱣᱤᱠᱚ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—ᱥᱟᱱᱟᱢ ᱵᱮᱫᱤᱠ ᱡᱽᱧᱟᱱ ᱨᱮᱭᱟᱜ ᱤᱪᱷᱟ-ᱫᱟᱨᱮ ᱨᱮᱭᱟᱜ; galitam phalam—ᱯᱩᱨᱟᱹ ᱯᱟᱠᱟᱣ ᱟᱠᱟᱱ, ᱦᱚᱲᱢᱚ ᱡᱚ; śuka-mukhāt—ᱢᱩᱠᱛᱚ ᱢᱩᱱᱤ ᱥᱨᱤ ᱥᱩᱠᱚᱫᱮᱵ ᱨᱮᱭᱟᱜ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱢᱚᱪᱟ ᱠᱷᱚᱱ; amṛta-drava-saṁyutam—ᱟᱢᱨᱤᱛ ᱟᱨ ᱫᱤᱵᱭᱚ ᱫᱩᱞᱟᱹᱲ ᱨᱮᱭᱟᱜ ᱨᱚᱥ ᱛᱮ ᱯᱩᱨᱟᱹ ᱵᱷᱚᱨᱚᱣ ᱟᱠᱟᱱ; pibata—ᱜᱚᱦᱤᱨ ᱛᱮ ᱧᱩᱭ ᱟᱨ ᱨᱚᱥᱚᱜ; bhāgavatam—ᱵᱷᱟᱜᱚᱵᱚᱛᱚᱢ ᱨᱮᱭᱟᱜ ᱟᱢᱨᱤᱛ; rasam—ᱟᱛᱢᱤᱠ ᱵᱷᱟᱵᱚᱱᱟ ᱨᱮᱭᱟᱜ ᱢᱩᱞ ᱛᱚᱛᱚ; ālayam—ᱢᱩᱠᱛᱤ ᱦᱟᱹᱵᱤᱡ, ᱥᱮ ᱵᱟᱝ ᱛᱷᱤᱨᱟᱹᱣ ᱠᱟᱛᱮᱫ; muhuḥ—ᱟᱨᱦᱚᱸ ᱟᱨᱦᱚᱸ; aho—ᱦᱮ!; rasikāḥ—ᱫᱤᱵᱭᱚ ᱟᱢᱨᱤᱛ ᱨᱮᱭᱟᱜ ᱨᱚᱥᱤᱠᱚ; bhuvi—ᱱᱚᱣᱟ ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮ; bhāvukāḥ—ᱵᱤᱪᱟᱨᱣᱟᱱ ᱟᱨ ᱵᱷᱚᱠᱛᱤᱣᱟᱱ ᱡᱤᱣᱤᱠᱚ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱦᱮ ᱫᱤᱵᱭᱚ ᱟᱢᱨᱤᱛ ᱨᱮᱭᱟᱜ ᱨᱚᱥᱤᱠᱚ, ᱦᱮ ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮᱭᱟᱜ ᱵᱤᱪᱟᱨᱣᱟᱱ ᱟᱨ ᱵᱷᱚᱠᱛᱤᱣᱟᱱ ᱡᱤᱣᱤᱠᱚ, ᱥᱨᱤᱢᱚᱫᱽ-ᱵᱷᱟᱜᱚᱵᱚᱛᱚᱢ ᱨᱮᱭᱟᱜ ᱦᱚᱲᱢᱚ ᱟᱢᱨᱤᱛ ᱫᱚ ᱜᱚᱦᱤᱨ ᱛᱮ ᱟᱨ ᱵᱟᱝ ᱛᱷᱤᱨᱟᱹᱣ ᱠᱟᱛᱮᱫ ᱧᱩᱭ ᱯᱮ! ᱱᱚᱣᱟ ᱫᱚ ᱵᱮᱫᱠᱚ ᱨᱮᱭᱟᱜ ᱤᱪᱷᱟ-ᱫᱟᱨᱮ ᱠᱷᱚᱱ ᱯᱟᱠᱟᱣ ᱠᱟᱛᱮᱫ ᱧᱩᱨ ᱟᱠᱟᱱ ᱡᱚ ᱠᱟᱱᱟ᱾ ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤ ᱥᱨᱤ ᱥᱩᱠᱚᱫᱮᱵ ᱨᱮᱭᱟᱜ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱢᱚᱪᱟ ᱠᱷᱚᱱ ᱵᱟᱦᱟᱣ ᱠᱟᱛᱮᱫ, ᱱᱚᱣᱟ ᱫᱚ ᱟᱨᱦᱚᱸ ᱢᱟᱨᱟᱝ ᱫᱤᱵᱭᱚ ᱦᱚᱲᱢᱚ ᱛᱮ ᱵᱷᱚᱨᱚᱣ ᱟᱠᱟᱱᱟ, ᱵᱷᱚᱜᱚᱵᱟᱱ ᱞᱟᱹᱜᱤᱫ ᱥᱩᱫᱷᱚ ᱫᱩᱞᱟᱹᱲ ᱨᱮᱭᱟᱜ ᱟᱢᱨᱤᱛ ᱛᱮ ᱯᱩᱨᱟᱹ ᱵᱷᱚᱨᱚᱣ ᱟᱠᱟᱱᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱦᱮ ᱫᱤᱵᱭᱚ ᱟᱢᱨᱤᱛ ᱨᱮᱭᱟᱜ ᱨᱚᱥᱤᱠᱚ, ᱦᱮ ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮᱭᱟᱜ ᱵᱤᱪᱟᱨᱣᱟᱱ ᱟᱨ ᱵᱷᱚᱠᱛᱤᱣᱟᱱ ᱡᱤᱣᱤᱠᱚ, ᱥᱨᱤᱢᱚᱫᱽ-ᱵᱷᱟᱜᱚᱵᱚᱛᱚᱢ ᱨᱮᱭᱟᱜ ᱥᱤᱵᱤᱞ ᱟᱢᱨᱤᱛ ᱫᱚ ᱜᱚᱦᱤᱨ ᱛᱮ ᱟᱨ ᱵᱟᱝ ᱛᱷᱤᱨᱟᱹᱣ ᱠᱟᱛᱮᱫ ᱧᱩᱭ ᱯᱮ! ᱱᱚᱣᱟ ᱫᱚ ᱵᱮᱫᱠᱚ ᱨᱮᱭᱟᱜ ᱤᱪᱷᱟ-ᱫᱟᱨᱮ ᱠᱷᱚᱱ ᱯᱟᱠᱟᱣ ᱠᱟᱛᱮᱫ ᱧᱩᱨ ᱟᱠᱟᱱ ᱡᱚ ᱠᱟᱱᱟ᱾ ᱥᱨᱮᱥᱴᱷᱚ ᱢᱩᱱᱤ ᱥᱨᱤ ᱥᱩᱠᱚᱫᱮᱵ ᱨᱮᱭᱟᱜ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱢᱚᱪᱟ ᱠᱷᱚᱱ ᱵᱟᱦᱟᱣ ᱠᱟᱛᱮᱫ, ᱱᱚᱣᱟ ᱫᱚ ᱟᱨᱦᱚᱸ ᱢᱟᱨᱟᱝ ᱫᱤᱵᱭᱚ ᱥᱤᱵᱤᱞ ᱛᱮ ᱵᱷᱚᱨᱚᱣ ᱟᱠᱟᱱᱟ, ᱵᱷᱚᱜᱚᱵᱟᱱ ᱞᱟᱹᱜᱤᱫ ᱥᱩᱫᱷᱚ ᱫᱩᱞᱟᱹᱲ ᱨᱮᱭᱟᱜ ᱟᱢᱨᱤᱛ ᱛᱮ ᱯᱩᱨᱟᱹ ᱵᱷᱚᱨᱚᱣ ᱟᱠᱟᱱᱟ᱾
         </p>
       </div>
 
@@ -523,16 +602,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱱᱚᱭᱢᱤᱥᱮऽᱱᱤᱢᱤᱥᱚᱠᱥᱮᱛᱨᱮ ᱨᱤᱥᱚᱭᱚᱦᱚ ᱥᱚᱱᱚᱠᱟᱫᱚᱭᱚᱦᱚ ।
 ᱥᱚᱛᱨᱚᱢ ᱥᱣᱚᱨᱜᱟᱭᱚ ᱞᱚᱠᱟᱭᱚ ᱥᱚᱦᱚᱥᱨᱚᱥᱚᱢᱚᱢ ᱟᱥᱚᱛᱚ ॥ ᱔ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
-सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ ४ ॥
+सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
       
 
@@ -540,20 +619,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        naimiṣe—ᱱᱮᱢᱤᱥᱟᱨᱚᱱᱭᱚ ᱨᱮᱭᱟᱜ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱡᱟᱹᱝᱜᱟᱹᱞ ᱨᱮ; animiṣa-kṣetre—ᱩᱱᱤ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱫᱷᱟᱢ ᱨᱮ ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱵᱟᱝ ᱡᱟᱯᱤᱫ ᱠᱟᱱ ᱯᱨᱚᱵᱷᱩ ᱵᱤᱥᱱᱩ ᱞᱟᱹᱜᱤᱫ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱠᱟᱱᱟ; ṛṣayaḥ—ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤᱠᱚ; śaunaka-ādayaḥ—ᱠᱩᱞᱚᱯᱚᱛᱤ ᱥᱚᱱᱚᱠ ᱟᱜᱩᱣᱟᱹᱱ ᱛᱮ; satram—ᱢᱤᱫ ᱢᱟᱨᱟᱝ ᱡᱚᱜᱽ; svargāya lokāya—ᱥᱟᱱᱟᱢ ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮᱭᱟᱜ ᱟᱛᱢᱤᱠ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱟᱨ ᱩᱱᱱᱚᱛᱤ ᱞᱟᱹᱜᱤᱫ; sahasra-samam—ᱢᱤᱫ ᱦᱟᱡᱟᱨ ᱥᱮᱨᱢᱟ ᱦᱟᱹᱵᱤᱡ ᱛᱟᱦᱮᱱᱟ; āsata—ᱠᱚ ᱮᱛᱚᱦᱚᱵ ᱟᱨ ᱠᱚ ᱯᱩᱨᱟᱹᱣ ᱠᱮᱫᱟ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—ᱱᱮᱢᱤᱥᱟᱨᱚᱱᱭᱚ ᱨᱮᱭᱟᱜ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱡᱟᱹᱝᱜᱟᱹᱞ ᱨᱮ; animiṣa-kṣetre—ᱩᱱᱤ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱫᱷᱟᱢ ᱨᱮ ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱵᱟᱝ ᱡᱟᱯᱤᱫ ᱠᱟᱱ ᱯᱨᱚᱵᱷᱩ ᱵᱤᱥᱱᱩ ᱞᱟᱹᱜᱤᱫ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱠᱟᱱᱟ; ṛṣayaḥ—ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤᱠᱚ; śaunaka-ādayaḥ—ᱠᱩᱞᱚᱯᱚᱛᱤ ᱥᱚᱱᱚᱠ ᱟᱜᱩᱣᱟᱹᱱ ᱛᱮ; satram—ᱢᱤᱫ ᱢᱟᱨᱟᱝ ᱡᱚᱜᱽ; svargāya lokāya—ᱥᱟᱱᱟᱢ ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮᱭᱟᱜ ᱟᱛᱢᱤᱠ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱟᱨ ᱩᱱᱱᱚᱛᱤ ᱞᱟᱹᱜᱤᱫ; sahasra-samam—ᱢᱤᱫ ᱦᱟᱡᱟᱨ ᱥᱮᱨᱢᱟ ᱦᱟᱹᱵᱤᱡ ᱛᱟᱦᱮᱱᱟ; āsata—ᱠᱚ ᱮᱛᱚᱦᱚᱵ ᱟᱨ ᱠᱚ ᱯᱩᱨᱟᱹᱣ ᱠᱮᱫᱟ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱢᱤᱫ ᱫᱷᱟᱣ, ᱱᱮᱢᱤᱥᱟᱨᱚᱱᱭᱚ ᱨᱮᱭᱟᱜ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱡᱟᱹᱝᱜᱟᱹᱞ ᱨᱮ—ᱢᱤᱫ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱫᱷᱟᱢ ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱵᱟᱝ ᱡᱟᱯᱤᱫ ᱠᱟᱱ ᱯᱨᱚᱵᱷᱩ ᱵᱤᱥᱱᱩ ᱞᱟᱹᱜᱤᱫ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱠᱟᱱᱟ—ᱠᱩᱞᱚᱯᱚᱛᱤ ᱥᱚᱱᱚᱠ ᱢᱩᱱᱤ ᱟᱜᱩᱣᱟᱹᱱ ᱛᱮ ᱢᱟᱨᱟᱝ ᱢᱩᱱᱤᱠᱚ ᱢᱤᱫ ᱦᱟᱡᱟᱨ ᱥᱮᱨᱢᱟ ᱦᱟᱹᱵᱤᱡ ᱛᱟᱦᱮᱱ ᱢᱤᱫ ᱢᱟᱨᱟᱝ ᱡᱚᱜᱽ ᱯᱩᱨᱟᱹᱣ ᱞᱟᱹᱜᱤᱫ ᱠᱚ ᱡᱟᱣᱨᱟᱣ ᱞᱮᱱᱟ, ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱥᱟᱱᱟᱢ ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮᱭᱟᱜ ᱟᱛᱢᱤᱠ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱟᱨ ᱩᱱᱱᱚᱛᱤ ᱞᱟᱹᱜᱤᱫ ᱠᱚ ᱥᱚᱢᱚᱨᱯᱚᱱ ᱞᱮᱫᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱢᱤᱫ ᱫᱷᱟᱣ, ᱱᱮᱢᱤᱥᱟᱨᱚᱱᱭᱚ ᱨᱮᱭᱟᱜ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱡᱟᱹᱝᱜᱟᱹᱞ ᱨᱮ—ᱢᱤᱫ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱫᱷᱟᱢ ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱫᱟᱭ ᱡᱟᱜᱨᱚᱛ ᱯᱨᱚᱵᱷᱩ ᱵᱤᱥᱱᱩ ᱞᱟᱹᱜᱤᱫ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱠᱟᱱᱟ—ᱠᱩᱞᱚᱯᱚᱛᱤ ᱥᱚᱱᱚᱠ ᱢᱩᱱᱤ ᱟᱜᱩᱣᱟᱹᱱ ᱛᱮ ᱢᱟᱨᱟᱝ ᱢᱩᱱᱤᱠᱚ ᱢᱤᱫ ᱦᱟᱡᱟᱨ ᱥᱮᱨᱢᱟ ᱦᱟᱹᱵᱤᱡ ᱛᱟᱦᱮᱱ ᱢᱤᱫ ᱢᱟᱨᱟᱝ ᱡᱚᱜᱽ ᱯᱩᱨᱟᱹᱣ ᱞᱟᱹᱜᱤᱫ ᱠᱚ ᱡᱟᱣᱨᱟᱣ ᱞᱮᱱᱟ, ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱥᱟᱱᱟᱢ ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮᱭᱟᱜ ᱟᱛᱢᱤᱠ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱟᱨ ᱩᱱᱱᱚᱛᱤ ᱞᱟᱹᱜᱤᱫ ᱠᱚ ᱥᱚᱢᱚᱨᱯᱚᱱ ᱞᱮᱫᱟ᱾
         </p>
       </div>
 
@@ -573,16 +654,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱛᱚ ᱮᱠᱚᱫᱟ ᱛᱩ ᱢᱩᱱᱚᱭᱚᱦᱚ ᱯᱨᱟᱛᱚᱨᱦᱩᱛᱚᱦᱩᱛᱟᱜᱽᱱᱚᱭᱚᱦᱚ ।
 ᱥᱚᱛᱠᱨᱤᱛᱚᱢ ᱥᱩᱛᱚᱢᱟᱥᱤᱱᱚᱢ ᱯᱚᱯᱨᱚᱪᱷᱩᱨᱤᱫᱚᱢᱟᱫᱚᱨᱟᱛ ॥ ᱕ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
-सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ ५ ॥
+सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
       
 
@@ -590,20 +671,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        te—ᱩᱱᱠᱩ (ᱢᱩᱱᱤᱠᱚ); ekadā—ᱢᱤᱫ ᱥᱮᱛᱟᱜ; tu—ᱛᱚᱵᱮ; munayaḥ—ᱢᱩᱱᱤᱠᱚ; prātaḥ—ᱥᱮᱛᱟᱜ ᱵᱮᱲᱟ ᱨᱮ; huta-huta-agnayaḥ—ᱯᱟᱹᱣᱤᱛᱨᱚ ᱡᱚᱜᱽ ᱥᱮᱸᱜᱮᱞ ᱨᱮ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱠᱚᱣᱟᱜ ᱵᱷᱮᱴ ᱠᱚ ᱯᱩᱨᱟᱹᱣ ᱠᱟᱛᱮᱫ; sat-kṛtam—ᱫᱩᱞᱟᱹᱲ ᱟᱨ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱠᱚ ᱢᱟᱱᱚᱛ ᱠᱮᱫᱮᱭᱟ; sūtam—ᱥᱨᱤᱞᱟ ᱥᱩᱛᱚ ᱜᱚᱥᱣᱟᱢᱤ; āsīnam—ᱢᱟᱱᱚᱛ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱪᱮᱛᱟᱱ ᱟᱥᱚᱱ ᱨᱮ ᱥᱩᱠᱷ ᱛᱮ ᱫᱩᱲᱩᱵ ᱟᱠᱟᱱ; paprachhuḥ—ᱠᱚ ᱠᱩᱠᱞᱤ ᱠᱮᱫᱟ; idam—ᱱᱚᱣᱟ; ādarāt—ᱢᱟᱨᱟᱝ ᱢᱟᱱᱚᱛ ᱟᱨ ᱱᱤᱨᱢᱚᱞ ᱥᱟᱶ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          te—ᱩᱱᱠᱩ (ᱢᱩᱱᱤᱠᱚ); ekadā—ᱢᱤᱫ ᱥᱮᱛᱟᱜ; tu—ᱛᱚᱵᱮ; munayaḥ—ᱢᱩᱱᱤᱠᱚ; prātaḥ—ᱥᱮᱛᱟᱜ ᱵᱮᱲᱟ ᱨᱮ; huta-huta-agnayaḥ—ᱯᱟᱹᱣᱤᱛᱨᱚ ᱡᱚᱜᱽ ᱥᱮᱸᱜᱮᱞ ᱨᱮ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱠᱚᱣᱟᱜ ᱵᱷᱮᱴ ᱠᱚ ᱯᱩᱨᱟᱹᱣ ᱠᱟᱛᱮᱫ; sat-kṛtam—ᱫᱩᱞᱟᱹᱲ ᱟᱨ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱠᱚ ᱢᱟᱱᱚᱛ ᱠᱮᱫᱮᱭᱟ; sūtam—ᱥᱨᱤᱞᱟ ᱥᱩᱛᱚ ᱜᱚᱥᱣᱟᱢᱤ; āsīnam—ᱢᱟᱱᱚᱛ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱪᱮᱛᱟᱱ ᱟᱥᱚᱱ ᱨᱮ ᱥᱩᱠᱷ ᱛᱮ ᱫᱩᱲᱩᱵ ᱟᱠᱟᱱ; paprachhuḥ—ᱠᱚ ᱠᱩᱠᱞᱤ ᱠᱮᱫᱟ; idam—ᱱᱚᱣᱟ; ādarāt—ᱢᱟᱨᱟᱝ ᱢᱟᱱᱚᱛ ᱟᱨ ᱱᱤᱨᱢᱚᱞ ᱥᱟᱶ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱢᱤᱫ ᱥᱮᱛᱟᱜ, ᱯᱟᱹᱣᱤᱛᱨᱚ ᱡᱚᱜᱽ ᱥᱮᱸᱜᱮᱞ ᱨᱮ ᱠᱚᱣᱟᱜ ᱵᱷᱮᱴ ᱠᱚ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱯᱩᱨᱟᱹᱣ ᱠᱟᱛᱮᱫ, ᱢᱩᱱᱤᱠᱚ ᱫᱚ ᱡᱽᱧᱟᱱᱤ ᱥᱨᱤᱞᱟ ᱥᱩᱛᱚ ᱜᱚᱥᱣᱟᱢᱤ ᱞᱟᱹᱜᱤᱫ ᱢᱟᱱᱚᱛ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱪᱮᱛᱟᱱ ᱟᱥᱚᱱ ᱠᱚ ᱮᱢ ᱠᱮᱫᱟ ᱟᱨ, ᱱᱤᱨᱢᱚᱞ ᱟᱨ ᱢᱟᱱᱚᱛ ᱛᱮ ᱵᱷᱚᱨᱚᱣ ᱟᱠᱟᱱ ᱦᱤᱨᱫᱚᱭ ᱥᱟᱶ, ᱩᱱᱤ ᱠᱚ ᱥᱟᱨᱦᱟᱣ ᱠᱮᱫᱮᱭᱟ ᱢᱟᱨᱟᱝ ᱢᱟᱱᱚᱛ ᱥᱟᱶ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱢᱤᱫ ᱥᱮᱛᱟᱜ, ᱯᱟᱹᱣᱤᱛᱨᱚ ᱡᱚᱜᱽ ᱥᱮᱸᱜᱮᱞ ᱨᱮ ᱠᱚᱣᱟᱜ ᱵᱷᱮᱴ ᱠᱚ ᱢᱟᱱᱚᱛ ᱥᱟᱶ ᱯᱩᱨᱟᱹᱣ ᱠᱟᱛᱮᱫ, ᱢᱩᱱᱤᱠᱚ ᱫᱚ ᱡᱽᱧᱟᱱᱤ ᱥᱨᱤᱞᱟ ᱥᱩᱛᱚ ᱜᱚᱥᱣᱟᱢᱤ ᱞᱟᱹᱜᱤᱫ ᱢᱟᱱᱚᱛ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱪᱮᱛᱟᱱ ᱟᱥᱚᱱ ᱠᱚ ᱮᱢ ᱠᱮᱫᱟ ᱟᱨ, ᱱᱚᱢᱨᱚᱛᱟ ᱟᱨ ᱢᱟᱱᱚᱛ ᱛᱮ ᱵᱷᱚᱨᱚᱣ ᱟᱠᱟᱱ ᱦᱤᱨᱫᱚᱭ ᱥᱟᱶ, ᱩᱱᱤ ᱠᱚ ᱥᱚᱢᱵᱚᱫᱷᱚᱱ ᱠᱮᱫᱮᱭᱟ ᱢᱟᱨᱟᱝ ᱢᱟᱱᱚᱛ ᱥᱟᱶ᱾
         </p>
       </div>
 
@@ -623,7 +706,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱨᱤᱥᱚᱭᱚᱦᱚ ᱩᱪᱩᱦᱚ
 ᱛᱣᱚᱭᱟ ᱠᱷᱚᱞᱩ ᱯᱩᱨᱟᱱᱟᱱᱤ ᱥᱮᱛᱤᱦᱟᱥᱟᱱᱤ ᱪᱟᱱᱚᱜᱷᱚ ।
 ᱟᱠᱷᱭᱟᱛᱟᱱᱭᱚᱯᱭᱚᱫᱷᱤᱛᱟᱱᱤ ᱫᱷᱚᱨᱢᱚᱥᱟᱥᱛᱨᱟᱱᱤ ᱭᱟᱱᱭᱩᱛᱚ ॥ ᱖ ॥
@@ -631,10 +714,10 @@
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
-आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ ६ ॥
+आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
       </div>
       
 
@@ -642,19 +725,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ṛṣayaḥ ūcuḥ—ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤᱠᱚ ᱠᱚ ᱢᱮᱱ ᱠᱮᱫᱟ; tvayā—ᱟᱢ ᱛᱮ; khalu—ᱥᱚᱛᱭᱚ ᱜᱮ; purāṇāni—ᱥᱟᱱᱟᱢ ᱯᱩᱨᱟᱱᱟ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱯᱩᱨᱟᱱᱠᱚ; sa-itihāsāni—ᱫᱤᱵᱭᱚ ᱢᱚᱦᱟᱠᱟᱵᱭᱚ ᱟᱨ ᱤᱛᱤᱦᱟᱥᱠᱚ ᱥᱟᱶ; ca—ᱟᱨ; anagha—ᱦᱮ ᱱᱤᱨᱫᱚᱥ ᱟᱨ ᱥᱩᱫᱷᱚ ᱡᱤᱣᱤ; ākhyātāni—ᱵᱷᱚᱨᱚᱥᱟ ᱥᱟᱶ ᱠᱚ ᱵᱚᱨᱱᱚᱱ ᱠᱮᱫᱟ; api—ᱦᱚᱸ; adhītāni—ᱜᱚᱦᱤᱨ ᱛᱮ ᱯᱟᱲᱦᱟᱣ ᱟᱨ ᱡᱤᱣᱚᱱ ᱨᱮ ᱞᱟᱹᱜᱩ ᱟᱠᱟᱱ; dharma-śāstrāṇi—ᱫᱷᱚᱨᱢᱤᱠ ᱟᱪᱚᱨᱚᱱ ᱨᱮᱭᱟᱜ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱨᱮᱭᱟᱜ ᱱᱤᱭᱚᱢᱠᱚ; yāni—ᱡᱟᱦᱟᱸᱭ; uta—ᱟᱨᱦᱚᱸ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤᱠᱚ ᱠᱚ ᱢᱮᱱ ᱠᱮᱫᱟ; tvayā—ᱟᱢ ᱛᱮ; khalu—ᱥᱚᱛᱭᱚ ᱜᱮ; purāṇāni—ᱥᱟᱱᱟᱢ ᱯᱩᱨᱟᱱᱟ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱯᱩᱨᱟᱱᱠᱚ; sa-itihāsāni—ᱫᱤᱵᱭᱚ ᱢᱚᱦᱟᱠᱟᱵᱭᱚ ᱟᱨ ᱤᱛᱤᱦᱟᱥᱠᱚ ᱥᱟᱶ; ca—ᱟᱨ; anagha—ᱦᱮ ᱱᱤᱨᱫᱚᱥ ᱟᱨ ᱥᱩᱫᱷᱚ ᱡᱤᱣᱤ; ākhyātāni—ᱵᱷᱚᱨᱚᱥᱟ ᱥᱟᱶ ᱠᱚ ᱵᱚᱨᱱᱚᱱ ᱠᱮᱫᱟ; api—ᱦᱚᱸ; adhītāni—ᱜᱚᱦᱤᱨ ᱛᱮ ᱯᱟᱲᱦᱟᱣ ᱟᱨ ᱡᱤᱣᱚᱱ ᱨᱮ ᱞᱟᱹᱜᱩ ᱟᱠᱟᱱ; dharma-śāstrāṇi—ᱫᱷᱚᱨᱢᱤᱠ ᱟᱪᱚᱨᱚᱱ ᱨᱮᱭᱟᱜ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱨᱮᱭᱟᱜ ᱱᱤᱭᱚᱢᱠᱚ; yāni—ᱡᱟᱦᱟᱸᱭ; uta—ᱟᱨᱦᱚᱸ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ᱢᱩᱱᱤᱠᱚ ᱠᱚ ᱢᱮᱱ ᱠᱮᱫᱟ: ᱦᱮ ᱱᱤᱨᱫᱚᱥ ᱟᱨ ᱢᱟᱱᱚᱛᱟᱱ ᱥᱩᱛᱚ, ᱟᱢ ᱫᱚ ᱥᱟᱱᱟᱢ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱯᱩᱨᱟᱱᱠᱚ, ᱯᱩᱨᱟᱱᱟ ᱢᱚᱦᱟᱠᱟᱵᱭᱚᱠᱚ, ᱟᱨ ᱫᱷᱚᱨᱢᱚ ᱨᱮᱭᱟᱜ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱨᱮᱭᱟᱜ ᱱᱤᱭᱚᱢᱠᱚ ᱵᱷᱚᱨᱚᱥᱟ ᱥᱟᱶ ᱯᱟᱲᱦᱟᱣ, ᱡᱤᱣᱚᱱ ᱨᱮ ᱞᱟᱹᱜᱩ, ᱟᱨ ᱵᱚᱨᱱᱚᱱ ᱟᱠᱟᱫᱟ᱾
         </p>
       </div>
@@ -675,16 +760,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱭᱟᱱᱤ ᱵᱮᱫᱚᱵᱤᱫᱟᱢ ᱥᱨᱮᱥᱴᱷᱚᱦᱚ ᱵᱷᱚᱜᱚᱵᱟᱱ ᱵᱟᱫᱚᱨᱟᱭᱚᱱᱚᱦᱚ ।
 ᱟᱱᱭᱮ ᱪᱚ ᱢᱩᱱᱚᱭᱚᱦᱚ ᱥᱩᱛᱚ ᱯᱚᱨᱟᱵᱚᱨᱚᱵᱤᱫᱚ ᱵᱤᱫᱩᱦᱚ ॥ ᱗ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
-अन्ये च मुनयः सूत परावरविदो विदुः ॥ ७ ॥
+अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
       
 
@@ -692,20 +777,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        yāni—ᱡᱟᱦᱟᱸᱭ; veda-vidām—ᱯᱟᱹᱣᱤᱛᱨᱚ ᱵᱮᱫᱤᱠ ᱡᱽᱧᱟᱱ ᱨᱮ ᱱᱤᱯᱩᱱ ᱠᱚᱣᱟᱜ; śreṣṭhaḥ—ᱥᱟᱱᱟᱢ ᱠᱷᱚᱱ ᱢᱟᱲᱟᱝ; bhagavān—ᱢᱟᱱᱚᱛᱟᱱ; bādarāyaṇaḥ—ᱢᱚᱦᱟᱨᱥᱤ ᱵᱮᱫᱵᱭᱟᱥ; anye—ᱮᱴᱟᱜ; ca—ᱟᱨ; munayaḥ—ᱡᱽᱧᱟᱱᱤ ᱢᱩᱱᱤᱠᱚ; sūta—ᱦᱮ ᱥᱩᱛᱚ; parāvara-vidaḥ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱧᱮᱞᱚᱜ ᱠᱟᱱ ᱫᱷᱟᱹᱨᱛᱤ ᱟᱨ ᱪᱮᱛᱟᱱ ᱟᱛᱢᱤᱠ ᱥᱚᱛᱭᱚᱛᱟ ᱵᱟᱱᱟᱨ ᱠᱚ ᱵᱩᱡᱷᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ; viduḥ—ᱠᱚ ᱵᱩᱡᱷᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—ᱡᱟᱦᱟᱸᱭ; veda-vidām—ᱯᱟᱹᱣᱤᱛᱨᱚ ᱵᱮᱫᱤᱠ ᱡᱽᱧᱟᱱ ᱨᱮ ᱱᱤᱯᱩᱱ ᱠᱚᱣᱟᱜ; śreṣṭhaḥ—ᱥᱟᱱᱟᱢ ᱠᱷᱚᱱ ᱢᱟᱲᱟᱝ; bhagavān—ᱢᱟᱱᱚᱛᱟᱱ; bādarāyaṇaḥ—ᱢᱚᱦᱟᱨᱥᱤ ᱵᱮᱫᱵᱭᱟᱥ; anye—ᱮᱴᱟᱜ; ca—ᱟᱨ; munayaḥ—ᱡᱽᱧᱟᱱᱤ ᱢᱩᱱᱤᱠᱚ; sūta—ᱦᱮ ᱥᱩᱛᱚ; parāvara-vidaḥ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱧᱮᱞᱚᱜ ᱠᱟᱱ ᱫᱷᱟᱹᱨᱛᱤ ᱟᱨ ᱪᱮᱛᱟᱱ ᱟᱛᱢᱤᱠ ᱥᱚᱛᱭᱚᱛᱟ ᱵᱟᱱᱟᱨ ᱠᱚ ᱵᱩᱡᱷᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ; viduḥ—ᱠᱚ ᱵᱩᱡᱷᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱟᱢ ᱫᱚ ᱵᱮᱫᱤᱠ ᱢᱩᱱᱤᱠᱚ ᱢᱩᱫᱽ ᱨᱮ ᱥᱟᱱᱟᱢ ᱠᱷᱚᱱ ᱢᱟᱲᱟᱝ ᱢᱟᱱᱚᱛᱟᱱ ᱢᱚᱦᱟᱨᱥᱤ ᱵᱟᱫᱚᱨᱟᱭᱚᱱ ᱵᱭᱟᱥ ᱛᱮ ᱵᱟᱲᱟᱭ ᱟᱠᱟᱱ ᱥᱟᱱᱟᱢ ᱡᱤᱱᱤᱥ ᱵᱟᱵᱚᱫᱽ ᱨᱮ ᱯᱩᱨᱟᱹ ᱵᱟᱲᱟᱭ ᱢᱮᱱᱟᱜ ᱛᱟᱢᱟ, ᱟᱨ ᱮᱴᱟᱜ ᱡᱽᱧᱟᱱᱤ ᱢᱩᱱᱤᱠᱚᱣᱟᱜ ᱜᱚᱦᱤᱨ ᱡᱽᱧᱟᱱ ᱦᱚᱸ ᱡᱟᱦᱟᱸᱭᱠᱚ ᱧᱮᱞᱚᱜ ᱠᱟᱱ ᱫᱷᱟᱹᱨᱛᱤ ᱟᱨ ᱪᱮᱛᱟᱱ ᱟᱛᱢᱤᱠ ᱥᱚᱛᱭᱚᱛᱟ ᱵᱟᱱᱟᱨ ᱠᱚ ᱵᱟᱲᱟᱭᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱟᱢ ᱫᱚ ᱵᱮᱫᱤᱠ ᱢᱩᱱᱤᱠᱚ ᱢᱩᱫᱽ ᱨᱮ ᱵᱮᱫᱤᱠ ᱢᱩᱱᱤᱠᱚ ᱢᱩᱫᱽ ᱨᱮ ᱥᱨᱮᱥᱴᱷᱚ ᱢᱚᱦᱟᱨᱥᱤ ᱵᱟᱫᱚᱨᱟᱭᱚᱱ ᱵᱭᱟᱥ ᱛᱮ ᱵᱟᱲᱟᱭ ᱟᱠᱟᱱ ᱥᱟᱱᱟᱢ ᱡᱤᱱᱤᱥ ᱵᱟᱵᱚᱫᱽ ᱨᱮ ᱯᱩᱨᱟᱹ ᱵᱟᱲᱟᱭ ᱢᱮᱱᱟᱜ ᱛᱟᱢᱟ, ᱟᱨ ᱮᱴᱟᱜ ᱡᱽᱧᱟᱱᱤ ᱢᱩᱱᱤᱠᱚᱣᱟᱜ ᱜᱚᱦᱤᱨ ᱡᱽᱧᱟᱱ ᱦᱚᱸ ᱡᱟᱦᱟᱸᱭᱠᱚ ᱧᱮᱞᱚᱜ ᱠᱟᱱ ᱫᱷᱟᱹᱨᱛᱤ ᱟᱨ ᱪᱮᱛᱟᱱ ᱟᱛᱢᱤᱠ ᱥᱚᱛᱭᱚᱛᱟ ᱵᱟᱱᱟᱨ ᱠᱚ ᱵᱟᱲᱟᱭᱟ᱾
         </p>
       </div>
 
@@ -725,16 +812,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱵᱮᱛᱛᱷᱚ ᱛᱣᱚᱢ ᱥᱚᱢᱭᱚ ᱛᱚᱛ ᱥᱚᱨᱵᱚᱢ ᱛᱚᱛᱛᱣᱚᱛᱚᱥᱛᱚᱫᱚᱱᱩᱜᱽᱨᱚᱦᱟᱛ ।
 ᱵᱨᱩᱭᱩᱦᱚ ᱥᱱᱤᱜᱽᱫᱷᱚᱥᱭᱚ ᱥᱤᱥᱭᱚᱥᱭᱚ ᱜᱩᱨᱚᱵᱚ ᱜᱩᱦᱭᱚᱢᱚᱯᱭᱩᱛᱚ ॥ ᱘ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
-ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ ८ ॥
+ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
       
 
@@ -742,20 +829,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        vettha—ᱟᱢ ᱵᱟᱲᱟᱭᱟ; tvam—ᱟᱢ; saumya—ᱦᱮ ᱱᱤᱨᱢᱚᱞ ᱟᱨ ᱫᱚᱭᱟᱣᱟᱱ ᱢᱩᱱᱤ; tat sarvam—ᱩᱱᱠᱩ ᱥᱟᱱᱟᱢ ᱜᱚᱦᱤᱨ ᱥᱚᱛᱭᱚᱠᱚ; tattvataḥ—ᱥᱚᱛᱭᱚ ᱜᱮ, ᱠᱚᱣᱟᱜ ᱵᱷᱤᱛᱨᱤ ᱢᱩᱞ ᱨᱮ; tat-anugrahāt—ᱟᱢᱟᱜ ᱜᱩᱨᱩᱠᱚᱣᱟᱜ ᱠᱨᱤᱯᱟ ᱟᱨ ᱟᱥᱤᱨᱵᱟᱫ ᱛᱮ; brūyuḥ—ᱩᱱᱠᱩ ᱫᱚ ᱥᱣᱟᱵᱷᱟᱵᱤᱠ ᱛᱮ ᱠᱚ ᱮᱢᱚᱜᱼᱟ; snigdhasya—ᱢᱤᱫ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ, ᱥᱚᱪᱷᱟ, ᱟᱨ ᱥᱩᱫᱷᱚ-ᱦᱤᱨᱫᱚᱭ ᱡᱤᱣᱤ ᱴᱷᱮᱱ; śiṣyasya—ᱪᱮᱞᱟ; guravaḥ—ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱟᱛᱢᱤᱠ ᱜᱩᱨᱩᱠᱚ; guhyam—ᱜᱚᱯᱚᱱ ᱟᱨ ᱨᱚᱦᱚᱥᱭᱚ ᱡᱽᱧᱟᱱ; api—ᱦᱚᱸ; uta—ᱥᱚᱛᱭᱚ ᱜᱮ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—ᱟᱢ ᱵᱟᱲᱟᱭᱟ; tvam—ᱟᱢ; saumya—ᱦᱮ ᱱᱤᱨᱢᱚᱞ ᱟᱨ ᱫᱚᱭᱟᱣᱟᱱ ᱢᱩᱱᱤ; tat sarvam—ᱩᱱᱠᱩ ᱥᱟᱱᱟᱢ ᱜᱚᱦᱤᱨ ᱥᱚᱛᱭᱚᱠᱚ; tattvataḥ—ᱥᱚᱛᱭᱚ ᱜᱮ, ᱠᱚᱣᱟᱜ ᱵᱷᱤᱛᱨᱤ ᱢᱩᱞ ᱨᱮ; tat-anugrahāt—ᱟᱢᱟᱜ ᱜᱩᱨᱩᱠᱚᱣᱟᱜ ᱠᱨᱤᱯᱟ ᱟᱨ ᱟᱥᱤᱨᱵᱟᱫ ᱛᱮ; brūyuḥ—ᱩᱱᱠᱩ ᱫᱚ ᱥᱣᱟᱵᱷᱟᱵᱤᱠ ᱛᱮ ᱠᱚ ᱮᱢᱚᱜᱼᱟ; snigdhasya—ᱢᱤᱫ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ, ᱥᱚᱪᱷᱟ, ᱟᱨ ᱥᱩᱫᱷᱚ-ᱦᱤᱨᱫᱚᱭ ᱡᱤᱣᱤ ᱴᱷᱮᱱ; śiṣyasya—ᱪᱮᱞᱟ; guravaḥ—ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱟᱛᱢᱤᱠ ᱜᱩᱨᱩᱠᱚ; guhyam—ᱜᱚᱯᱚᱱ ᱟᱨ ᱨᱚᱦᱚᱥᱭᱚ ᱡᱽᱧᱟᱱ; api—ᱦᱚᱸ; uta—ᱥᱚᱛᱭᱚ ᱜᱮ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱦᱮ ᱱᱤᱨᱢᱚᱞ ᱟᱨ ᱫᱚᱭᱟᱣᱟᱱ ᱢᱩᱱᱤ, ᱟᱢ ᱫᱚ ᱟᱢᱟᱜ ᱜᱩᱨᱩᱠᱚᱣᱟᱜ ᱟᱥᱤᱨᱵᱟᱫ ᱛᱮ ᱱᱚᱣᱟ ᱥᱟᱱᱟᱢ ᱜᱚᱦᱤᱨ ᱥᱚᱛᱭᱚᱠᱚ ᱨᱮᱭᱟᱜ ᱵᱷᱤᱛᱨᱤ ᱢᱩᱞ ᱥᱚᱛᱭᱚ ᱜᱮ ᱵᱟᱲᱟᱭᱟ᱾ ᱪᱮᱫᱟᱜ ᱡᱮ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱟᱛᱢᱤᱠ ᱜᱩᱨᱩᱠᱚ ᱫᱚ ᱥᱣᱟᱵᱷᱟᱵᱤᱠ ᱛᱮ ᱠᱚᱣᱟᱜ ᱥᱟᱱᱟᱢ ᱠᱷᱚᱱ ᱜᱚᱯᱚᱱ ᱟᱨ ᱨᱚᱦᱚᱥᱭᱚ ᱡᱽᱧᱟᱱ ᱦᱚᱸ ᱢᱤᱫ ᱵᱷᱚᱠᱛᱤᱣᱟᱱ ᱟᱨ ᱥᱩᱫᱷᱚ-ᱦᱤᱨᱫᱚᱭ ᱪᱮᱞᱟ ᱴᱷᱮᱱ ᱠᱚ ᱯᱨᱚᱠᱚᱴ ᱮᱫᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱦᱮ ᱥᱚᱢᱭᱚ ᱟᱨ ᱫᱚᱭᱟᱣᱟᱱ ᱢᱩᱱᱤ, ᱟᱢ ᱫᱚ ᱟᱢᱟᱜ ᱜᱩᱨᱩᱠᱚᱣᱟᱜ ᱟᱥᱤᱨᱵᱟᱫ ᱛᱮ ᱱᱚᱣᱟ ᱥᱟᱱᱟᱢ ᱜᱚᱦᱤᱨ ᱥᱚᱛᱭᱚᱠᱚ ᱨᱮᱭᱟᱜ ᱵᱷᱤᱛᱨᱤ ᱢᱩᱞ ᱥᱚᱛᱭᱚ ᱜᱮ ᱵᱟᱲᱟᱭᱟ᱾ ᱪᱮᱫᱟᱜ ᱡᱮ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱟᱛᱢᱤᱠ ᱜᱩᱨᱩᱠᱚ ᱫᱚ ᱥᱣᱟᱵᱷᱟᱵᱤᱠ ᱛᱮ ᱠᱚᱣᱟᱜ ᱥᱟᱱᱟᱢ ᱠᱷᱚᱱ ᱜᱚᱯᱚᱱ ᱟᱨ ᱨᱚᱦᱚᱥᱭᱚ ᱥᱟᱠᱥᱟᱛᱠᱟᱨ ᱦᱚᱸ ᱢᱤᱫ ᱵᱷᱚᱠᱛᱤᱣᱟᱱ ᱟᱨ ᱥᱩᱫᱷᱚ-ᱦᱤᱨᱫᱚᱭ ᱪᱮᱞᱟ ᱴᱷᱮᱱ ᱠᱚ ᱯᱨᱚᱠᱚᱴ ᱮᱫᱟ᱾
         </p>
       </div>
 
@@ -775,16 +864,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱛᱚᱛᱨᱚ ᱛᱚᱛᱨᱟᱸᱡᱚᱥᱟᱭᱩᱥᱢᱚᱱ ᱵᱷᱚᱵᱚᱛᱟ ᱭᱚᱫᱽᱵᱤᱱᱤᱥᱪᱤᱛᱚᱢ ।
 ᱯᱩᱸᱥᱟᱢᱮᱠᱟᱱᱛᱚᱛᱚᱦᱚ ᱥᱨᱮᱭᱚᱥᱛᱚᱱᱱᱚᱦᱚ ᱥᱚᱸᱥᱤᱛᱩᱢᱚᱨᱦᱚᱥᱤ ॥ ᱙ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
-पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ ९ ॥
+पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
       
 
@@ -792,20 +881,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        tatra tatra—ᱩᱱᱠᱩ ᱥᱟᱱᱟᱢ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱥᱟᱥᱛᱨᱚᱠᱚ ᱨᱮ; añjasā—ᱥᱯᱚᱥᱴᱚ ᱟᱨ ᱱᱤᱥᱪᱤᱛ ᱨᱩᱯ ᱛᱮ; āyuṣman—ᱦᱮ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱡᱤᱣᱚᱱ ᱛᱮ ᱟᱥᱤᱨᱵᱟᱫ ᱟᱠᱟᱱ; bhavatā—ᱟᱢᱟᱜ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱛᱮ; yat—ᱡᱟᱦᱟᱸᱭ; viniścitam—ᱱᱤᱥᱪᱤᱛ ᱨᱩᱯ ᱛᱮ ᱵᱟᱲᱟᱭ ᱟᱠᱟᱱ; puṁsām—ᱥᱟᱱᱟᱢ ᱢᱟᱱᱣᱟ ᱞᱟᱹᱜᱤᱫ; ekāntataḥ—ᱯᱚᱨᱚᱢ, ᱥᱚᱨᱛᱚᱦᱤᱱ; śreyaḥ—ᱯᱚᱨᱚᱢ ᱟᱛᱢᱤᱠ ᱵᱷᱟᱹᱞᱟᱹᱭ; tat—ᱩᱱᱤ; naḥ—ᱟᱞᱮ ᱴᱷᱮᱱ; śaṁsitum arhasi—ᱟᱢ ᱫᱚᱭᱟ ᱠᱟᱛᱮᱫ ᱯᱨᱚᱠᱚᱴ ᱞᱟᱹᱜᱤᱫ ᱞᱟᱹᱠᱛᱤ ᱢᱮᱱᱟᱜ ᱛᱟᱢᱟ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—ᱩᱱᱠᱩ ᱥᱟᱱᱟᱢ ᱯᱟᱹᱣᱤᱛᱨᱚ ᱥᱟᱥᱛᱨᱚᱠᱚ ᱨᱮ; añjasā—ᱥᱯᱚᱥᱴᱚ ᱟᱨ ᱱᱤᱥᱪᱤᱛ ᱨᱩᱯ ᱛᱮ; āyuṣman—ᱦᱮ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱡᱤᱣᱚᱱ ᱛᱮ ᱟᱥᱤᱨᱵᱟᱫ ᱟᱠᱟᱱ; bhavatā—ᱟᱢᱟᱜ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱛᱮ; yat—ᱡᱟᱦᱟᱸᱭ; viniścitam—ᱱᱤᱥᱪᱤᱛ ᱨᱩᱯ ᱛᱮ ᱵᱟᱲᱟᱭ ᱟᱠᱟᱱ; puṁsām—ᱥᱟᱱᱟᱢ ᱢᱟᱱᱣᱟ ᱞᱟᱹᱜᱤᱫ; ekāntataḥ—ᱯᱚᱨᱚᱢ, ᱥᱚᱨᱛᱚᱦᱤᱱ; śreyaḥ—ᱯᱚᱨᱚᱢ ᱟᱛᱢᱤᱠ ᱵᱷᱟᱹᱞᱟᱹᱭ; tat—ᱩᱱᱤ; naḥ—ᱟᱞᱮ ᱴᱷᱮᱱ; śaṁsitum arhasi—ᱟᱢ ᱫᱚᱭᱟ ᱠᱟᱛᱮᱫ ᱯᱨᱚᱠᱚᱴ ᱞᱟᱹᱜᱤᱫ ᱞᱟᱹᱠᱛᱤ ᱢᱮᱱᱟᱜ ᱛᱟᱢᱟ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱮᱱᱠᱷᱟᱱ, ᱦᱮ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱡᱤᱣᱚᱱ ᱛᱮ ᱟᱥᱤᱨᱵᱟᱫ ᱟᱠᱟᱱ ᱢᱟᱱᱚᱛᱟᱱ, ᱟᱞᱮ ᱫᱚ ᱥᱚᱪᱷᱟ ᱛᱮ ᱟᱞᱮ ᱠᱚ ᱱᱮᱦᱚᱨ ᱮᱫᱟ ᱡᱮ ᱟᱢ ᱫᱚᱭᱟ ᱠᱟᱛᱮᱫ ᱟᱞᱮ ᱴᱷᱮᱱ ᱥᱯᱚᱥᱴᱚ ᱛᱮ ᱯᱨᱚᱠᱚᱴ ᱢᱮ ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱟᱢ ᱱᱤᱥᱪᱤᱛ ᱨᱩᱯ ᱛᱮ ᱢᱟᱱᱣᱟ ᱨᱮᱭᱟᱜ ᱟᱛᱢᱟ ᱞᱟᱹᱜᱤᱫ ᱢᱩᱪᱟᱹᱫ, ᱥᱚᱨᱛᱚᱦᱤᱱ ᱵᱷᱟᱹᱞᱟᱹᱭ (ᱥᱨᱮᱭᱚᱥ) ᱞᱮᱠᱟ ᱵᱟᱲᱟᱭ ᱟᱠᱟᱫᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱮᱱᱠᱷᱟᱱ, ᱦᱮ ᱫᱤᱨᱜᱷᱚ ᱡᱤᱣᱚᱱ ᱛᱮ ᱟᱥᱤᱨᱵᱟᱫ ᱟᱠᱟᱱ ᱢᱟᱱᱚᱛᱟᱱ, ᱟᱞᱮ ᱫᱚ ᱥᱚᱪᱷᱟ ᱛᱮ ᱟᱞᱮ ᱠᱚ ᱱᱮᱦᱚᱨ ᱮᱫᱟ ᱡᱮ ᱟᱢ ᱫᱚᱭᱟ ᱠᱟᱛᱮᱫ ᱟᱞᱮ ᱴᱷᱮᱱ ᱥᱯᱚᱥᱴᱚ ᱛᱮ ᱯᱨᱚᱠᱚᱴ ᱢᱮ ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱟᱢ ᱱᱤᱥᱪᱤᱛ ᱨᱩᱯ ᱛᱮ ᱢᱟᱱᱣᱟ ᱨᱮᱭᱟᱜ ᱟᱛᱢᱟ ᱞᱟᱹᱜᱤᱫ ᱢᱩᱪᱟᱹᱫ, ᱥᱚᱨᱛᱚᱦᱤᱱ ᱵᱷᱟᱹᱞᱟᱹᱭ (ᱥᱨᱮᱭᱚᱥ) ᱞᱮᱠᱟ ᱵᱟᱲᱟᱭ ᱟᱠᱟᱫᱟ᱾
         </p>
       </div>
 
@@ -825,16 +916,16 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱯᱨᱟᱭᱮᱱᱟᱞᱯᱟᱭᱩᱥᱚᱦᱚ ᱥᱚᱵᱷᱭᱚ ᱠᱚᱞᱟᱵᱚᱥᱢᱤᱱ ᱭᱩᱜᱮ ᱡᱚᱱᱟᱦᱚ ।
 ᱢᱚᱱᱫᱟᱦᱚ ᱥᱩᱢᱚᱱᱫᱚᱢᱚᱛᱚᱭᱚ ᱢᱚᱱᱫᱚᱵᱷᱟᱜᱭᱟ ᱦᱭᱩᱯᱚᱫᱨᱩᱛᱟᱦᱚ ॥ ᱑᱐ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
-मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ १० ॥
+मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
       
 
@@ -842,20 +933,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        prāyeṇa—ᱡᱟᱹᱥᱛᱤ ᱠᱟᱛᱮᱫ; alpa-āyuṣaḥ—ᱠᱚᱢ ᱡᱤᱣᱚᱱ ᱠᱟᱞ; sabhya—ᱦᱮ ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤ; kalau—ᱱᱚᱣᱟ ᱠᱚᱞᱤ ᱡᱩᱜᱽ ᱨᱮ; asmin—ᱱᱚᱣᱟ ᱨᱮ; yuge—ᱡᱩᱜᱽ; janāḥ—ᱦᱚᱲᱠᱚ; mandāḥ—ᱟᱛᱢᱤᱠ ᱡᱤᱣᱚᱱ ᱥᱮᱫ ᱟᱞᱥᱤ ᱟᱨ ᱵᱟᱝ ᱤᱪᱷᱟᱣᱟᱱ; sumanda-matayaḥ—ᱵᱩᱫᱷᱤ ᱨᱮ ᱵᱷᱚᱨᱚᱢ ᱟᱨ ᱵᱟᱝ ᱵᱩᱡᱷᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱ; manda-bhāgyāḥ—ᱟᱛᱢᱤᱠ ᱨᱩᱯ ᱛᱮ ᱵᱟᱝ ᱵᱷᱟᱹᱜᱤᱭᱟᱹ; hi—ᱱᱤᱥᱪᱤᱛ ᱨᱩᱯ ᱛᱮ; upadrutāḥ—ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱪᱤᱱᱛᱟᱹ ᱟᱨ ᱵᱟᱫᱷᱟ ᱛᱮ ᱯᱤᱲᱤᱛ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—ᱡᱟᱹᱥᱛᱤ ᱠᱟᱛᱮᱫ; alpa-āyuṣaḥ—ᱠᱚᱢ ᱡᱤᱣᱚᱱ ᱠᱟᱞ; sabhya—ᱦᱮ ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤ; kalau—ᱱᱚᱣᱟ ᱠᱚᱞᱤ ᱡᱩᱜᱽ ᱨᱮ; asmin—ᱱᱚᱣᱟ ᱨᱮ; yuge—ᱡᱩᱜᱽ; janāḥ—ᱦᱚᱲᱠᱚ; mandāḥ—ᱟᱛᱢᱤᱠ ᱡᱤᱣᱚᱱ ᱥᱮᱫ ᱟᱞᱥᱤ ᱟᱨ ᱵᱟᱝ ᱤᱪᱷᱟᱣᱟᱱ; sumanda-matayaḥ—ᱵᱩᱫᱷᱤ ᱨᱮ ᱵᱷᱚᱨᱚᱢ ᱟᱨ ᱵᱟᱝ ᱵᱩᱡᱷᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱ; manda-bhāgyāḥ—ᱟᱛᱢᱤᱠ ᱨᱩᱯ ᱛᱮ ᱵᱟᱝ ᱵᱷᱟᱹᱜᱤᱭᱟᱹ; hi—ᱱᱤᱥᱪᱤᱛ ᱨᱩᱯ ᱛᱮ; upadrutāḥ—ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱪᱤᱱᱛᱟᱹ ᱟᱨ ᱵᱟᱫᱷᱟ ᱛᱮ ᱯᱤᱲᱤᱛ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱦᱮ ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤ, ᱱᱚᱣᱟ ᱠᱚᱞᱤ ᱡᱩᱜᱽ ᱨᱮ, ᱢᱟᱱᱣᱟᱠᱚ ᱫᱚ ᱠᱚᱢ ᱡᱤᱣᱚᱱ ᱠᱟᱞ ᱛᱮ ᱜᱮ ᱟᱥᱤᱨᱵᱟᱫ ᱟᱠᱟᱱᱟ᱾ ᱦᱚᱲᱠᱚ ᱫᱚ ᱥᱣᱟᱵᱷᱟᱵᱤᱠ ᱛᱮ ᱠᱚ ᱵᱟᱝ ᱛᱷᱤᱨᱟᱹᱣ ᱠᱟᱱᱟ, ᱟᱛᱢᱤᱠ ᱡᱤᱣᱚᱱ ᱥᱮᱫ ᱠᱚ ᱟᱞᱥᱤ ᱠᱟᱱᱟ, ᱥᱚᱦᱚᱡ ᱛᱮ ᱠᱚ ᱵᱷᱚᱨᱚᱢᱚᱜ ᱠᱟᱱᱟ, ᱠᱚ ᱵᱟᱝ ᱵᱷᱟᱹᱜᱤᱭᱟᱹ ᱠᱟᱱᱟ, ᱟᱨ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱪᱤᱱᱛᱟᱹ ᱟᱨ ᱫᱩᱠᱷ ᱛᱮ ᱠᱚ ᱯᱤᱲᱤᱛ ᱠᱟᱱᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱦᱮ ᱢᱟᱱᱚᱛᱟᱱ ᱢᱩᱱᱤ, ᱱᱚᱣᱟ ᱠᱚᱞᱤ ᱡᱩᱜᱽ ᱨᱮ, ᱢᱟᱱᱣᱟᱠᱚ ᱫᱚ ᱠᱚᱢ ᱡᱤᱣᱚᱱ ᱠᱟᱞ ᱛᱮ ᱜᱮ ᱧᱟᱢ ᱟᱠᱟᱫᱟ᱾ ᱦᱚᱲᱠᱚ ᱫᱚ ᱥᱣᱟᱵᱷᱟᱵᱤᱠ ᱛᱮ ᱠᱚ ᱵᱟᱝ ᱛᱷᱤᱨᱟᱹᱣ ᱠᱟᱱᱟ, ᱟᱛᱢᱤᱠ ᱡᱤᱣᱚᱱ ᱥᱮᱫ ᱠᱚ ᱟᱞᱥᱤ ᱠᱟᱱᱟ, ᱥᱚᱦᱚᱡ ᱛᱮ ᱠᱚ ᱵᱷᱚᱨᱚᱢᱚᱜ ᱠᱟᱱᱟ, ᱠᱚ ᱵᱟᱝ ᱵᱷᱟᱹᱜᱤᱭᱟᱹ ᱠᱟᱱᱟ, ᱟᱨ ᱞᱟᱜᱟᱛᱟᱨ ᱪᱤᱱᱛᱟᱹ ᱟᱨ ᱫᱩᱠᱷ ᱛᱮ ᱠᱚ ᱯᱤᱲᱤᱛ ᱠᱟᱱᱟ᱾
         </p>
       </div>
 
@@ -875,7 +968,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱵᱷᱩᱨᱤᱱᱤ ᱵᱷᱩᱨᱤᱠᱚᱨᱢᱟᱱᱤ ᱥᱨᱚᱛᱚᱵᱭᱟᱱᱤ ᱵᱤᱵᱷᱟᱜᱚᱥᱚᱦᱚ ।
 ᱟᱛᱚᱦᱚ ᱥᱟᱫᱷᱚऽᱛᱨᱚ ᱭᱚᱛᱥᱟᱨᱚᱢ ᱥᱚᱢᱩᱫᱽᱫᱷᱨᱤᱛᱭᱚ ᱢᱚᱱᱤᱥᱚᱭᱟ ।
 ᱵᱨᱩᱦᱤ ᱵᱷᱚᱫᱨᱟᱭᱚ ᱵᱷᱩᱛᱟᱱᱟᱢ ᱭᱮᱱᱟᱛᱢᱟ ᱥᱚᱢᱯᱨᱚᱥᱤᱫᱚᱛᱤ ॥ ᱑᱑ ॥
@@ -883,10 +976,10 @@
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
-ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ ११ ॥
+ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
       </div>
       
 
@@ -894,19 +987,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        bhūrīṇi—ᱵᱟᱝ ᱞᱮᱠᱷᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ; bhūri-karmāṇi—ᱵᱷᱤᱱᱱᱚ-ᱵᱷᱤᱱᱱᱚ ᱠᱟᱹᱢᱤ ᱠᱚ ᱞᱟᱹᱭ ᱮᱫᱟ; śrotavyāni—ᱯᱟᱲᱦᱟᱣ ᱟᱨ ᱟᱸᱡᱚᱢ ᱞᱟᱹᱜᱤᱫ; vibhāgaśaḥ—ᱵᱭᱚᱵᱚᱥᱛᱷᱤᱛ ᱵᱷᱟᱜ ᱛᱮ; ataḥ—ᱮᱱᱠᱷᱟᱱ; sādho—ᱦᱮ ᱫᱷᱚᱨᱢᱤᱠ ᱟᱨ ᱥᱟᱱᱛ ᱢᱩᱱᱤ; atra—ᱱᱚᱣᱟ ᱥᱤᱠᱷᱭᱟᱠᱚ ᱨᱮ; yat—ᱡᱟᱦᱟᱸᱭ; sāram—ᱥᱩᱫᱷᱚ ᱢᱩᱞ ᱛᱚᱛᱚ; samuddhṛtya—ᱵᱟᱦᱨᱮ ᱠᱟᱛᱮᱫ; manīṣayā—ᱟᱢᱟᱜ ᱡᱽᱧᱟᱱᱣᱟᱱ ᱵᱩᱫᱷᱤ ᱛᱮ; brūhi—ᱫᱚᱭᱟ ᱠᱟᱛᱮᱫ ᱢᱮᱱ ᱢᱮ; bhadrāya—ᱢᱚᱝᱜᱚᱞ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱞᱟᱹᱜᱤᱫ; bhūtānām—ᱥᱟᱱᱟᱢ ᱡᱤᱣᱤᱠᱚᱣᱟᱜ; yena—ᱡᱟᱦᱟᱸᱭ ᱛᱮ; ātmā—ᱟᱛᱢᱟ; samprasīdati—ᱯᱩᱨᱟᱹ ᱥᱟᱱᱛ, ᱨᱟᱹᱥᱠᱟᱹᱣᱟᱱ, ᱟᱨ ᱯᱩᱨᱟᱹᱣ ᱦᱩᱭᱩᱜᱼᱟ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—ᱵᱟᱝ ᱞᱮᱠᱷᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ; bhūri-karmāṇi—ᱵᱷᱤᱱᱱᱚ-ᱵᱷᱤᱱᱱᱚ ᱠᱟᱹᱢᱤ ᱠᱚ ᱞᱟᱹᱭ ᱮᱫᱟ; śrotavyāni—ᱯᱟᱲᱦᱟᱣ ᱟᱨ ᱟᱸᱡᱚᱢ ᱞᱟᱹᱜᱤᱫ; vibhāgaśaḥ—ᱵᱭᱚᱵᱚᱥᱛᱷᱤᱛ ᱵᱷᱟᱜ ᱛᱮ; ataḥ—ᱮᱱᱠᱷᱟᱱ; sādho—ᱦᱮ ᱫᱷᱚᱨᱢᱤᱠ ᱟᱨ ᱥᱟᱱᱛ ᱢᱩᱱᱤ; atra—ᱱᱚᱣᱟ ᱥᱤᱠᱷᱭᱟᱠᱚ ᱨᱮ; yat—ᱡᱟᱦᱟᱸᱭ; sāram—ᱥᱩᱫᱷᱚ ᱢᱩᱞ ᱛᱚᱛᱚ; samuddhṛtya—ᱵᱟᱦᱨᱮ ᱠᱟᱛᱮᱫ; manīṣayā—ᱟᱢᱟᱜ ᱡᱽᱧᱟᱱᱣᱟᱱ ᱵᱩᱫᱷᱤ ᱛᱮ; brūhi—ᱫᱚᱭᱟ ᱠᱟᱛᱮᱫ ᱢᱮᱱ ᱢᱮ; bhadrāya—ᱢᱚᱝᱜᱚᱞ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱞᱟᱹᱜᱤᱫ; bhūtānām—ᱥᱟᱱᱟᱢ ᱡᱤᱣᱤᱠᱚᱣᱟᱜ; yena—ᱡᱟᱦᱟᱸᱭ ᱛᱮ; ātmā—ᱟᱛᱢᱟ; samprasīdati—ᱯᱩᱨᱟᱹ ᱥᱟᱱᱛ, ᱨᱟᱹᱥᱠᱟᱹᱣᱟᱱ, ᱟᱨ ᱯᱩᱨᱟᱹᱣ ᱦᱩᱭᱩᱜᱼᱟ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ᱥᱟᱥᱛᱨᱚᱠᱚ ᱫᱚ ᱢᱟᱨᱟᱝ ᱜᱮᱭᱟ ᱟᱨ ᱵᱷᱤᱱᱱᱚ-ᱵᱷᱤᱱᱱᱚ ᱠᱟᱹᱢᱤ ᱠᱚ ᱞᱟᱹᱭ ᱮᱫᱟ ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱵᱩᱡᱷᱟᱹᱣ ᱟᱨ ᱯᱨᱚᱭᱚᱜ ᱞᱟᱹᱜᱤᱫ ᱠᱚᱥᱴᱚ ᱜᱮᱭᱟ᱾ ᱮᱱᱠᱷᱟᱱ, ᱦᱮ ᱫᱷᱚᱨᱢᱤᱠ ᱡᱤᱣᱤ, ᱫᱚᱭᱟ ᱠᱟᱛᱮᱫ ᱟᱢᱟᱜ ᱡᱽᱧᱟᱱᱣᱟᱱ ᱵᱩᱫᱷᱤ ᱛᱮ ᱥᱟᱱᱟᱢ ᱥᱤᱠᱷᱭᱟᱠᱚ ᱨᱮᱭᱟᱜ ᱢᱩᱞ ᱛᱚᱛᱚ ᱵᱟᱦᱨᱮ ᱢᱮ ᱥᱟᱱᱟᱢ ᱡᱤᱣᱤᱠᱚᱣᱟᱜ ᱢᱚᱝᱜᱚᱞ ᱵᱷᱟᱹᱞᱟᱹᱭ ᱞᱟᱹᱜᱤᱫ, ᱡᱮᱢᱚᱱ ᱟᱛᱢᱟ ᱫᱚ ᱯᱩᱨᱟᱹ ᱥᱟᱱᱛᱤ ᱟᱨ ᱯᱩᱨᱟᱹᱣ ᱮ ᱧᱟᱢ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾
         </p>
       </div>
@@ -927,15 +1022,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱥᱩᱛ ᱡᱟᱱᱟᱥᱤ ᱵᱷᱚᱫᱽᱨᱚᱢ ᱛᱮ ᱵᱷᱚᱜᱚᱵᱟᱱ ᱥᱟᱛᱵᱚᱛᱟᱢ ᱯᱚᱛᱤᱦ ᱾<br>ᱫᱮᱵᱚᱠᱭᱟᱢ ᱵᱚᱥᱩᱫᱮᱵᱚᱥᱭᱚ ᱡᱟᱛᱚᱦ ᱭᱚᱥᱭᱚ ᱪᱤᱠᱤᱨᱥᱚᱭᱟ ॥ ᱑᱒ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
-देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ १२ ॥
+देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
       
 
@@ -943,20 +1038,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱥᱩᱛ—ᱮ ᱥᱩᱛ; ᱡᱟᱱᱟᱥᱤ—ᱟᱢ ᱵᱟᱰᱟᱭᱟᱢ; ᱵᱷᱚᱫᱽᱨᱚᱢ ᱛᱮ—ᱟᱢ ଉᱯᱚᱨେ ᱥᱟᱱᱟᱢ ᱥᱩᱵᱷᱚ ᱟᱥᱤᱨᱵᱟᱫᱽ ᱦᱩᱭᱩᱜ ᱢᱟ; ᱵᱷᱚᱜᱚᱵᱟᱱ—ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩ; ᱥᱟᱛᱵᱚᱛᱟᱢ ᱯᱚᱛᱤᱦ—ᱵᱷᱚᱠᱛᱚᱠᱚᱣᱟᱜ ᱯᱨᱚᱵᱷᱩ ᱟᱨ ᱨᱚᱠᱷᱭᱚᱠ; ᱫᱮᱵᱚᱠᱭᱟᱢ—ᱢᱟ ᱫᱮᱵᱚᱠᱤᱭᱟᱜ ᱠᱩᱠᱷᱤᱨᱮ; ᱵᱚᱥᱩᱫᱮᱵᱚᱥᱭᱚ—ᱵᱚᱥᱩᱫᱮᱵᱚ ᱴᱷᱮᱱᱠᱷᱚᱱ; ᱡᱟᱛᱚᱦ—ᱡᱚᱱᱚᱢ ᱮᱱᱟᱭ; ᱭᱚᱥᱭᱚ—ᱚᱠᱚᱭᱟᱜ; ᱪᱤᱠᱤᱨᱥᱚᱭᱟ—ᱫᱤᱵᱭᱚ ᱩᱫᱫᱮᱥᱭᱚ ᱯᱩᱨᱚᱱ ᱞᱟᱹᱜᱤᱫ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱥᱩᱛ—ᱮ ᱥᱩᱛ; ᱡᱟᱱᱟᱥᱤ—ᱟᱢ ᱵᱟᱰᱟᱭᱟᱢ; ᱵᱷᱚᱫᱽᱨᱚᱢ ᱛᱮ—ᱟᱢ ଉᱯᱚᱨେ ᱥᱟᱱᱟᱢ ᱥᱩᱵᱷᱚ ᱟᱥᱤᱨᱵᱟᱫᱽ ᱦᱩᱭᱩᱜ ᱢᱟ; ᱵᱷᱚᱜᱚᱵᱟᱱ—ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩ; ᱥᱟᱛᱵᱚᱛᱟᱢ ᱯᱚᱛᱤᱦ—ᱵᱷᱚᱠᱛᱚᱠᱚᱣᱟᱜ ᱯᱨᱚᱵᱷᱩ ᱟᱨ ᱨᱚᱠᱷᱭᱚᱠ; ᱫᱮᱵᱚᱠᱭᱟᱢ—ᱢᱟ ᱫᱮᱵᱚᱠᱤᱭᱟᱜ ᱠᱩᱠᱷᱤᱨᱮ; ᱵᱚᱥᱩᱫᱮᱵᱚᱥᱭᱚ—ᱵᱚᱥᱩᱫᱮᱵᱚ ᱴᱷᱮᱱᱠᱷᱚᱱ; ᱡᱟᱛᱚᱦ—ᱡᱚᱱᱚᱢ ᱮᱱᱟᱭ; ᱭᱚᱥᱭᱚ—ᱚᱠᱚᱭᱟᱜ; ᱪᱤᱠᱤᱨᱥᱚᱭᱟ—ᱫᱤᱵᱭᱚ ᱩᱫᱫᱮᱥᱭᱚ ᱯᱩᱨᱚᱱ ᱞᱟᱹᱜᱤᱫ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱮ ᱥᱩᱛ, ᱟᱢ ଉᱯᱚᱨେ ᱥᱟᱱᱟᱢ ᱥᱩᱵᱷᱚ ᱟᱥᱤᱨᱵᱟᱫᱽ ᱦᱩᱭᱩᱜ ᱢᱟ! ᱟᱢ ᱱᱤᱥᱪᱚᱭ ᱵᱟᱰᱟᱭᱟᱢ ᱚᱠᱟ ᱫᱤᱵᱭᱚ ᱩᱫᱫᱮᱥᱭᱚ ᱞᱟᱹᱜᱤᱫ ᱵᱷᱚᱜᱚᱵᱟᱱ ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ, ᱵᱷᱚᱠᱛᱚᱠᱚᱣᱟᱜ ᱯᱨᱚᱵᱷᱩ ᱟᱨ ᱨᱚᱠᱷᱭᱚᱠ, ᱢᱟ ᱫᱮᱵᱚᱠᱤᱭᱟᱜ ᱠᱩᱠᱷᱤᱨᱮ ᱵᱚᱥᱩᱫᱮᱵᱚ ᱴᱷᱮᱱᱠᱷᱚᱱ ᱡᱚᱱᱚᱢ ᱮᱱᱟᱭ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱮ ᱥᱩᱛ, ᱟᱢ ଉᱯᱚᱨେ ᱥᱟᱱᱟᱢ ᱥᱩᱵᱷᱚ ᱟᱥᱤᱨᱵᱟᱫᱽ ᱦᱩᱭᱩᱜ ᱢᱟ! ᱟᱢ ᱱᱤᱥᱪᱚᱭ ᱵᱟᱰᱟᱭᱟᱢ ᱚᱠᱟ ᱫᱤᱵᱭᱚ ᱩᱫᱫᱮᱥᱭᱚ ᱞᱟᱹᱜᱤᱫ ᱵᱷᱚᱜᱚᱵᱟᱱ ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ, ᱵᱷᱚᱠᱛᱚᱠᱚᱣᱟᱜ ᱯᱨᱚᱵᱷᱩ ᱟᱨ ᱨᱚᱠᱷᱭᱚᱠ, ᱢᱟ ᱫᱮᱵᱚᱠᱤᱭᱟᱜ ᱠᱩᱠᱷᱤᱨᱮ ᱵᱚᱥᱩᱫᱮᱵᱚ ᱨᱮᱱ ᱯᱩᱛᱨᱚ ᱞᱮᱠᱟ ᱡᱚᱱᱚᱢ ᱮᱱᱟᱭ᱾
         </p>
       </div>
 
@@ -976,15 +1073,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱛᱚᱱᱱᱚᱦ ᱥᱩᱥᱨᱩᱥᱚᱢᱟᱱᱟᱱᱟᱢᱚᱨᱦᱚᱥᱭᱚᱝᱜᱟᱥᱩᱵᱚᱨᱱᱤᱛᱩᱢ ᱾<br>ᱭᱚᱥᱭᱟᱵᱚᱛᱟᱨᱚ ᱵᱷᱩᱛᱟᱱᱟᱢ ᱠᱥᱮᱢᱟᱭᱚ ᱪᱚ ᱵᱷᱚᱵᱟᱭᱚ ᱪᱚ ॥ ᱑᱓ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
-यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ १३ ॥
+यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
       
 
@@ -992,19 +1089,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱛᱚᱛ—ᱚᱱᱟ; ᱱᱚᱦ—ᱟᱞᱮ ᱴᱷᱮᱱ; ᱥᱩᱥᱨᱩᱥᱚᱢᱟᱱᱟᱱᱟᱢ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱟᱸᱡᱚᱢ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱰᱤ ᱩᱛᱥᱟᱹᱦᱤ ᱢᱮᱱᱟᱜ ᱠᱚᱣᱟ; ᱚᱨᱦᱚᱥᱤ—ᱟᱢᱟᱜ ᱠᱚᱨᱛᱚᱵᱭᱚ ᱠᱟᱱᱟ; ᱚᱝᱜᱚ—ᱮ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱨᱤᱥᱤ; ᱚᱱᱩᱵᱚᱨᱱᱤᱛᱩᱢ—ᱥᱤᱨᱤᱭᱚᱞ ᱵᱷᱟᱵᱛᱮ ᱵᱚᱨᱱᱚᱱ ᱞᱟᱹᱜᱤᱫ; ᱭᱚᱥᱭᱚ—ᱚᱠᱚᱭᱟᱜ; ᱚᱵᱚᱛᱟᱨᱚᱦ—ᱫᱤᱵᱭᱚ ᱚᱵᱚᱛᱚᱨᱚᱱ ᱟᱨ ᱚᱵᱚᱛᱟᱨ; ᱵᱷᱩᱛᱟᱱᱟᱢ—ᱥᱟᱱᱟᱢ ᱡᱤᱣᱤᱠᱚᱣᱟᱜ; ᱠᱥᱮᱢᱟᱭᱚ—ᱟᱛᱢᱤᱠ ᱨᱚᱠᱷᱭᱟ ᱟᱨ ᱥᱚᱢᱨᱤᱫᱫᱷᱤ ᱞᱟᱹᱜᱤᱫ; ᱪᱚ—ᱟᱨ; ᱵᱷᱚᱵᱟᱭᱚ—ᱩᱱᱱᱚᱛᱤ ᱟᱨ ᱢᱩᱠᱛᱤ ᱞᱟᱹᱜᱤᱫ; ᱪᱚ—ᱦᱚᱸ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱛᱚᱛ—ᱚᱱᱟ; ᱱᱚᱦ—ᱟᱞᱮ ᱴᱷᱮᱱ; ᱥᱩᱥᱨᱩᱥᱚᱢᱟᱱᱟᱱᱟᱢ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱟᱸᱡᱚᱢ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱰᱤ ᱩᱛᱥᱟᱹᱦᱤ ᱢᱮᱱᱟᱜ ᱠᱚᱣᱟ; ᱚᱨᱦᱚᱥᱤ—ᱟᱢᱟᱜ ᱠᱚᱨᱛᱚᱵᱭᱚ ᱠᱟᱱᱟ; ᱚᱝᱜᱚ—ᱮ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱨᱤᱥᱤ; ᱚᱱᱩᱵᱚᱨᱱᱤᱛᱩᱢ—ᱥᱤᱨᱤᱭᱚᱞ ᱵᱷᱟᱵᱛᱮ ᱵᱚᱨᱱᱚᱱ ᱞᱟᱹᱜᱤᱫ; ᱭᱚᱥᱭᱚ—ᱚᱠᱚᱭᱟᱜ; ᱚᱵᱚᱛᱟᱨᱚᱦ—ᱫᱤᱵᱭᱚ ᱚᱵᱚᱛᱚᱨᱚᱱ ᱟᱨ ᱚᱵᱚᱛᱟᱨ; ᱵᱷᱩᱛᱟᱱᱟᱢ—ᱥᱟᱱᱟᱢ ᱡᱤᱣᱤᱠᱚᱣᱟᱜ; ᱠᱥᱮᱢᱟᱭᱚ—ᱟᱛᱢᱤᱠ ᱨᱚᱠᱷᱭᱟ ᱟᱨ ᱥᱚᱢᱨᱤᱫᱫᱷᱤ ᱞᱟᱹᱜᱤᱫ; ᱪᱚ—ᱟᱨ; ᱵᱷᱚᱵᱟᱭᱚ—ᱩᱱᱱᱚᱛᱤ ᱟᱨ ᱢᱩᱠᱛᱤ ᱞᱟᱹᱜᱤᱫ; ᱪᱚ—ᱦᱚᱸ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ᱟᱞᱮ ᱱᱚᱣᱟ ᱟᱸᱡᱚᱢ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱰᱤ ᱩᱛᱥᱟᱹᱦᱤ ᱢᱮᱱᱟᱜ ᱞᱮᱭᱟ᱾ ᱚᱱᱟᱛᱮ, ᱮ ᱫᱩᱞᱟᱹᱲᱤᱭᱟᱹ ᱨᱤᱥᱤ, ᱫᱚᱭᱟᱠᱟᱛᱮ ᱟᱞᱮ ᱴᱷᱮᱱ ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱚᱵᱚᱛᱚᱨᱚᱱᱟᱜ ᱢᱚᱦᱤᱢᱟ ᱵᱚᱨᱱᱚᱱ ᱢᱟ, ᱡᱟᱦᱟᱸ ᱥᱟᱱᱟᱢ ᱡᱤᱣᱤᱠᱚᱣᱟᱜ ᱨᱚᱠᱷᱭᱟ, ᱟᱛᱢᱤᱠ ᱩᱱᱱᱚᱛᱤ, ᱟᱨ ᱪᱚᱨᱚᱢ ᱢᱩᱠᱛᱤ ᱞᱟᱹᱜᱤᱫ ᱜᱮ ᱦᱩᱭᱩᱜᱼᱟ᱾
         </p>
       </div>
@@ -1025,15 +1124,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱟᱯᱚᱱᱱᱚᱦ ᱥᱚᱝᱥᱨᱤᱛᱤᱢ ᱜᱷᱚᱨᱟᱢ ᱭᱚᱛ-ᱱᱟᱢᱚ ᱵᱤᱵᱚᱥᱚ ᱜᱨᱤᱱᱚᱱ ᱾<br>ᱛᱚᱛᱚᱦ ᱥᱚᱫᱭᱚ ᱵᱤᱢᱩᱪᱭᱮᱛᱚ ᱭᱚᱫᱽᱵᱤᱵᱷᱮᱛᱤ ᱥᱵᱚᱭᱚᱢ ᱵᱷᱚᱭᱚᱢ ॥ ᱑᱔ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
-ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ १४ ॥
+ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
       
 
@@ -1041,20 +1140,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱟᱯᱚᱱᱱᱚᱦ—ᱯᱟᱲᱟᱣ ᱟᱠᱟᱱ; ᱥᱚᱝᱥᱨᱤᱛᱤᱢ—ᱡᱚᱱᱚᱢ ᱟᱨ ᱜᱚᱡᱟᱜ ᱫᱚᱨᱭᱟ; ᱜᱷᱚᱨᱟᱢ—ᱵᱷᱚᱭᱚᱝᱠᱚᱨ ᱟᱨ ᱰᱚᱨᱟᱣᱱᱟ; ᱭᱚᱛ-ᱱᱟᱢᱚ—ᱚᱠᱚᱭᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱧᱩᱛᱩᱢ; ᱵᱤᱵᱚᱥᱚᱦ—ᱵᱤᱵᱚᱥ ᱵᱷᱟᱵᱛᱮ ᱦᱚᱸ ᱥᱮ ᱚᱱᱤᱪᱪᱷᱟᱠᱨᱤᱛ ᱵᱷᱟᱵᱛᱮ ᱦᱚᱸ; ᱜᱨᱤᱱᱚᱱ—ᱩᱪᱪᱟᱨᱚᱱ ᱥᱮ ᱡᱚᱯ; ᱛᱚᱛᱚᱦ—ᱚᱱᱟ ᱴᱷᱮᱱᱠᱷᱚᱱ; ᱥᱚᱫᱭᱚᱦ—ᱛᱩᱨᱩᱛ; ᱵᱤᱢᱩᱪᱭᱮᱛᱚ—ᱢᱩᱠᱛᱤ ᱧᱟᱢᱚᱜᱼᱟ ᱟᱨ ᱩᱫᱫᱷᱟᱨᱚᱜᱼᱟ; ᱭᱚᱛ—ᱚᱠᱚᱭᱟᱜ; ᱵᱤᱵᱷᱮᱛᱤ—ᱰᱚᱨᱛᱮ ᱨᱟᱯᱟᱜᱼᱟ; ᱥᱵᱚᱭᱚᱢ—ᱱᱤᱡᱮ; ᱵᱷᱚᱭᱚᱢ—ᱰᱚᱨ ᱜᱮ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱟᱯᱚᱱᱱᱚᱦ—ᱯᱟᱲᱟᱣ ᱟᱠᱟᱱ; ᱥᱚᱝᱥᱨᱤᱛᱤᱢ—ᱡᱚᱱᱚᱢ ᱟᱨ ᱜᱚᱡᱟᱜ ᱫᱚᱨᱭᱟ; ᱜᱷᱚᱨᱟᱢ—ᱵᱷᱚᱭᱚᱝᱠᱚᱨ ᱟᱨ ᱰᱚᱨᱟᱣᱱᱟ; ᱭᱚᱛ-ᱱᱟᱢᱚ—ᱚᱠᱚᱭᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱧᱩᱛᱩᱢ; ᱵᱤᱵᱚᱥᱚᱦ—ᱵᱤᱵᱚᱥ ᱵᱷᱟᱵᱛᱮ ᱦᱚᱸ ᱥᱮ ᱚᱱᱤᱪᱪᱷᱟᱠᱨᱤᱛ ᱵᱷᱟᱵᱛᱮ ᱦᱚᱸ; ᱜᱨᱤᱱᱚᱱ—ᱩᱪᱪᱟᱨᱚᱱ ᱥᱮ ᱡᱚᱯ; ᱛᱚᱛᱚᱦ—ᱚᱱᱟ ᱴᱷᱮᱱᱠᱷᱚᱱ; ᱥᱚᱫᱭᱚᱦ—ᱛᱩᱨᱩᱛ; ᱵᱤᱢᱩᱪᱭᱮᱛᱚ—ᱢᱩᱠᱛᱤ ᱧᱟᱢᱚᱜᱼᱟ ᱟᱨ ᱩᱫᱫᱷᱟᱨᱚᱜᱼᱟ; ᱭᱚᱛ—ᱚᱠᱚᱭᱟᱜ; ᱵᱤᱵᱷᱮᱛᱤ—ᱰᱚᱨᱛᱮ ᱨᱟᱯᱟᱜᱼᱟ; ᱥᱵᱚᱭᱚᱢ—ᱱᱤᱡᱮ; ᱵᱷᱚᱭᱚᱢ—ᱰᱚᱨ ᱜᱮ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱡᱚᱱᱚᱢ ᱟᱨ ᱜᱚᱡᱟᱜ ᱵᱷᱚᱭᱚᱝᱠᱚᱨ ᱫᱚᱨᱭᱟᱨᱮ ᱯᱷᱟᱥᱟᱣ ᱟᱠᱟᱱ ᱢᱤᱫ ᱡᱤᱣᱟᱹᱛᱢᱟ ᱛᱩᱨᱩᱛ ᱢᱩᱠᱛᱤ ᱧᱟᱢᱚᱜᱼᱟ ᱡᱩᱫᱤ ᱩᱱᱤ ᱵᱤᱵᱚᱥ ᱵᱷᱟᱵᱛᱮ ᱦᱚᱸ ᱯᱨᱚᱵᱷᱩᱣᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱧᱩᱛᱩᱢ ᱡᱚᱯᱟᱭᱟ—ᱪᱮᱫᱟᱜ ᱥᱮ ᱰᱚᱨ ᱱᱤᱡᱮ ᱦᱚᱸ ᱩᱱᱤ ᱴᱷᱮᱱᱠᱷᱚᱱ ᱰᱚᱨᱚᱜᱼᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱡᱚᱱᱚᱢ ᱟᱨ ᱜᱚᱡᱟᱜ ᱵᱷᱚᱭᱚᱝᱠᱚᱨ ᱫᱚᱨᱭᱟᱨᱮ ᱯᱷᱟᱥᱟᱣ ᱟᱠᱟᱱ ᱢᱤᱫ ᱡᱤᱣᱟᱹᱛᱢᱟ ᱛᱩᱨᱩᱛ ᱢᱩᱠᱛᱤ ᱧᱟᱢᱚᱜᱼᱟ ᱡᱩᱫᱤ ᱩᱱᱤ ᱵᱤᱵᱚᱥ ᱵᱷᱟᱵᱛᱮ ᱦᱚᱸ ᱯᱨᱚᱵᱷᱩᱣᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱧᱩᱛᱩᱢ ᱡᱚᱯᱟᱭᱟ—ᱪᱮᱫᱟᱜ ᱥᱮ ᱰᱚᱨ ᱱᱤᱡᱮ ᱦᱚᱸ ᱩᱱᱤ ᱴᱷᱮᱱᱠᱷᱚᱱ ᱰᱚᱨᱛᱮ ᱨᱟᱯᱟᱜᱚᱜᱼᱟ᱾
         </p>
       </div>
 
@@ -1074,15 +1175,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱭᱚᱛ-ᱯᱟᱫᱚ-ᱥᱚᱝᱥᱨᱚᱭᱟᱦ ᱥᱩᱛ ᱢᱩᱱᱚᱭᱚᱦ ᱯᱨᱚᱥᱚᱢᱚ-ᱚᱭᱚᱱᱟᱦ ᱾<br>ᱥᱚᱫᱭᱚᱦ ᱯᱩᱱᱚᱱᱛᱭᱚᱯᱚᱥᱯᱨᱤᱥᱴᱟᱦ ᱥᱵᱚᱨᱫᱷᱩᱱᱭ-ᱟᱯᱚ 'ᱱᱩᱥᱮᱵᱚᱭᱟ ॥ ᱑᱕ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
-सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ १५ ॥
+सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
       
 
@@ -1090,19 +1191,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱭᱚᱛ-ᱯᱟᱫᱚ-ᱥᱚᱝᱥᱨᱚᱭᱟᱦ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱚᱠᱚᱭᱟᱜ ᱯᱚᱫᱽᱢᱚ ᱡᱟᱸᱜᱟᱨᱮ ᱯᱩᱨᱟᱹ ᱥᱚᱨᱚᱱ ᱠᱚ ᱦᱟᱛᱟᱣ ᱟᱠᱟᱫᱟ; ᱥᱩᱛ—ᱮ ᱥᱩᱛ; ᱢᱩᱱᱚᱭᱚᱦ—ᱥᱟᱫᱷᱩ ᱵᱷᱚᱠᱛᱚ ᱟᱨ ᱨᱤᱥᱤᱠᱚ; ᱯᱨᱚᱥᱚᱢᱚ-ᱚᱭᱚᱱᱟᱦ—ᱯᱚᱨᱚᱢ ᱟᱛᱢᱤᱠ ᱥᱟᱱᱛᱤᱨᱮ ᱛᱟᱦᱮᱱ; ᱥᱚᱫᱭᱚᱦ—ᱛᱩᱨᱩᱛ; ᱯᱩᱱᱚᱱᱛᱤ—ᱯᱚᱵᱤᱛᱨᱚᱭᱟ; ᱩᱯᱚᱥᱯᱨᱤᱥᱴᱟᱦ—ᱠᱷᱟᱹᱞᱤ ᱩᱱᱠᱩᱣᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱥᱯᱚᱨᱥ ᱥᱮ ᱩᱯᱚᱥᱛᱷᱤᱛᱤ ᱛᱮ; ᱥᱵᱚᱨᱫᱷᱩᱱᱤ-ᱟᱯᱚᱦ—ᱥᱚᱨᱚᱜᱤᱭᱚ ᱫᱤᱵᱭᱚ ᱜᱚᱝᱜᱟ ᱱᱚᱫᱤᱭᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱫᱟᱜ; ᱚᱱᱩᱥᱮᱵᱚᱭᱟ—ᱠᱷᱟᱹᱞᱤ ᱞᱟᱜᱟᱛᱟᱨ ᱩᱢᱩᱜ ᱟᱨ ᱥᱮᱵᱟ ᱯᱚᱨᱮ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱭᱚᱛ-ᱯᱟᱫᱚ-ᱥᱚᱝᱥᱨᱚᱭᱟᱦ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱚᱠᱚᱭᱟᱜ ᱯᱚᱫᱽᱢᱚ ᱡᱟᱸᱜᱟᱨᱮ ᱯᱩᱨᱟᱹ ᱥᱚᱨᱚᱱ ᱠᱚ ᱦᱟᱛᱟᱣ ᱟᱠᱟᱫᱟ; ᱥᱩᱛ—ᱮ ᱥᱩᱛ; ᱢᱩᱱᱚᱭᱚᱦ—ᱥᱟᱫᱷᱩ ᱵᱷᱚᱠᱛᱚ ᱟᱨ ᱨᱤᱥᱤᱠᱚ; ᱯᱨᱚᱥᱚᱢᱚ-ᱚᱭᱚᱱᱟᱦ—ᱯᱚᱨᱚᱢ ᱟᱛᱢᱤᱠ ᱥᱟᱱᱛᱤᱨᱮ ᱛᱟᱦᱮᱱ; ᱥᱚᱫᱭᱚᱦ—ᱛᱩᱨᱩᱛ; ᱯᱩᱱᱚᱱᱛᱤ—ᱯᱚᱵᱤᱛᱨᱚᱭᱟ; ᱩᱯᱚᱥᱯᱨᱤᱥᱴᱟᱦ—ᱠᱷᱟᱹᱞᱤ ᱩᱱᱠᱩᱣᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱥᱯᱚᱨᱥ ᱥᱮ ᱩᱯᱚᱥᱛᱷᱤᱛᱤ ᱛᱮ; ᱥᱵᱚᱨᱫᱷᱩᱱᱤ-ᱟᱯᱚᱦ—ᱥᱚᱨᱚᱜᱤᱭᱚ ᱫᱤᱵᱭᱚ ᱜᱚᱝᱜᱟ ᱱᱚᱫᱤᱭᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱫᱟᱜ; ᱚᱱᱩᱥᱮᱵᱚᱭᱟ—ᱠᱷᱟᱹᱞᱤ ᱞᱟᱜᱟᱛᱟᱨ ᱩᱢᱩᱜ ᱟᱨ ᱥᱮᱵᱟ ᱯᱚᱨᱮ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ᱮ ᱥᱩᱛ, ᱥᱟᱫᱷᱩ ᱵᱷᱚᱠᱛᱚᱠᱚ ᱡᱟᱦᱟᱸᱭᱠᱚ ᱯᱨᱚᱵᱷᱩᱣᱟᱜ ᱯᱚᱫᱽᱢᱚ ᱡᱟᱸᱜᱟᱨᱮ ᱯᱩᱨᱟᱹ ᱥᱚᱨᱚᱱ ᱠᱚ ᱦᱟᱛᱟᱣ ᱟᱠᱟᱫᱟ, ᱩᱱᱠᱩ ᱦᱤᱨᱫᱚᱭ ᱛᱩᱨᱩᱛ ᱯᱚᱵᱤᱛᱨᱚᱭᱟ ᱡᱚᱠᱷᱚᱱ ᱢᱤᱫᱴᱟᱹᱝ ᱦᱚᱲ ᱩᱱᱠᱩᱣᱟᱜ ᱩᱯᱚᱥᱛᱷᱤᱛᱤᱨᱮ ᱦᱤᱡᱩᱜᱼᱟ, ᱡᱚᱠᱷᱚᱱ ᱥᱚᱨᱚᱜᱤᱭᱚ ᱜᱚᱝᱜᱟᱭᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱫᱟᱜ ᱫᱚ ᱞᱟᱜᱟᱛᱟᱨ ᱩᱢᱩᱜ ᱟᱨ ᱥᱮᱵᱟ ᱯᱚᱨᱮ ᱜᱮ ᱯᱚᱵᱤᱛᱨᱚᱭᱟ᱾
         </p>
       </div>
@@ -1123,15 +1226,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱠᱚ ᱵᱟ ᱵᱷᱚᱜᱚᱵᱚᱛᱚᱥ ᱛᱚᱥᱭᱚ ᱯᱩᱱᱭᱚ-ᱥᱞᱚᱠᱚ-ᱤᱰᱭᱚ-ᱠᱚᱨᱢᱚᱱᱚᱦ ᱾<br>ᱥᱩᱫᱫᱷᱤ-ᱠᱟᱢᱚ ᱱᱚ ᱥᱨᱤᱱᱩᱭᱟᱫᱽ ᱭᱚᱥᱚᱦ ᱠᱚᱞᱤ-ᱢᱚᱞᱚ-ᱚᱯᱚᱦᱚᱢ ॥ ᱑᱖ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
-शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ १६ ॥
+शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
       
 
@@ -1139,19 +1242,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱠᱚᱦ—ᱚᱠᱚᱭ; ᱵᱟ—ᱥᱚᱛᱭᱚᱛᱟᱛᱮ; ᱵᱷᱚᱜᱚᱵᱚᱛᱚᱦ—ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩᱣᱟᱜ; ᱛᱚᱥᱭᱚ—ᱩᱱᱤᱭᱟᱜ; ᱯᱩᱱᱭᱚ-ᱥᱞᱚᱠᱚ-ᱤᱰᱭᱚ-ᱠᱚᱨᱢᱚᱱᱚᱦ—ᱚᱠᱚᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱠᱟᱹᱢᱤᱠᱚ ᱥᱟᱫᱷᱩ ᱵᱷᱚᱠᱛᱚᱠᱚ ᱯᱚᱵᱤᱛᱨᱚ ᱥᱛᱩᱛᱤᱨᱮ ᱠᱚ ᱥᱟᱨᱦᱟᱣᱟ; ᱥᱩᱫᱫᱷᱤ-ᱠᱟᱢᱚᱦ—ᱡᱟᱦᱟᱸᱭ ᱟᱛᱢᱤᱠ ᱥᱩᱫᱫᱷᱤ ᱞᱟᱹᱜᱤᱫ ᱮ ᱠᱷᱚᱡᱚᱜᱼᱟ; ᱱᱚ ᱥᱨᱤᱱᱩᱭᱟᱛ—ᱪᱮᱫ ᱠᱟᱹᱦᱤᱞᱚᱜᱼᱟ ᱟᱸᱡᱚᱢᱼᱟᱸᱡᱚᱢᱛᱮ; ᱭᱚᱥᱚᱦ—ᱯᱚᱵᱤᱛᱨᱚ ᱠᱤᱨᱛᱤ; ᱠᱚᱞᱤ-ᱢᱚᱞᱚ-ᱚᱯᱚᱦᱚᱢ—ᱡᱟᱦᱟᱸ ᱠᱚᱞᱤ ᱡᱩᱜᱽᱨᱮᱭᱟᱜ ᱥᱟᱱᱟᱢ ᱢᱚᱭᱞᱟᱭ ᱢᱩᱪᱟᱹᱫᱟ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱠᱚᱦ—ᱚᱠᱚᱭ; ᱵᱟ—ᱥᱚᱛᱭᱚᱛᱟᱛᱮ; ᱵᱷᱚᱜᱚᱵᱚᱛᱚᱦ—ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩᱣᱟᱜ; ᱛᱚᱥᱭᱚ—ᱩᱱᱤᱭᱟᱜ; ᱯᱩᱱᱭᱚ-ᱥᱞᱚᱠᱚ-ᱤᱰᱭᱚ-ᱠᱚᱨᱢᱚᱱᱚᱦ—ᱚᱠᱚᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱠᱟᱹᱢᱤᱠᱚ ᱥᱟᱫᱷᱩ ᱵᱷᱚᱠᱛᱚᱠᱚ ᱯᱚᱵᱤᱛᱨᱚ ᱥᱛᱩᱛᱤᱨᱮ ᱠᱚ ᱥᱟᱨᱦᱟᱣᱟ; ᱥᱩᱫᱫᱷᱤ-ᱠᱟᱢᱚᱦ—ᱡᱟᱦᱟᱸᱭ ᱟᱛᱢᱤᱠ ᱥᱩᱫᱫᱷᱤ ᱞᱟᱹᱜᱤᱫ ᱮ ᱠᱷᱚᱡᱚᱜᱼᱟ; ᱱᱚ ᱥᱨᱤᱱᱩᱭᱟᱛ—ᱪᱮᱫ ᱠᱟᱹᱦᱤᱞᱚᱜᱼᱟ ᱟᱸᱡᱚᱢᱼᱟᱸᱡᱚᱢᱛᱮ; ᱭᱚᱥᱚᱦ—ᱯᱚᱵᱤᱛᱨᱚ ᱠᱤᱨᱛᱤ; ᱠᱚᱞᱤ-ᱢᱚᱞᱚ-ᱚᱯᱚᱦᱚᱢ—ᱡᱟᱦᱟᱸ ᱠᱚᱞᱤ ᱡᱩᱜᱽᱨᱮᱭᱟᱜ ᱥᱟᱱᱟᱢ ᱢᱚᱭᱞᱟᱭ ᱢᱩᱪᱟᱹᱫᱟ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ᱚᱠᱚᱭ ᱡᱟᱦᱟᱸᱭ ᱥᱚᱛᱭᱚᱛᱟᱛᱮ ᱟᱛᱢᱤᱠ ᱥᱩᱫᱫᱷᱤ ᱞᱟᱹᱜᱤᱫ ᱮ ᱠᱷᱚᱡᱚᱜᱼᱟ, ᱩᱱᱤ ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩᱣᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱢᱚᱦᱤᱢᱟ ᱟᱸᱡᱚᱢᱼᱟᱸᱡᱚᱢᱛᱮ ᱪᱮᱫ ᱠᱟᱹᱦᱤᱞᱚᱜᱼᱟ, ᱡᱟᱦᱟᱸᱭᱟᱜ ᱠᱟᱹᱢᱤᱠᱚ ᱥᱟᱱᱟᱢ ᱥᱟᱫᱷᱩ ᱟᱛᱢᱟᱠᱚ ᱠᱚ ᱥᱟᱨᱦᱟᱣᱟ ᱟᱨ ᱡᱟᱦᱟᱸᱭᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱠᱤᱨᱛᱤ ᱠᱚᱞᱤ ᱡᱩᱜᱽᱨᱮᱭᱟᱜ ᱥᱟᱱᱟᱢ ᱢᱚᱭᱞᱟᱭ ᱜᱚᱡ ᱪᱟᱵᱟᱭᱟ?
         </p>
       </div>
@@ -1172,15 +1277,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱛᱚᱥᱭᱚ ᱠᱚᱨᱢᱟᱱᱭ ᱩᱫᱟᱨᱟᱱᱤ ᱯᱚᱨᱤᱜᱤᱛᱟᱱᱤ ᱥᱩᱨᱤᱵᱷᱤᱦ ᱾<br>ᱵᱨᱩᱦᱤ ᱱᱚᱦ ᱥᱨᱚᱫᱫᱷᱚᱫᱷᱟᱱᱟᱱᱟᱢ ᱞᱤᱞᱚᱭᱟ ᱫᱚᱫᱷᱚᱛᱚᱦ ᱠᱚᱞᱟᱦ ॥ ᱑᱗ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
-ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ १७ ॥
+ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
       
 
@@ -1188,20 +1293,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱛᱚᱥᱭᱚ—ᱩᱱᱤᱭᱟᱜ; ᱠᱚᱨᱢᱟᱱᱤ—ᱫᱤᱵᱭᱚ ᱠᱟᱹᱢᱤᱠᱚ ᱟᱨ ᱞᱤᱞᱟᱠᱚ; ᱩᱫᱟᱨᱟᱱᱤ—ᱢᱚᱦᱟᱱ ᱟᱨ ᱥᱨᱮᱥᱴᱷᱚ; ᱯᱚᱨᱤᱜᱤᱛᱟᱱᱤ—ᱫᱩᱞᱟᱹᱲᱛᱮ ᱥᱮᱨᱮᱧ ᱟᱠᱟᱱ; ᱥᱩᱨᱤᱵᱷᱤᱦ—ᱡᱽᱧᱟᱱᱤ ᱫᱚᱨᱥᱚᱠᱠᱚ ᱫᱚᱨᱟ; ᱵᱨᱩᱦᱤ—ᱫᱚᱭᱟᱠᱟᱛᱮ ᱵᱚᱨᱱᱚᱱ ᱢᱟ; ᱱᱚᱦ—ᱟᱞᱮ ᱴᱷᱮᱱ; ᱥᱨᱚᱫᱫᱷᱚᱫᱷᱟᱱᱟᱱᱟᱢ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱵᱤᱥᱣᱟᱥᱤ ᱟᱨ ᱵᱷᱚᱠᱛᱤᱯᱩᱨᱱᱚ ᱦᱤᱨᱫᱚᱭᱛᱮ ᱠᱚ ᱟᱸᱡᱚᱢᱟ; ᱞᱤᱞᱚᱭᱟ—ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱞᱤᱞᱟᱢᱚᱭ ᱤᱪᱪᱷᱟ ᱛᱮ; ᱫᱚᱫᱷᱚᱛᱚᱦ—ᱯᱨᱚᱠᱚᱴᱚᱭᱮᱫ; ᱠᱚᱞᱟᱦ—ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱚᱵᱚᱛᱟᱨᱠᱚ ᱟᱨ ᱯᱩᱨᱱᱚ ᱨᱩᱯᱠᱚ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱛᱚᱥᱭᱚ—ᱩᱱᱤᱭᱟᱜ; ᱠᱚᱨᱢᱟᱱᱤ—ᱫᱤᱵᱭᱚ ᱠᱟᱹᱢᱤᱠᱚ ᱟᱨ ᱞᱤᱞᱟᱠᱚ; ᱩᱫᱟᱨᱟᱱᱤ—ᱢᱚᱦᱟᱱ ᱟᱨ ᱥᱨᱮᱥᱴᱷᱚ; ᱯᱚᱨᱤᱜᱤᱛᱟᱱᱤ—ᱫᱩᱞᱟᱹᱲᱛᱮ ᱥᱮᱨᱮᱧ ᱟᱠᱟᱱ; ᱥᱩᱨᱤᱵᱷᱤᱦ—ᱡᱽᱧᱟᱱᱤ ᱫᱚᱨᱥᱚᱠᱠᱚ ᱫᱚᱨᱟ; ᱵᱨᱩᱦᱤ—ᱫᱚᱭᱟᱠᱟᱛᱮ ᱵᱚᱨᱱᱚᱱ ᱢᱟ; ᱱᱚᱦ—ᱟᱞᱮ ᱴᱷᱮᱱ; ᱥᱨᱚᱫᱫᱷᱚᱫᱷᱟᱱᱟᱱᱟᱢ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱵᱤᱥᱣᱟᱥᱤ ᱟᱨ ᱵᱷᱚᱠᱛᱤᱯᱩᱨᱱᱚ ᱦᱤᱨᱫᱚᱭᱛᱮ ᱠᱚ ᱟᱸᱡᱚᱢᱟ; ᱞᱤᱞᱚᱭᱟ—ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱞᱤᱞᱟᱢᱚᱭ ᱤᱪᱪᱷᱟ ᱛᱮ; ᱫᱚᱫᱷᱚᱛᱚᱦ—ᱯᱨᱚᱠᱚᱴᱚᱭᱮᱫ; ᱠᱚᱞᱟᱦ—ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱚᱵᱚᱛᱟᱨᱠᱚ ᱟᱨ ᱯᱩᱨᱱᱚ ᱨᱩᱯᱠᱚ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱩᱱᱤᱭᱟᱜ ᱢᱚᱦᱟᱱ ᱟᱨ ᱥᱨᱮᱥᱴᱷᱚ ᱠᱟᱹᱢᱤᱠᱚ ᱡᱽᱧᱟᱱᱤ ᱫᱚᱨᱥᱚᱠᱠᱚ ᱫᱚᱨᱟ ᱥᱟᱹᱜᱟᱹᱭ ᱫᱩᱞᱟᱹᱲᱛᱮ ᱠᱚ ᱥᱮᱨᱮᱧᱟ᱾ ᱫᱚᱭᱟᱠᱟᱛᱮ ᱚᱱᱟᱠᱚ ᱟᱞᱮ ᱴᱷᱮᱱ ᱵᱚᱨᱱᱚᱱ ᱢᱟ, ᱡᱟᱦᱟᱸᱭᱠᱚ ᱵᱤᱥᱣᱟᱥᱤ ᱟᱨ ᱜᱚᱨᱦᱚᱱᱚᱥᱤᱞ ᱦᱤᱨᱫᱚᱭᱛᱮ ᱠᱚ ᱟᱸᱡᱚᱢᱟ, ᱵᱚᱨᱱᱚᱱ ᱢᱟ ᱪᱮᱫᱞᱮᱠᱟ ᱯᱨᱚᱵᱷᱩ ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱚᱵᱚᱛᱟᱨᱠᱚᱭ ᱯᱨᱚᱠᱚᱴᱚᱭᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱩᱱᱤᱭᱟᱜ ᱢᱚᱦᱟᱱ ᱟᱨ ᱥᱨᱮᱥᱴᱷᱚ ᱠᱟᱹᱢᱤᱠᱚ ᱡᱽᱧᱟᱱᱤ ᱫᱨᱚᱥᱴᱟᱠᱚ ᱫᱚᱨᱟ ᱥᱟᱫᱟᱭ ᱫᱩᱞᱟᱹᱲᱛᱮ ᱠᱚ ᱥᱮᱨᱮᱧᱟ᱾ ᱫᱚᱭᱟᱠᱟᱛᱮ ᱚᱱᱟᱠᱚ ᱟᱞᱮ ᱴᱷᱮᱱ ᱵᱚᱨᱱᱚᱱ ᱢᱟ, ᱡᱟᱦᱟᱸᱭᱠᱚ ᱵᱤᱥᱣᱟᱥᱤ ᱟᱨ ᱜᱨᱚᱦᱚᱱ ᱠᱚᱨᱚᱱ ᱞᱟᱹᱜᱤᱫ ᱛᱟᱭᱟᱨ ᱦᱤᱨᱫᱚᱭᱛᱮ ᱠᱚ ᱟᱸᱡᱚᱢᱟ, ᱵᱚᱨᱱᱚᱱ ᱢᱟ ᱪᱮᱫᱞᱮᱠᱟ ᱯᱨᱚᱵᱷᱩ ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱚᱵᱚᱛᱟᱨᱠᱚᱭ ᱯᱨᱚᱠᱚᱴᱚᱭᱟ᱾
         </p>
       </div>
 
@@ -1221,15 +1328,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱚᱛᱷᱟᱠᱷᱭᱟᱦᱤ ᱦᱚᱨᱮᱨ ᱫᱷᱤᱢᱚᱱᱱᱚᱵᱚᱛᱟᱨᱚ-ᱠᱚᱛᱷᱟᱦ ᱥᱩᱵᱷᱟᱦ ᱾<br>ᱞᱤᱞᱟ ᱵᱤᱫᱚᱫᱷᱚᱛᱚᱦ ᱥᱵᱚᱭᱨᱚᱢ ᱤᱥᱵᱚᱨᱚᱥᱭᱟᱛᱢᱚ-ᱢᱟᱭᱚᱭᱟ ॥ ᱑᱘ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
-लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ १८ ॥
+लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
       
 
@@ -1237,19 +1344,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱚᱛᱷᱚ—ᱱᱤᱛᱚᱜ; ᱟᱠᱷᱭᱟᱦᱤ—ᱵᱚᱨᱱᱚᱱ ᱢᱟ; ᱦᱚᱨᱮᱦ—ᱯᱨᱚᱵᱷᱩ ᱥᱨᱤ ᱦᱚᱨᱤᱭᱟᱜ; ᱫᱷᱤᱢᱚᱱ—ᱮ ᱡᱽᱧᱟᱱᱤ ᱟᱨ ᱵᱤᱵᱮᱠᱤ ᱨᱤᱥᱤ; ᱚᱵᱚᱛᱟᱨᱚ-ᱠᱚᱛᱷᱟᱦ—ᱯᱟᱨᱚᱢᱟᱨᱛᱷᱤᱠ ᱚᱵᱚᱛᱟᱨᱠᱚᱣᱟᱜ ᱠᱟᱛᱷᱟᱠᱚ; ᱥᱩᱵᱷᱟᱦ—ᱥᱟᱱᱟᱢ ᱥᱩᱵᱷᱚ; ᱞᱤᱞᱟᱦ—ᱫᱤᱵᱭᱚ ᱞᱤᱞᱟᱠᱚ; ᱵᱤᱫᱚᱫᱷᱚᱛᱚᱦ—ᱠᱟᱹᱢᱤᱭᱮᱫ; ᱥᱵᱚᱭᱨᱚᱢ—ᱩᱱᱤᱭᱟᱜ ᱯᱚᱨᱚᱢ ᱥᱵᱚᱛᱚᱱᱛᱨᱚ ᱤᱪᱪᱷᱟ ᱛᱮ; ᱤᱥᱵᱚᱨᱚᱥᱭᱚ—ᱯᱚᱨᱚᱢ ᱥᱚᱨᱵᱚᱵᱷᱚᱢᱚᱭᱟᱜ; ᱟᱛᱢᱚ-ᱢᱟᱭᱚᱭᱟ—ᱩᱱᱤᱭᱟᱜ ᱱᱤᱡᱮᱨᱟᱜ ᱟᱛᱢᱤᱠ ᱟᱨ ᱫᱤᱵᱭᱚ ᱥᱚᱠᱛᱤ ᱛᱮ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱚᱛᱷᱚ—ᱱᱤᱛᱚᱜ; ᱟᱠᱷᱭᱟᱦᱤ—ᱵᱚᱨᱱᱚᱱ ᱢᱟ; ᱦᱚᱨᱮᱦ—ᱯᱨᱚᱵᱷᱩ ᱥᱨᱤ ᱦᱚᱨᱤᱭᱟᱜ; ᱫᱷᱤᱢᱚᱱ—ᱮ ᱡᱽᱧᱟᱱᱤ ᱟᱨ ᱵᱤᱵᱮᱠᱤ ᱨᱤᱥᱤ; ᱚᱵᱚᱛᱟᱨᱚ-ᱠᱚᱛᱷᱟᱦ—ᱯᱟᱨᱚᱢᱟᱨᱛᱷᱤᱠ ᱚᱵᱚᱛᱟᱨᱠᱚᱣᱟᱜ ᱠᱟᱛᱷᱟᱠᱚ; ᱥᱩᱵᱷᱟᱦ—ᱥᱟᱱᱟᱢ ᱥᱩᱵᱷᱚ; ᱞᱤᱞᱟᱦ—ᱫᱤᱵᱭᱚ ᱞᱤᱞᱟᱠᱚ; ᱵᱤᱫᱚᱫᱷᱚᱛᱚᱦ—ᱠᱟᱹᱢᱤᱭᱮᱫ; ᱥᱵᱚᱭᱨᱚᱢ—ᱩᱱᱤᱭᱟᱜ ᱯᱚᱨᱚᱢ ᱥᱵᱚᱛᱚᱱᱛᱨᱚ ᱤᱪᱪᱷᱟ ᱛᱮ; ᱤᱥᱵᱚᱨᱚᱥᱭᱚ—ᱯᱚᱨᱚᱢ ᱥᱚᱨᱵᱚᱵᱷᱚᱢᱚᱭᱟᱜ; ᱟᱛᱢᱚ-ᱢᱟᱭᱚᱭᱟ—ᱩᱱᱤᱭᱟᱜ ᱱᱤᱡᱮᱨᱟᱜ ᱟᱛᱢᱤᱠ ᱟᱨ ᱫᱤᱵᱭᱚ ᱥᱚᱠᱛᱤ ᱛᱮ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ᱚᱱᱟᱛᱮ, ᱮ ᱡᱽᱧᱟᱱᱤ ᱨᱤᱥᱤ, ᱟᱞᱮ ᱴᱷᱮᱱ ᱯᱨᱚᱵᱷᱩ ᱥᱨᱤ ᱦᱚᱨᱤᱭᱟᱜ ᱯᱟᱨᱚᱢᱟᱨᱛᱷᱤᱠ ᱚᱵᱚᱛᱟᱨᱠᱚᱣᱟᱜ ᱥᱟᱱᱟᱢ ᱥᱩᱵᱷᱚ ᱞᱤᱞᱟᱠᱚ ᱵᱚᱨᱱᱚᱱ ᱢᱟ, ᱡᱟᱦᱟᱸ ᱫᱚᱨᱟ ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩ ᱩᱱᱤᱭᱟᱜ ᱱᱤᱡᱮᱨᱟᱜ ᱟᱛᱢᱤᱠ ᱥᱚᱠᱛᱤ ᱛᱮ ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱞᱤᱞᱟᱭ ᱠᱟᱹᱢᱤᱭᱟ᱾
         </p>
       </div>
@@ -1270,15 +1379,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱵᱚᱭᱚᱢ ᱛᱩ ᱱᱚ ᱵᱤᱛᱨᱤᱯᱭᱟᱢ ᱩᱛᱛᱚᱢᱚ-ᱥᱞᱚᱠᱚ-ᱵᱤᱠᱨᱚᱢᱮ ᱾<br>ᱭᱚᱪ-ᱪᱷᱨᱤᱱᱵᱚᱛᱟᱢ ᱨᱚᱥᱚ-ᱡᱽᱧᱟᱱᱟᱢ ᱥᱵᱟᱫᱩ ᱥᱵᱟᱫᱩ ᱯᱚᱫᱮ ᱯᱚᱫᱮ ॥ ᱑᱙ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
-यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ १९ ॥
+यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
       
 
@@ -1286,20 +1395,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱵᱚᱭᱚᱢ—ᱟᱞᱮ; ᱛᱩ—ᱥᱚᱛᱭᱚᱛᱟᱛᱮ; ᱱᱚ ᱵᱤᱛᱨᱤᱯᱭᱟᱢᱚᱦ—ᱠᱟᱹᱦᱤᱞᱚᱜ ᱜᱮ ᱵᱟᱝ ᱞᱮ ᱵᱩᱡᱷᱟᱹᱣᱟ; ᱩᱛᱛᱚᱢᱚ-ᱥᱞᱚᱠᱚ-ᱵᱤᱠᱨᱚᱢᱮ—ᱯᱨᱚᱵᱷᱩᱣᱟᱜ ᱵᱤᱨᱚᱛᱵᱚ ᱟᱨ ᱟᱥᱪᱚᱨᱡᱚ ᱞᱤᱞᱟᱠᱚ ᱟᱸᱡᱚᱢᱛᱮ ᱡᱟᱦᱟᱸ ᱫᱤᱵᱭᱚ ᱥᱛᱩᱛᱤ ᱛᱮ ᱥᱟᱨᱦᱟᱣ ᱟᱠᱟᱱᱟ; ᱭᱚᱛ—ᱡᱟᱦᱟᱸ; ᱥᱨᱤᱱᱵᱚᱛᱟᱢ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱞᱟᱜᱟᱛᱟᱨ ᱠᱚ ᱟᱸᱡᱚᱢᱟ; ᱨᱚᱥᱚ-ᱡᱽᱧᱟᱱᱟᱢ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱟᱛᱢᱤᱠ ᱨᱚᱥᱚ ᱠᱚ ᱵᱩᱡᱷᱟᱹᱣᱟ; ᱥᱵᱟᱫᱩ ᱥᱵᱟᱫᱩ—ᱟᱨᱦᱚᱸ ᱟᱨᱦᱚᱸ ᱦᱚᱲᱢᱚ ᱥᱤᱵᱤᱞᱚᱜ; ᱯᱚᱫᱮ ᱯᱚᱫᱮ—ᱥᱟᱱᱟᱢ ᱯᱟᱹᱣᱲᱤᱨᱮ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱵᱚᱭᱚᱢ—ᱟᱞᱮ; ᱛᱩ—ᱥᱚᱛᱭᱚᱛᱟᱛᱮ; ᱱᱚ ᱵᱤᱛᱨᱤᱯᱭᱟᱢᱚᱦ—ᱠᱟᱹᱦᱤᱞᱚᱜ ᱜᱮ ᱵᱟᱝ ᱞᱮ ᱵᱩᱡᱷᱟᱹᱣᱟ; ᱩᱛᱛᱚᱢᱚ-ᱥᱞᱚᱠᱚ-ᱵᱤᱠᱨᱚᱢᱮ—ᱯᱨᱚᱵᱷᱩᱣᱟᱜ ᱵᱤᱨᱚᱛᱵᱚ ᱟᱨ ᱟᱥᱪᱚᱨᱡᱚ ᱞᱤᱞᱟᱠᱚ ᱟᱸᱡᱚᱢᱛᱮ ᱡᱟᱦᱟᱸ ᱫᱤᱵᱭᱚ ᱥᱛᱩᱛᱤ ᱛᱮ ᱥᱟᱨᱦᱟᱣ ᱟᱠᱟᱱᱟ; ᱭᱚᱛ—ᱡᱟᱦᱟᱸ; ᱥᱨᱤᱱᱵᱚᱛᱟᱢ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱞᱟᱜᱟᱛᱟᱨ ᱠᱚ ᱟᱸᱡᱚᱢᱟ; ᱨᱚᱥᱚ-ᱡᱽᱧᱟᱱᱟᱢ—ᱡᱟᱦᱟᱸᱭᱠᱚ ᱟᱛᱢᱤᱠ ᱨᱚᱥᱚ ᱠᱚ ᱵᱩᱡᱷᱟᱹᱣᱟ; ᱥᱵᱟᱫᱩ ᱥᱵᱟᱫᱩ—ᱟᱨᱦᱚᱸ ᱟᱨᱦᱚᱸ ᱦᱚᱲᱢᱚ ᱥᱤᱵᱤᱞᱚᱜ; ᱯᱚᱫᱮ ᱯᱚᱫᱮ—ᱥᱟᱱᱟᱢ ᱯᱟᱹᱣᱲᱤᱨᱮ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱟᱞᱮ ᱯᱨᱚᱵᱷᱩᱣᱟᱜ ᱢᱚᱦᱟᱱ, ᱟᱥᱪᱚᱨᱡᱚ ᱞᱤᱞᱟᱠᱚ ᱟᱸᱡᱚᱢᱼᱟᱸᱡᱚᱢᱛᱮ ᱠᱟᱹᱦᱤᱞᱚᱜ ᱜᱮ ᱵᱟᱝ ᱞᱮ ᱵᱩᱡᱷᱟᱹᱣᱟ, ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱥᱟᱱᱟᱢ ᱩᱪᱪᱚ ᱫᱤᱵᱭᱚ ᱥᱛᱩᱛᱤ ᱛᱮ ᱥᱟᱨᱦᱟᱣ ᱟᱠᱟᱱᱟ᱾ ᱡᱟᱦᱟᱸᱭᱠᱚ ᱟᱛᱢᱤᱠ ᱨᱚᱥᱚ ᱞᱟᱹᱜᱤᱫ ᱠᱷᱩᱫᱷᱟᱹ ᱢᱮᱱᱟᱜ ᱛᱟᱠᱚᱣᱟ, ᱩᱱᱠᱩ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱱᱟᱢ ᱯᱟᱹᱣᱲᱤᱨᱮ ᱥᱟᱱᱟᱢ ᱠᱟᱛᱷᱟ ᱟᱨᱦᱚᱸ ᱟᱨᱦᱚᱸ ᱦᱚᱲᱢᱚ ᱥᱤᱵᱤᱞ ᱟᱨ ᱱᱟᱣᱟ ᱜᱮ ᱵᱩᱡᱷᱟᱹᱣᱟ!
+        <p class="translation-body font-normal sm:font-medium">
+          ᱟᱞᱮ ᱯᱨᱚᱵᱷᱩᱣᱟᱜ ᱢᱚᱦᱟᱱ, ᱟᱥᱪᱚᱨᱡᱚ ᱞᱤᱞᱟᱠᱚ ᱟᱸᱡᱚᱢᱼᱟᱸᱡᱚᱢᱛᱮ ᱠᱟᱹᱦᱤᱞᱚᱜ ᱜᱮ ᱵᱟᱝ ᱞᱮ ᱵᱩᱡᱷᱟᱹᱣᱟ, ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱥᱟᱱᱟᱢ ᱩᱪᱪᱚ ᱫᱤᱵᱭᱚ ᱥᱛᱩᱛᱤ ᱛᱮ ᱥᱟᱨᱦᱟᱣ ᱟᱠᱟᱱᱟ᱾ ᱡᱟᱦᱟᱸᱭᱠᱚ ᱟᱛᱢᱤᱠ ᱨᱚᱥᱚ ᱞᱟᱹᱜᱤᱫ ᱠᱷᱩᱫᱷᱟᱹ ᱢᱮᱱᱟᱜ ᱛᱟᱠᱚᱣᱟ, ᱩᱱᱠᱩ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱱᱟᱢ ᱯᱟᱹᱣᱲᱤᱨᱮ ᱥᱟᱱᱟᱢ ᱠᱟᱛᱷᱟ ᱟᱨᱦᱚᱸ ᱟᱨᱦᱚᱸ ᱥᱤᱵᱤᱞ ᱟᱨ ᱱᱟᱣᱟ ᱜᱮ ᱵᱩᱡᱷᱟᱹᱣᱟ!
         </p>
       </div>
 
@@ -1319,15 +1430,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱠᱨᱤᱛᱚᱵᱟᱱᱚᱛᱷᱚ ᱠᱚᱨᱢᱟᱱᱤ ᱥᱚᱦᱚ ᱨᱟᱢᱮᱱᱚ ᱠᱮᱥᱚᱵᱚᱦ ᱾<br>ᱚᱛᱤ-ᱢᱚᱨᱛᱭᱟᱱᱤ ᱵᱷᱚᱜᱚᱵᱟᱱ ᱜᱩᱰᱷᱚᱦ ᱠᱚᱯᱚᱴᱚ-ᱢᱟᱱᱩᱥᱚᱦ ॥ ᱒᱐ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 कृतवानथ कर्माणि सह रामेण केशवः ।
-अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ २० ॥
+अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
       
 
@@ -1335,19 +1446,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱠᱨᱤᱛᱚᱵᱟᱱ—ᱠᱟᱹᱢᱤ ᱟᱠᱟᱫᱟ; ᱚᱛᱷᱚ—ᱛᱟᱨᱯᱚᱨ; ᱠᱚᱨᱢᱟᱱᱤ—ᱠᱟᱹᱢᱤᱠᱚ; ᱥᱚᱦᱚ ᱨᱟᱢᱮᱱᱚ—ᱯᱨᱚᱵᱷᱩ ᱵᱚᱞᱚᱨᱟᱢ ᱥᱟᱶᱛᱮ; ᱠᱮᱥᱚᱵᱚᱦ—ᱯᱨᱚᱵᱷᱩ ᱠᱮᱥᱚᱵᱚ (ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ); ᱚᱛᱤ-ᱢᱚᱨᱛᱭᱟᱱᱤ—ᱥᱟᱱᱟᱢ ᱢᱚᱨᱛᱭᱚ ᱥᱚᱠᱛᱤ ᱠᱷᱚᱱ ᱯᱟᱨᱚᱢ; ᱵᱷᱚᱜᱚᱵᱟᱱ—ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩ; ᱜᱩᱰᱷᱚᱦ—ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚᱛᱟᱭ ᱩᱠᱩᱭᱮᱫ; ᱠᱚᱯᱚᱴᱚ-ᱢᱟᱱᱩᱥᱚᱦ—ᱢᱟᱱᱣᱟ ᱞᱮᱠᱟᱱ ᱨᱩᱯᱨᱮ ᱵᱷᱮᱥ ᱵᱚᱫᱚᱞ ᱟᱠᱟᱫ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱠᱨᱤᱛᱚᱵᱟᱱ—ᱠᱟᱹᱢᱤ ᱟᱠᱟᱫᱟ; ᱚᱛᱷᱚ—ᱛᱟᱨᱯᱚᱨ; ᱠᱚᱨᱢᱟᱱᱤ—ᱠᱟᱹᱢᱤᱠᱚ; ᱥᱚᱦᱚ ᱨᱟᱢᱮᱱᱚ—ᱯᱨᱚᱵᱷᱩ ᱵᱚᱞᱚᱨᱟᱢ ᱥᱟᱶᱛᱮ; ᱠᱮᱥᱚᱵᱚᱦ—ᱯᱨᱚᱵᱷᱩ ᱠᱮᱥᱚᱵᱚ (ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ); ᱚᱛᱤ-ᱢᱚᱨᱛᱭᱟᱱᱤ—ᱥᱟᱱᱟᱢ ᱢᱚᱨᱛᱭᱚ ᱥᱚᱠᱛᱤ ᱠᱷᱚᱱ ᱯᱟᱨᱚᱢ; ᱵᱷᱚᱜᱚᱵᱟᱱ—ᱯᱚᱨᱚᱢ ᱯᱨᱚᱵᱷᱩ; ᱜᱩᱰᱷᱚᱦ—ᱩᱱᱤᱭᱟᱜ ᱫᱤᱵᱭᱚᱛᱟᱭ ᱩᱠᱩᱭᱮᱫ; ᱠᱚᱯᱚᱴᱚ-ᱢᱟᱱᱩᱥᱚᱦ—ᱢᱟᱱᱣᱟ ᱞᱮᱠᱟᱱ ᱨᱩᱯᱨᱮ ᱵᱷᱮᱥ ᱵᱚᱫᱚᱞ ᱟᱠᱟᱫ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ᱩᱱᱤᱭᱟᱜ ᱯᱚᱨᱚᱢ ᱫᱤᱵᱭᱚᱛᱟᱭ ᱩᱠᱩᱠᱟᱛᱮ ᱟᱨ ᱢᱟᱱᱣᱟ ᱞᱮᱠᱟᱱ ᱨᱩᱯᱨᱮ ᱵᱷᱮᱥ ᱵᱚᱫᱚᱞ ᱠᱟᱛᱮ ᱟᱞᱮ ᱢᱩᱫᱽᱨᱮ ᱛᱟᱲᱟᱢ ᱠᱟᱛᱮ, ᱯᱨᱚᱵᱷᱩ ᱠᱮᱥᱚᱵᱚ, ᱯᱨᱚᱵᱷᱩ ᱵᱚᱞᱚᱨᱟᱢ ᱥᱟᱶᱛᱮ, ᱟᱥᱪᱚᱨᱡᱚ ᱠᱟᱹᱢᱤᱠᱚᱭ ᱠᱟᱹᱢᱤ ᱟᱠᱟᱫᱟ ᱡᱟᱦᱟᱸ ᱥᱟᱱᱟᱢ ᱢᱚᱨᱛᱭᱚ ᱥᱚᱠᱛᱤ ᱠᱷᱚᱱ ᱟᱹᱰᱤ ᱯᱟᱨᱚᱢ᱾
         </p>
       </div>
@@ -1368,15 +1481,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱠᱚᱞᱤᱢ ᱟᱜᱚᱛᱚᱢ ᱟᱡᱽᱧᱟᱭᱚ ᱠᱥᱮᱛᱨᱮ 'ᱥᱢᱤᱱ ᱵᱚᱭᱥᱱᱚᱵᱮ ᱵᱚᱭᱚᱢ ᱾<br>ᱟᱥᱤᱱᱟ ᱫᱤᱨᱜᱷᱚ-ᱥᱚᱛᱨᱮᱱᱚ ᱠᱚᱛᱷᱟᱭᱟᱢ ᱥᱚ-ᱠᱥᱚᱱᱟᱦ ᱦᱚᱨᱮᱦ ॥ ᱒᱑ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
-आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ २१ ॥
+आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
       
 
@@ -1384,20 +1497,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱠᱚᱞᱤᱢ—ᱠᱚᱞᱤ ᱡᱩᱜᱽ; ᱟᱜᱚᱛᱚᱢ—ᱦᱮᱡ ᱟᱠᱟᱱ; ᱟᱡᱽᱧᱟᱭᱚ—ᱵᱷᱟᱹᱜᱤ ᱛᱮ ᱵᱟᱰᱟᱭ ᱠᱟᱛᱮ; ᱠᱥᱮᱛᱨᱮ—ᱱᱚᱣᱟ ᱯᱚᱵᱤᱛᱨᱚ ᱛᱤᱨᱛᱷᱚᱨᱮ; ᱚᱥᱢᱤᱱ—ᱱᱚᱣᱟᱨᱮ; ᱵᱚᱭᱥᱱᱚᱵᱮ—ᱯᱨᱚᱵᱷᱩ ᱵᱤᱥᱱᱩ ᱞᱟᱹᱜᱤᱫ ᱯᱚᱵᱤᱛᱨᱚ; ᱵᱚᱭᱚᱢ—ᱟᱞᱮ; ᱟᱥᱤᱱᱟᱦ—ᱢᱤᱫ ᱥᱟᱶᱛᱮ ᱫᱩᱲᱩᱵ ᱟᱠᱟᱱ; ᱫᱤᱨᱜᱷᱚ-ᱥᱚᱛᱨᱮᱱᱚ—ᱱᱚᱣᱟ ᱞᱟᱸᱵᱟ ᱡᱚᱜᱽᱧᱚ ᱥᱚᱢᱟᱨᱚᱦᱚᱨᱮ; ᱠᱚᱛᱷᱟᱭᱟᱢ—ᱫᱤᱵᱭᱚ ᱞᱤᱞᱟᱠᱚᱣᱟᱜ ᱜᱟᱞᱢᱟᱨᱟᱣᱨᱮ; ᱥᱚ-ᱠᱥᱚᱱᱟᱦ—ᱥᱚᱢᱚᱭ ᱟᱨ ᱥᱩᱱᱚᱦᱚᱨᱤ ᱥᱩᱡᱚᱜ ᱛᱮ ᱟᱥᱤᱨᱵᱟᱫᱽ ᱧᱟᱢ ᱟᱠᱟᱱ; ᱦᱚᱨᱮᱦ—ᱯᱨᱚᱵᱷᱩ ᱥᱨᱤ ᱦᱚᱨᱤᱭᱟᱜ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱠᱚᱞᱤᱢ—ᱠᱚᱞᱤ ᱡᱩᱜᱽ; ᱟᱜᱚᱛᱚᱢ—ᱦᱮᱡ ᱟᱠᱟᱱ; ᱟᱡᱽᱧᱟᱭᱚ—ᱵᱷᱟᱹᱜᱤ ᱛᱮ ᱵᱟᱰᱟᱭ ᱠᱟᱛᱮ; ᱠᱥᱮᱛᱨᱮ—ᱱᱚᱣᱟ ᱯᱚᱵᱤᱛᱨᱚ ᱛᱤᱨᱛᱷᱚᱨᱮ; ᱚᱥᱢᱤᱱ—ᱱᱚᱣᱟᱨᱮ; ᱵᱚᱭᱥᱱᱚᱵᱮ—ᱯᱨᱚᱵᱷᱩ ᱵᱤᱥᱱᱩ ᱞᱟᱹᱜᱤᱫ ᱯᱚᱵᱤᱛᱨᱚ; ᱵᱚᱭᱚᱢ—ᱟᱞᱮ; ᱟᱥᱤᱱᱟᱦ—ᱢᱤᱫ ᱥᱟᱶᱛᱮ ᱫᱩᱲᱩᱵ ᱟᱠᱟᱱ; ᱫᱤᱨᱜᱷᱚ-ᱥᱚᱛᱨᱮᱱᱚ—ᱱᱚᱣᱟ ᱞᱟᱸᱵᱟ ᱡᱚᱜᱽᱧᱚ ᱥᱚᱢᱟᱨᱚᱦᱚᱨᱮ; ᱠᱚᱛᱷᱟᱭᱟᱢ—ᱫᱤᱵᱭᱚ ᱞᱤᱞᱟᱠᱚᱣᱟᱜ ᱜᱟᱞᱢᱟᱨᱟᱣᱨᱮ; ᱥᱚ-ᱠᱥᱚᱱᱟᱦ—ᱥᱚᱢᱚᱭ ᱟᱨ ᱥᱩᱱᱚᱦᱚᱨᱤ ᱥᱩᱡᱚᱜ ᱛᱮ ᱟᱥᱤᱨᱵᱟᱫᱽ ᱧᱟᱢ ᱟᱠᱟᱱ; ᱦᱚᱨᱮᱦ—ᱯᱨᱚᱵᱷᱩ ᱥᱨᱤ ᱦᱚᱨᱤᱭᱟᱜ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱵᱟᱰᱟᱭ ᱠᱟᱛᱮ ᱡᱮ ᱠᱚᱞᱤᱭᱟᱜ ᱢᱟᱨᱥᱟᱞ ᱡᱩᱜᱽ ᱦᱮᱡ ᱟᱠᱟᱱᱟ, ᱟᱞᱮ ᱱᱚᱣᱟ ᱯᱨᱚᱵᱷᱩ ᱵᱤᱥᱱᱩᱭᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱛᱤᱨᱛᱷᱚᱨᱮ ᱱᱚᱣᱟ ᱞᱟᱸᱵᱟ ᱡᱚᱜᱽᱧᱚ ᱞᱟᱹᱜᱤᱫ ᱞᱮ ᱡᱟᱣᱨᱟ ᱟᱠᱟᱱᱟ, ᱱᱤᱡᱮᱠᱚ ᱟᱥᱤᱨᱵᱟᱫᱽ ᱧᱟᱢ ᱟᱠᱟᱱ ᱞᱮᱠᱟ ᱞᱮ ᱢᱚᱱᱮᱭᱟ ᱱᱚᱣᱟ ᱢᱚᱦᱚᱛᱵᱚᱯᱩᱨᱱᱚ ᱥᱚᱢᱚᱭ ᱨᱮ ᱟᱞᱮᱭᱟᱜ ᱦᱤᱨᱫᱚᱭ ᱥᱨᱤ ᱦᱚᱨᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱢᱚᱦᱤᱢᱟᱨᱮ ᱰᱩᱵᱩᱜ ᱞᱟᱹᱜᱤᱫ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱵᱟᱰᱟᱭ ᱠᱟᱛᱮ ᱡᱮ ᱠᱚᱞᱤᱭᱟᱜ ᱟᱸᱫᱷᱟᱨ ᱡᱩᱜᱽ ᱦᱮᱡ ᱟᱠᱟᱱᱟ, ᱟᱞᱮ ᱱᱚᱣᱟ ᱯᱨᱚᱵᱷᱩ ᱵᱤᱥᱱᱩᱭᱟᱜ ᱯᱚᱵᱤᱛᱨᱚ ᱛᱤᱨᱛᱷᱚᱨᱮ ᱱᱚᱣᱟ ᱞᱟᱸᱵᱟ ᱡᱚᱜᱽᱧᱚ ᱞᱟᱹᱜᱤᱫ ᱞᱮ ᱡᱟᱣᱨᱟ ᱟᱠᱟᱱᱟ, ᱱᱤᱡᱮᱠᱚ ᱟᱥᱤᱨᱵᱟᱫᱽ ᱧᱟᱢ ᱟᱠᱟᱱ ᱞᱮᱠᱟ ᱞᱮ ᱢᱚᱱᱮᱭᱟ ᱱᱚᱣᱟ ᱢᱚᱦᱚᱛᱵᱚᱯᱩᱨᱱᱚ ᱥᱚᱢᱚᱭ ᱨᱮ ᱟᱞᱮᱭᱟᱜ ᱦᱤᱨᱫᱚᱭ ᱥᱨᱤ ᱦᱚᱨᱤᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱢᱚᱦᱤᱢᱟᱨᱮ ᱰᱩᱵᱩᱜ ᱞᱟᱹᱜᱤᱫ᱾
         </p>
       </div>
 
@@ -1417,15 +1532,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱛᱵᱚᱢ ᱱᱚᱦ ᱥᱚᱱᱫᱚᱨᱥᱤᱛᱚ ᱫᱷᱟᱛᱨᱟ ᱫᱩᱥᱛᱚᱨᱚᱢ ᱱᱤᱥᱛᱤᱛᱤᱨᱥᱚᱛᱟᱢ ᱾<br>ᱠᱚᱞᱤᱢ ᱥᱚᱛᱛᱵᱚ-ᱦᱚᱨᱚᱢ ᱯᱩᱝᱥᱟᱢ ᱠᱚᱨᱱᱚ-ᱫᱷᱟᱨᱚ ᱤᱵᱚᱨᱱᱚᱵᱚᱢ ॥ ᱒᱒ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
-कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ २२ ॥
+कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
       
 
@@ -1433,20 +1548,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱛᱵᱚᱢ—ᱟᱢ; ᱱᱚᱦ—ᱟᱞᱮ ᱴᱷᱮᱱ; ᱥᱚᱱᱫᱚᱨᱥᱤᱛᱚᱦ—ᱟᱞᱮᱭᱟᱜ ᱱᱚᱡᱚᱨ ᱨᱮ ᱟᱹᱜᱩ ᱟᱠᱟᱱ; ᱫᱷᱟᱛᱨᱟ—ᱫᱤᱵᱭᱚ ᱵᱤᱫᱷᱟᱛᱟ ᱫᱚᱨᱟ; ᱫᱩᱥᱛᱚᱨᱚᱢ—ᱯᱟᱨᱚᱢ ᱟᱹᱰᱤ ᱢᱩᱥᱠᱤᱞ; ᱱᱤᱥᱛᱤᱛᱤᱨᱥᱚᱛᱟᱢ—ᱡᱤᱛᱠᱟᱹᱨ ᱞᱟᱹᱜᱤᱫ ᱠᱷᱚᱡᱚᱜ ᱠᱟᱱ; ᱠᱚᱞᱤᱢ—ᱠᱚᱞᱤ ᱡᱩᱜᱽ; ᱥᱚᱛᱛᱵᱚ-ᱦᱚᱨᱚᱢ—ᱡᱟᱦᱟᱸ ᱢᱟᱱᱣᱟᱛᱟᱭᱟᱜ ᱵᱷᱟᱹᱞᱟᱹᱭ, ᱜᱩᱱ, ᱟᱨ ᱟᱛᱢᱤᱠ ᱢᱟᱨᱥᱟᱞ ᱨᱟᱯᱟᱜ ᱪᱟᱵᱟᱭᱟ; ᱯᱩᱝᱥᱟᱢ—ᱢᱟᱱᱣᱟᱛᱟᱭᱟᱜ; ᱠᱚᱨᱱᱚ-ᱫᱷᱟᱨᱚᱦ—ᱢᱤᱫ ᱫᱚᱠᱷᱚᱞ ᱱᱟᱣᱟ ᱪᱟᱞᱟᱣᱤᱡ / ᱠᱮᱯᱴᱮᱱ; ᱤᱵᱚ—ᱞᱮᱠᱟ; ᱚᱨᱱᱚᱵᱚᱢ—ᱢᱟᱨᱟᱝ ᱟᱨ ᱠᱷᱚᱛᱚᱨᱱᱟᱠ ᱫᱚᱨᱭᱟ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱛᱵᱚᱢ—ᱟᱢ; ᱱᱚᱦ—ᱟᱞᱮ ᱴᱷᱮᱱ; ᱥᱚᱱᱫᱚᱨᱥᱤᱛᱚᱦ—ᱟᱞᱮᱭᱟᱜ ᱱᱚᱡᱚᱨ ᱨᱮ ᱟᱹᱜᱩ ᱟᱠᱟᱱ; ᱫᱷᱟᱛᱨᱟ—ᱫᱤᱵᱭᱚ ᱵᱤᱫᱷᱟᱛᱟ ᱫᱚᱨᱟ; ᱫᱩᱥᱛᱚᱨᱚᱢ—ᱯᱟᱨᱚᱢ ᱟᱹᱰᱤ ᱢᱩᱥᱠᱤᱞ; ᱱᱤᱥᱛᱤᱛᱤᱨᱥᱚᱛᱟᱢ—ᱡᱤᱛᱠᱟᱹᱨ ᱞᱟᱹᱜᱤᱫ ᱠᱷᱚᱡᱚᱜ ᱠᱟᱱ; ᱠᱚᱞᱤᱢ—ᱠᱚᱞᱤ ᱡᱩᱜᱽ; ᱥᱚᱛᱛᱵᱚ-ᱦᱚᱨᱚᱢ—ᱡᱟᱦᱟᱸ ᱢᱟᱱᱣᱟᱛᱟᱭᱟᱜ ᱵᱷᱟᱹᱞᱟᱹᱭ, ᱜᱩᱱ, ᱟᱨ ᱟᱛᱢᱤᱠ ᱢᱟᱨᱥᱟᱞ ᱨᱟᱯᱟᱜ ᱪᱟᱵᱟᱭᱟ; ᱯᱩᱝᱥᱟᱢ—ᱢᱟᱱᱣᱟᱛᱟᱭᱟᱜ; ᱠᱚᱨᱱᱚ-ᱫᱷᱟᱨᱚᱦ—ᱢᱤᱫ ᱫᱚᱠᱷᱚᱞ ᱱᱟᱣᱟ ᱪᱟᱞᱟᱣᱤᱡ / ᱠᱮᱯᱴᱮᱱ; ᱤᱵᱚ—ᱞᱮᱠᱟ; ᱚᱨᱱᱚᱵᱚᱢ—ᱢᱟᱨᱟᱝ ᱟᱨ ᱠᱷᱚᱛᱚᱨᱱᱟᱠ ᱫᱚᱨᱭᱟ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱟᱞᱮ ᱞᱮ ᱵᱤᱥᱣᱟᱥᱟ ᱡᱮ ᱫᱤᱵᱭᱚ ᱵᱤᱫᱷᱟᱛᱟ ᱟᱢᱮ ᱟᱹᱜᱩ ᱟᱠᱟᱫ ᱢᱮᱭᱟ ᱟᱞᱮ ᱴᱷᱮᱱ ᱢᱤᱫ ᱫᱚᱠᱷᱚᱞ ᱱᱟᱣᱟ ᱪᱟᱞᱟᱣᱤᱡ ᱞᱮᱠᱟ ᱡᱟᱦᱟᱸᱭᱠᱚ ᱠᱚᱞᱤᱭᱟᱜ ᱠᱷᱚᱛᱚᱨᱱᱟᱠ, ᱛᱩᱯᱷᱟᱱᱤ ᱫᱚᱨᱭᱟ ᱯᱟᱨᱚᱢ ᱞᱟᱹᱜᱤᱫ ᱠᱚ ᱠᱷᱚᱡᱚᱜ ᱠᱟᱱᱟ, ᱢᱤᱫ ᱡᱩᱜᱽ ᱡᱟᱦᱟᱸ ᱢᱟᱱᱣᱟᱛᱟᱭᱟᱜ ᱵᱷᱟᱹᱞᱟᱹᱭ, ᱜᱩᱱ, ᱟᱨ ᱟᱛᱢᱤᱠ ᱢᱟᱨᱥᱟᱞ ᱨᱟᱯᱟᱜ ᱪᱟᱵᱟᱭᱟ᱾
+        <p class="translation-body font-normal sm:font-medium">
+          ᱟᱞᱮ ᱞᱮ ᱵᱤᱥᱣᱟᱥᱟ ᱡᱮ ᱫᱤᱵᱭᱚ ᱵᱤᱫᱷᱟᱛᱟ ᱟᱢᱮ ᱟᱹᱜᱩ ᱟᱠᱟᱫ ᱢᱮᱭᱟ ᱟᱞᱮ ᱴᱷᱮᱱ ᱢᱤᱫ ᱫᱚᱠᱷᱚᱞ ᱱᱟᱣᱟ ᱪᱟᱞᱟᱣᱤᱡ ᱞᱮᱠᱟ ᱡᱟᱦᱟᱸᱭᱠᱚ ᱠᱚᱞᱤᱭᱟᱜ ᱠᱷᱚᱛᱚᱨᱱᱟᱠ, ᱛᱩᱯᱷᱟᱱᱤ ᱫᱚᱨᱭᱟ ᱯᱟᱨᱚᱢ ᱞᱟᱹᱜᱤᱫ ᱠᱚ ᱠᱷᱚᱡᱚᱜ ᱠᱟᱱᱟ, ᱢᱤᱫ ᱡᱩᱜᱽ ᱡᱟᱦᱟᱸ ᱢᱟᱱᱣᱟᱛᱟᱭᱟᱜ ᱵᱷᱟᱹᱞᱟᱹᱭ, ᱜᱩᱱ, ᱟᱨ ᱟᱛᱢᱤᱠ ᱢᱟᱨᱥᱟᱞ ᱞᱩᱴ ᱪᱟᱵᱟᱭᱟ᱾
         </p>
       </div>
 
@@ -1466,15 +1583,15 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ᱵᱨᱩᱦᱤ ᱭᱚᱜᱚ-ᱤᱥᱵᱚᱨᱮ ᱠᱨᱤᱥᱱᱮ ᱵᱨᱚᱦᱢᱚᱱᱭᱮ ᱫᱷᱚᱨᱢᱚ-ᱵᱚᱨᱢᱚᱱᱤ ᱾<br>ᱥᱵᱟᱢ ᱠᱟᱥᱴᱷᱟᱢ ᱚᱫᱷᱩᱱᱟᱯᱮᱛᱮ ᱫᱷᱚᱨᱢᱚᱦ ᱠᱚᱢ ᱥᱚᱨᱚᱱᱚᱢ ᱜᱚᱛᱚᱦ ॥ ᱒᱓ ॥
       </div>
 
       <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
       
-      <div class="verse-devanagari text-center font-sanskrit text-base sm:text-lg text-amber-900/90 font-medium leading-relaxed whitespace-pre-line mb-3">
+      <div class="verse-devanagari text-center font-sanskrit text-amber-900/90 font-medium whitespace-pre-line mb-3">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
-स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ २३ ॥
+स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
       
 
@@ -1482,20 +1599,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           ᱥᱚᱵᱽᱫᱚ ᱢᱟᱱᱮ:
         </span>
-        ᱵᱨᱩᱦᱤ—ᱟᱞᱮ ᱴᱷᱮᱱ ᱞᱟᱹᱭ ᱢᱟ; ᱭᱚᱜᱚ-ᱤᱥᱵᱚᱨᱮ—ᱡᱚᱠᱷᱚᱱ ᱥᱟᱱᱟᱢ ᱭᱚᱜᱚᱭᱟᱜ ᱯᱚᱨᱚᱢ ᱢᱟᱞᱤᱠ; ᱠᱨᱤᱥᱱᱮ—ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ; ᱵᱨᱚᱦᱢᱚᱱᱭᱮ—ᱫᱤᱵᱭᱚ ᱡᱽᱧᱟᱱ ᱟᱨ ᱫᱷᱚᱨᱢᱤᱠᱛᱟᱭᱟᱜ ᱨᱚᱠᱷᱭᱚᱠ; ᱫᱷᱚᱨᱢᱚ-ᱵᱚᱨᱢᱚᱱᱤ—ᱫᱷᱚᱨᱢᱚᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱰᱷᱟᱞ; ᱥᱵᱟᱢ ᱠᱟᱥᱴᱷᱟᱢ—ᱩᱱᱤᱭᱟᱜ ᱱᱤᱡᱮᱨᱟᱜ ᱥᱟᱹᱜᱟᱹᱭ ᱫᱷᱟᱢ ᱴᱷᱮᱱ; ᱚᱫᱷᱩᱱᱟ—ᱱᱤᱛᱚᱜ; ᱚᱯᱮᱛᱮ—ᱪᱟᱞᱟᱣ ᱮᱱᱟᱭ; ᱫᱷᱚᱨᱢᱚᱦ—ᱫᱷᱚᱨᱢᱚ ᱟᱨ ᱫᱷᱚᱨᱢᱚ; ᱠᱚᱢ—ᱚᱠᱚᱭᱟᱜ; ᱥᱚᱨᱚᱱᱚᱢ—ᱥᱚᱨᱚᱱ; ᱜᱚᱛᱚᱦ—ᱪᱟᱞᱟᱣ ᱟᱠᱟᱱᱟ᱾
+        <div class="verse-synonyms-body text-stone-700">
+          ᱵᱨᱩᱦᱤ—ᱟᱞᱮ ᱴᱷᱮᱱ ᱞᱟᱹᱭ ᱢᱟ; ᱭᱚᱜᱚ-ᱤᱥᱵᱚᱨᱮ—ᱡᱚᱠᱷᱚᱱ ᱥᱟᱱᱟᱢ ᱭᱚᱜᱚᱭᱟᱜ ᱯᱚᱨᱚᱢ ᱢᱟᱞᱤᱠ; ᱠᱨᱤᱥᱱᱮ—ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ; ᱵᱨᱚᱦᱢᱚᱱᱭᱮ—ᱫᱤᱵᱭᱚ ᱡᱽᱧᱟᱱ ᱟᱨ ᱫᱷᱚᱨᱢᱤᱠᱛᱟᱭᱟᱜ ᱨᱚᱠᱷᱭᱚᱠ; ᱫᱷᱚᱨᱢᱚ-ᱵᱚᱨᱢᱚᱱᱤ—ᱫᱷᱚᱨᱢᱚᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱰᱷᱟᱞ; ᱥᱵᱟᱢ ᱠᱟᱥᱴᱷᱟᱢ—ᱩᱱᱤᱭᱟᱜ ᱱᱤᱡᱮᱨᱟᱜ ᱥᱟᱹᱜᱟᱹᱭ ᱫᱷᱟᱢ ᱴᱷᱮᱱ; ᱚᱫᱷᱩᱱᱟ—ᱱᱤᱛᱚᱜ; ᱚᱯᱮᱛᱮ—ᱪᱟᱞᱟᱣ ᱮᱱᱟᱭ; ᱫᱷᱚᱨᱢᱚᱦ—ᱫᱷᱚᱨᱢᱚ ᱟᱨ ᱫᱷᱚᱨᱢᱚ; ᱠᱚᱢ—ᱚᱠᱚᱭᱟᱜ; ᱥᱚᱨᱚᱱᱚᱢ—ᱥᱚᱨᱚᱱ; ᱜᱚᱛᱚᱦ—ᱪᱟᱞᱟᱣ ᱟᱠᱟᱱᱟ᱾
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           ᱛᱚᱨᱡᱚᱢᱟ:
         </span>
-        <p class="font-medium text-stone-800">
-          ᱫᱚᱭᱟᱠᱟᱛᱮ ᱞᱟᱹᱭ ᱢᱟ ᱟᱞᱮ ᱴᱷᱮᱱ, ᱮ ᱡᱽᱧᱟᱱᱤ: ᱱᱤᱛᱚᱜ ᱡᱚᱠᱷᱚᱱ ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ, ᱥᱟᱱᱟᱢ ᱭᱚᱜᱚᱭᱟᱜ ᱯᱚᱨᱚᱢ ᱢᱟᱞᱤᱠ ᱟᱨ ᱫᱷᱚᱨᱢᱚᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱰᱷᱟᱞ, ᱩᱱᱤᱭᱟᱜ ᱱᱤᱡᱮᱨᱟᱜ ᱥᱟᱹᱜᱟᱹᱭ ᱫᱷᱟᱢ ᱛᱮ ᱨᱩᱣᱟᱹᱲ ᱮᱱᱟᱭ, ᱛᱚᱵᱮ ᱫᱷᱚᱨᱢᱚᱭᱟᱜ ᱥᱤᱫᱫᱷᱟᱱᱛᱚᱠᱚ ᱱᱤᱛᱚᱜ ᱚᱠᱚᱭᱟᱜ ᱥᱚᱨᱚᱱ ᱠᱚ ᱦᱟᱛᱟᱣ ᱟᱠᱟᱫᱟ?
+        <p class="translation-body font-normal sm:font-medium">
+          ᱫᱚᱭᱟᱠᱟᱛᱮ ᱞᱟᱹᱭ ᱢᱟ ᱟᱞᱮ ᱴᱷᱮᱱ, ᱮ ᱡᱽᱧᱟᱱᱤ: ᱱᱤᱛᱚᱜ ᱡᱚᱠᱷᱚᱱ ᱥᱨᱤ ᱠᱨᱤᱥᱱᱚ, ᱥᱟᱱᱟᱢ ᱭᱚᱜᱚᱭᱟᱜ ᱯᱚᱨᱚᱢ ᱢᱟᱞᱤᱠ ᱟᱨ ᱫᱷᱚᱨᱢᱚᱭᱟᱜ ᱫᱤᱵᱭᱚ ᱰᱷᱟᱞ, ᱩᱱᱤᱭᱟᱜ ᱱᱤᱡᱮᱨᱟᱜ ᱡᱩᱜᱼᱡᱩᱜᱽ ᱨᱮᱭᱟᱜ ᱫᱷᱟᱢ ᱛᱮ ᱨᱩᱣᱟᱹᱲ ᱮᱱᱟᱭ, ᱛᱚᱵᱮ ᱫᱷᱚᱨᱢᱚᱭᱟᱜ ᱥᱤᱫᱫᱷᱟᱱᱛᱚᱠᱚ ᱱᱤᱛᱚᱜ ᱚᱠᱚᱭᱟᱜ ᱥᱚᱨᱚᱱ ᱠᱚ ᱦᱟᱛᱟᱣ ᱟᱠᱟᱫᱟ?
         </p>
       </div>
 
@@ -1520,11 +1639,10 @@
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_sat.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>ᱯᱚᱨᱮ ᱪᱮᱯᱴᱟᱨ</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>
@@ -1535,7 +1653,7 @@
         ॥ ᱤᱛᱤ ᱥᱨᱤᱢᱚᱫᱽᱵᱷᱟᱜᱚᱵᱚᱛᱮ ᱢᱚᱦᱟᱯᱩᱨᱟᱱᱮ ᱯᱟᱨᱚᱢᱚᱦᱚᱸᱥᱭᱟᱸ ᱥᱚᱸᱦᱤᱛᱟᱭᱟᱸ ᱯᱨᱚᱛᱷᱚᱢᱚᱥᱠᱚᱸᱫᱷᱮ ᱯᱨᱚᱛᱷᱚᱢᱚᱳᱫᱷᱭᱟᱭᱚᱦᱚ ॥
       </p>
       <p class="italic">
-        ᱱᱚᱣᱟ ᱫᱚ ᱥᱨᱤᱢᱚᱫᱽ ᱵᱷᱟᱜᱚᱵᱚᱛ ᱢᱚᱦᱟᱯᱩᱨᱟᱱ ᱨᱮᱭᱟᱜ ᱯᱩᱭᱞᱩ ᱠᱟᱸᱰ ᱨᱮᱭᱟᱜ ᱯᱩᱭᱞᱩ ᱪᱮᱯᱴᱟᱨ, ᱡᱟᱦᱟᱸᱭ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱫᱚ "ᱢᱩᱱᱤᱠᱚᱣᱟᱜ ᱠᱩᱠᱞᱤ" ᱢᱩᱪᱟᱹᱫ ᱮᱱᱟ᱾
+        ᱱᱚᱣᱟ ᱫᱚ ᱥᱨᱤᱢᱚᱫᱽ ᱵᱷᱟᱜᱚᱵᱚᱛ ᱢᱚᱦᱟᱯᱩᱨᱟᱱ ᱨᱮᱭᱟᱜ ᱯᱩᱭᱞᱩ ᱠᱟᱸᱰ ᱨᱮᱭᱟᱜ ᱯᱩᱭᱞᱩ ᱚᱫᱷᱭᱟᱭ, ᱡᱟᱦᱟᱸᱭ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱫᱚ "ᱢᱩᱱᱤᱠᱚᱣᱟᱜ ᱠᱩᱠᱞᱤ" ᱢᱩᱪᱟᱹᱫ ᱮᱱᱟ᱾
       </p>
     </div>
   </footer>

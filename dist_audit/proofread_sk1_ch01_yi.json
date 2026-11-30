@@ -1,0 +1,15 @@
+{
+  "language": "Yiddish",
+  "lang_code": "yi",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally reverent and accurate, but contains one semantic blunder that distorts the meaning of a key concept.",
+  "issues": [
+    {
+      "verse": "v10_translation",
+      "error": "געבענטשט מיט",
+      "fix": "באַדאַכט מיט",
+      "short_note": "Semantic blunder: 'blessed with'"
+    }
+  ]
+}

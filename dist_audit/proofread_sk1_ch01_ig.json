@@ -1,0 +1,57 @@
+{
+  "language": "Igbo",
+  "lang_code": "ig",
+  "score": 40,
+  "status": "MUST_FIX",
+  "summary": "The translation contains several semantic inaccuracies, a theological distortion, and some awkward phrasing that requires revision.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "ana m enye",
+      "fix": "anyị na-enye",
+      "short_note": "Pronoun mismatch"
+    },
+    {
+      "verse": "v1_translation",
+      "error": ", Nnọchiteanya Onwe Onye nke Eziokwu Kpamkpam",
+      "fix": "",
+      "short_note": "Added interpretive phrase"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "n'elu mmezu ime mmụọ ya",
+      "fix": "na njedebe kachasị elu nke mmezu ime mmụọ ya",
+      "short_note": "Inaccurate translation of 'zenith'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ụtọ dị elu karịa",
+      "fix": "ụtọ karịrị mmadụ karịa",
+      "short_note": "'dị elu' not 'transcendental'"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "akụkọ ifo oge ochie",
+      "fix": "akụkọ ochie dị nsọ",
+      "short_note": "'Akụkọ ifo' implies myth"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "ụmụ mmadụ nwere naanị ndụ dị mkpụmkpụ",
+      "fix": "ụmụ mmadụ nwere ngọzi nke ndụ dị mkpụmkpụ",
+      "short_note": "Misses 'blessed with' nuance"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "si n'aka Vasudeva pụta n'afọ nne Devakī",
+      "fix": "nke Vasudeva mụrụ n'afọ nne Devakī",
+      "short_note": "Awkward phrasing for birth"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "mmezu karịrị mmadụ nke Onye-nwe Śrī Hari",
+      "fix": "ọbịbịa karịrị mmadụ nke Onye-nwe Śrī Hari",
+      "short_note": "'mmezu' is not 'incarnations'"
+    }
+  ]
+}

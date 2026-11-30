@@ -1,0 +1,21 @@
+{
+  "language": "Pashto",
+  "lang_code": "ps",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, conveying the devotional mood, but contains a semantic blunder and an untranslated English word that require correction.",
+  "issues": [
+    {
+      "verse": "v10_translation",
+      "error": "لنډ عمر برکت لري",
+      "fix": "لنډ عمر لري",
+      "short_note": "Semantic blunder: not a blessing"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "منونکي",
+      "fix": "پذیرونکي",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

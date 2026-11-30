@@ -1,0 +1,27 @@
+{
+  "language": "Danish",
+  "lang_code": "da",
+  "score": 83,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good with reverent language, but contains a critical semantic blunder and a few minor semantic/grammatical issues.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "forvirrer",
+      "fix": "forbløffer",
+      "short_note": "Elevate 'confounds'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "skænker absolut lykkebringende",
+      "fix": "skænker absolut velsignelse",
+      "short_note": "Correct noun for auspiciousness"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "menneskene er velsignet med kun en kort levetid",
+      "fix": "menneskene har kun en kort levetid",
+      "short_note": "Remove 'blessed' for lifespan"
+    }
+  ]
+}

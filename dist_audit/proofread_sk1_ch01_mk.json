@@ -1,0 +1,39 @@
+{
+  "language": "Macedonian",
+  "lang_code": "mk",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally reverent and flows well, but contains a few semantic inaccuracies and one critical spiritual distortion.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "нашите понизно поклони",
+      "fix": "нашите понизно поклонувања",
+      "short_note": "Повисока почит, граматика"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "апсолутна поволност",
+      "fix": "апсолутна благодат",
+      "short_note": "Поточно за 'auspiciousness'"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "будно будниот",
+      "fix": "неуморно будниот",
+      "short_note": "Поприродно, без повторување"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "се благословени само со краток животен век",
+      "fix": "имаат само краток животен век",
+      "short_note": "Краток живот не е благослов"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "приемчиви",
+      "fix": "отворени",
+      "short_note": "Избегнувајте англиски заемки"
+    }
+  ]
+}

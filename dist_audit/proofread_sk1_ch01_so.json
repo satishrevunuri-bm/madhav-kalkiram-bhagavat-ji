@@ -1,0 +1,81 @@
+{
+  "language": "Somali",
+  "lang_code": "so",
+  "score": 65,
+  "status": "MUST_FIX",
+  "summary": "The translation contains several semantic inaccuracies, untranslated terms, and a critical theological distortion.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "yajna",
+      "fix": "allabari",
+      "short_note": "Untranslated Sanskrit noun"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "salaan sharaf leh",
+      "fix": "salaan hooseyn iyo sharaf leh",
+      "short_note": "Missing 'humble' nuance"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "qalbi-fudud",
+      "fix": "qalbi-saafi ah",
+      "short_note": "Inaccurate for 'pure-hearted'"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "yajna weyn",
+      "fix": "allabari weyn",
+      "short_note": "Untranslated Sanskrit noun"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "yajna",
+      "fix": "allabariga",
+      "short_note": "Untranslated Sanskrit noun"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "culimada ruuxiga ah",
+      "fix": "saajiga",
+      "short_note": "Plural for singular 'sage'"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "qalbi-fudud",
+      "fix": "qalbi-saafi ah",
+      "short_note": "Inaccurate for 'pure-hearted'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "culimada ruuxiga ah",
+      "fix": "saajiga",
+      "short_note": "Plural for singular 'sage'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "lagu barakeeyay cimri gaaban oo keliya",
+      "fix": "leh cimri gaaban oo keliya",
+      "short_note": "Critical: 'blessed with' short lifespan"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "qaabila",
+      "fix": "aqbala",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "waqtiyada firaaqada",
+      "fix": "camallada rabaaniga ah",
+      "short_note": "Inaccurate for 'pastimes'"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "waqtiyada firaaqada",
+      "fix": "camallada rabaaniga ah",
+      "short_note": "Inaccurate for 'pastimes'"
+    }
+  ]
+}

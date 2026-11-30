@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,52 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Famoronana (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Famoronana
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Toko 1 · Shloka 23
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Toko 1: Fanontanian'ireo Olon-kendry
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Fanontanian'ireo Olon-kendry
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Fijerena Amin'ny Ankapobeny ny Toko</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         Tao amin'ny ala masina sy mihoatra ny ara-nofo tao Naimiṣāraṇya, ireo olon-kendry hajaina notarihin'i Kulapati Śaunaka dia nanao sorona arivo taona ho an'ny fahasambaran'izao rehetra izao. Niarahaba an'i Śrīla Sūta Gosvāmī hajaina tamin'ny fanajana lalina izy ireo, ary nametraka fanontaniana filozofika enina fototra momba ny anjara farany ho an'ny zanak'olombelona, ny votoatin'ny soratra masina rehetra nambara, ny tanjona ambony indrindra amin'ny fahatongavan'i Bhagavān Śrī Kṛṣṇa mihoatra ny ara-nofo, ary ny fialofana mandrakizay an'i Dharma rehefa niverina tany amin'ny fanjakany ambony indrindra ny Tompo.
       </p>
     </div>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        om—Ry Absoluta Faratampony; namaḥ—fiankohofana feno fanajana sy fanolorana tena feno fanetren-tena; bhagavate—ho an'i Bhagavān, ny Tompo Faratampony Feno Fitiavana Rehetra; vāsudevāya—ho an'i Śrī Vāsudeva (Śrī Kṛṣṇa, ny Fanahy mitoetra ao anatin'ny zavaboary rehetra); janma-ādi—famoronana, fitazonana, ary fandravana; asya—amin'ity tontolo rehetra ity; yataḥ—avy Aminy; anvayāt—mivantana (amin'ny maha-loharano mahatsiaro tena); itarataḥ—tsy mivantana (amin'ny alalan'ny fitsipika kosmika); ca—ary; artheṣu—amin'ny zava-misy rehetra miseho; abhijñaḥ—mahay ny zava-drehetra sy mahatsiaro tena mandrakariva; svarāṭ—mamirapiratra samirery sy mahaleo tena tanteraka; tene—nambara; brahma—ny fahendrena masina avy amin'ny Veda; hṛdā—amin'ny alalan'ny fo; yaḥ—izay; ādi-kavaye—ho an'i Brahmā; muhyanti—mikorontana; yat—mikasika Azy; sūrayaḥ—mpahita lehibe sy zava-manan'aina any an-danitra; tejaḥ-vāri-mṛdām—amin'ny afo (hazavana), rano, ary tany; yathā—toy ny; vinimayaḥ—fifampitampifana sy fisolokiana (toy ny fitaratra eny amin'ny fasika efitra, na gorodona kristaly voalambolambo heverina ho rano); yatra—izay; tri-sargaḥ—ny famoronana kosmika telo sosona amin'ny toetra ara-materialy; amṛṣā—toa tena izy, na dia mihelina aza; dhāmnā—amin'ny alalan'ny fonenany mihoatra ny ara-nofo sy ny voninahiny masina; svena—Azy manokana; sadā—mandrakizay; nirasta-kuhakam—mandroaka ny fisolokiana rehetra mandrakizay; satyam param—ny Fahamarinana Faratampony (Sākṣāt Parabrahma); dhīmahi—misaintsaina isika.
+        <div class="verse-synonyms-body text-stone-700">
+          om—Ry Absoluta Faratampony; namaḥ—fiankohofana feno fanajana sy fanolorana tena feno fanetren-tena; bhagavate—ho an'i Bhagavān, ny Tompo Faratampony Feno Fitiavana Rehetra; vāsudevāya—ho an'i Śrī Vāsudeva (Śrī Kṛṣṇa, ny Fanahy mitoetra ao anatin'ny zavaboary rehetra); janma-ādi—famoronana, fitazonana, ary fandravana; asya—amin'ity tontolo rehetra ity; yataḥ—avy Aminy; anvayāt—mivantana (amin'ny maha-loharano mahatsiaro tena); itarataḥ—tsy mivantana (amin'ny alalan'ny fitsipika kosmika); ca—ary; artheṣu—amin'ny zava-misy rehetra miseho; abhijñaḥ—mahay ny zava-drehetra sy mahatsiaro tena mandrakariva; svarāṭ—mamirapiratra samirery sy mahaleo tena tanteraka; tene—nambara; brahma—ny fahendrena masina avy amin'ny Veda; hṛdā—amin'ny alalan'ny fo; yaḥ—izay; ādi-kavaye—ho an'i Brahmā; muhyanti—mikorontana; yat—mikasika Azy; sūrayaḥ—mpahita lehibe sy zava-manan'aina any an-danitra; tejaḥ-vāri-mṛdām—amin'ny afo (hazavana), rano, ary tany; yathā—toy ny; vinimayaḥ—fifampitampifana sy fisolokiana (toy ny fitaratra eny amin'ny fasika efitra, na gorodona kristaly voalambolambo heverina ho rano); yatra—izay; tri-sargaḥ—ny famoronana kosmika telo sosona amin'ny toetra ara-materialy; amṛṣā—toa tena izy, na dia mihelina aza; dhāmnā—amin'ny alalan'ny fonenany mihoatra ny ara-nofo sy ny voninahiny masina; svena—Azy manokana; sadā—mandrakizay; nirasta-kuhakam—mandroaka ny fisolokiana rehetra mandrakizay; satyam param—ny Fahamarinana Faratampony (Sākṣāt Parabrahma); dhīmahi—misaintsaina isika.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. Amin'ny fanajana sy fanoloran-tena lalina, dia manolotra ny fiankohofako feno fanetren-tena ho an'i Bhagavān Śrī Vāsudeva aho. Misaintsaina an'io Fahamarinana Avo Indrindra, Mihoatra ny Ara-nofo io isika—ilay loharano voalohany niavian'ny famoronana, fitazonana, ary fandravana ity tontolo miseho ity. Izy no mahalala mivantana sy tsy mivantana ny zava-drehetra misy, mamirapiratra mandrakariva ary mahaleo tena tanteraka. Izy no nambara, tamin'ny alalan'ny fo, ny fahendrena masina araka ny Veda ho an'i Brahmā—zava-miafina izay mampikorontana na dia ireo mpahita hendry indrindra sy zava-manan'aina any an-danitra aza. Tahaka ny hazavana, ny rano, ary ny tany miteraka famitahana mifampiankina—toy ny fitaratra rano mamirapiratra eo ambonin'ny fasika any an'efitra, na gorodona kristaly voalambolambo diso hevitra ho rano—dia toy izany koa ity famoronana ara-nofo telo sosona ity no toa tena izy noho ny fanatrehany sy ny zava-misy masina Azy ihany. Miorina mandrakizay ao amin'ny fonenany mihoatra ny ara-nofo mamirapiratra, mandresy mandrakizay ny famitahana manerana izao rehetra izao—io Fahamarinana Avo Indrindra io, ilay Fanehoana manokana ny Fahamarinana Tanteraka, no saintsainintsika.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. Amin'ny fanajana sy fanoloran-tena lalina, dia manolotra ny fiankohofanay feno fanetren-tena ho an'i Bhagavān Śrī Vāsudeva izahay. Misaintsaina an'io Fahamarinana Avo Indrindra, Mihoatra ny Ara-nofo io isika—ilay loharano voalohany niavian'ny famoronana, fitazonana, ary fandravana ity tontolo miseho ity. Izy no mahalala mivantana sy tsy mivantana ny zava-drehetra misy, mamirapiratra mandrakariva ary mahaleo tena tanteraka. Izy no nambara, tamin'ny alalan'ny fo, ny fahendrena masina araka ny Veda ho an'i Brahmā—zava-miafina izay mampikorontana na dia ireo mpahita hendry indrindra sy zava-manan'aina any an-danitra aza. Tahaka ny hazavana, ny rano, ary ny tany miteraka famitahana mifampiankina—toy ny fitaka maso mamirapiratra eo ambonin'ny fasika any an'efitra, na gorodona kristaly voalambolambo diso hevitra ho rano—dia toy izany koa ity famoronana ara-nofo telo sosona ity no toa tena izy noho ny fanatrehany sy ny zava-misy masina Azy ihany. Miorina mandrakizay ao amin'ny fonenany mihoatra ny ara-nofo mamirapiratra, mandresy mandrakizay ny famitahana manerana izao rehetra izao—io Fahamarinana Avo Indrindra io (Sākṣāt Parabrahma), no saintsainintsika.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,19 +515,21 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        dharmaḥ—dharma ara-panahy madio; projjhita—nolavina tanteraka sy nariana; kaitavaḥ—entanim-pitaka, faniriana ara-nofo, na faniriana fahafahana; atra—eto (amin'ity soratra masina ity); paramaḥ—ny ambony indrindra sy tsy misy fangarony; nirmatsarāṇām—an'ireo tsy misy fialonana tanteraka; satām—an'ireo fanahy mendri-kaja sy madio fo; vedyam—azo takarina sy fantatra; vāstavam—tena izy sy mandrakizay; atra—eto; vastu—ny Zava-dehibe Avo Indrindra; śivadam—manome fahasambarana sy fahasoavana ambony indrindra; tāpa-traya-unmūlanam—manongotra ny fahoriana telo sosona amin'ny fisiana; śrīmad-bhāgavate—ao amin'ny Śrīmad Bhāgavata Mahāpurāṇa be voninahitra; mahā-muni-kṛte—nangonin'i Maharṣi Vedavyāsa hajaina; kim vā—inona no ilaina; paraiḥ—amin'ny soratra masina hafa; īśvaraḥ—ny Tompo Avo Indrindra; sadyaḥ—avy hatrany; hṛdi—ao anatin'ny fo; avarudhyate—mifamatotra am-pitiavana sy tanteraka; atra—eto; kṛtibhiḥ—amin'ny alalan'ny fanahy tsara fanahy sy mpivavaka; śuśrūṣubhiḥ—amin'ireo mazoto hihaino amim-panajana; tat-kṣaṇāt—amin'izay fotoana izay.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma ara-panahy madio; projjhita—nolavina tanteraka sy nariana; kaitavaḥ—entanim-pitaka, faniriana ara-nofo, na faniriana fahafahana; atra—eto (amin'ity soratra masina ity); paramaḥ—ny ambony indrindra sy tsy misy fangarony; nirmatsarāṇām—an'ireo tsy misy fialonana tanteraka; satām—an'ireo fanahy mendri-kaja sy madio fo; vedyam—azo takarina sy fantatra; vāstavam—tena izy sy mandrakizay; atra—eto; vastu—ny Zava-dehibe Avo Indrindra; śivadam—manome fahasambarana sy fahasoavana ambony indrindra; tāpa-traya-unmūlanam—manongotra ny fahoriana telo sosona amin'ny fisiana; śrīmad-bhāgavate—ao amin'ny Śrīmad Bhāgavata Mahāpurāṇa be voninahitra; mahā-muni-kṛte—nangonin'i Maharṣi Vedavyāsa hajaina; kim vā—inona no ilaina; paraiḥ—amin'ny soratra masina hafa; īśvaraḥ—ny Tompo Avo Indrindra; sadyaḥ—avy hatrany; hṛdi—ao anatin'ny fo; avarudhyate—mifamatotra am-pitiavana sy tanteraka; atra—eto; kṛtibhiḥ—amin'ny alalan'ny fanahy tsara fanahy sy mpivavaka; śuśrūṣubhiḥ—amin'ireo mazoto hihaino amim-panajana; tat-kṣaṇāt—amin'izay fotoana izay.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Manary tanteraka ny antony rehetra feno fitiavan-tena, mamitaka, ary mikatsaka valisoa, ity Śrīmad-Bhāgavatam be voninahitra ity dia manambara ny Dharma ara-panahy ambony indrindra, tsy misy tsiny. Ity fahamarinana mandrakizay ity dia natao ho an'ny fanahy masina madio fo izay tsy misy fialonana tanteraka. Eto no ambara ny Zava-misy farany izay manome fahasambarana tanteraka ary manongotra maharitra ny fahoriana telo sosona amin'ny fisiana ara-nofo. Nangonin'i Maharṣi Vedavyāsa hajaina tamin'ny fara tampon'ny fahatanterahany ara-panahy, inona intsony no ilaina amin'ny soratra masina hafa? Amin'ny fotoana ihany koa ihenoan'ny fanahy tso-po ity hafatra masina ity amim-panajana feno fitiavana, dia mifamatotra am-pitiavana sy tanteraka ao am-po ny Tompo Avo Indrindra.
         </p>
       </div>
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        nigama-kalpa-taroḥ—amin'ny hazo faniriana amin'ny fahendrena Vedic rehetra; galitam phalam—ny voankazo masaka tanteraka sy mamy; śuka-mukhāt—avy amin'ny molotra masin'ilay olon-kendry afaka Śrī Śukadeva; amṛta-drava-saṁyutam—feno ranom-boankazo tsy mety maty sy fitiavana masina; pibata—misotroa lalina sy ankafizo; bhāgavatam—ny ambrosia an'ny Bhāgavatam; rasam—ny votoatin'ny fihetseham-po ara-panahy; ālayam—mandra-pahafahana, na tsy an-kijanona; muhuḥ—indray mandeha indray; aho—Ô!; rasikāḥ—mpankafy ny ranom-boankazo masina; bhuvi—eto an-tany; bhāvukāḥ—fanahy mieritreritra sy mpivavaka.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—amin'ny hazo faniriana amin'ny fahendrena Vedic rehetra; galitam phalam—ny voankazo masaka tanteraka sy mamy; śuka-mukhāt—avy amin'ny molotra masin'ilay olon-kendry afaka Śrī Śukadeva; amṛta-drava-saṁyutam—feno ranom-boankazo tsy mety maty sy fitiavana masina; pibata—misotroa lalina sy ankafizo; bhāgavatam—ny ambrosia an'ny Bhāgavatam; rasam—ny votoatin'ny fihetseham-po ara-panahy; ālayam—mandra-pahafahana, na tsy an-kijanona; muhuḥ—indray mandeha indray; aho—Ô!; rasikāḥ—mpankafy ny ranom-boankazo masina; bhuvi—eto an-tany; bhāvukāḥ—fanahy mieritreritra sy mpivavaka.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
-          Ry mpankafy ny ranom-boankazo masina, ry fanahy mieritreritra sy mpivavaka eto an-tany, misotroa lalina sy tsy an-kijanona amin'ny ambrosia mamy an'ny Śrīmad-Bhāgavatam! Io no voankazo masaka tanteraka latsaka avy amin'ny hazo manome faniriana an'ny Veda. Rehefa avy nivoaka avy amin'ny molotra masin'ilay olon-kendry ambony Śrī Śukadeva, dia lasa mamy mihoatra ny ara-nofo kokoa aza izy, feno ny elixir tsy mety maty amin'ny fitiavana madio ho an'i Bhagavān.
+        <p class="translation-body font-normal sm:font-medium">
+          Ry mpankafy ny ranom-piainana masina, ry fanahy mieritreritra sy mpivavaka eto an-tany, misotroa lalina sy tsy an-kijanona amin'ny ambrosia mamy an'ny Śrīmad-Bhāgavatam! Io no voankazo masaka tanteraka latsaka avy amin'ny hazo manome faniriana an'ny Veda. Rehefa avy nivoaka avy amin'ny molotra masin'ilay olon-kendry ambony Śrī Śukadeva, dia lasa mamy mihoatra ny ara-nofo kokoa aza izy, feno ny elixir tsy mety maty amin'ny fitiavana madio ho an'i Bhagavān.
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        naimiṣe—ao amin'ny ala masina ao Naimiṣāraṇya; animiṣa-kṣetre—ao amin'io faritra masina io izay tian'ny Tompo Viṣṇu tsy matory mandrakariva; ṛṣayaḥ—olon-kendry hajaina; śaunaka-ādayaḥ—notarihin'i Kulapati Śaunaka; satram—fombafomba sorona lehibe; svargāya lokāya—ho an'ny fahasambarana ara-panahy sy ny fampiakarana ny tontolo rehetra; sahasra-samam—naharitra arivo taona; āsata—nanatanteraka sy nanao.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—ao amin'ny ala masina ao Naimiṣāraṇya; animiṣa-kṣetre—ao amin'io faritra masina io izay tian'ny Tompo Viṣṇu tsy matory mandrakariva; ṛṣayaḥ—olon-kendry hajaina; śaunaka-ādayaḥ—notarihin'i Kulapati Śaunaka; satram—fombafomba sorona lehibe; svargāya lokāya—ho an'ny fahasambarana ara-panahy sy ny fampiakarana ny tontolo rehetra; sahasra-samam—naharitra arivo taona; āsata—nanatanteraka sy nanao.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Indray mandeha, tao amin'ny ala masina ao Naimiṣāraṇya—faritra masina izay tian'ny Tompo Viṣṇu tsy matory mandrakariva—dia nivory ireo olon-kendry lehibe notarihin'i Kulapati Śaunaka mba hanao sorona lehibe naharitra arivo taona, natokana ho an'ny fahasambarana ara-panahy sy ny fampiakarana ny tontolo rehetra.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        te—izy ireo (ireo olon-kendry); ekadā—indray maraina; tu—avy eo; munayaḥ—ireo olon-kendry; prātaḥ—amin'ny maraina; huta-huta-agnayaḥ—rehefa avy nahavita tamim-panajana ny fanatiny tao anatin'ny afo sorona masina; sat-kṛtam—nohajaina tamim-pitiavana sy tamim-panajana; sūtam—Śrīla Sūta Gosvāmī; āsīnam—nipetraka tamim-pahazoana aina teo amin'ny toerana avo feno voninahitra; papracchuḥ—nanontany; idam—izao; ādarāt—tamin'ny fanajana sy fanetren-tena lalina.
+        <div class="verse-synonyms-body text-stone-700">
+          te—izy ireo (ireo olon-kendry); ekadā—indray maraina; tu—avy eo; munayaḥ—ireo olon-kendry; prātaḥ—amin'ny maraina; huta-huta-agnayaḥ—rehefa avy nahavita tamim-panajana ny fanatiny tao anatin'ny afo sorona masina; sat-kṛtam—nohajaina tamim-pitiavana sy tamim-panajana; sūtam—Śrīla Sūta Gosvāmī; āsīnam—nipetraka tamim-pahazoana aina teo amin'ny toerana avo feno voninahitra; papracchuḥ—nanontany; idam—izao; ādarāt—tamin'ny fanajana sy fanetren-tena lalina.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Indray maraina, rehefa avy nahavita tamim-panajana ny fanatiny tao anatin'ny afo sorona masina, dia nanolotra toerana avo feno voninahitra ho an'i Śrīla Sūta Gosvāmī nahita fianarana ireo olon-kendry ary, tamin'ny fo feno fanetren-tena sy fanajana, dia niresaka taminy tamim-panajana lalina.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        ṛṣayaḥ ūcuḥ—hoy ireo olon-kendry hajaina; tvayā—ianao; khalu—tokoa; purāṇāni—ny Purāṇa masina rehetra fahiny; sa-itihāsāni—miaraka amin'ireo tantara sy epika masina; ca—ary; anagha—Ry tsy manan-tsiny sy madio; ākhyātāni—nohazavaina tamim-pahatokiana; api—koa; adhītāni—nodinihina sy niainana tamim-pahazotoana; dharma-śāstrāṇi—ny fitsipika mandrakizay momba ny fitondran-tena marina; yāni—izay; uta—ankoatra izany.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—hoy ireo olon-kendry hajaina; tvayā—ianao; khalu—tokoa; purāṇāni—ny Purāṇa masina rehetra fahiny; sa-itihāsāni—miaraka amin'ireo tantara sy epika masina; ca—ary; anagha—Ry tsy manan-tsiny sy madio; ākhyātāni—nohazavaina tamim-pahatokiana; api—koa; adhītāni—nodinihina sy niainana tamim-pahazotoana; dharma-śāstrāṇi—ny fitsipika mandrakizay momba ny fitondran-tena marina; yāni—izay; uta—ankoatra izany.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Hoy ireo olon-kendry: Ry Sūta tsy manan-tsiny sy hajaina, nodinihinao, niainanao, ary nohazavainao tamim-pahatokiana ny Purāṇa masina rehetra, ireo epika fahiny, ary ireo fitsipika mandrakizay momba an'i Dharma.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        yāni—izay; veda-vidām—an'ireo mahay ny fahalalana masina araka ny Veda; śreṣṭhaḥ—ny voalohany; bhagavān—ilay hajaina; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—hafa; ca—ary; munayaḥ—olon-kendry nahazo fahalalana; sūta—Ry Sūta; parāvara-vidaḥ—ireo izay mahatakatra ny tontolo hita maso sy ny Zava-misy ara-panahy ambony indrindra; viduḥ—mahatakatra.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—izay; veda-vidām—an'ireo mahay ny fahalalana masina araka ny Veda; śreṣṭhaḥ—ny voalohany; bhagavān—ilay hajaina; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—hafa; ca—ary; munayaḥ—olon-kendry nahazo fahalalana; sūta—Ry Sūta; parāvara-vidaḥ—ireo izay mahatakatra ny tontolo hita maso sy ny Zava-misy ara-panahy ambony indrindra; viduḥ—mahatakatra.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mahay tanteraka izay rehetra fantatry ny voalohany amin'ireo mpahita Vedic ianao, ilay Maharṣi Bādarāyaṇa Vyāsa hajaina, ary koa ny fahendrena lalina an'ireo olon-kendry nahazo fahalalana hafa izay mahalala ny tontolo hita maso sy ny Zava-misy ara-panahy ambony indrindra.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,20 +841,22 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        vettha—fantatrao; tvam—ianao; saumya—Ry olon-kendry malemy fanahy sy tsara fanahy; tat sarvam—ireo fahamarinana lalina rehetra ireo; tattvataḥ—marina, amin'ny votoatiny lalina indrindra; tat-anugrahāt—amin'ny alalan'ny fahasoavana sy ny fitahian'ireo mpampianatra anao; brūyuḥ—omeny ho azy; snigdhasya—ho an'ny mpianatra be fitiavana, tso-po, ary madio fo; śiṣyasya—mpianatra; guravaḥ—mpampianatra ara-panahy be fitiavana; guhyam—fahatanterahana miafina sy tsiambaratelo; api—na dia; uta—tokoa.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—fantatrao; tvam—ianao; saumya—Ry olon-kendry malemy fanahy sy tsara fanahy; tat sarvam—ireo fahamarinana lalina rehetra ireo; tattvataḥ—marina, amin'ny votoatiny lalina indrindra; tat-anugrahāt—amin'ny alalan'ny fahasoavana sy ny fitahian'ireo mpampianatra anao; brūyuḥ—omeny ho azy; snigdhasya—ho an'ny mpianatra be fitiavana, tso-po, ary madio fo; śiṣyasya—mpianatra; guravaḥ—mpampianatra ara-panahy be fitiavana; guhyam—fahatanterahana miafina sy tsiambaratelo; api—na dia; uta—tokoa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
-          Ry olon-kendry malemy fanahy sy tsara fanahy, fantatrao marina ny votoatiny lalina indrindra amin'ireo fahamarinana lalina rehetra ireo amin'ny alalan'ny fitahian'ireo mpampianatra anao. Fa ny mpampianatra ara-panahy be fitiavana dia manambara ho azy na dia ny fahatanterahany miafina sy tsiambaratelo indrindra aza ho an'ny mpianatra mahatoky sy madio fo.
+        <p class="translation-body font-normal sm:font-medium">
+          Ry olon-kendry malemy fanahy sy tsara fanahy, fantatrao marina ny votoatiny lalina indrindra amin'ireo fahamarinana lalina rehetra ireo amin'ny alalan'ny fitahian'ireo mpampianatra anao. Fa ny mpampianatra ara-panahy be fitiavana dia manambara ho azy na dia ny fahatsapany miafina sy tsiambaratelo indrindra aza ho an'ny mpianatra mahatoky sy madio fo.
         </p>
       </div>
 
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        tatra tatra—amin'ny soratra masina tsirairay avy; añjasā—mazava sy tsy azo iadian-kevitra; āyuṣman—Ry voatahy amin'ny fiainana lava; bhavatā—amin'ny tenanao tsara; yat—izay; viniścitam—voafaritra mazava tsara; puṁsām—ho an'ny zanak'olombelona rehetra; ekāntataḥ—ny tena izy, tsy misy fepetra; śreyaḥ—soa ara-panahy ambony indrindra; tat—izany; naḥ—ho anay; śaṁsitum arhasi—tokony hambarao amim-pahalemem-panahy.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—amin'ny soratra masina tsirairay avy; añjasā—mazava sy tsy azo iadian-kevitra; āyuṣman—Ry voatahy amin'ny fiainana lava; bhavatā—amin'ny tenanao tsara; yat—izay; viniścitam—voafaritra mazava tsara; puṁsām—ho an'ny zanak'olombelona rehetra; ekāntataḥ—ny tena izy, tsy misy fepetra; śreyaḥ—soa ara-panahy ambony indrindra; tat—izany; naḥ—ho anay; śaṁsitum arhasi—tokony hambarao amim-pahalemem-panahy.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Koa, ry hajaina voatahy amin'ny fiainana lava, mangataka amim-pahatsorana izahay mba hanambaranao mazava aminay izay voafaritrao mazava tsara ho soa farany, tsy misy fepetra (śreyas) ho an'ny fanahin'ny zanak'olombelona.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        prāyeṇa—amin'ny ankapobeny; alpa-āyuṣaḥ—fohy ny androm-piainana; sabhya—Ry olon-kendry mendri-kaja; kalau—amin'ity vanim-potoana vy an'i Kali ity; asmin—amin'ity; yuge—vanim-potoana; janāḥ—olona; mandāḥ—malaina sy tsy manana faniriana ho amin'ny fiainana ara-panahy; sumanda-matayaḥ—diso lalana sy mikorontana ny saina; manda-bhāgyāḥ—tsy vintana ara-panahy; hi—tokoa; upadrutāḥ—voafandrika tsy an-kijanona amin'ny fanahiana sy fikorontanana.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—amin'ny ankapobeny; alpa-āyuṣaḥ—fohy ny androm-piainana; sabhya—Ry olon-kendry mendri-kaja; kalau—amin'ity vanim-potoana vy an'i Kali ity; asmin—amin'ity; yuge—vanim-potoana; janāḥ—olona; mandāḥ—malaina sy tsy manana faniriana ho amin'ny fiainana ara-panahy; sumanda-matayaḥ—diso lalana sy mikorontana ny saina; manda-bhāgyāḥ—tsy vintana ara-panahy; hi—tokoa; upadrutāḥ—voafandrika tsy an-kijanona amin'ny fanahiana sy fikorontanana.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
-          Ry olon-kendry mendri-kaja, amin'ity vanim-potoana an'i Kali ity, ny olombelona dia voatahy amin'ny androm-piainana fohy ihany. Ny olona dia mikorontana ara-boajanahary, malaina amin'ny fiainana ara-panahy, mora diso lalana, tsy vintana, ary voafandrika tsy an-kijanona amin'ny fanahiana sy fahoriana.
+        <p class="translation-body font-normal sm:font-medium">
+          Ry olon-kendry mendri-kaja, amin'ity vanim-potoana an'i Kali ity, ny olombelona dia manana androm-piainana fohy ihany. Ny olona dia mikorontana ara-boajanahary, malaina amin'ny fiainana ara-panahy, mora diso lalana, tsy vintana, ary voafandrika tsy an-kijanona amin'ny fanahiana sy fahoriana.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        bhūrīṇi—tsy tambo isaina; bhūri-karmāṇi—mametraka adidy maro samihafa; śrotavyāni—hodinihina sy hohenoina; vibhāgaśaḥ—amin'ny fizarana rafitra; ataḥ—noho izany; sādho—Ry olon-kendry tsara toetra sy masina; atra—amin'ireo fampianarana ireo; yat—izay; sāram—ny votoatiny madio; samuddhṛtya—manala; manīṣayā—amin'ny alalan'ny fahendrenao manazava; brūhi—mba lazao; bhadrāya—ho an'ny fahasambarana; bhūtānām—amin'ny zava-manan'aina rehetra; yena—amin'izany; ātmā—ny fanahy; samprasīdati—lasa tony tanteraka, feno fifaliana, ary tanteraka.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—tsy tambo isaina; bhūri-karmāṇi—mametraka adidy maro samihafa; śrotavyāni—hodinihina sy hohenoina; vibhāgaśaḥ—amin'ny fizarana rafitra; ataḥ—noho izany; sādho—Ry olon-kendry tsara toetra sy masina; atra—amin'ireo fampianarana ireo; yat—izay; sāram—ny votoatiny madio; samuddhṛtya—manala; manīṣayā—amin'ny alalan'ny fahendrenao manazava; brūhi—mba lazao; bhadrāya—ho an'ny fahasambarana; bhūtānām—amin'ny zava-manan'aina rehetra; yena—amin'izany; ātmā—ny fanahy; samprasīdati—lasa tony tanteraka, feno fifaliana, ary tanteraka.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Midadasika ny soratra masina ary mametraka adidy maro samihafa izay sarotra takarina sy ampiharina. Noho izany, ry fanahy tsara toetra, mba alao amin'ny alalan'ny fahendrenao manazava ny tena votoatin'ny fampianarana rehetra ho an'ny fahasambaran'ny zava-manan'aina rehetra, mba hahitan'ny fanahy fiadanana sy fahatanterahana tanteraka.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1060,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        sūta—Ry Sūta; jānāsi—fantatrao; bhadram te—ho aminao anie ny fitahiana rehetra; bhagavān—ny Tompo Faratampony; sātvatām patiḥ—ny Tompo sy mpiaro ny mpivavaka; devakyām—tao an-kibon'i Neny Devakī; vasudevasya—avy amin'i Vasudeva; jātaḥ—niseho; yasya—izay; cikīrṣayā—tamin'ny tanjona masina hotanterahina.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—Ry Sūta; jānāsi—fantatrao; bhadram te—ho aminao anie ny fitahiana rehetra; bhagavān—ny Tompo Faratampony; sātvatām patiḥ—ny Tompo sy mpiaro ny mpivavaka; devakyām—tao an-kibon'i Neny Devakī; vasudevasya—avy amin'i Vasudeva; jātaḥ—niseho; yasya—izay; cikīrṣayā—tamin'ny tanjona masina hotanterahina.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ry Sūta, ho aminao anie ny fitahiana rehetra! Fantatrao tokoa ny tanjona masina izay nisehoan'i Bhagavān Śrī Kṛṣṇa, ny Tompo sy mpiaro ny mpivavaka, avy amin'i Vasudeva tao an-kibon'i Neny Devakī.
         </p>
       </div>
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,20 +1114,22 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        tat—izany; naḥ—aminay; śuśrūṣamāṇānām—izay maniry fatratra ny hihaino; arhasi—tokony; aṅga—Ry olo-masina malala; anuvarṇitum—hamariparitra misesy; yasya—izay; avatāraḥ—fidinana masina sy fisehoana; bhūtānām—amin'ny zavamananaina rehetra; kṣemāya—ho fiarovana ara-panahy sy fanambinana; ca—ary; bhavāya—ho fanandratana sy fanafahana; ca—koa.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—izany; naḥ—aminay; śuśrūṣamāṇānām—izay maniry fatratra ny hihaino; arhasi—tokony; aṅga—Ry olo-masina malala; anuvarṇitum—hamariparitra misesy; yasya—izay; avatāraḥ—fidinana masina sy fisehoana; bhūtānām—amin'ny zavamananaina rehetra; kṣemāya—ho fiarovana ara-panahy sy fanambinana; ca—ary; bhavāya—ho fanandratana sy fanafahana; ca—koa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
-          Maniry fatratra ny hihaino izany izahay. Koa, ry olo-masina malala, mba tantarao aminay amim-pifaliana ny voninahitry ny fidinany masina, izay mitranga ho fiarovana, fanandratana ara-panahy, ary fanafahana farany ny zavamananaina rehetra.
+        <p class="translation-body font-normal sm:font-medium">
+          Maniry fatratra ny hihaino izany izahay. Koa, ry olo-masina malala, mba tantarao aminay am-pitiavana ny voninahitry ny fidinany masina, izay mitranga ho fiarovana, fanandratana ara-panahy, ary fanafahana farany ny zavamananaina rehetra.
         </p>
       </div>
 
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        āpannaḥ—latsaka anaty; saṁsṛtim—ny ranomasin'ny fahaterahana sy ny fahafatesana; ghorām—mahatahotra sy mampivadi-po; yat-nāma—ny anarany masina; vivaśaḥ—na dia tsy nahy na tsy fidiny aza; gṛṇan—manonona na miventy; tataḥ—avy amin'izany; sadyaḥ—avy hatrany; vimucyeta—voavonjy sy afaka; yat—izay; bibheti—mangovitra noho ny tahotra; svayam—manokana; bhayam—ny tahotra mihitsy.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—latsaka anaty; saṁsṛtim—ny ranomasin'ny fahaterahana sy ny fahafatesana; ghorām—mahatahotra sy mampivadi-po; yat-nāma—ny anarany masina; vivaśaḥ—na dia tsy nahy na tsy fidiny aza; gṛṇan—manonona na miventy; tataḥ—avy amin'izany; sadyaḥ—avy hatrany; vimucyeta—voavonjy sy afaka; yat—izay; bibheti—mangovitra noho ny tahotra; svayam—manokana; bhayam—ny tahotra mihitsy.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ny fanahy iray voafandrika ao anatin'ny ranomasin'ny fahaterahana sy ny fahafatesana mahatahotra dia voavonjy avy hatrany raha toa ka manonona tsy fidiny aza ny anarana masin'ny Tompo—satria ny tahotra mihitsy aza dia mangovitra noho ny tahotra Azy.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        yat-pāda-saṁśrayāḥ—ireo izay nitady fialofana tanteraka teo amin'ny tongony lotus; sūta—Ry Sūta; munayaḥ—mpivavaka masina sy olo-masina; praśama-ayanāḥ—mitoetra ao anatin'ny fiadanana ara-panahy ambony; sadyaḥ—avy hatrany; punanti—manadio; upaspṛṣṭāḥ—amin'ny fikasihana masina na ny fanatrehany fotsiny; svardhunī-āpaḥ—ny rano masina avy amin'ny renirano selestialy any an-danitra (Gaṅgā); anusevayā—aorian'ny fandroana sy fanompoana tsy tapaka ihany.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—ireo izay nitady fialofana tanteraka teo amin'ny tongony lotus; sūta—Ry Sūta; munayaḥ—mpivavaka masina sy olo-masina; praśama-ayanāḥ—mitoetra ao anatin'ny fiadanana ara-panahy ambony; sadyaḥ—avy hatrany; punanti—manadio; upaspṛṣṭāḥ—amin'ny fikasihana masina na ny fanatrehany fotsiny; svardhunī-āpaḥ—ny rano masina avy amin'ny renirano selestialy any an-danitra (Gaṅgā); anusevayā—aorian'ny fandroana sy fanompoana tsy tapaka ihany.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ry Sūta, ny mpivavaka masina izay nitady fialofana tanteraka teo amin'ny tongotra lotus'ny Tompo dia manadio ny fo amin'ny fotoana idiran'ny olona eo anatrehany, fa ny rano masina avy amin'ny Gaṅgā selestialy kosa dia manadio aorian'ny fandroana sy fanompoana maharitra ihany.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        kaḥ—iza; vā—tokoa; bhagavataḥ—an'ny Tompo Faratampony; tasya—Azy; puṇya-śloka-īḍya-karmaṇaḥ—izay asany masina dia deraina amin'ny hira masina ataon'ny mpivavaka masina; śuddhi-kāmaḥ—izay maniry fatratra ny fahadiovana ara-panahy; na śṛṇuyāt—hahatsiaro ho leo mihaino; yaśaḥ—ny laza manamasina; kali-mala-apaham—izay manafoana ny fahalotoana rehetra amin'ny vanim-potoanan'i Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—iza; vā—tokoa; bhagavataḥ—an'ny Tompo Faratampony; tasya—Azy; puṇya-śloka-īḍya-karmaṇaḥ—izay asany masina dia deraina amin'ny hira masina ataon'ny mpivavaka masina; śuddhi-kāmaḥ—izay maniry fatratra ny fahadiovana ara-panahy; na śṛṇuyāt—hahatsiaro ho leo mihaino; yaśaḥ—ny laza manamasina; kali-mala-apaham—izay manafoana ny fahalotoana rehetra amin'ny vanim-potoanan'i Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Iza moa no tena maniry fahadiovana ara-panahy no ho leo mihaino ny voninahitra manamasin'ny Tompo Faratampony, izay asany dia ankalazain'ny fanahy masina indrindra ary ny lazany masina dia manasa ny fahalotoana rehetra amin'ny vanim-potoanan'i Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        tasya—Azy; karmāṇi—asa masina sy fialam-boly; udārāṇi—malala-tanana sy mendri-kaja; parigītāni—voahira amim-pitiavana; sūribhiḥ—amin'ireo mpahita mazava; brūhi—mba tantarao; naḥ—aminay; śraddadhānānām—izay mihaino amim-pinoana sy fo feno fanoloran-tena; līlayā—amin'ny sitrapony masina feno lalao; dadhataḥ—maneho; kalāḥ—ny avatarany masina sy ny endriny feno.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Azy; karmāṇi—asa masina sy fialam-boly; udārāṇi—malala-tanana sy mendri-kaja; parigītāni—voahira amim-pitiavana; sūribhiḥ—amin'ireo mpahita mazava; brūhi—mba tantarao; naḥ—aminay; śraddadhānānām—izay mihaino amim-pinoana sy fo feno fanoloran-tena; līlayā—amin'ny sitrapony masina feno lalao; dadhataḥ—maneho; kalāḥ—ny avatarany masina sy ny endriny feno.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ny asany mendri-kaja sy malala-tanana dia hiran'ireo mpahita mazava amim-pitiavana mandrakariva. Mba tantarao aminay izany, izahay izay mihaino amim-pinoana sy fo mandray, mamariparitra ny fomba anehoan'ny Tompo ny avatarany masina.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,19 +1384,21 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        atha—ankehitriny; ākhyāhi—tantarao; hareḥ—an'i Tompo Śrī Hari; dhīman—Ry olo-masina hendry sy mahay mandinika; avatāra-kathāḥ—ny tantaran'ireo avatara mihoatra ny tany; śubhāḥ—feno fitahiana rehetra; līlāḥ—ny fialam-boly masina; vidadhataḥ—manao; svairam—amin'ny sitrapony faratampony mahaleo tena; īśvarasya—an'ny Mpanjaka Faratampony; ātma-māyayā—amin'ny heriny ara-panahy sy masina manokana.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—ankehitriny; ākhyāhi—tantarao; hareḥ—an'i Tompo Śrī Hari; dhīman—Ry olo-masina hendry sy mahay mandinika; avatāra-kathāḥ—ny tantaran'ireo avatara mihoatra ny tany; śubhāḥ—feno fitahiana rehetra; līlāḥ—ny fialam-boly masina; vidadhataḥ—manao; svairam—amin'ny sitrapony faratampony mahaleo tena; īśvarasya—an'ny Mpanjaka Faratampony; ātma-māyayā—amin'ny heriny ara-panahy sy masina manokana.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Koa, ry olo-masina hendry, tantarao aminay ny fialam-boly feno fitahiana rehetra an'ireo fisehoana mihoatra ny tany an'i Tompo Śrī Hari, izay anaovan'ny Tompo Faratampony ny lalaony masina amin'ny heriny ara-panahy manokana.
         </p>
       </div>
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,20 +1438,22 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        vayam—izahay; tu—tokoa; na vitṛpyāmaḥ—tsy ho afaka hahatsiaro ho voky mihitsy; uttama-śloka-vikrame—amin'ny fihainoana ny fialam-boly mahery fo sy mahagaga an'ny Tompo deraina amin'ny hira masina voafantina; yat—izay; śṛṇvatām—ho an'ireo izay mihaino tsy tapaka; rasa-jñānām—izay mankasitraka ny ranom-pankasitrahana ara-panahy; svādu svādu—mamy kokoa sy mamy kokoa; pade pade—amin'ny dingana tsirairay manaraka.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—izahay; tu—tokoa; na vitṛpyāmaḥ—tsy ho afaka hahatsiaro ho voky mihitsy; uttama-śloka-vikrame—amin'ny fihainoana ny fialam-boly mahery fo sy mahagaga an'ny Tompo deraina amin'ny hira masina voafantina; yat—izay; śṛṇvatām—ho an'ireo izay mihaino tsy tapaka; rasa-jñānām—izay mankasitraka ny ranom-pankasitrahana ara-panahy; svādu svādu—mamy kokoa sy mamy kokoa; pade pade—amin'ny dingana tsirairay manaraka.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
-          Tsy ho afaka hahatsiaro ho voky mihitsy izahay mihaino ny fialam-boly ambony sy mahagaga an'ny Tompo, izay ankalazaina amin'ny hira masina ambony indrindra. Ho an'ireo izay manana faniriana ranom-pankasitrahana ara-panahy, ny teny rehetra dia mamy kokoa sy vaovao kokoa isaky ny dingana!
+        <p class="translation-body font-normal sm:font-medium">
+          Tsy ho afaka hahatsiaro ho voky mihitsy izahay mihaino ny fialam-boly ambony sy mahagaga an'ny Tompo, izay ankalazaina amin'ny hira masina ambony indrindra. Ho an'ireo izay manana faniriana ranom-piainana ara-panahy, ny teny rehetra dia mamy kokoa sy vaovao kokoa isaky ny dingana!
         </p>
       </div>
 
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        kṛtavān—nanao; atha—avy eo; karmāṇi—asa; saha rāmeṇa—niaraka tamin'i Tompo Balarāma; keśavaḥ—Tompo Keśava (Śrī Kṛṣṇa); ati-martyāni—mihoatra ny fahaizan'ny olombelona rehetra; bhagavān—ny Tompo Faratampony; gūḍhaḥ—nanafina ny maha-Andriamanitra Azy; kapaṭa-mānuṣaḥ—nisaron-tava tamin'ny endrika olombelona.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—nanao; atha—avy eo; karmāṇi—asa; saha rāmeṇa—niaraka tamin'i Tompo Balarāma; keśavaḥ—Tompo Keśava (Śrī Kṛṣṇa); ati-martyāni—mihoatra ny fahaizan'ny olombelona rehetra; bhagavān—ny Tompo Faratampony; gūḍhaḥ—nanafina ny maha-Andriamanitra Azy; kapaṭa-mānuṣaḥ—nisaron-tava tamin'ny endrika olombelona.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Nanafina ny maha-Andriamanitra faratampony Azy ary nifangaro taminay nisaron-tava ho olombelona, i Tompo Keśava, niaraka tamin'i Tompo Balarāma, dia nanao asa mahagaga mihoatra lavitra ny hery rehetra an'ny olombelona.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        kalim—ny vanim-potoanan'i Kali; āgatam—tonga; ājñāya—fantatra tsara; kṣetre—ato amin'ity toerana masina ity; asmin—ato amin'ity; vaiṣṇave—masina ho an'i Tompo Viṣṇu; vayam—izahay; āsīnāḥ—nipetraka niaraka; dīrgha-satreṇa—ato amin'ity lanonana sorona lava ity; kathāyām—amin'ny fifanakalozan-kevitra momba ny fialam-boly masina; sa-kṣaṇāḥ—voatahy tamin'ny fotoana malalaka sy ny fahafahana volamena; hareḥ—an'i Tompo Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—ny vanim-potoanan'i Kali; āgatam—tonga; ājñāya—fantatra tsara; kṣetre—ato amin'ity toerana masina ity; asmin—ato amin'ity; vaiṣṇave—masina ho an'i Tompo Viṣṇu; vayam—izahay; āsīnāḥ—nipetraka niaraka; dīrgha-satreṇa—ato amin'ity lanonana sorona lava ity; kathāyām—amin'ny fifanakalozan-kevitra momba ny fialam-boly masina; sa-kṣaṇāḥ—voatahy tamin'ny fotoana malalaka sy ny fahafahana volamena; hareḥ—an'i Tompo Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Fantatray fa tonga ny vanim-potoana maizin'i Kali, ka nivory eto amin'ity toerana masina an'i Tompo Viṣṇu ity izahay ho an'ity sorona lava ity, ka mihevitra ny tenantsika ho voatahy amin'ity fotoana sarobidy ity handentika ny fonay ao anatin'ny voninahitra masin'i Śrī Hari.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,20 +1600,22 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        tvam—ianao; naḥ—aminay; sandarśitaḥ—nentina teo imasonay; dhātrā—amin'ny Fanjakana Masina; dustaram—sarotra indrindra hiampitana; nistitīrṣatām—maniry handresy; kalim—ny vanim-potoanan'i Kali; sattva-haram—izay mandroba ny maha-olombelona ny hatsaram-panahiny, ny hatsarany, ary ny fahazavany ara-panahy; puṁsām—an'ny olombelona; karṇa-dhāraḥ—mpitondra sambo mahay / kapiteny; iva—toy ny; arṇavam—ny ranomasina midadasika sy mampidi-doza.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—ianao; naḥ—aminay; sandarśitaḥ—nentina teo imasonay; dhātrā—amin'ny Fanjakana Masina; dustaram—sarotra indrindra hiampitana; nistitīrṣatām—maniry handresy; kalim—ny vanim-potoanan'i Kali; sattva-haram—izay mandroba ny maha-olombelona ny hatsaram-panahiny, ny hatsarany, ary ny fahazavany ara-panahy; puṁsām—an'ny olombelona; karṇa-dhāraḥ—mpitondra sambo mahay / kapiteny; iva—toy ny; arṇavam—ny ranomasina midadasika sy mampidi-doza.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
-          Mino izahay fa ny Fanjakana Masina no nitondra anao taminay toy ny mpitondra sambo mahay hitarihana anay izay maniry hiampita ny ranomasin'i Kali mampidi-doza sy mikorontana, vanim-potoana izay mandroba ny maha-olombelona ny hatsaram-panahiny, ny hatsarany, ary ny fahazavany ara-panahy.
+        <p class="translation-body font-normal sm:font-medium">
+          Mino izahay fa ny Fikarakaran'Andriamanitra no nitondra anao taminay toy ny mpitondra sambo mahay hitarihana anay izay maniry hiampita ny ranomasin'i Kali mampidi-doza sy mikorontana, vanim-potoana izay mandroba ny maha-olombelona ny hatsaram-panahiny, ny hatsarany, ary ny fahazavany ara-panahy.
         </p>
       </div>
 
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Hevitry ny Teny:
         </span>
-        brūhi—lazaovy anay; yoga-īśvare—rehefa ny Tompo Faratampony amin'ny yoga rehetra; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—mpiaro ny fahendrena masina sy ny fivavahana; dharma-varmaṇi—ny ampinga masin'ny Dharma; svām kāṣṭhām—ho any amin'ny fonenany mandrakizay; adhunā—ankehitriny; apete—rehefa lasa; dharmaḥ—fahamarinana sy Dharma; kam—iza; śaraṇam—fialofana; gataḥ—no lasa.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—lazaovy anay; yoga-īśvare—rehefa ny Tompo Faratampony amin'ny yoga rehetra; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—mpiaro ny fahendrena masina sy ny fivavahana; dharma-varmaṇi—ny ampinga masin'ny Dharma; svām kāṣṭhām—ho any amin'ny fonenany mandrakizay; adhunā—ankehitriny; apete—rehefa lasa; dharmaḥ—fahamarinana sy Dharma; kam—iza; śaraṇam—fialofana; gataḥ—no lasa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fandikana:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mba lazaovy anay, ry hendry: ankehitriny rehefa niverina tany amin'ny fonenany mandrakizay i Śrī Kṛṣṇa, ny Tompo Faratampony amin'ny yoga rehetra sy ny ampinga masin'ny Dharma, dia tamin'ny fialofana an'iza moa no nitadiavan'ny foto-kevitry ny Dharma fialofana?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_mg.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Toko Manaraka</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

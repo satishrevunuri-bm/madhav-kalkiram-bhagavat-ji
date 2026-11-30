@@ -24,7 +24,7 @@ CHAPTER_DATA = {
         "next_chapter_url": "sb_1_2"
     },
     "translate": {
-        "canto_badge": "Canto 1 · Creation (Adhikāra-līlā)",
+        "canto_badge": "Canto 1 · Creation",
         "chapter_badge": "Chapter 1 · 23 Shlokas",
         "canto_title": "Canto 1: Creation",
         "chapter_title": "Chapter 1: Questions by the Sages",

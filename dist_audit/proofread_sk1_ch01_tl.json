@@ -1,0 +1,27 @@
+{
+  "language": "Tagalog",
+  "lang_code": "tl",
+  "score": 87,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, conveying the spiritual essence, but contains a critical semantic blunder and some lexical improvements are needed.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "pagyukod",
+      "fix": "pagpupugay",
+      "short_note": "More reverential term"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "pinagpala lamang ng maikling buhay",
+      "fix": "mayroon lamang maikling buhay",
+      "short_note": "Short life not blessing"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "Probidensya",
+      "fix": "Banal na Kalooban",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

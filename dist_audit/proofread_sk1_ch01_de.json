@@ -1,0 +1,45 @@
+{
+  "language": "German",
+  "lang_code": "de",
+  "score": 76,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally accurate and reverent, but contains a few grammatical awkwardnesses, stylistic improvements, and one critical semantic error regarding 'blessed' lifespan.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "darbringen wir unsere demütigen Ehrerbietungen",
+      "fix": "erweisen wir unsere demütigen Ehrerbietungen",
+      "short_note": "Grammatik/Fluss"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "reinen Herzens, heilige Seelen",
+      "fix": "reinherzige, heilige Seelen",
+      "short_note": "Adjektivische Form"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "und sprachen ihn mit Herzen voller Demut und Respekt und tiefer Ehrfurcht an.",
+      "fix": "und sprachen ihn mit Herzen voller Demut und Respekt sowie mit tiefer Ehrfurcht an.",
+      "short_note": "Fluss/Stil"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "Präzeptoren",
+      "fix": "Lehrmeister",
+      "short_note": "Ungewöhnliches Wort"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "reinen Herzens Schüler",
+      "fix": "reinherzigen Schüler",
+      "short_note": "Adjektivische Form"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "gesegnet",
+      "fix": "ausgestattet",
+      "short_note": "Semantischer Fehler (Segen)"
+    }
+  ]
+}

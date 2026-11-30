@@ -1,0 +1,45 @@
+{
+  "language": "Icelandic",
+  "lang_code": "is",
+  "score": 38,
+  "status": "MUST_FIX",
+  "summary": "The translation contains several critical defects, including a violation of the Sanskrit parenthetical rule, a semantic blunder, and multiple typos.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "færi ég auðmjúkar hneigingar mínar",
+      "fix": "færum við auðmjúkar hneigingar okkar",
+      "short_note": "We offer obeisances"
+    },
+    {
+      "verse": "v1_translation",
+      "error": ", persónulega Holdgerving Algilds Sannleika",
+      "fix": " (Sākṣāt Parabrahma)",
+      "short_note": "Keep Sanskrit intact"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "андlegri",
+      "fix": "andlegri",
+      "short_note": "Typo: 'andlegri'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "blessaðir með aðeins stuttan líftíma",
+      "fix": "búnir aðeins stuttum líftíma",
+      "short_note": "Short lifespan not blessing"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "андlegrar",
+      "fix": "andlegrar",
+      "short_note": "Typo: 'andlegrar'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "андlegan",
+      "fix": "andlegan",
+      "short_note": "Typo: 'andlegan'"
+    }
+  ]
+}

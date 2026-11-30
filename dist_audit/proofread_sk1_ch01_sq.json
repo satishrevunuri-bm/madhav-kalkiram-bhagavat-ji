@@ -1,0 +1,39 @@
+{
+  "language": "Albanian",
+  "lang_code": "sq",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good but contains a few semantic inaccuracies and a theological nuance that need correction for spiritual precision.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "fat të mirë absolut",
+      "fix": "bekim absolut",
+      "short_note": "More precise spiritual term"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "të bekuara vetëm me një jetëgjatësi të shkurtër",
+      "fix": "kanë vetëm një jetëgjatësi të shkurtër",
+      "short_note": "Short lifespan not blessing"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "mirëqenien fatlume",
+      "fix": "bekimin shpirtëror",
+      "short_note": "More precise spiritual term"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "qoftë edhe pa ndihmë",
+      "fix": "qoftë edhe në pafuqinë e tij",
+      "short_note": "More precise meaning"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "i maskuar si qenie njerëzore",
+      "fix": "duke u shfaqur si qenie njerëzore",
+      "short_note": "Avoid 'disguised' connotation"
+    }
+  ]
+}

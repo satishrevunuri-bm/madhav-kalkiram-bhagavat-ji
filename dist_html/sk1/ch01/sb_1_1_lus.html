@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,52 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Siamna (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Siamna
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Bung 1 · Shloka 23
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Bung 1: Mithiamte Zawhna
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Mithiamte Zawhna
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Bung Hrilhfiahna</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         Naimiṣāraṇya ramngaw thianghlim leh ropui takah chuan, Kulapati Śaunaka hovin mithiam zahawm tak takte chuan khawvel pum tana malsawmna inthawina kum sangkhat an hmang a. Śrīla Sūta Gosvāmī zahawm tak chu chawimawina sang tak nen an chibai a, mihringte thil tum ber tur, Pathian thu puang chhuah zawng zawngte thukzia, Bhagavān Śrī Kṛṣṇa lo kal chhan ropui ber, leh Lalpa Amah chenna hmun ropui berah a kir leh hnuah Dharma innghahna kumhlun tur chungchangah zawhna thuk tak ruk an zawt a.
       </p>
     </div>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        om—Aw, Chungnungber, Famkimber; namaḥ—zahna chibai leh inpe pumhlumna; bhagavate—Bhagavān, Lal Chungnungber, hmangaihna famkim hnenah; vāsudevāya—Śrī Vāsudeva (Śrī Kṛṣṇa, thil siam zawng zawng chhunga awm Rûl) hnenah; janma-ādi—siamna, vawnna, leh tihboralna; asya—he khawvel zau tak hi; yataḥ—a hnen aṭangin; anvayāt—nghal (hriatna bulpui angin); itarataḥ—kal tlangin (khawvel thil tum hmangin); ca—leh; artheṣu—thil lang thei zawng zawngah; abhijñaḥ—engkim hria leh hriatna famkim nei reng; svarāṭ—amah ngei aṭanga eng chhuak leh zalen famkim; tene—a puang chhuak; brahma—Veda thiamna thianghlim; hṛdā—thinlung hmangin; yaḥ—chu mi chuan; ādi-kavaye—Brahmā hnenah; muhyanti—an buai; yat—a chungchangah; sūrayaḥ—hmu thiam mi ropui leh van mite; tejaḥ-vāri-mṛdām—mei (eng), tui, leh lei; yathā—ang chiahin; vinimayaḥ—inkawp chawp leh dawt (thlalak tui ang maia lang, thlalerah te, emaw tui anga ngaih crystal chhuat nalh tak te ang); yatra—chutah; tri-sargaḥ—thil siamna pathum (guna pathum hmanga siam); amṛṣā—a tak tak ang hrimin a lang, mahse rei lo tur; dhāmnā—Amah awmna hmun thianghlim leh ropuina hmangin; svena—Amah ngei; sadā—kumkhuain; nirasta-kuhakam—dawt zawng zawng tihtawp rengtu; satyam param—Thutak Chungnungber (Sākṣāt Parabrahma); dhīmahi—kan ngaihtuah.
+        <div class="verse-synonyms-body text-stone-700">
+          om—Aw, Chungnungber, Famkimber; namaḥ—zahna chibai leh inpe pumhlumna; bhagavate—Bhagavān, Lal Chungnungber, hmangaihna famkim hnenah; vāsudevāya—Śrī Vāsudeva (Śrī Kṛṣṇa, thil siam zawng zawng chhunga awm Rûl) hnenah; janma-ādi—siamna, vawnna, leh tihboralna; asya—he khawvel zau tak hi; yataḥ—a hnen aṭangin; anvayāt—nghal (hriatna bulpui angin); itarataḥ—kal tlangin (khawvel thil tum hmangin); ca—leh; artheṣu—thil lang thei zawng zawngah; abhijñaḥ—engkim hria leh hriatna famkim nei reng; svarāṭ—amah ngei aṭanga eng chhuak leh zalen famkim; tene—a puang chhuak; brahma—Veda thiamna thianghlim; hṛdā—thinlung hmangin; yaḥ—chu mi chuan; ādi-kavaye—Brahmā hnenah; muhyanti—an buai; yat—a chungchangah; sūrayaḥ—hmu thiam mi ropui leh van mite; tejaḥ-vāri-mṛdām—mei (eng), tui, leh lei; yathā—ang chiahin; vinimayaḥ—inkawp chawp leh dawt (thlalak tui ang maia lang, thlalerah te, emaw tui anga ngaih crystal chhuat nalh tak te ang); yatra—chutah; tri-sargaḥ—thil siamna pathum (guna pathum hmanga siam); amṛṣā—a tak tak ang hrimin a lang, mahse rei lo tur; dhāmnā—Amah awmna hmun thianghlim leh ropuina hmangin; svena—Amah ngei; sadā—kumkhuain; nirasta-kuhakam—dawt zawng zawng tihtawp rengtu; satyam param—Thutak Chungnungber (Sākṣāt Parabrahma); dhīmahi—kan ngaihtuah.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. Zahna leh inpe pumhlumna nasa tak nen, Bhagavān Śrī Vāsudeva hnenah kan chibai bûk a ni. Chungnungber, Thutak Pâwnlam—he khawvel lo lang chhuak siamna, vawnna, leh tihboralna bulpui chu kan ngaihtuah a ni. Amah chu thil awm zawng zawng hriatna famkim, ngal leh kal tlanga hria, amah ngei aṭanga eng chhuak reng, leh zalen famkim a ni. Amah ngei chu, thinlung hmangin, Brahmā hnenah Veda thiamna thianghlim a puang chhuak a ni—chu chu hmu thiam mi fing ber leh van mite pawhin an hriatthiam harsa a ni. Eng, tui, leh leiin dawt an siam chhuah ang chiahin—entirnan, thlalerah tui ang maia lang, emaw tui anga ngaih crystal chhuat nalh tak te ang—chutiang chiah chuan he thil siamna pathum hi Amah awmna leh a tak takna avangin a tak tak ang hrimin a lang a ni. Amah awmna hmun thianghlim, amah ngei aṭanga eng chhuak rengah kumkhuain a awm a, khawvel dawt zawng zawng a tihtawp reng a ni—chu Thutak Chungnungber chu kan ngaihtuah a ni.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. Zahna leh inpe pumhlumna nasa tak nen, Bhagavān Śrī Vāsudeva hnenah kan chibai bûk a ni. Chungnungber, Thutak Pâwnlam—he khawvel lo lang chhuak siamna, vawnna, leh tihboralna bulpui chu kan ngaihtuah a ni. Amah chu thil awm zawng zawng hriatna famkim, ngal leh kal tlanga hria, amah ngei aṭanga eng chhuak reng, leh zalen famkim a ni. Amah ngei chu, thinlung hmangin, Brahmā hnenah Veda thiamna thianghlim a puang chhuak a ni—chu chu hmu thiam mi fing ber leh van mite pawhin an hriatthiam harsa a ni. Eng, tui, leh leiin mithmuh dawt an siam chhuah ang chiahin—entirnan, thlalerah tui ang maia lang, emaw tui anga ngaih crystal chhuat nalh tak te ang—chutiang chiah chuan he thil siamna pathum hi Amah awmna leh a tak takna avangin a tak tak ang hrimin a lang a ni. Amah awmna pâwnlam chenna hmun, amah ngei aṭanga eng chhuak rengah kumkhuain a awm a, khawvel mithmuh dawt zawng zawng a tihtawp reng a ni—chu Thutak Chungnungber (Sākṣāt Parabrahma) chu kan ngaihtuah a ni.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,20 +515,22 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        dharmaḥ—dharma thianghlim; projjhita—paih thlak vek leh hnawl; kaitavaḥ—bumna, khawvel thil duh, a nih loh leh chhandamna duh vanga tih; atra—he lehkhaah hian; paramaḥ—chungnung ber leh thianghlim; nirmatsarāṇām—awhna nei lo zawng zawngte; satām—mi thianghlim, thinlung thianghlimte; vedyam—hriatthiam theih leh hriat theih; vāstavam—tak tak leh kumhlun; atra—hetah; vastu—Thil Chungnung Ber; śivadam—malsawmna leh khawngaihna ropui ber petu; tāpa-traya-unmūlanam—nunna hrehawmna chi thum phawrh chhuaktu; śrīmad-bhāgavate—Śrīmad Bhāgavata Mahāpurāṇa ropui takah; mahā-muni-kṛte—Maharṣi Vedavyāsa ropui takin a ziak khawm; kim vā—eng nge tul; paraiḥ—lehkhabu dangte nen; īśvaraḥ—Lalpa Chungnung Ber; sadyaḥ—chawp leh chawpin; hṛdi—thinlung chhungah; avarudhyate—hmangaihnaa phuar leh hriat chian; atra—hetah; kṛtibhiḥ—mi thianghlim leh Pathian ngaihsak takte; śuśrūṣubhiḥ—zah taka ngaithla duh takte; tat-kṣaṇāt—chu mi takah chuan.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma thianghlim; projjhita—paih thlak vek leh hnawl; kaitavaḥ—bumna, khawvel thil duh, a nih loh leh chhandamna duh vanga tih; atra—he lehkhaah hian; paramaḥ—chungnung ber leh thianghlim; nirmatsarāṇām—awhna nei lo zawng zawngte; satām—mi thianghlim, thinlung thianghlimte; vedyam—hriatthiam theih leh hriat theih; vāstavam—tak tak leh kumhlun; atra—hetah; vastu—Thil Chungnung Ber; śivadam—malsawmna leh khawngaihna ropui ber petu; tāpa-traya-unmūlanam—nunna hrehawmna chi thum phawrh chhuaktu; śrīmad-bhāgavate—Śrīmad Bhāgavata Mahāpurāṇa ropui takah; mahā-muni-kṛte—Maharṣi Vedavyāsa ropui takin a ziak khawm; kim vā—eng nge tul; paraiḥ—lehkhabu dangte nen; īśvaraḥ—Lalpa Chungnung Ber; sadyaḥ—chawp leh chawpin; hṛdi—thinlung chhungah; avarudhyate—hmangaihnaa phuar leh hriat chian; atra—hetah; kṛtibhiḥ—mi thianghlim leh Pathian ngaihsak takte; śuśrūṣubhiḥ—zah taka ngaithla duh takte; tat-kṣaṇāt—chu mi takah chuan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Mahni hmasialna, bumna, leh lawmman beiseina zawng zawng paih thlak vekin, he Śrīmad-Bhāgavatam ropui tak hian Dharma thianghlim, chungnung ber chu a puang chhuak a ni. He thutak kumhlun hi thinlung thianghlim, mi thianghlim, awhna nei lo zawng zawngte tan a ni. Hetah hian malsawmna famkim pe a, khawvel nun hrehawmna chi thum chu a zungpui thlenga phawrh chhuaktu Thutak Chungnung Ber chu a inpuang chhuak a ni. Maharṣi Vedavyāsa ropui takin a thlarau lam hriatna sang berah a ziak khawm a, lehkhabu dang eng nge tul tawh ang? Mi tak tak, thinlung takin he Pathian thu hi hmangaihna leh zahna nen a ngaihthlak veleh, Lalpa Chungnung Ber chu thinlungah hmangaihnaa phuarin a awm a, a hriat chian theih nghal a ni.
+        <p class="translation-body font-normal sm:font-medium">
+          Mahni hmasialna, bumna, leh lawmman beiseina zawng zawng paih thlak vekin, he Śrīmad-Bhāgavatam ropui tak hian Dharma thianghlim, fawhbo loh, chungnung ber chu a puang chhuak a ni. He thutak kumhlun hi thinlung thianghlim, mi thianghlim, awhna nei lo zawng zawngte tan a ni. Hetah hian malsawmna famkim pe a, khawvel nun hrehawmna chi thum chu a zungpui thlenga phawrh chhuaktu Thutak Chungnung Ber chu a inpuang chhuak a ni. Maharṣi Vedavyāsa ropui takin a thlarau lam hriatna sang berah a ziak khawm a, lehkhabu dang eng nge tul tawh ang? Mi tak tak, thinlung takin he Pathian thu hi hmangaihna leh zahna nen a ngaihthlak veleh, Lalpa Chungnung Ber chu thinlungah hmangaihnaa phuarin a awm a, a hriat chian theih nghal a ni.
         </p>
       </div>
 
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        nigama-kalpa-taroḥ—Veda thiamna zawng zawng duhthusam thing; galitam phalam—rah hmin tha tak, thlum tak; śuka-mukhāt—mi thianghlim zalen Śrī Śukadeva hmui thianghlim atangin; amṛta-drava-saṁyutam—thi theih lohna tui leh Pathian hmangaihna tui nena khat; pibata—tui takin in leh hlim takin ei; bhāgavatam—Bhāgavatam (Bhāgavatam) tuihnang; rasam—thlarau lam ngaihtuahna thuk ber; ālayam—chhandamna thlengin, a nih loh leh chawlh lovin; muhuḥ—nawn tluk tlukin; aho—Aw!; rasikāḥ—Pathian tuihnang ngainatute; bhuvi—he khawvelah hian; bhāvukāḥ—ngaihtuahna thuk tak nei leh Pathian ngaihsak takte.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—Veda thiamna zawng zawng duhthusam thing; galitam phalam—rah hmin tha tak, thlum tak; śuka-mukhāt—mi thianghlim zalen Śrī Śukadeva hmui thianghlim atangin; amṛta-drava-saṁyutam—thi theih lohna tui leh Pathian hmangaihna tui nena khat; pibata—tui takin in leh hlim takin ei; bhāgavatam—Bhāgavatam (Bhāgavatam) tuihnang; rasam—thlarau lam ngaihtuahna thuk ber; ālayam—chhandamna thlengin, a nih loh leh chawlh lovin; muhuḥ—nawn tluk tlukin; aho—Aw!; rasikāḥ—Pathian tuihnang ngainatute; bhuvi—he khawvelah hian; bhāvukāḥ—ngaihtuahna thuk tak nei leh Pathian ngaihsak takte.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Aw, Pathian tuihnang ngainatute u, aw, he khawvela ngaihtuahna thuk tak nei leh Pathian ngaihsak takte u, Śrīmad-Bhāgavatam tuihnang thlum tak hi in reng reng ula, chawlh lovin in zel rawh u! Hei hi Veda duhthusam thing atanga rah hmin tha tak, tla tawh a ni. Mi thianghlim ropui Śrī Śukadeva hmui thianghlim atanga lo luang chhuak a nih avangin, Pathian hmangaihna thi theih lohna tuihnang nena khat, thlarau lam thlumna nasa zawk a nei a ni.
+        <p class="translation-body font-normal sm:font-medium">
+          Aw, Pathian tuihnang ngainatute u, aw, he khawvela ngaihtuahna thuk tak nei leh Pathian ngaihsak takte u, Śrīmad-Bhāgavatam tuihnang thlum tak hi in reng reng ula, chawlh lovin in zel rawh u! Hei hi Veda duhthusam thing atanga rah hmin tha tak, tla tawh a ni. Mi thianghlim ropui Śrī Śukadeva hmui thianghlim atanga lo luang chhuak a nih avangin, Bhagavān hmangaihna thi theih lohna tuihnang nena khat, pâwnlam thlumna nasa zawk a nei a ni.
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        naimiṣe—Naimiṣāraṇya ramngaw thianghlimah; animiṣa-kṣetre—Lalpa Viṣṇu mitkhap lova vengtu duat tak hmun thianghlimah; ṛṣayaḥ—mithiam zahawm takte; śaunaka-ādayaḥ—Kulapati Śaunaka hovin; satram—inthawina ropui tak; svargāya lokāya—khawvel zawng zawng thlarau lam hmasawnna leh chawisan nan; sahasra-samam—kum sangkhat daih; āsata—an ti a, an hmang.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—Naimiṣāraṇya ramngaw thianghlimah; animiṣa-kṣetre—Lalpa Viṣṇu mitkhap lova vengtu duat tak hmun thianghlimah; ṛṣayaḥ—mithiam zahawm takte; śaunaka-ādayaḥ—Kulapati Śaunaka hovin; satram—inthawina ropui tak; svargāya lokāya—khawvel zawng zawng thlarau lam hmasawnna leh chawisan nan; sahasra-samam—kum sangkhat daih; āsata—an ti a, an hmang.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Hun khat chu, Naimiṣāraṇya ramngaw thianghlimah—Lalpa Viṣṇu, mitkhap lova vengtu duat tak hmun thianghlimah chuan—Kulapati Śaunaka hovin mithiam ropui tak takte chu khawvel zawng zawng thlarau lam hmasawnna leh chawisan nan kum sangkhat daih inthawina ropui tak hman turin an inkhawm a.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        te—anni (mithiamte); ekadā—zing khat chu; tu—chutichuan; munayaḥ—mithiamte; prātaḥ—zing ni chhuah hunah; huta-huta-agnayaḥ—an inthawina thianghlim meiah zah taka an hlan zawh hnuah; sat-kṛtam—ngun tak leh zah taka chawimawi; sūtam—Śrīla Sūta Gosvāmī; āsīnam—chawimawina thutphah sangah nuam taka thu; papracchuḥ—an zawt; idam—hei hi; ādarāt—zahna leh inngaihtlawmna thuk tak nen.
+        <div class="verse-synonyms-body text-stone-700">
+          te—anni (mithiamte); ekadā—zing khat chu; tu—chutichuan; munayaḥ—mithiamte; prātaḥ—zing ni chhuah hunah; huta-huta-agnayaḥ—an inthawina thianghlim meiah zah taka an hlan zawh hnuah; sat-kṛtam—ngun tak leh zah taka chawimawi; sūtam—Śrīla Sūta Gosvāmī; āsīnam—chawimawina thutphah sangah nuam taka thu; papracchuḥ—an zawt; idam—hei hi; ādarāt—zahna leh inngaihtlawmna thuk tak nen.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Zing khat chu, an inthawina thianghlim meiah zah taka an hlan zawh hnuah, mithiamte chuan Śrīla Sūta Gosvāmī thiam tak chu chawimawina thutphah sangah an thuttir a, thinlunga inngaihtlawmna leh zahna thuk tak nen an bia a.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,20 +733,22 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        ṛṣayaḥ ūcuḥ—mithiam zahawm takte chuan an ti; tvayā—nangmahniin; khalu—tak takin; purāṇāni—Purāṇa (Purāṇa) thianghlim hlui zawng zawngte; sa-itihāsāni—thawnthu ropui leh chanchin hlui nen; ca—leh; anagha—Aw, mi sual lo leh thianghlim tak; ākhyātāni—rinawm taka hrilhfiah; api—bakah; adhītāni—ngun taka zir leh nunpui; dharma-śāstrāṇi—nun dan thianghlim dan kumhlun; yāni—engte pawh; uta—chubakah.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—mithiam zahawm takte chuan an ti; tvayā—nangmahniin; khalu—tak takin; purāṇāni—Purāṇa (Purāṇa) thianghlim hlui zawng zawngte; sa-itihāsāni—thawnthu ropui leh chanchin hlui nen; ca—leh; anagha—Aw, mi sual lo leh thianghlim tak; ākhyātāni—rinawm taka hrilhfiah; api—bakah; adhītāni—ngun taka zir leh nunpui; dharma-śāstrāṇi—nun dan thianghlim dan kumhlun; yāni—engte pawh; uta—chubakah.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Mithiamte chuan an ti: Aw, Sūta, sualna nei lo leh thianghlim tak, nang chuan Purāṇa thianghlim hlui zawng zawngte, thawnthu ropui hlui te, leh Dharma dan kumhlun te chu rinawm takin i zir a, i nunpui a, i hrilhfiah bawk a ni.
+        <p class="translation-body font-normal sm:font-medium">
+          Mithiamte chuan an ti: Aw, Sūta, sualna nei lo leh zahawm tak, nang chuan Purāṇa thianghlim hlui zawng zawngte, thawnthu ropui hlui te, leh Dharma dan kumhlun te chu rinawm takin i zir a, i nunpui a, i hrilhfiah bawk a ni.
         </p>
       </div>
 
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        yāni—engte pawh; veda-vidām—Veda thiamna thianghlim hretute; śreṣṭhaḥ—chungnung ber; bhagavān—zahawm tak; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—midangte; ca—leh; munayaḥ—mithiam hriatna nei takte; sūta—Aw, Sūta; parāvara-vidaḥ—khawvel lang thei leh thlarau lam thutak sang ber hrethiamtute; viduḥ—an hrethiam.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—engte pawh; veda-vidām—Veda thiamna thianghlim hretute; śreṣṭhaḥ—chungnung ber; bhagavān—zahawm tak; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—midangte; ca—leh; munayaḥ—mithiam hriatna nei takte; sūta—Aw, Sūta; parāvara-vidaḥ—khawvel lang thei leh thlarau lam thutak sang ber hrethiamtute; viduḥ—an hrethiam.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Veda thiamna hretute zinga chungnung ber, Maharṣi Bādarāyaṇa Vyāsa zahawm takin a hriat zawng zawngte, leh khawvel lang thei leh thlarau lam thutak sang ber hrethiamtute, mithiam hriatna nei tak dangte thiamna thuk tak pawh nang chuan i hre vek a ni, aw Sūta.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,20 +841,22 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        vettha—i hria; tvam—nang; saumya—Aw, mithiam zaidam leh khawngaihna ngah tak; tat sarvam—thutak thuk tak zawng zawngte chu; tattvataḥ—tak takin, an thuk berah; tat-anugrahāt—i zirtirtute khawngaihna leh malsawmna avangin; brūyuḥ—an hrilh; snigdhasya—hmangaihna ngah, tak tak, leh thinlung thianghlim; śiṣyasya—zirtir; guravaḥ—zirtirtu thlarau lam hmangaihna ngah takte; guhyam—thil thuruk leh hriatna thuk tak; api—pawh; uta—tak takin.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—i hria; tvam—nang; saumya—Aw, mithiam zaidam leh khawngaihna ngah tak; tat sarvam—thutak thuk tak zawng zawngte chu; tattvataḥ—tak takin, an thuk berah; tat-anugrahāt—i zirtirtute khawngaihna leh malsawmna avangin; brūyuḥ—an hrilh; snigdhasya—hmangaihna ngah, tak tak, leh thinlung thianghlim; śiṣyasya—zirtir; guravaḥ—zirtirtu thlarau lam hmangaihna ngah takte; guhyam—thil thuruk leh hriatna thuk tak; api—pawh; uta—tak takin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Aw, mithiam zaidam leh khawngaihna ngah tak, i zirtirtute malsawmna leh khawngaihna avangin, chung thutak thuk tak zawng zawngte chu an thuk berah i hre tak zet a ni. Zirtirtu thlarau lam hmangaihna ngah takte chuan an thil hriat thuruk ber pawh zirtir hmangaihna ngah, tak tak, leh thinlung thianghlim tak hnenah chuan an hrilh mai thin a ni.
+        <p class="translation-body font-normal sm:font-medium">
+          Aw, mithiam zaidam leh khawngaihna ngah tak, i zirtirtute malsawmna leh khawngaihna avangin, chung thutak thuk tak zawng zawngte chu an thuk berah i hre tak zet a ni. Zirtirtu thlarau lam hmangaihna ngah takte chuan an thil hriat thuruk ber pawh zirtir inpe, tak tak, leh thinlung thianghlim tak hnenah chuan an hrilh mai thin a ni.
         </p>
       </div>
 
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,20 +895,22 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        tatra tatra—lehkhabu thianghlim tinrengah; añjasā—chiang tak leh fiah takin; āyuṣman—Aw, dam rei tura malsawm; bhavatā—nangmahni ngeiin; yat—eng pawh; viniścitam—chiang taka hriat; puṁsām—mihring zawng zawng tan; ekāntataḥ—pumhlum, thil dang tel lo; śreyaḥ—thlarau lam tha ber; tat—chu chu; naḥ—keini hnenah; śaṁsitum arhasi—khawngaihin min hrilh tur a ni.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—lehkhabu thianghlim tinrengah; añjasā—chiang tak leh fiah takin; āyuṣman—Aw, dam rei tura malsawm; bhavatā—nangmahni ngeiin; yat—eng pawh; viniścitam—chiang taka hriat; puṁsām—mihring zawng zawng tan; ekāntataḥ—pumhlum, thil dang tel lo; śreyaḥ—thlarau lam tha ber; tat—chu chu; naḥ—keini hnenah; śaṁsitum arhasi—khawngaihin min hrilh tur a ni.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Chuvangin, aw, dam rei tura malsawm, nang chuan mihring zawng zawng thlarau lam tana thil tha ber (śreyas) chu chiang takin i hria a, chu chu khawngaihin min hrilh turin kan ngen a che.
+        <p class="translation-body font-normal sm:font-medium">
+          Chuvangin, aw, zahawm tak, dam rei tura malsawm, nang chuan mihring zawng zawng thlarau lam tana thil tha ber (śreyas) chu chiang takin i hria a, chu chu chu chu chiang takin min hrilh turin kan dil tak meuh meuh a che.
         </p>
       </div>
 
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        prāyeṇa—a tam zawkah; alpa-āyuṣaḥ—dam rei lo; sabhya—Aw, mithiam ropui; kalau—he Kali hunah hian; asmin—he; yuge—hunah; janāḥ—mite; mandāḥ—thlarau lam nunah chak lo leh beidawng; sumanda-matayaḥ—rilru buai leh kawng bo; manda-bhāgyāḥ—thlarau lamah vanneihna nei lo; hi—tak takin; upadrutāḥ—lungngaihna leh buaina avanga hrehawm tuar reng.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—a tam zawkah; alpa-āyuṣaḥ—dam rei lo; sabhya—Aw, mithiam ropui; kalau—he Kali hunah hian; asmin—he; yuge—hunah; janāḥ—mite; mandāḥ—thlarau lam nunah chak lo leh beidawng; sumanda-matayaḥ—rilru buai leh kawng bo; manda-bhāgyāḥ—thlarau lamah vanneihna nei lo; hi—tak takin; upadrutāḥ—lungngaihna leh buaina avanga hrehawm tuar reng.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Aw, mithiam ropui, he Kali hunah hian mihringte chu dam rei lo an ni. Mite chu thlarau lam nunah an chak lo, an rilru a buai, vanneihna an nei lo, leh lungngaihna leh buaina avangin an hrehawm tuar reng thin a ni.
+        <p class="translation-body font-normal sm:font-medium">
+          Aw, mithiam ropui, he Kali hunah hian mihringte chu dam rei lo an ni. Mite chu thlarau lam nunah an chak lo, an rilru a muang lo, awlsam taka tihsual theih, vanneihna an nei lo, leh lungngaihna leh buaina avangin an hrehawm tuar reng thin a ni.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,20 +1006,22 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        bhūrīṇi—tam tak; bhūri-karmāṇi—mawhtheihna hrang hrang sawi; śrotavyāni—zir leh ngaihthlak tur; vibhāgaśaḥ—ṭhen hrang hrangin; ataḥ—chuvangin; sādho—Aw, mithiam fel leh thianghlim; atra—he zirtirnaah hian; yat—eng pawh; sāram—a thuk ber; samuddhṛtya—phawrh chhuakin; manīṣayā—i finna eng hmangin; brūhi—khawngaihin sawi rawh; bhadrāya—malsawmna tha tak tan; bhūtānām—thil nung zawng zawngte; yena—chu chuan; ātmā—thlarau; samprasīdati—thlamuang tak, hlim tak, leh lungawi tak a ni.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—tam tak; bhūri-karmāṇi—mawhtheihna hrang hrang sawi; śrotavyāni—zir leh ngaihthlak tur; vibhāgaśaḥ—ṭhen hrang hrangin; ataḥ—chuvangin; sādho—Aw, mithiam fel leh thianghlim; atra—he zirtirnaah hian; yat—eng pawh; sāram—a thuk ber; samuddhṛtya—phawrh chhuakin; manīṣayā—i finna eng hmangin; brūhi—khawngaihin sawi rawh; bhadrāya—malsawmna tha tak tan; bhūtānām—thil nung zawng zawngte; yena—chu chuan; ātmā—thlarau; samprasīdati—thlamuang tak, hlim tak, leh lungawi tak a ni.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Lehkhabute chu a zau em em a, mawhtheihna hrang hrang, hriatthiam leh tih harsa tak tak a sawi a ni. Chuvangin, aw, mi thianghlim, i finna eng hmangin zirtirna zawng zawngte thuk ber chu phawrh chhuakin, thil nung zawng zawngte tana malsawmna turin khawngaihin sawi rawh, chu chuan thlarau chu thlamuang tak, hlim tak, leh lungawi tak a ni theih nan.
+        <p class="translation-body font-normal sm:font-medium">
+          Lehkhabute chu a zau em em a, mawhtheihna hrang hrang, hriatthiam leh tih harsa tak tak a sawi a ni. Chuvangin, aw, mi fel, i finna eng hmangin zirtirna zawng zawngte thuk ber chu phawrh chhuakin, thil nung zawng zawngte tana malsawmna tha turin khawngaihin sawi rawh, chu chuan thlarau chu thlamuang tak, hlim tak, leh lungawi tak a ni theih nan.
         </p>
       </div>
 
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,20 +1060,22 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        sūta—Aw Sūta; jānāsi—i hria; bhadram te—malsawmna thianghlim zawng zawng i chungah thleng rawh se; bhagavān—Lalpa Chungnungber; sātvatām patiḥ—Pathian ngaihsakna nei mi (devotees) te Lalpa leh humtu; devakyām—nu Devakī chhul chhungah; vasudevasya—Vasudeva (Vasudeva) hnen atangin; jātaḥ—a lo lang; yasya—a chunga; cikīrṣayā—thil tum thianghlim tak tihlawhtling turin.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—Aw Sūta; jānāsi—i hria; bhadram te—malsawmna thianghlim zawng zawng i chungah thleng rawh se; bhagavān—Lalpa Chungnungber; sātvatām patiḥ—Pathian ngaihsakna nei mi (devotees) te Lalpa leh humtu; devakyām—nu Devakī chhul chhungah; vasudevasya—Vasudeva (Vasudeva) hnen atangin; jātaḥ—a lo lang; yasya—a chunga; cikīrṣayā—thil tum thianghlim tak tihlawhtling turin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Aw Sūta, malsawmna thianghlim zawng zawng i chungah thleng rawh se! Pathian ngaihsakna nei mi te Lalpa leh humtu, Lalpa Chungnungber Śrī Kṛṣṇa chu nu Devakī chhul chhungah Vasudeva hnen atanga a lo lan chhan, a Pathian thil tum chu i hria ngei ang.
+        <p class="translation-body font-normal sm:font-medium">
+          Aw Sūta, malsawmna ropui zawng zawng i chungah thleng rawh se! Pathian ngaihsakna nei mi te Lalpa leh humtu, Lalpa Chungnungber Śrī Kṛṣṇa chu nu Devakī chhul chhungah Vasudeva hnen atanga a lo lan chhan, a Pathian thil tum chu i hria ngei ang.
         </p>
       </div>
 
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        tat—chu chu; naḥ—keini hnenah; śuśrūṣamāṇānām—ngaihthlak chak em em te; arhasi—i ti tur a ni; aṅga—Aw rishi (ṛṣi) duhawm tak; anuvarṇitum—inzawm zelin hrilhfiah turin; yasya—a chunga; avatāraḥ—a lo kalna thianghlim leh tisaa a lo changna; bhūtānām—thil nung zawng zawngte; kṣemāya—venhimna leh hmasawnna thlarau lam atan; ca—leh; bhavāya—chawisan leh chhandamna atan; ca—bakah.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—chu chu; naḥ—keini hnenah; śuśrūṣamāṇānām—ngaihthlak chak em em te; arhasi—i ti tur a ni; aṅga—Aw rishi (ṛṣi) duhawm tak; anuvarṇitum—inzawm zelin hrilhfiah turin; yasya—a chunga; avatāraḥ—a lo kalna thianghlim leh tisaa a lo changna; bhūtānām—thil nung zawng zawngte; kṣemāya—venhimna leh hmasawnna thlarau lam atan; ca—leh; bhavāya—chawisan leh chhandamna atan; ca—bakah.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Hei hi ngaihthlak kan chak em em a ni. Chuvangin, aw rishi duhawm tak, thil nung zawng zawngte venhimna, chawisanna thlarau lam, leh chhandamna famkim atan chauh a lo kalna thianghlim ropuina te chu min hrilhfiahsak hram ang che.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        āpannaḥ—a tla lut; saṁsṛtim—pianthar leh thihna tuipui; ghorām—rapthlak leh hlauhawm tak; yat-nāma—a hming thianghlim; vivaśaḥ—tanpui ngai takin emaw, duh lo chung pawhin; gṛṇan—lam emaw, chham emaw; tataḥ—chu mi atang chuan; sadyaḥ—rang takin; vimucyeta—chhandam leh zalên a ni; yat—a chunga; bibheti—hlauvin a khur; svayam—amah ngei; bhayam—hlauhna ngei pawh.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—a tla lut; saṁsṛtim—pianthar leh thihna tuipui; ghorām—rapthlak leh hlauhawm tak; yat-nāma—a hming thianghlim; vivaśaḥ—tanpui ngai takin emaw, duh lo chung pawhin; gṛṇan—lam emaw, chham emaw; tataḥ—chu mi atang chuan; sadyaḥ—rang takin; vimucyeta—chhandam leh zalên a ni; yat—a chunga; bibheti—hlauvin a khur; svayam—amah ngei; bhayam—hlauhna ngei pawh.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Pianthar leh thihna tuipui rapthlak takah tang mek thlarau chu, Lalpa hming thianghlim chu tanpui ngai takin a lam anih pawhin, rang takin chhandam a ni—hlauhna ngei pawhin Amah chu a hlau si a.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        yat-pāda-saṁśrayāḥ—a lotus ke bulah himna famkim zawngtu te; sūta—Aw Sūta; munayaḥ—Pathian ngaihsakna nei mi thianghlim leh rishi te; praśama-ayanāḥ—remna thlarau lam ropui takah awm; sadyaḥ—rang takin; punanti—an tithianghlim; upaspṛṣṭāḥ—an khawihna thianghlim emaw, an awmna avang ringawt pawhin; svardhunī-āpaḥ—van atanga luangthla lui thianghlim (Gaṅgā) tui thianghlim; anusevayā—tui inbual reng leh rawngbawlna hnuah chauh.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—a lotus ke bulah himna famkim zawngtu te; sūta—Aw Sūta; munayaḥ—Pathian ngaihsakna nei mi thianghlim leh rishi te; praśama-ayanāḥ—remna thlarau lam ropui takah awm; sadyaḥ—rang takin; punanti—an tithianghlim; upaspṛṣṭāḥ—an khawihna thianghlim emaw, an awmna avang ringawt pawhin; svardhunī-āpaḥ—van atanga luangthla lui thianghlim (Gaṅgā) tui thianghlim; anusevayā—tui inbual reng leh rawngbawlna hnuah chauh.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Aw Sūta, Lalpa lotus ke bulah himna famkim zawngtu Pathian ngaihsakna nei mi thianghlim te chuan, an hmaah mi an lo kal veleh thinlung an tithianghlim nghal a, van atanga luangthla lui thianghlim Gaṅgā tui thianghlim erawh chuan, tui inbual rei tak leh rawngbawlna hnuah chauh a tithianghlim thin.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        kaḥ—tunge; vā—ngei; bhagavataḥ—Lalpa Chungnungber; tasya—Amah; puṇya-śloka-īḍya-karmaṇaḥ—a thiltih thianghlim te chu Pathian ngaihsakna nei mi thianghlim te hla thianghlimah fak an ni; śuddhi-kāmo—thianghlimna thlarau lam chak tak; na śṛṇuyāt—ngaihthlak ning ngai ang; yaśaḥ—hmingthatna tithianghlimtu; kali-mala-apaham—Kali (Kali) hun chhunga bawlhhlawh zawng zawng tibo vektu.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—tunge; vā—ngei; bhagavataḥ—Lalpa Chungnungber; tasya—Amah; puṇya-śloka-īḍya-karmaṇaḥ—a thiltih thianghlim te chu Pathian ngaihsakna nei mi thianghlim te hla thianghlimah fak an ni; śuddhi-kāmo—thianghlimna thlarau lam chak tak; na śṛṇuyāt—ngaihthlak ning ngai ang; yaśaḥ—hmingthatna tithianghlimtu; kali-mala-apaham—Kali (Kali) hun chhunga bawlhhlawh zawng zawng tibo vektu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Thianghlimna thlarau lam tak tak châk apiang chuan, Lalpa Chungnungber ropuina tithianghlimtu, a thiltih te chu mi thianghlim ber te pawhin an fak a, a hmingthatna thianghlim chuan Kali hun chhunga bawlhhlawh zawng zawng a silfai vek si a, chu chu ngaihthlak an ning ngai ang em ni?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        tasya—Amah; karmāṇi—thiltih thianghlim leh leela (līlā) te; udārāṇi—ropui leh zahawm; parigītāni—hmangaihnaa sak; sūribhiḥ—mi fing tak tak te hnen atangin; brūhi—min hrilhfiah hram ang che; naḥ—keini hnenah; śraddadhānānām—rinna leh Pathian ngaihsakna thinlunga ngaithlatu te; līlayā—a leela thianghlim duhna avangin; dadhataḥ—a lantir; kalāḥ—a avatara thianghlim leh a pianzia famkim te.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Amah; karmāṇi—thiltih thianghlim leh leela (līlā) te; udārāṇi—ropui leh zahawm; parigītāni—hmangaihnaa sak; sūribhiḥ—mi fing tak tak te hnen atangin; brūhi—min hrilhfiah hram ang che; naḥ—keini hnenah; śraddadhānānām—rinna leh Pathian ngaihsakna thinlunga ngaithlatu te; līlayā—a leela thianghlim duhna avangin; dadhataḥ—a lantir; kalāḥ—a avatara thianghlim leh a pianzia famkim te.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           A thiltih ropui leh zahawm tak te chu mi fing tak tak te chuan hmangaihnaa an sa reng thin. Rinna leh thinlung hawng taka ngaithlatu keini hnenah hian, Lalpa chuan engtin nge a avatara thianghlim te a lantir thin tih min hrilhfiah hram ang che.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,20 +1384,22 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        atha—tunah; ākhyāhi—min hrilh nawn leh rawh; hareḥ—Lalpa Śrī Hari chungchang; dhīman—Aw rishi fing leh thliar thiam tak; avatāra-kathāḥ—avatara (avatāra) thiltih ropui tak chanchin te; śubhāḥ—malsawmna zawng zawng; līlāḥ—leela thianghlim te; vidadhataḥ—tih; svairam—a duhthlanna chungnung berin; īśvarasya—Lalpa Chungnungber; ātma-māyayā—a thlarau lam leh Pathian thiltihtheihna ngeiin.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—tunah; ākhyāhi—min hrilh nawn leh rawh; hareḥ—Lalpa Śrī Hari chungchang; dhīman—Aw rishi fing leh thliar thiam tak; avatāra-kathāḥ—avatara (avatāra) thiltih ropui tak chanchin te; śubhāḥ—malsawmna zawng zawng; līlāḥ—leela thianghlim te; vidadhataḥ—tih; svairam—a duhthlanna chungnung berin; īśvarasya—Lalpa Chungnungber; ātma-māyayā—a thlarau lam leh Pathian thiltihtheihna ngeiin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
-          Chuvangin, aw rishi fing tak, Lalpa Śrī Hari avatara thiltih ropui tak, malsawmna zawng zawng keng tel te chu min hrilh nawn leh rawh, chung hmang chuan Lalpa Chungnungber chuan a thlarau lam thiltihtheihna ngeiin a leela thianghlim a ti thin a ni.
+        <p class="translation-body font-normal sm:font-medium">
+          Chuvangin, aw rishi fing tak, Lalpa Śrī Hari avatara leela ropui tak, malsawmna zawng zawng keng tel te chu min hrilh nawn leh rawh, chung hmang chuan Lalpa Chungnungber chuan a thlarau lam thiltihtheihna ngeiin a leela thianghlim a ti thin a ni.
         </p>
       </div>
 
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        vayam—keini; tu—ngei; na vitṛpyāmaḥ—kan lungawi ngai lo; uttama-śloka-vikrame—Lalpa leela ropui leh mak tak, hla thianghlim thlan bikte hmanga fak chu ngaihthlakah; yat—chu chu; śṛṇvatām—ngaithla rengtu te tan; rasa-jñānām—thlarau lam tuihnang hlut thiam te; svādu svādu—a hnu hnuah a thlum zual zel; pade pade—pen tinah.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—keini; tu—ngei; na vitṛpyāmaḥ—kan lungawi ngai lo; uttama-śloka-vikrame—Lalpa leela ropui leh mak tak, hla thianghlim thlan bikte hmanga fak chu ngaihthlakah; yat—chu chu; śṛṇvatām—ngaithla rengtu te tan; rasa-jñānām—thlarau lam tuihnang hlut thiam te; svādu svādu—a hnu hnuah a thlum zual zel; pade pade—pen tinah.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Lalpa leela ropui leh mak tak, hla thianghlim sang ber te hmanga fak chu ngaihthlak kan ning ngai lo. Thlarau lam tuihnang châkna nei te tan chuan, thu tin chu pen tinah a thlum zual zel a, a thar zual zel a ni!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        kṛtavān—a ti; atha—chutah; karmāṇi—thiltih te; saha rāmeṇa—Lalpa Balarāma nen; keśavaḥ—Lalpa Keśava; ati-martyāni—mihring thiltihtheihna zawng zawng pel; bhagavān—Lalpa Chungnungber; gūḍhaḥ—a Pathianna thupin; kapaṭa-mānuṣaḥ—mihring ang taka inthuamin.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—a ti; atha—chutah; karmāṇi—thiltih te; saha rāmeṇa—Lalpa Balarāma nen; keśavaḥ—Lalpa Keśava; ati-martyāni—mihring thiltihtheihna zawng zawng pel; bhagavān—Lalpa Chungnungber; gūḍhaḥ—a Pathianna thupin; kapaṭa-mānuṣaḥ—mihring ang taka inthuamin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           A Pathianna chungnung ber thupin, mihring anga inthuamin kan zingah a awm a, Lalpa Keśava chuan, Lalpa Balarāma nen, mihring thiltihtheihna zawng zawng pel, thiltih mak tak tak a ti a ni.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        kalim—Kali hun; āgatam—a lo thleng; ājñāya—hre chiangin; kṣetre—he hmun thianghlimah hian; asmin—he; vaiṣṇave—Lalpa Viṣṇu tan hmun thianghlim; vayam—keini; āsīnāḥ—ṭhu khawm; dīrgha-satreṇa—he yajna rei takah hian; kathāyām—leela thianghlim sawinaah; sa-kṣaṇāḥ—hun remchang leh hun tha ropui tak hmu; hareḥ—Lalpa Śrī Hari chungchang.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—Kali hun; āgatam—a lo thleng; ājñāya—hre chiangin; kṣetre—he hmun thianghlimah hian; asmin—he; vaiṣṇave—Lalpa Viṣṇu tan hmun thianghlim; vayam—keini; āsīnāḥ—ṭhu khawm; dīrgha-satreṇa—he yajna rei takah hian; kathāyām—leela thianghlim sawinaah; sa-kṣaṇāḥ—hun remchang leh hun tha ropui tak hmu; hareḥ—Lalpa Śrī Hari chungchang.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kali hun thim a lo thleng tawh tih hriain, Lalpa Viṣṇu hmun thianghlimah hian yajna rei tak hi kan ti khawm a, Lalpa Śrī Hari ropuina thianghlimah thinlung kan hlan theihna hun hlu tak kan hmu hi malsawmnaah kan ngai a ni.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        tvam—nang; naḥ—keini hnenah; sandarśitaḥ—min hmuhtir; dhātrā—Pathian remruatna avangin; dustaram—kan kai harsa ber; nistitīrṣatām—hneh duh te; kalim—Kali hun; sattva-haram—mihringte thatna, nungchang mawi, leh thlarau lam eng tibo vektu; puṁsām—mihringte; karṇa-dhāraḥ—lawng khalhtu thiam tak / captain; iva—angin; arṇavam—tuipui zau leh hlauhawm tak.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—nang; naḥ—keini hnenah; sandarśitaḥ—min hmuhtir; dhātrā—Pathian remruatna avangin; dustaram—kan kai harsa ber; nistitīrṣatām—hneh duh te; kalim—Kali hun; sattva-haram—mihringte thatna, nungchang mawi, leh thlarau lam eng tibo vektu; puṁsām—mihringte; karṇa-dhāraḥ—lawng khalhtu thiam tak / captain; iva—angin; arṇavam—tuipui zau leh hlauhawm tak.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Pathian remruatna avangin nang chu kan hnenah i lo thleng a ni tih kan ring a, lawng khalhtu thiam tak angin, Kali hun tuipui hlauhawm leh buai nuai nuai, mihringte thatna, nungchang mawi, leh thlarau lam eng tibo vektu chu kai kai duh te min hruai turin.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Thu Mal Awmziate:
         </span>
-        brūhi—min hrilh rawh; yoga-īśvare—yoga (yoga) zawng zawng Lalpa Chungnungber; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—finna thianghlim leh Pathian ngaihsakna humtu; dharma-varmaṇi—Dharma (Dharma) phaw thianghlim; svām kāṣṭhām—a chenna hmun chatuan mi ngeiah; adhunā—tunah; apete—a kal hnuah; dharmaḥ—felna leh Dharma; kam—tunge; śaraṇam—himna; gataḥ—a pan.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—min hrilh rawh; yoga-īśvare—yoga (yoga) zawng zawng Lalpa Chungnungber; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—finna thianghlim leh Pathian ngaihsakna humtu; dharma-varmaṇi—Dharma (Dharma) phaw thianghlim; svām kāṣṭhām—a chenna hmun chatuan mi ngeiah; adhunā—tunah; apete—a kal hnuah; dharmaḥ—felna leh Dharma; kam—tunge; śaraṇam—himna; gataḥ—a pan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Lehlinna:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Aw mi fing tak, min hrilh hram ang che: tunah hian yoga zawng zawng Lalpa Chungnungber leh Dharma phaw thianghlim, Śrī Kṛṣṇa chu a chenna hmun chatuan mi ngeiah a kir tawh a, Dharma thupui te chuan tunge himna an pan tak ang?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_lus.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Bung Dawt Leh</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

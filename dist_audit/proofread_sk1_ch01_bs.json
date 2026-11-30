@@ -1,0 +1,45 @@
+{
+  "language": "Bosnian",
+  "lang_code": "bs",
+  "score": 70,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but contains several semantic inaccuracies, one missing sacred Sanskrit term, and an untranslated English word.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "ponizne poklone",
+      "fix": "ponizna poklonstva",
+      "short_note": "More reverent for obeisances"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "Vrhovnu Istinu, mi meditiramo.",
+      "fix": "Vrhovnu Istinu (Sākṣāt Parabrahma), mi meditiramo.",
+      "short_note": "Missing sacred Sanskrit term"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "apsolutnu povoljnost",
+      "fix": "apsolutnu blagodat",
+      "short_note": "Stronger term for auspiciousness"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "blagoslovljena samo kratkim životnim vijekom",
+      "fix": "imaju samo kratak životni vijek",
+      "short_note": "Short life is not a blessing"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "povoljno dobro",
+      "fix": "duhovnu dobrobit",
+      "short_note": "More precise for welfare"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "prijemčivim",
+      "fix": "prijemljivim",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

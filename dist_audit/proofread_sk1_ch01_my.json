@@ -1,0 +1,39 @@
+{
+  "language": "Myanmar (Burmese)",
+  "lang_code": "my",
+  "score": 75,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but contains critical defects in theological accuracy and reverential address that require immediate correction.",
+  "issues": [
+    {
+      "verse": "v10_translation",
+      "error": "သက်တမ်းတိုတောင်းစွာသာ ကောင်းချီးခံစားရ၏",
+      "fix": "သက်တမ်းတိုတောင်းကြ၏",
+      "short_note": "Short lifespan not blessing"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "ခင်ဗျားအပေါ်",
+      "fix": "ကိုယ်တော်အပေါ်",
+      "short_note": "Use reverential term"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "သက်ရောက်ပါစေ!",
+      "fix": "သက်ရောက်ပါစေ။",
+      "short_note": "Remove exclamation mark"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "ခင်ဗျား အမှန်ပင် သိတော်မူပါသည်။",
+      "fix": "ကိုယ်တော် အမှန်ပင် သိတော်မူပါသည်။",
+      "short_note": "Use reverential term"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "ခင်ဗျားကို",
+      "fix": "ကိုယ်တော်ကို",
+      "short_note": "Use reverential term"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "language": "Swahili",
+  "lang_code": "sw",
+  "score": 56,
+  "status": "MUST_FIX",
+  "summary": "The translation contains critical semantic and theological distortions, particularly regarding the term 'sages' and the concept of 'blessing' for short lifespan in Kali-yuga.",
+  "issues": [
+    {
+      "verse": "chapter_title",
+      "error": "Maswali ya Manabii",
+      "fix": "Maswali ya Wenye Hekima",
+      "short_note": "Manabii implies prophets"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "manabii watukufu",
+      "fix": "wenye hekima watukufu",
+      "short_note": "Manabii implies prophets"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ujio wa kimbingu",
+      "fix": "ujio wa kimungu",
+      "short_note": "Kimbingu means heavenly"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "wataalamu wa nektari ya kimungu",
+      "fix": "wapenzi wa nektari ya kimungu",
+      "short_note": "Wataalamu means experts"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "utamu mkuu zaidi wa kimbingu",
+      "fix": "utamu mkuu zaidi wa kimungu",
+      "short_note": "Kimbingu means heavenly"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "manabii wakuu",
+      "fix": "wenye hekima wakuu",
+      "short_note": "Manabii implies prophets"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "manabii",
+      "fix": "wenye hekima",
+      "short_note": "Manabii implies prophets"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "Manabii",
+      "fix": "Wenye Hekima",
+      "short_note": "Manabii implies prophets"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "manabii wengine walioelimika",
+      "fix": "wenye hekima wengine walioelimika",
+      "short_note": "Manabii implies prophets"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "wamebarikiwa maisha mafupi tu",
+      "fix": "wana maisha mafupi tu",
+      "short_note": "Short lifespan not blessing"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "Maswali ya Manabii",
+      "fix": "Maswali ya Wenye Hekima",
+      "short_note": "Manabii implies prophets"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "language": "Norwegian",
+  "lang_code": "no",
+  "score": 92,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, using reverent language, but contains a few semantic inaccuracies that require correction.",
+  "issues": [
+    {
+      "verse": "v10_translation",
+      "error": "velsignet med kun en kort levetid",
+      "fix": "har kun en kort levetid",
+      "short_note": "Avoid ironic 'blessed with'"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "viste seg for, fra Vasudeva i mor Devakīs liv",
+      "fix": "viste seg som sønn av Vasudeva i mor Devakīs liv",
+      "short_note": "Clarify Lord's appearance"
+    }
+  ]
+}

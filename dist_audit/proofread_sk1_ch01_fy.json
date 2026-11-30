@@ -1,0 +1,51 @@
+{
+  "language": "Frisian",
+  "lang_code": "fy",
+  "score": 73,
+  "status": "MUST_FIX",
+  "summary": "The translation generally maintains spiritual quality and flow, but contains several semantic inaccuracies, grammatical errors, and a missing mandatory Sanskrit transliteration.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "yn 'e war bringt",
+      "fix": "ferbjusteret",
+      "short_note": "Stronger word for 'confounds'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "oer dy Heechste Wierheid, meditearje wy.",
+      "fix": "oer dy Heechste Wierheid (Sākṣāt Parabrahma), meditearje wy.",
+      "short_note": "Missing mandatory Sanskrit transliteration"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "absolute gelok",
+      "fix": "absolute geunstichheid",
+      "short_note": "More accurate for 'auspiciousness'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "segenen mei mar in koarte libbensdoer",
+      "fix": "hawwe mar in koarte libbensdoer",
+      "short_note": "Short lifespan is not a blessing"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "fine mei",
+      "fix": "fine kin",
+      "short_note": "Grammatically incomplete phrase"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "ûntfanklike",
+      "fix": "ûntfanglike",
+      "short_note": "Correct Frisian for 'receptive'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Fertelle",
+      "fix": "Fertel",
+      "short_note": "Correct singular imperative verb"
+    }
+  ]
+}

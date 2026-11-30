@@ -1,0 +1,45 @@
+{
+  "language": "Samoan",
+  "lang_code": "sm",
+  "score": 70,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good but contains several semantic inaccuracies, an untranslated English word, and a critical missing Sanskrit transliteration.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "i luga o lena Upu Moni Silisili, matou te mafaufau loloto i ai.",
+      "fix": "i luga o lena Upu Moni Silisili (Sākṣāt Parabrahma), matou te mafaufau loloto i ai.",
+      "short_note": "Missing Sanskrit transliteration"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "ua faʻamanuiaina tagata i se ola puʻupuʻu lava",
+      "fix": "e puʻupuʻu lava le ola o tagata",
+      "short_note": "Short lifespan not blessing"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "le faifilosofia pele",
+      "fix": "le tagata poto pele",
+      "short_note": "\"Philosopher\" not \"sage\""
+    },
+    {
+      "verse": "v17_translation",
+      "error": "talia",
+      "fix": "tatala",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "le faifilosofia poto",
+      "fix": "le tagata poto",
+      "short_note": "\"Philosopher\" not \"sage\""
+    },
+    {
+      "verse": "v22_translation",
+      "error": "Atua Faatonu",
+      "fix": "le finagalo paia",
+      "short_note": "Theological nuance"
+    }
+  ]
+}

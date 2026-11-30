@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,34 +173,53 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Creadigaeth (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Creadigaeth
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Pennod 1 · 23 Shloka
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Pennod 1: Cwestiynau gan yr Ṛṣis
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Cwestiynau gan yr Ṛṣis
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Trosolwg o'r Bennod</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
-        Yng nghoedwig sanctaidd a thrawsffiniol Naimiṣāraṇya, mae ṛṣis parchus dan arweiniad Kulapati Śaunaka yn perfformio aberth mil-mlwyddol er lles cyffredinol. Gan gyfarch y Śrīla Sūta Gosvāmī anrhydeddus gydag edmygedd dwys, maent yn cyflwyno chwe chwestiwn athronyddol sylfaenol ynghylch tynged eithafol dynoliaeth, hanfod yr holl ysgrythurau datguddiedig, pwrpas goruchaf dyfodiad trawsffiniol Śrī Kṛṣṇa, a lloches dragwyddol Dharma ar ôl dychweliad yr Arglwydd i'w deyrnas oruchaf.
+      <p class="overview-text">
+        Yng nghoedwig sanctaidd a thrawsffiniol Naimiṣāraṇya, mae ṛṣis parchus dan arweiniad Kulapati Śaunaka yn perfformio aberth mil-mlwyddol er lles cyffredinol. Gan gyfarch y Śrīla Sūta Gosvāmī anrhydeddus gydag edmygedd dwys, maent yn cyflwyno chwe chwestiwn athronyddol sylfaenol ynghylch tynged eithaf dynoliaeth, hanfod yr holl ysgrythurau datguddiedig, pwrpas goruchaf dyfodiad uwch-fydol Śrī Kṛṣṇa, a lloches dragwyddol Dharma ar ôl dychweliad yr Arglwydd i'w deyrnas oruchaf.
       </p>
     </div>
   </header>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        om—O Absolwt Goruchaf; namaḥ—ymostyngiadau parchus ac ildio gostyngedig; bhagavate—i Bhagavān, yr Arglwydd Goruchaf Holl-Gariadus; vāsudevāya—i Śrī Vāsudeva (Śrī Kṛṣṇa, Enaid preswyl pob creadigaeth); janma-ādi—creadigaeth, cynhaliaeth, a diddymiad; asya—o'r bydysawd cosmig hwn; yataḥ—oddi wrth bwy; anvayāt—yn uniongyrchol (fel y ffynhonnell ymwybodol); itarataḥ—yn anuniongyrchol (trwy egwyddorion cosmig); ca—a; artheṣu—ym mhob realiti amlygedig; abhijñaḥ—bob amser hollwybodol ac ymwybodol; svarāṭ—yn gwbl hunan-ddisglair ac annibynnol; tene—datguddiodd; brahma—y doethineb Vedic sanctaidd; hṛdā—trwy'r galon; yaḥ—pwy; ādi-kavaye—i Brahmā; muhyanti—yn cael eu drysu; yat—ynghylch pwy; sūrayaḥ—gwylwyr mawr ac endidau nefol; tejaḥ-vāri-mṛdām—o dân (golau), dŵr, a daear; yathā—yn union fel; vinimayaḥ—gorgyffwrdd a rhith cydfuddiannol (fel rhithddŵr dros dywod yr anialwch, neu loriau crisial caboledig yn cael eu camgymryd am ddŵr); yatra—lle; tri-sargaḥ—y greadigaeth gosmig deirgwaith o'r moddau materol; amṛṣā—yn ymddangos yn real, er ei fod yn drosiannol; dhāmnā—trwy Ei drigfan drawsffiniol a'i ogoniant dwyfol; svena—Ei Hun; sadā—yn dragwyddol; nirasta-kuhakam—yn chwalu pob rhith am byth; satyam param—y Gwirionedd Goruchaf, Ymgnawdoliad personol y Gwirionedd Absolwt; dhīmahi—meddylfrydwn arno.
+        <div class="verse-synonyms-body text-stone-700">
+          om—O Absolwt Goruchaf; namaḥ—ymostyngiadau parchus ac ildio gostyngedig; bhagavate—i Bhagavān, yr Arglwydd Goruchaf Holl-Gariadus; vāsudevāya—i Śrī Vāsudeva (Śrī Kṛṣṇa, Enaid preswyl pob creadigaeth); janma-ādi—creadigaeth, cynhaliaeth, a diddymiad; asya—o'r bydysawd cosmig hwn; yataḥ—oddi wrth bwy; anvayāt—yn uniongyrchol (fel y ffynhonnell ymwybodol); itarataḥ—yn anuniongyrchol (trwy egwyddorion cosmig); ca—a; artheṣu—ym mhob realiti amlygedig; abhijñaḥ—bob amser hollwybodol ac ymwybodol; svarāṭ—yn gwbl hunan-ddisglair ac annibynnol; tene—datguddiodd; brahma—y doethineb Vedic sanctaidd; hṛdā—trwy'r galon; yaḥ—pwy; ādi-kavaye—i Brahmā; muhyanti—yn cael eu drysu; yat—ynghylch pwy; sūrayaḥ—gwylwyr mawr ac endidau nefol; tejaḥ-vāri-mṛdām—o dân (golau), dŵr, a daear; yathā—yn union fel; vinimayaḥ—gorgyffwrdd a rhith cydfuddiannol (fel rhithddŵr dros dywod yr anialwch, neu loriau crisial caboledig yn cael eu camgymryd am ddŵr); yatra—lle; tri-sargaḥ—y greadigaeth gosmig deirgwaith o'r moddau materol; amṛṣā—yn ymddangos yn real, er ei fod yn drosiannol; dhāmnā—trwy Ei drigfan drawsffiniol a'i ogoniant dwyfol; svena—Ei Hun; sadā—yn dragwyddol; nirasta-kuhakam—yn chwalu pob rhith am byth; satyam param—y Gwirionedd Goruchaf, Ymgnawdoliad personol y Gwirionedd Absolwt; dhīmahi—meddylfrydwn arno.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. Gyda pharch dwys ac ymroddiad, offrymaf fy ymostyngiadau gostyngedig i Bhagavān Śrī Vāsudeva. Meddylfrydwn ar y Gwirionedd Goruchaf, Trawsffiniol hwnnw—y ffynhonnell gyntefig o ble y tardda creadigaeth, cynhaliaeth, a diddymiad y bydysawd amlygedig hwn. Mae Ef yn ymwybodol yn uniongyrchol ac yn anuniongyrchol o bopeth sy'n bodoli, bob amser yn hunan-ddisglair ac yn gwbl annibynnol. Ef yw'r Hwn a ddatguddiodd, trwy'r galon, y doethineb Vedic sanctaidd i Brahmā—dirgelwch sy'n drysu hyd yn oed y gwylwyr doethaf a'r endidau nefol. Yn union fel y mae golau, dŵr, a daear yn arwain at rithiau cydfuddiannol—megis rhithddŵr yn disgleirio dros dywod yr anialwch, neu loriau crisial caboledig yn cael eu camgymryd am ddŵr—felly hefyd y mae'r greadigaeth faterol deirgwaith hon yn ymddangos yn real dim ond trwy Ei bresenoldeb a'i realiti dwyfol. Wedi'i sefydlu'n dragwyddol yn Ei drigfan drawsffiniol hunan-oleuol Ei Hun, gan chwalu pob rhith cosmig am byth—ar y Gwirionedd Goruchaf hwnnw, Ymgnawdoliad personol y Gwirionedd Absolwt, meddylfrydwn.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. Gyda pharch dwys ac ymroddiad, offrymwn fy ymostyngiadau gostyngedig i Bhagavān Śrī Vāsudeva. Meddylfrydwn ar y Gwirionedd Goruchaf, Uwch-fydol hwnnw—y ffynhonnell gyntefig o ble y tardda creadigaeth, cynhaliaeth, a diddymiad y bydysawd amlygedig hwn. Mae Ef yn ymwybodol yn uniongyrchol ac yn anuniongyrchol o bopeth sy'n bodoli, bob amser yn hunan-ddisglair ac yn gwbl annibynnol. Ef yw'r Hwn a ddatguddiodd, trwy'r galon, y doethineb Vedic sanctaidd i Brahmā—dirgelwch sy'n drysu hyd yn oed y gwylwyr doethaf a'r endidau nefol. Yn union fel y mae golau, dŵr, a daear yn arwain at rithiau cydfuddiannol—megis rhithddŵr yn disgleirio dros dywod yr anialwch, neu loriau crisial caboledig yn cael eu camgymryd am ddŵr—felly hefyd y mae'r greadigaeth faterol deirgwaith hon yn ymddangos yn real dim ond trwy Ei bresenoldeb a'i realiti dwyfol. Wedi'i sefydlu'n dragwyddol yn Ei drigfan uwch-fydol hunan-oleuol Ei Hun, gan chwalu pob rhith cosmig am byth—ar y Gwirionedd Goruchaf hwnnw, meddylfrydwn.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,20 +515,22 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        dharmaḥ—dharma ysbrydol pur; projjhita—wedi'i wrthod yn llwyr a'i daflu o'r neilltu; kaitavaḥ—wedi'i gymell gan dwyll, uchelgais fydol, neu awydd am ryddhad; atra—yma (yn yr ysgrythur hon); paramaḥ—y goruchaf a'r di-gymysg; nirmatsarāṇām—o'r rhai sydd yn gwbl ddi-genfigen; satām—o eneidiau bonheddig, pur eu calon; vedyam—dealladwy a gwybyddadwy; vāstavam—real a thragwyddol; atra—yma; vastu—y Sylwedd Goruchaf; śivadam—yn rhoi awspisusrwydd a gras goruchaf; tāpa-traya-unmūlanam—yn diwreiddio trallodion deirgwaith bodolaeth; śrīmad-bhāgavate—yn y Śrīmad Bhāgavata Mahāpurāṇa gogoneddus; mahā-muni-kṛte—wedi'i lunio gan y Maharṣi Vedavyāsa anrhydeddus; kim vā—pa angen sydd; paraiḥ—gydag ysgrythurau eraill; īśvaraḥ—yr Arglwydd Goruchaf; sadyaḥ—ar unwaith; hṛdi—o fewn y galon; avarudhyate—yn cael ei rwymo'n gariadus a'i wireddu; atra—yma; kṛtibhiḥ—gan eneidiau duwiol ac ymroddedig; śuśrūṣubhiḥ—gan y rhai sy'n awyddus i glywed gyda pharch; tat-kṣaṇāt—yr union foment honno.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma ysbrydol pur; projjhita—wedi'i wrthod yn llwyr a'i daflu o'r neilltu; kaitavaḥ—wedi'i gymell gan dwyll, uchelgais fydol, neu awydd am ryddhad; atra—yma (yn yr ysgrythur hon); paramaḥ—y goruchaf a'r di-gymysg; nirmatsarāṇām—o'r rhai sydd yn gwbl ddi-genfigen; satām—o eneidiau bonheddig, pur eu calon; vedyam—dealladwy a gwybyddadwy; vāstavam—real a thragwyddol; atra—yma; vastu—y Sylwedd Goruchaf; śivadam—yn rhoi awspisusrwydd a gras goruchaf; tāpa-traya-unmūlanam—yn diwreiddio trallodion deirgwaith bodolaeth; śrīmad-bhāgavate—yn y Śrīmad Bhāgavata Mahāpurāṇa gogoneddus; mahā-muni-kṛte—wedi'i lunio gan y Maharṣi Vedavyāsa anrhydeddus; kim vā—pa angen sydd; paraiḥ—gydag ysgrythurau eraill; īśvaraḥ—yr Arglwydd Goruchaf; sadyaḥ—ar unwaith; hṛdi—o fewn y galon; avarudhyate—yn cael ei rwymo'n gariadus a'i wireddu; atra—yma; kṛtibhiḥ—gan eneidiau duwiol ac ymroddedig; śuśrūṣubhiḥ—gan y rhai sy'n awyddus i glywed gyda pharch; tat-kṣaṇāt—yr union foment honno.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Gan daflu o'r neilltu yn llwyr bob cymhelliad hunanol, twyllodrus, a cheisio gwobr, mae'r Śrīmad-Bhāgavatam gogoneddus hwn yn cyhoeddi'r Dharma ysbrydol goruchaf, di-smotyn. Bwriedir y gwirionedd tragwyddol hwn ar gyfer eneidiau pur eu calon, sanctaidd sydd yn gwbl rydd o genfigen. Yma y datguddir y Realiti eithafol sy'n rhoi awspisusrwydd absoliwt ac yn diwreiddio'n barhaol drallodion deirgwaith bodolaeth faterol. Wedi'i lunio gan y Maharṣi Vedavyāsa anrhydeddus ar uchafbwynt ei wireddu ysbrydol, pa angen sydd am unrhyw ysgrythur arall? Yr union foment y mae enaid didwyll yn clywed y neges ddwyfol hon gyda pharch cariadus, mae'r Arglwydd Goruchaf yn cael ei rwymo'n gariadus a'i wireddu o fewn y galon.
+        <p class="translation-body font-normal sm:font-medium">
+          Gan daflu o'r neilltu yn llwyr bob cymhelliad hunanol, twyllodrus, a cheisio gwobr, mae'r Śrīmad-Bhāgavatam gogoneddus hwn yn cyhoeddi'r Dharma ysbrydol goruchaf, di-smotyn. Bwriedir y gwirionedd tragwyddol hwn ar gyfer eneidiau pur eu calon, sanctaidd sydd yn gwbl rydd o genfigen. Yma y datguddir y Realiti eithaf sy'n rhoi awspisusrwydd absoliwt ac yn diwreiddio'n barhaol drallodion deirgwaith bodolaeth faterol. Wedi'i lunio gan y Maharṣi Vedavyāsa anrhydeddus ar uchafbwynt ei wireddu ysbrydol, pa angen sydd am unrhyw ysgrythur arall? Yr union foment y mae enaid didwyll yn clywed y neges ddwyfol hon gyda pharch cariadus, mae'r Arglwydd Goruchaf yn cael ei rwymo'n gariadus a'i wireddu o fewn y galon.
         </p>
       </div>
 
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        nigama-kalpa-taroḥ—o goeden ddymuniad holl ddoethineb Vedic; galitam phalam—y ffrwyth melys, aeddfed yn llawn; śuka-mukhāt—o wefusau sanctaidd y doethwr rhyddfrydig Śrī Śukadeva; amṛta-drava-saṁyutam—wedi'i drwytho â hylif neithdar anfarwoldeb a chariad dwyfol; pibata—yfwch yn ddwfn a mwynhewch; bhāgavatam—ambrosia'r Bhāgavatam; rasam—hanfod emosiwn ysbrydol; ālayam—hyd at ryddhad, neu'n ddi-baid; muhuḥ—dro ar ôl tro; aho—O!; rasikāḥ—cynheiliaid neithdar dwyfol; bhuvi—ar y ddaear hon; bhāvukāḥ—eneidiau meddylgar ac ymroddedig.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—o goeden ddymuniad holl ddoethineb Vedic; galitam phalam—y ffrwyth melys, aeddfed yn llawn; śuka-mukhāt—o wefusau sanctaidd y doethwr rhyddfrydig Śrī Śukadeva; amṛta-drava-saṁyutam—wedi'i drwytho â hylif neithdar anfarwoldeb a chariad dwyfol; pibata—yfwch yn ddwfn a mwynhewch; bhāgavatam—ambrosia'r Bhāgavatam; rasam—hanfod emosiwn ysbrydol; ālayam—hyd at ryddhad, neu'n ddi-baid; muhuḥ—dro ar ôl tro; aho—O!; rasikāḥ—cynheiliaid neithdar dwyfol; bhuvi—ar y ddaear hon; bhāvukāḥ—eneidiau meddylgar ac ymroddedig.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          O gynheiliaid neithdar dwyfol, O eneidiau meddylgar ac ymroddedig ar y ddaear, yfwch yn ddwfn ac yn ddi-baid o ambrosia melys Śrīmad-Bhāgavatam! Dyma'r ffrwyth aeddfed yn llawn a syrthiodd o goeden ddymuniad y Vedas. Wedi llifo o wefusau sanctaidd y doethwr dyrchafedig Śrī Śukadeva, mae wedi'i drwytho â melyster trawsffiniol hyd yn oed yn fwy, gan orlifo ag elicsir anfarwol cariad pur at Bhagavān.
+        <p class="translation-body font-normal sm:font-medium">
+          O gynheiliaid neithdar dwyfol, O eneidiau meddylgar ac ymroddedig ar y ddaear, yfwch yn ddwfn ac yn ddi-baid o ambrosia melys Śrīmad-Bhāgavatam! Dyma'r ffrwyth llawn-aeddfed a syrthiodd o goeden ddymuniad y Vedas. Wedi llifo o wefusau sanctaidd y doethwr dyrchafedig Śrī Śukadeva, mae wedi'i drwytho â melyster uwch-fydol hyd yn oed yn fwy, gan orlifo ag elicsir anfarwol cariad pur at Bhagavān.
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,20 +623,22 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        naimiṣe—yng nghoedwig sanctaidd Naimiṣāraṇya; animiṣa-kṣetre—yn y deyrnas sancteiddiedig honno sydd bob amser yn annwyl i'r Arglwydd Viṣṇu sy'n gwylio'n ddi-gwsg; ṛṣayaḥ—ṛṣis anrhydeddus; śaunaka-ādayaḥ—dan arweiniad Kulapati Śaunaka; satram—defod aberthol fawreddog; svargāya lokāya—er lles ysbrydol a dyrchafiad pob byd; sahasra-samam—yn para am fil o flynyddoedd; āsata—a ymgymrodd ac a berfformiodd.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—yng nghoedwig sanctaidd Naimiṣāraṇya; animiṣa-kṣetre—yn y deyrnas sancteiddiedig honno sydd bob amser yn annwyl i'r Arglwydd Viṣṇu sy'n gwylio'n ddi-gwsg; ṛṣayaḥ—ṛṣis anrhydeddus; śaunaka-ādayaḥ—dan arweiniad Kulapati Śaunaka; satram—defod aberthol fawreddog; svargāya lokāya—er lles ysbrydol a dyrchafiad pob byd; sahasra-samam—yn para am fil o flynyddoedd; āsata—a ymgymrodd ac a berfformiodd.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Unwaith, yng nghoedwig sanctaidd Naimiṣāraṇya—talaith sancteiddiedig sydd bob amser yn annwyl i'r Arglwydd Viṣṇu sy'n gwylio'n ddi-gwsg—ymgynullodd ṛṣis mawr dan arweiniad Kulapati Śaunaka i berfformio aberth mawreddog a barodd fil o flynyddoedd, wedi'i gysegru i les ysbrydol a dyrchafiad pob byd.
+        <p class="translation-body font-normal sm:font-medium">
+          Unwaith, yng nghoedwig sanctaidd Naimiṣāraṇya—parth sancteiddiedig sydd bob amser yn annwyl i'r Arglwydd Viṣṇu sy'n gwylio'n ddi-gwsg—ymgynullodd ṛṣis mawr dan arweiniad Kulapati Śaunaka i berfformio aberth mawreddog a barodd fil o flynyddoedd, wedi'i gysegru i les ysbrydol a dyrchafiad pob byd.
         </p>
       </div>
 
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        te—hwy (yr ṛṣis); ekadā—un bore; tu—yna; munayaḥ—yr ṛṣis; prātaḥ—ar doriad y wawr; huta-huta-agnayaḥ—wedi cwblhau eu hoffrymau yn barchus i'r tanau aberthol sanctaidd; sat-kṛtam—wedi'i anrhydeddu'n gynnes ac yn barchus; sūtam—Śrīla Sūta Gosvāmī; āsīnam—wedi'i eistedd yn gyfforddus ar sedd anrhydedd uchel; papracchuḥ—holodd; idam—hyn; ādarāt—gyda pharch a gostyngeiddrwydd dwys.
+        <div class="verse-synonyms-body text-stone-700">
+          te—hwy (yr ṛṣis); ekadā—un bore; tu—yna; munayaḥ—yr ṛṣis; prātaḥ—ar doriad y wawr; huta-huta-agnayaḥ—wedi cwblhau eu hoffrymau yn barchus i'r tanau aberthol sanctaidd; sat-kṛtam—wedi'i anrhydeddu'n gynnes ac yn barchus; sūtam—Śrīla Sūta Gosvāmī; āsīnam—wedi'i eistedd yn gyfforddus ar sedd anrhydedd uchel; papracchuḥ—holodd; idam—hyn; ādarāt—gyda pharch a gostyngeiddrwydd dwys.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Un bore, wedi cwblhau eu hoffrymau yn barchus i'r tanau aberthol sanctaidd, cynigiodd yr ṛṣis sedd anrhydedd uchel i'r Śrīla Sūta Gosvāmī dysgedig ac, â chalon lawn o ostyngeiddrwydd a pharch, fe'i cyfarchasant ag edmygedd dwfn.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,20 +733,22 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        ṛṣayaḥ ūcuḥ—dywedodd yr ṛṣis anrhydeddus; tvayā—gennych chi; khalu—yn wir; purāṇāni—yr holl Purāṇas sanctaidd hynafol; sa-itihāsāni—ynghyd â'r epigau a'r hanesion dwyfol; ca—a; anagha—O un di-bechod a phur; ākhyātāni—wedi'u hegluro'n ffyddlon; api—hefyd; adhītāni—wedi'u hastudio a'u byw'n ddiwyd; dharma-śāstrāṇi—codau tragwyddol ymddygiad cyfiawn; yāni—pa rai; uta—ymhellach.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—dywedodd yr ṛṣis anrhydeddus; tvayā—gennych chi; khalu—yn wir; purāṇāni—yr holl Purāṇas sanctaidd hynafol; sa-itihāsāni—ynghyd â'r epigau a'r hanesion dwyfol; ca—a; anagha—O un di-bechod a phur; ākhyātāni—wedi'u hegluro'n ffyddlon; api—hefyd; adhītāni—wedi'u hastudio a'u byw'n ddiwyd; dharma-śāstrāṇi—codau tragwyddol ymddygiad cyfiawn; yāni—pa rai; uta—ymhellach.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Dywedodd yr ṛṣis: O Sūta di-bechod a pharchus, rydych wedi astudio, byw, ac egluro'n ffyddlon yr holl Purāṇas sanctaidd, yr epigau hynafol, a chodau tragwyddol Dharma.
+        <p class="translation-body font-normal sm:font-medium">
+          Dywedodd yr ṛṣis: O Sūta di-bechod a pharchus, rydych wedi astudio, wedi byw, ac egluro'n ffyddlon yr holl Purāṇas sanctaidd, yr epigau hynafol, a chodau tragwyddol Dharma.
         </p>
       </div>
 
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,20 +787,22 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        yāni—pa rai; veda-vidām—o'r rhai sy'n hyddysg yn y wybodaeth Vedic sanctaidd; śreṣṭhaḥ—y blaenaf; bhagavān—yr anrhydeddus; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—eraill; ca—a; munayaḥ—ṛṣis goleuedig; sūta—O Sūta; parāvara-vidaḥ—y rhai sy'n deall y byd gweladwy a'r Realiti ysbrydol uchaf; viduḥ—yn deall.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—pa rai; veda-vidām—o'r rhai sy'n hyddysg yn y wybodaeth Vedic sanctaidd; śreṣṭhaḥ—y blaenaf; bhagavān—yr anrhydeddus; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—eraill; ca—a; munayaḥ—ṛṣis goleuedig; sūta—O Sūta; parāvara-vidaḥ—y rhai sy'n deall y byd gweladwy a'r Realiti ysbrydol uchaf; viduḥ—yn deall.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Rydych yn gwbl hyddysg â phopeth a wyddys gan y blaenaf ymhlith gwylwyr Vedic, y Maharṣi Bādarāyaṇa Vyāsa anrhydeddus, yn ogystal â doethineb dwfn ṛṣis goleuedig eraill sy'n adnabod y byd gweladwy a'r Realiti ysbrydol uchaf.
+        <p class="translation-body font-normal sm:font-medium">
+          Rydych yn gwbl hyddysg â phopeth a wyddys gan y blaenaf ymhlith gweledyddion Vedic, y Maharṣi Bādarāyaṇa Vyāsa anrhydeddus, yn ogystal â doethineb dwfn ṛṣis goleuedig eraill sy'n adnabod y byd gweladwy a'r Realiti ysbrydol uchaf.
         </p>
       </div>
 
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +841,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        vettha—rydych chi'n gwybod; tvam—chi; saumya—O ṛṣi addfwyn a grasol; tat sarvam—yr holl wirioneddau dwys hynny; tattvataḥ—yn wir, yn eu hanfod ddyfnaf; tat-anugrahāt—trwy ras a bendithion eich athrawon; brūyuḥ—maent yn naturiol yn cyfrannu; snigdhasya—i un serchog, didwyll, a phur ei galon; śiṣyasya—disgybl; guravaḥ—athrawon ysbrydol cariadus; guhyam—gwireddu cyfrinachol a dirgel; api—hyd yn oed; uta—yn wir.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—rydych chi'n gwybod; tvam—chi; saumya—O ṛṣi addfwyn a grasol; tat sarvam—yr holl wirioneddau dwys hynny; tattvataḥ—yn wir, yn eu hanfod ddyfnaf; tat-anugrahāt—trwy ras a bendithion eich athrawon; brūyuḥ—maent yn naturiol yn cyfrannu; snigdhasya—i un serchog, didwyll, a phur ei galon; śiṣyasya—disgybl; guravaḥ—athrawon ysbrydol cariadus; guhyam—gwireddu cyfrinachol a dirgel; api—hyd yn oed; uta—yn wir.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O ṛṣi addfwyn a grasol, rydych yn wir yn gwybod hanfod ddyfnaf yr holl wirioneddau dwys hyn trwy fendithion eich athrawon. Oherwydd mae athrawon ysbrydol cariadus yn naturiol yn datgelu hyd yn oed eu gwireddu mwyaf gwarchodedig a chyfrinachol i ddisgybl ymroddedig a phur ei galon.
         </p>
       </div>
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,20 +895,22 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        tatra tatra—ym mhob un o'r ysgrythurau sanctaidd hynny; añjasā—yn glir ac yn derfynol; āyuṣman—O fendigedig â bywyd hir; bhavatā—gennych chi eich hun; yat—pa un; viniścitam—wedi'i ddarganfod yn sicr; puṁsām—i holl ddynolryw; ekāntataḥ—yr absoliwt, diamod; śreyaḥ—daioni ysbrydol goruchaf; tat—hynny; naḥ—i ni; śaṁsitum arhasi—dylech chi garedig ddatgelu.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—ym mhob un o'r ysgrythurau sanctaidd hynny; añjasā—yn glir ac yn derfynol; āyuṣman—O fendigedig â bywyd hir; bhavatā—gennych chi eich hun; yat—pa un; viniścitam—wedi'i ddarganfod yn sicr; puṁsām—i holl ddynolryw; ekāntataḥ—yr absoliwt, diamod; śreyaḥ—daioni ysbrydol goruchaf; tat—hynny; naḥ—i ni; śaṁsitum arhasi—dylech chi garedig ddatgelu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Felly, O un anrhydeddus a fendithiwyd â bywyd hir, gweddïwn yn ddiffuant y byddwch yn datgelu'n glir i ni yr hyn yr ydych wedi'i ddarganfod yn sicr fel y daioni eithafol, diamod (śreyas) i enaid dynolryw.
+        <p class="translation-body font-normal sm:font-medium">
+          Felly, O un anrhydeddus a fendithiwyd â bywyd hir, gweddïwn yn ddiffuant y byddwch yn datgelu'n glir i ni yr hyn yr ydych wedi'i ddarganfod yn sicr fel y daioni eithaf, diamod (śreyas) i enaid dynolryw.
         </p>
       </div>
 
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        prāyeṇa—yn bennaf; alpa-āyuṣaḥ—byr o ran oes; sabhya—O ṛṣi bonheddig; kalau—yn yr oes haearn hon o Kali; asmin—yn hwn; yuge—oes; janāḥ—pobl; mandāḥ—araf a di-uchelgais tuag at fywyd ysbrydol; sumanda-matayaḥ—wedi'u camarwain a'u drysu mewn deallusrwydd; manda-bhāgyāḥ—yn anffodus yn ysbrydol; hi—yn sicr; upadrutāḥ—yn cael eu poeni'n gyson gan bryderon ac aflonyddwch.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—yn bennaf; alpa-āyuṣaḥ—byr o ran oes; sabhya—O ṛṣi bonheddig; kalau—yn yr oes haearn hon o Kali; asmin—yn hwn; yuge—oes; janāḥ—pobl; mandāḥ—araf a di-uchelgais tuag at fywyd ysbrydol; sumanda-matayaḥ—wedi'u camarwain a'u drysu mewn deallusrwydd; manda-bhāgyāḥ—yn anffodus yn ysbrydol; hi—yn sicr; upadrutāḥ—yn cael eu poeni'n gyson gan bryderon ac aflonyddwch.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          O ṛṣi bonheddig, yn yr oes bresennol hon o Kali, dim ond bywyd byr sydd gan fodau dynol. Mae pobl yn naturiol aflonydd, yn araf tuag at fywyd ysbrydol, yn hawdd eu camarwain, yn anffodus, ac yn cael eu poeni'n gyson gan bryderon a thrallodion.
+        <p class="translation-body font-normal sm:font-medium">
+          O ṛṣi bonheddig, yn yr oes bresennol hon o Kali, wedi eu bendithio â bywyd byr yn unig fodau dynol. Mae pobl yn naturiol aflonydd, yn araf tuag at fywyd ysbrydol, yn hawdd eu camarwain, yn anffodus, ac yn cael eu poeni'n gyson gan bryderon a thrallodion.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,20 +1006,22 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        bhūrīṇi—di-rif; bhūri-karmāṇi—yn rhagnodi dyletswyddau amrywiol; śrotavyāni—i'w hastudio a'i glywed; vibhāgaśaḥ—trwy raniad systematig; ataḥ—felly; sādho—O ṛṣi rhinweddol a sanctaidd; atra—yn y dysgeidiaethau hyn; yat—pa un; sāram—yr hanfod pur; samuddhṛtya—yn tynnu allan; manīṣayā—trwy eich doethineb goleuedig; brūhi—sylwch; bhadrāya—er lles awspis; bhūtānām—o bob bod byw; yena—trwy ba un; ātmā—yr enaid; samprasīdati—yn dod yn gwbl dawel, llawen, a chyflawn.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—di-rif; bhūri-karmāṇi—yn rhagnodi dyletswyddau amrywiol; śrotavyāni—i'w hastudio a'i glywed; vibhāgaśaḥ—trwy raniad systematig; ataḥ—felly; sādho—O ṛṣi rhinweddol a sanctaidd; atra—yn y dysgeidiaethau hyn; yat—pa un; sāram—yr hanfod pur; samuddhṛtya—yn tynnu allan; manīṣayā—trwy eich doethineb goleuedig; brūhi—sylwch; bhadrāya—er lles awspis; bhūtānām—o bob bod byw; yena—trwy ba un; ātmā—yr enaid; samprasīdati—yn dod yn gwbl dawel, llawen, a chyflawn.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Mae'r ysgrythurau'n helaeth ac yn rhagnodi dyletswyddau amrywiol sy'n anodd eu deall a'u hymarfer. Felly, O enaid rhinweddol, tynnwch allan trwy eich doethineb goleuedig hanfod holl ddysgeidiaethau er lles awspis pob bod, fel y gall yr enaid ddod o hyd i heddwch a chyflawniad llwyr.
+        <p class="translation-body font-normal sm:font-medium">
+          Mae'r ysgrythurau'n helaeth ac yn rhagnodi dyletswyddau amrywiol sy'n anodd eu deall a'u hymarfer. Felly, O enaid rhinweddol, tynnwch allan trwy eich doethineb goleuedig hanfod holl ddysgeidiaethau er lles ffafriol pob bod, fel y gall yr enaid ddod o hyd i heddwch a chyflawniad llwyr.
         </p>
       </div>
 
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1060,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        sūta—O Sūta; jānāsi—rwyt ti'n gwybod; bhadram te—boed i bob bendith ffafriol fod arnat ti; bhagavān—yr Arglwydd Goruchaf; sātvatām patiḥ—Arglwydd ac amddiffynnydd y bhaktas; devakyām—yng nghroth mam Devakī; vasudevasya—o Vasudeva; jātaḥ—ymddangosodd; yasya—o bwy; cikīrṣayā—gyda'r pwrpas dwyfol i gyflawni.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—O Sūta; jānāsi—rwyt ti'n gwybod; bhadram te—boed i bob bendith ffafriol fod arnat ti; bhagavān—yr Arglwydd Goruchaf; sātvatām patiḥ—Arglwydd ac amddiffynnydd y bhaktas; devakyām—yng nghroth mam Devakī; vasudevasya—o Vasudeva; jātaḥ—ymddangosodd; yasya—o bwy; cikīrṣayā—gyda'r pwrpas dwyfol i gyflawni.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O Sūta, boed i bob bendith ffafriol fod arnat ti! Rwyt ti'n sicr yn gwybod y pwrpas dwyfol y daeth Bhagavān Śrī Kṛṣṇa, Arglwydd ac amddiffynnydd y bhaktas, i'r byd o Vasudeva yng nghroth mam Devakī.
         </p>
       </div>
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        tat—hynny; naḥ—i ni; śuśrūṣamāṇānām—sy'n awyddus iawn i wrando; arhasi—dylech chi; aṅga—O ṛṣi annwyl; anuvarṇitum—i ddisgrifio'n olynol; yasya—yr hwn; avatāraḥ—disgyniad dwyfol ac ymgnawdoliad; bhūtānām—o bob bod; kṣemāya—er amddiffyniad ysbrydol a ffyniant; ca—a; bhavāya—er dyrchafiad a rhyddhad; ca—hefyd.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—hynny; naḥ—i ni; śuśrūṣamāṇānām—sy'n awyddus iawn i wrando; arhasi—dylech chi; aṅga—O ṛṣi annwyl; anuvarṇitum—i ddisgrifio'n olynol; yasya—yr hwn; avatāraḥ—disgyniad dwyfol ac ymgnawdoliad; bhūtānām—o bob bod; kṣemāya—er amddiffyniad ysbrydol a ffyniant; ca—a; bhavāya—er dyrchafiad a rhyddhad; ca—hefyd.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Rydym yn awyddus iawn i glywed am hyn. Felly, ṛṣi annwyl, adroddwch i ni gogoniant Ei ddisgyniad dwyfol, sy'n digwydd yn unig er amddiffyniad, dyrchafiad ysbrydol, a rhyddhad eithaf pob bod byw.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        āpannaḥ—wedi syrthio i; saṁsṛtim—gefnder genedigaeth a marwolaeth; ghorām—ofnadwy ac arswydus; yat-nāma—Ei enw sanctaidd; vivaśaḥ—hyd yn oed yn ddiymadferth neu'n anfwriadol; gṛṇan—yn yngan neu'n canu; tataḥ—o hynny; sadyaḥ—ar unwaith; vimucyeta—yn cael ei ryddhau a'i waredu; yat—o bwy; bibheti—yn crynu mewn ofn; svayam—yn bersonol; bhayam—ofn ei hun.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—wedi syrthio i; saṁsṛtim—gefnder genedigaeth a marwolaeth; ghorām—ofnadwy ac arswydus; yat-nāma—Ei enw sanctaidd; vivaśaḥ—hyd yn oed yn ddiymadferth neu'n anfwriadol; gṛṇan—yn yngan neu'n canu; tataḥ—o hynny; sadyaḥ—ar unwaith; vimucyeta—yn cael ei ryddhau a'i waredu; yat—o bwy; bibheti—yn crynu mewn ofn; svayam—yn bersonol; bhayam—ofn ei hun.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mae enaid sydd wedi'i ddal yng nghefnfor arswydus genedigaeth a marwolaeth yn cael ei ryddhau ar unwaith os yw hyd yn oed yn ddiymadferth yn canu enw sanctaidd yr Arglwydd—oherwydd mae ofn ei hun yn crynu mewn ofn ohono.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        yat-pāda-saṁśrayāḥ—y rhai sydd wedi cymryd lloches gyflawn wrth Ei draed lotws; sūta—O Sūta; munayaḥ—bhaktas sanctaidd ac ṛṣis; praśama-ayanāḥ—yn aros mewn heddwch ysbrydol aruchel; sadyaḥ—ar unwaith; punanti—yn puro; upaspṛṣṭāḥ—yn syml trwy eu cyffyrddiad neu bresenoldeb sanctaidd; svardhunī-āpaḥ—dyfroedd sanctaidd yr afon nefol (Gaṅgā); anusevayā—dim ond ar ôl ymolchi a gwasanaeth parhaus.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—y rhai sydd wedi cymryd lloches gyflawn wrth Ei draed lotws; sūta—O Sūta; munayaḥ—bhaktas sanctaidd ac ṛṣis; praśama-ayanāḥ—yn aros mewn heddwch ysbrydol aruchel; sadyaḥ—ar unwaith; punanti—yn puro; upaspṛṣṭāḥ—yn syml trwy eu cyffyrddiad neu bresenoldeb sanctaidd; svardhunī-āpaḥ—dyfroedd sanctaidd yr afon nefol (Gaṅgā); anusevayā—dim ond ar ôl ymolchi a gwasanaeth parhaus.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O Sūta, mae bhaktas sanctaidd sydd wedi cymryd lloches gyflawn wrth draed lotws yr Arglwydd yn puro'r galon yr union foment y daw rhywun i'w presenoldeb, tra bod dyfroedd sanctaidd y Gaṅgā nefol yn puro dim ond ar ôl ymolchi a gwasanaeth hirfaith.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        kaḥ—pwy; vā—yn wir; bhagavataḥ—o'r Arglwydd Goruchaf; tasya—ohono Ef; puṇya-śloka-īḍya-karmaṇaḥ—y mae Ei weithredoedd dwyfol yn cael eu canmol mewn emynau sanctaidd gan bhaktas sanctaidd; śuddhi-kāmo—un sy'n hiraethu am burdeb ysbrydol; na śṛṇuyāt—fyddai byth yn blino clywed; yaśaḥ—yr enwogrwydd sancteiddiol; kali-mala-apaham—sy'n dileu holl amhureddau oes Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—pwy; vā—yn wir; bhagavataḥ—o'r Arglwydd Goruchaf; tasya—ohono Ef; puṇya-śloka-īḍya-karmaṇaḥ—y mae Ei weithredoedd dwyfol yn cael eu canmol mewn emynau sanctaidd gan bhaktas sanctaidd; śuddhi-kāmo—un sy'n hiraethu am burdeb ysbrydol; na śṛṇuyāt—fyddai byth yn blino clywed; yaśaḥ—yr enwogrwydd sancteiddiol; kali-mala-apaham—sy'n dileu holl amhureddau oes Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Pwy sydd wir yn hiraethu am burdeb ysbrydol fyddai byth yn blino clywed gogoniant sancteiddiol yr Arglwydd Goruchaf, y mae Ei weithredoedd yn cael eu dathlu gan yr eneidiau mwyaf sanctaidd a'i enw da sanctaidd yn golchi ymaith holl amhureddau oes Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,20 +1330,22 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        tasya—Ei; karmāṇi—gweithgareddau a phastimes dwyfol; udārāṇi—haelfrydig a bonheddig; parigītāni—wedi'u canu â chariad; sūribhiḥ—gan ddynion doeth goleuedig; brūhi—adroddwch, os gwelwch yn dda; naḥ—i ni; śraddadhānānām—sy'n gwrando â chalon ffyddlon ac ymroddedig; līlayā—trwy Ei ewyllys chwaraeon dwyfol; dadhataḥ—yn amlygu; kalāḥ—Ei avataras dwyfol a'i ffurfiau llawn.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Ei; karmāṇi—gweithgareddau a phastimes dwyfol; udārāṇi—haelfrydig a bonheddig; parigītāni—wedi'u canu â chariad; sūribhiḥ—gan ddynion doeth goleuedig; brūhi—adroddwch, os gwelwch yn dda; naḥ—i ni; śraddadhānānām—sy'n gwrando â chalon ffyddlon ac ymroddedig; līlayā—trwy Ei ewyllys chwaraeon dwyfol; dadhataḥ—yn amlygu; kalāḥ—Ei avataras dwyfol a'i ffurfiau llawn.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Mae Ei weithredoedd bonheddig a haelfrydig yn cael eu canu byth â chariad gan ddynion doeth goleuedig. Adroddwch nhw i ni, sy'n gwrando â chalon ffyddlon a derbyniol, gan ddisgrifio sut mae'r Arglwydd yn amlygu Ei avataras dwyfol.
+        <p class="translation-body font-normal sm:font-medium">
+          Mae Ei weithredoedd bonheddig a haelfrydig yn cael eu canu byth â chariad gan dgweledyddion goleuedig. Adroddwch nhw i ni, sy'n gwrando â chalon ffyddlon a derbynfawr, gan ddisgrifio sut mae'r Arglwydd yn amlygu Ei avataras dwyfol.
         </p>
       </div>
 
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,20 +1384,22 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        atha—yn awr; ākhyāhi—adroddwch; hareḥ—o'r Arglwydd Śrī Hari; dhīman—O ṛṣi doeth a deallus; avatāra-kathāḥ—hanesion yr avataras trawsfynol; śubhāḥ—holl-ffafriol; līlāḥ—y pastimes dwyfol; vidadhataḥ—yn perfformio; svairam—yn ôl Ei ewyllys annibynnol oruchaf; īśvarasya—o'r Sofran Goruchaf; ātma-māyayā—trwy Ei bŵer ysbrydol a dwyfol Ei Hun.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—yn awr; ākhyāhi—adroddwch; hareḥ—o'r Arglwydd Śrī Hari; dhīman—O ṛṣi doeth a deallus; avatāra-kathāḥ—hanesion yr avataras trawsfynol; śubhāḥ—holl-ffafriol; līlāḥ—y pastimes dwyfol; vidadhataḥ—yn perfformio; svairam—yn ôl Ei ewyllys annibynnol oruchaf; īśvarasya—o'r Sofran Goruchaf; ātma-māyayā—trwy Ei bŵer ysbrydol a dwyfol Ei Hun.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Felly, O ṛṣi doeth, adroddwch i ni bastimes holl-ffafriol ymgnawdoliadau trawsfynol yr Arglwydd Śrī Hari, trwy ba rai y mae'r Arglwydd Goruchaf yn perfformio Ei chwarae dwyfol trwy Ei bŵer ysbrydol Ei Hun.
+        <p class="translation-body font-normal sm:font-medium">
+          Felly, O ṛṣi doeth, adroddwch i ni bastimes holl-ffafriol ymgnawdoliadau uwch-fydol yr Arglwydd Śrī Hari, trwy ba rai y mae'r Arglwydd Goruchaf yn perfformio Ei chwarae dwyfol trwy Ei bŵer ysbrydol Ei Hun.
         </p>
       </div>
 
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,20 +1438,22 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        vayam—ni; tu—yn wir; na vitṛpyāmaḥ—ni allwn byth deimlo'n ddigonol; uttama-śloka-vikrame—wrth glywed pastimes arwrol a rhyfeddol yr Arglwydd a ganmolir gan emynau dwyfol dethol; yat—sydd; śṛṇvatām—i'r rhai sy'n gwrando'n barhaus; rasa-jñānām—sy'n gwerthfawrogi neithdar ysbrydol; svādu svādu—yn blasu'n felysach ac yn felysach; pade pade—ar bob cam dilynol.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—ni; tu—yn wir; na vitṛpyāmaḥ—ni allwn byth deimlo'n ddigonol; uttama-śloka-vikrame—wrth glywed pastimes arwrol a rhyfeddol yr Arglwydd a ganmolir gan emynau dwyfol dethol; yat—sydd; śṛṇvatām—i'r rhai sy'n gwrando'n barhaus; rasa-jñānām—sy'n gwerthfawrogi neithdar ysbrydol; svādu svādu—yn blasu'n felysach ac yn felysach; pade pade—ar bob cam dilynol.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Ni allwn byth deimlo'n ddigonol wrth wrando ar bastimes aruchel, rhyfeddol yr Arglwydd, sy'n cael Ei ogoneddu gan yr emynau dwyfol uchaf. I'r rhai sydd â chwant am neithdar ysbrydol, mae pob gair yn blasu'n felysach ac yn fwy ffres ar bob cam!
+        <p class="translation-body font-normal sm:font-medium">
+          Ni allwn byth gael digon wrth wrando ar bastimes aruchel, rhyfeddol yr Arglwydd, sy'n cael Ei ogoneddu gan yr emynau dwyfol uchaf. I'r rhai sydd â chwant am neithdar ysbrydol, mae pob gair yn blasu'n felysach ac yn fwy ffres ar bob cam!
         </p>
       </div>
 
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        kṛtavān—perfformiodd; atha—yna; karmāṇi—gweithredoedd; saha rāmeṇa—ynghyd â'r Arglwydd Balarāma; keśavaḥ—yr Arglwydd Keśava (Śrī Kṛṣṇa); ati-martyāni—yn rhagori ar bob gallu marwol; bhagavān—yr Arglwydd Goruchaf; gūḍhaḥ—yn cuddio Ei ddwyfoldeb; kapaṭa-mānuṣaḥ—wedi'i guddio mewn ffurf debyg i ddyn.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—perfformiodd; atha—yna; karmāṇi—gweithredoedd; saha rāmeṇa—ynghyd â'r Arglwydd Balarāma; keśavaḥ—yr Arglwydd Keśava (Śrī Kṛṣṇa); ati-martyāni—yn rhagori ar bob gallu marwol; bhagavān—yr Arglwydd Goruchaf; gūḍhaḥ—yn cuddio Ei ddwyfoldeb; kapaṭa-mānuṣaḥ—wedi'i guddio mewn ffurf debyg i ddyn.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Gan guddio Ei ddwyfoldeb goruchaf a symud yn ein plith wedi'i guddio fel bod dynol, perfformiodd yr Arglwydd Keśava, ynghyd â'r Arglwydd Balarāma, weithredoedd gwyrthiol a oedd ymhell y tu hwnt i holl bwerau marwol.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,20 +1546,22 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        kalim—oes Kali; āgatam—wedi cyrraedd; ājñāya—gan wybod yn dda; kṣetre—yn y cysegr sanctaidd hwn; asmin—yn hwn; vaiṣṇave—sanctaidd i'r Arglwydd Viṣṇu; vayam—ni; āsīnāḥ—wedi eistedd gyda'n gilydd; dīrgha-satreṇa—yn y seremoni aberthol estynedig hon; kathāyām—mewn trafodaethau am y pastimes dwyfol; sa-kṣaṇāḥ—wedi'u bendithio â'r hamdden a'r cyfle euraidd; hareḥ—o'r Arglwydd Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—oes Kali; āgatam—wedi cyrraedd; ājñāya—gan wybod yn dda; kṣetre—yn y cysegr sanctaidd hwn; asmin—yn hwn; vaiṣṇave—sanctaidd i'r Arglwydd Viṣṇu; vayam—ni; āsīnāḥ—wedi eistedd gyda'n gilydd; dīrgha-satreṇa—yn y seremoni aberthol estynedig hon; kathāyām—mewn trafodaethau am y pastimes dwyfol; sa-kṣaṇāḥ—wedi'u bendithio â'r hamdden a'r cyfle euraidd; hareḥ—o'r Arglwydd Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
-          Gan wybod bod oes dywyll Kali wedi cyrraedd, rydym wedi ymgynnull yma yn y cysegr sanctaidd hwn o'r Arglwydd Viṣṇu ar gyfer yr aberth estynedig hwn, gan ystyried ein hunain yn fendigedig â'r amser gwerthfawr hwn i ymgolli ein calonnau yng ngogoniant dwyfol Śrī Hari.
+        <p class="translation-body font-normal sm:font-medium">
+          Gan wybod bod oes dywyll Kali wedi cyrraedd, rydym wedi ymgynnull yma yn y cysegr hwn o'r Arglwydd Viṣṇu ar gyfer yr aberth estynedig hwn, gan ystyried ein hunain yn fendigedig â'r amser gwerthfawr hwn i ymgolli ein calonnau yng ngogoniant dwyfol Śrī Hari.
         </p>
       </div>
 
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        tvam—ti; naḥ—i ni; sandarśitaḥ—wedi'i ddwyn i'n golwg; dhātrā—gan Ragluniaeth ddwyfol; dustaram—anodd iawn i'w groesi; nistitīrṣatām—yn dymuno goresgyn; kalim—oes Kali; sattva-haram—sy'n dwyn oddi ar ddynolryw ei ddaioni, ei rinwedd, a'i olau ysbrydol; puṁsām—o ddynolryw; karṇa-dhāraḥ—llywiwr / capten medrus; iva—fel; arṇavam—y cefnfor helaeth a pheryglus.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—ti; naḥ—i ni; sandarśitaḥ—wedi'i ddwyn i'n golwg; dhātrā—gan Ragluniaeth ddwyfol; dustaram—anodd iawn i'w groesi; nistitīrṣatām—yn dymuno goresgyn; kalim—oes Kali; sattva-haram—sy'n dwyn oddi ar ddynolryw ei ddaioni, ei rinwedd, a'i olau ysbrydol; puṁsām—o ddynolryw; karṇa-dhāraḥ—llywiwr / capten medrus; iva—fel; arṇavam—y cefnfor helaeth a pheryglus.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Credwn fod Rhagluniaeth wedi dy ddwyn di atom fel llywiwr medrus i arwain y rhai ohonom sy'n hiraethu i groesi cefnfor peryglus, cythryblus Kali, oes sy'n dwyn oddi ar ddynolryw ei ddaioni, ei rinwedd, a'i olau ysbrydol.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ystyron Geiriau:
         </span>
-        brūhi—dywedwch wrthym; yoga-īśvare—pan fydd Meistr Goruchaf pob yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—amddiffynnydd doethineb a duwioldeb dwyfol; dharma-varmaṇi—tarian ddwyfol Dharma; svām kāṣṭhām—i'w drigfan dragwyddol Ei Hun; adhunā—yn awr; apete—wedi ymadael; dharmaḥ—cyfiawnder a Dharma; kam—pwy; śaraṇam—loches; gataḥ—wedi mynd.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—dywedwch wrthym; yoga-īśvare—pan fydd Meistr Goruchaf pob yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—amddiffynnydd doethineb a duwioldeb dwyfol; dharma-varmaṇi—tarian ddwyfol Dharma; svām kāṣṭhām—i'w drigfan dragwyddol Ei Hun; adhunā—yn awr; apete—wedi ymadael; dharmaḥ—cyfiawnder a Dharma; kam—pwy; śaraṇam—loches; gataḥ—wedi mynd.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Cyfieithiad:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Dywedwch wrthym, O ddoeth: yn awr bod Śrī Kṛṣṇa, Meistr Goruchaf pob yoga a tharian ddwyfol Dharma, wedi dychwelyd i'w drigfan dragwyddol Ei Hun, i loches pwy y mae egwyddorion Dharma wedi cymryd lloches yn awr?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_cy.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Pennod Nesaf</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

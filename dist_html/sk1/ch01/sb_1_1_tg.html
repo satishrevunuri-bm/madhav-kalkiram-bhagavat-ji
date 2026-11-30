@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,34 +173,53 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Канто 1 · Офариниш (Адхикара-лила)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Канто 1 · Офариниш
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Боби 1 · 23 Шлока
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Боби 1: Саволҳои ришиҳо
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Саволҳои ришиҳо
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Шарҳи боб</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
-        Дар ҷангали муқаддас ва трансценденталии Наимишаранйа (Naimiṣāraṇya), ришиҳои (ṛṣi) муҳтарам бо сарварии Кулапати Шаунака (Śaunaka) қурбонии ҳазорсоларо барои некӯаҳволии умумӣ иҷро мекунанд. Онҳо Шрила Сута Госвамиро (Śrīla Sūta Gosvāmī) бо эҳтироми амиқ истиқбол карда, шаш саволи бунёдии фалсафӣ дар бораи сарнавишти ниҳоии инсоният, моҳияти ҳамаи китобҳои муқаддаси ошкоршуда, ҳадафи олии зуҳури трансценденталии Бхагаван Шри Кришна (Bhagavān Śrī Kṛṣṇa) ва паноҳгоҳи абадии Дхарма (Dharma) пас аз бозгашти Парвардигор ба олами олии Худ пешниҳод мекунанд.
+      <p class="overview-text">
+        Дар ҷангали муқаддас ва фаротарӣ Наимишаранйа (Naimiṣāraṇya), ришиҳои (ṛṣi) муҳтарам бо сарварии Кулапати Шаунака (Śaunaka) қурбонии ҳазорсоларо барои некӯаҳволии умумӣ иҷро мекунанд. Онҳо Шрила Сута Госвамиро (Śrīla Sūta Gosvāmī) бо эҳтироми амиқ истиқбол карда, шаш саволи бунёдии фалсафӣ дар бораи сарнавишти ниҳоии инсоният, моҳияти ҳамаи китобҳои муқаддаси ошкоршуда, ҳадафи олии зуҳури фаротарӣ Бхагаван Шри Кришна (Bhagavān Śrī Kṛṣṇa) ва паноҳгоҳи абадии Дхарма (Dharma) пас аз бозгашти Парвардигор ба олами олии Худ пешниҳод мекунанд.
       </p>
     </div>
   </header>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        om—Эй Мутлақи Олӣ; namaḥ—саҷдаҳои эҳтиромона ва таслими хоксорона; bhagavate—ба Бҳагаван (Bhagavān), Парвардигори Олии пурмуҳаббат; vāsudevāya—ба Шри Васудева (Vāsudeva) (Шри Кришна, Рӯҳи сокини тамоми офариниш); janma-ādi—офариниш, нигоҳдорӣ ва парокандагӣ; asya—ин коиноти кайҳонӣ; yataḥ—аз кӣ; anvayāt—мустақиман (ҳамчун манбаи бошуурона); itarataḥ—ғайримустақим (тавассути принсипҳои кайҳонӣ); ca—ва; artheṣu—дар тамоми воқеияти зоҳиршуда; abhijñaḥ—ҳамеша донои мутлақ ва огоҳ; svarāṭ—комилан худ-дурахшон ва мустақил; tene—ошкор кард; brahma—ҳикмати муқаддаси Ведӣ; hṛdā—тавассути дил; yaḥ—кӣ; ādi-kavaye—ба Браҳма (Brahmā); muhyanti—ошуфтаанд; yat—дар бораи кӣ; sūrayaḥ—биноёни бузург ва мавҷудоти осмонӣ; tejaḥ-vāri-mṛdām—аз оташ (нур), об ва замин; yathā—чунон ки; vinimayaḥ—ҳамдигарро пӯшонидан ва иллюзия (масалан, сароб дар болои регҳои биёбон, ё фарши булӯри сайқалёфта, ки бо об иштибоҳ мешавад); yatra—ки дар он; tri-sargaḥ—офариниши сегонаи кайҳонии ҳолатҳои моддӣ; amṛṣā—воқеӣ менамояд, гарчанде ки муваққатӣ аст; dhāmnā—бо маскани мутаолӣ ва ҷалоли илоҳии Ӯ; svena—худи Ӯ; sadā—абадӣ; nirasta-kuhakam—ҳамеша ҳама гуна иллюзияро аз байн мебарад; satyam param—Ҳақиқати Олӣ (Соқсот Парабраҳма (Sākṣāt Parabrahma)); dhīmahi—мо мулоҳиза меронем.
+        <div class="verse-synonyms-body text-stone-700">
+          om—Эй Мутлақи Олӣ; namaḥ—саҷдаҳои эҳтиромона ва таслими хоксорона; bhagavate—ба Бҳагаван (Bhagavān), Парвардигори Олии пурмуҳаббат; vāsudevāya—ба Шри Васудева (Vāsudeva) (Шри Кришна, Рӯҳи сокини тамоми офариниш); janma-ādi—офариниш, нигоҳдорӣ ва парокандагӣ; asya—ин коиноти кайҳонӣ; yataḥ—аз кӣ; anvayāt—мустақиман (ҳамчун манбаи бошуурона); itarataḥ—ғайримустақим (тавассути принсипҳои кайҳонӣ); ca—ва; artheṣu—дар тамоми воқеияти зоҳиршуда; abhijñaḥ—ҳамеша донои мутлақ ва огоҳ; svarāṭ—комилан худ-дурахшон ва мустақил; tene—ошкор кард; brahma—ҳикмати муқаддаси Ведӣ; hṛdā—тавассути дил; yaḥ—кӣ; ādi-kavaye—ба Браҳма (Brahmā); muhyanti—ошуфтаанд; yat—дар бораи кӣ; sūrayaḥ—биноёни бузург ва мавҷудоти осмонӣ; tejaḥ-vāri-mṛdām—аз оташ (нур), об ва замин; yathā—чунон ки; vinimayaḥ—ҳамдигарро пӯшонидан ва иллюзия (масалан, сароб дар болои регҳои биёбон, ё фарши булӯри сайқалёфта, ки бо об иштибоҳ мешавад); yatra—ки дар он; tri-sargaḥ—офариниши сегонаи кайҳонии ҳолатҳои моддӣ; amṛṣā—воқеӣ менамояд, гарчанде ки муваққатӣ аст; dhāmnā—бо маскани мутаолӣ ва ҷалоли илоҳии Ӯ; svena—худи Ӯ; sadā—абадӣ; nirasta-kuhakam—ҳамеша ҳама гуна иллюзияро аз байн мебарад; satyam param—Ҳақиқати Олӣ (Соқсот Парабраҳма (Sākṣāt Parabrahma)); dhīmahi—мо мулоҳиза меронем.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
-          Ом. Бо эҳтиром ва садоқати амиқ, мо арзи эҳтироми хоксоронаи худро ба Бҳагаван Шри Васудева ба ҷо меорем. Мо ба он Ҳақиқати Олии Мутаол мулоҳиза меронем — манбаи азалӣ, ки аз Ӯ офариниш, нигоҳдорӣ ва парокандагии ин коиноти зоҳиршуда сарчашма мегирад. Ӯ мустақиман ва ғайримустақим аз ҳама чизе, ки вуҷуд дорад, огоҳ аст, ҳамеша худ-дурахшон ва комилан мустақил аст. Ин Ӯст, ки тавассути дил ҳикмати муқаддаси Ведиро ба Браҳма ошкор кард — сирре, ки ҳатто биноёни хирадмандтарин ва мавҷудоти осмониро ошуфта месозад. Чунон ки нур, об ва замин боиси иллюзияҳои мутақобил мегарданд — масалан, сароби об, ки дар болои регҳои биёбон медурахшад, ё фарши булӯри сайқалёфта, ки бо об иштибоҳ мешавад — ин офариниши сегонаи моддӣ низ танҳо бо ҳузури илоҳӣ ва воқеияти Ӯ ҳақиқӣ менамояд. Дар маскани мутаолии худ-дурахшони Ӯ абадӣ қарор гирифта, ҳамеша ҳама гуна иллюзияи кайҳониро аз байн мебарад — ба он Ҳақиқати Олӣ), мо мулоҳиза меронем.
+        <p class="translation-body font-normal sm:font-medium">
+          Ом. Бо эҳтиром ва садоқати амиқ, мо арзи эҳтироми хоксоронаи худро ба Бҳагаван Шри Васудева ба ҷо меорем. Мо ба он Ҳақиқати Олии Мутаол мулоҳиза меронем — манбаи азалӣ, ки аз Ӯ офариниш, нигоҳдорӣ ва парокандагии ин коиноти зоҳиршуда сарчашма мегирад. Ӯ мустақиман ва ғайримустақим аз ҳама чизе, ки вуҷуд дорад, огоҳ аст, ҳамеша худ-дурахшон ва комилан мустақил аст. Ин Ӯст, ки тавассути дил ҳикмати муқаддаси Ведиро ба Браҳма ошкор кард — сирре, ки ҳатто биноёни хирадмандтарин ва мавҷудоти осмониро ошуфта месозад. Чунон ки нур, об ва замин боиси иллюзияҳои мутақобил мегарданд — масалан, сароби об, ки дар болои регҳои биёбон медурахшад, ё фарши булӯри сайқалёфта, ки бо об иштибоҳ мешавад — ин офариниши сегонаи моддӣ низ танҳо бо ҳузури илоҳӣ ва воқеияти Ӯ ҳақиқӣ менамояд. Дар маскани мутаолии худ-дурахшони Ӯ абадӣ қарор гирифта, ҳамеша ҳама гуна иллюзияи кайҳониро аз байн мебарад — ба он Ҳақиқати Олӣ, мо мулоҳиза меронем.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,19 +515,21 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        дхармаҳ—дхармаи рӯҳонии пок; проҷҷҳита—комилан радшуда ва партофташуда; кайтаваҳ—бо фиреб, шӯҳрати дунявӣ ё хоҳиши озодӣ ангезашуда; атра—дар ин ҷо (дар ин китоби муқаддас); парамаҳ—олӣ ва беолоиш; нирмацаранам—аз онҳое, ки комилан аз ҳасад холӣ ҳастанд; сатам—аз ҷонҳои наҷиб ва покдил; ведям—фаҳмо ва донисташаванда; ваставам—воқеӣ ва абадӣ; атра—дар ин ҷо; васту—Моддаи Олӣ; шивадам—бахшандаи некӯаҳволии олӣ ва файз; тапа-трая-унмуланам—решакан кардани сегонаи бадбахтиҳои мавҷудият; шримад-бхагавате—дар Шримад Бхагавата Махапуранаи (Śrīmad Bhāgavata Mahāpurāṇa) пурҷалол; маха-муни-крите—аз ҷониби Маҳарши Ведавясаи (Maharṣi Vedavyāsa) муҳтарам тартиб дода шудааст; ким ва—чӣ зарурат аст; парайҳ—бо дигар китобҳои муқаддас; ишвараҳ—Парвардигори Олӣ; садяҳ—якбора; ҳриди—дар дохили дил; аварудҳяте—бо муҳаббат баста ва дарк мешавад; атра—дар ин ҷо; критибҳиҳ—аз ҷониби ҷонҳои парҳезгор ва содиқ; шушрушубҳиҳ—аз ҷониби онҳое, ки бо эҳтиром шуниданро мехоҳанд; тат-кшанат—ҳамон лаҳза.
+        <div class="verse-synonyms-body text-stone-700">
+          дхармаҳ—дхармаи рӯҳонии пок; проҷҷҳита—комилан радшуда ва партофташуда; кайтаваҳ—бо фиреб, шӯҳрати дунявӣ ё хоҳиши озодӣ ангезашуда; атра—дар ин ҷо (дар ин китоби муқаддас); парамаҳ—олӣ ва беолоиш; нирмацаранам—аз онҳое, ки комилан аз ҳасад холӣ ҳастанд; сатам—аз ҷонҳои наҷиб ва покдил; ведям—фаҳмо ва донисташаванда; ваставам—воқеӣ ва абадӣ; атра—дар ин ҷо; васту—Моддаи Олӣ; шивадам—бахшандаи некӯаҳволии олӣ ва файз; тапа-трая-унмуланам—решакан кардани сегонаи бадбахтиҳои мавҷудият; шримад-бхагавате—дар Шримад Бхагавата Махапуранаи (Śrīmad Bhāgavata Mahāpurāṇa) пурҷалол; маха-муни-крите—аз ҷониби Маҳарши Ведавясаи (Maharṣi Vedavyāsa) муҳтарам тартиб дода шудааст; ким ва—чӣ зарурат аст; парайҳ—бо дигар китобҳои муқаддас; ишвараҳ—Парвардигори Олӣ; садяҳ—якбора; ҳриди—дар дохили дил; аварудҳяте—бо муҳаббат баста ва дарк мешавад; атра—дар ин ҷо; критибҳиҳ—аз ҷониби ҷонҳои парҳезгор ва содиқ; шушрушубҳиҳ—аз ҷониби онҳое, ки бо эҳтиром шуниданро мехоҳанд; тат-кшанат—ҳамон лаҳза.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ин Шримад-Бхагаватам (Śrīmad-Bhāgavatam) пурҷалол, ки ҳама гуна ангезаҳои худхоҳона, фиребанда ва мукофотталабро комилан рад мекунад, Дхармаи олии рӯҳонии беайбро эълон медорад. Ин ҳақиқати абадӣ барои ҷонҳои покдил ва муқаддас, ки комилан аз ҳасад озоданд, пешбинӣ шудааст. Дар ин ҷо Ҳақиқати ниҳоӣ ошкор мегардад, ки некӯаҳволии мутлақро мебахшад ва сегонаи бадбахтиҳои мавҷудияти моддиро ба таври доимӣ решакан мекунад. Аз ҷониби Маҳарши Ведавясаи муҳтарам дар авҷи дарки рӯҳонии ӯ тартиб дода шудааст, чӣ зарурат ба дигар китоби муқаддас ҳаст? Ҳамон лаҳзае, ки як ҷони самимӣ ин паёми илоҳиро бо эҳтироми пурмуҳаббат мешунавад, Парвардигори Олӣ дар дохили дил бо меҳрубонӣ баста ва дарк мешавад.
         </p>
       </div>
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        нигама-калпа-тароҳ—аз дарахти орзуи тамоми ҳикмати Ведӣ; галитам пхалам—меваи комилан пухта ва ширин; шука-мухат—аз лабони муқаддаси ришии озодшуда Шри Шукадева (Śrī Śukadeva); амрита-драва-самйутам—бо моеъи нектарии бефаноӣ ва муҳаббати илоҳӣ сершуда; пибата—чуқур бинӯшед ва лаззат баред; бхагаватам—амброзияи Бхагаватам (Bhāgavatam); расам—моҳияти эҳсоси рӯҳонӣ; алайам—то озодӣ, ё беист; муҳуҳ—боз ва боз; аҳо—Эй!; расикаҳ—шиносони нектари илоҳӣ; бҳуви—дар ин замин; бҳавукаҳ—ҷонҳои андешаманд ва содиқ.
+        <div class="verse-synonyms-body text-stone-700">
+          нигама-калпа-тароҳ—аз дарахти орзуи тамоми ҳикмати Ведӣ; галитам пхалам—меваи комилан пухта ва ширин; шука-мухат—аз лабони муқаддаси ришии озодшуда Шри Шукадева (Śrī Śukadeva); амрита-драва-самйутам—бо моеъи нектарии бефаноӣ ва муҳаббати илоҳӣ сершуда; пибата—чуқур бинӯшед ва лаззат баред; бхагаватам—амброзияи Бхагаватам (Bhāgavatam); расам—моҳияти эҳсоси рӯҳонӣ; алайам—то озодӣ, ё беист; муҳуҳ—боз ва боз; аҳо—Эй!; расикаҳ—шиносони нектари илоҳӣ; бҳуви—дар ин замин; бҳавукаҳ—ҷонҳои андешаманд ва содиқ.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
-          Эй шиносони нектари илоҳӣ, эй ҷонҳои андешаманд ва содиқ дар рӯи замин, аз амброзияи ширини Шримад-Бхагаватам чуқур ва беист бинӯшед! Ин меваи комилан пухтаест, ки аз дарахти орзубахши Ведаҳо афтодааст. Аз лабони муқаддаси ришии бузург Шри Шукадева ҷорӣ шуда, он бо ширинии трансценденталии боз ҳам бузургтар пур шудааст, ки аз эликсири ҷовидонаи муҳаббати пок ба Бхагаван лабрез аст.
+        <p class="translation-body font-normal sm:font-medium">
+          Эй шиносони нектари илоҳӣ, эй ҷонҳои андешаманд ва содиқ дар рӯи замин, аз амброзияи ширини Шримад-Бхагаватам чуқур ва беист бинӯшед! Ин меваи комилан пухтаест, ки аз дарахти орзубахши Ведаҳо афтодааст. Аз лабони муқаддаси ришии бузург Шри Шукадева ҷорӣ шуда, он бо ширинии фаротарӣ боз ҳам бузургтар пур шудааст, ки аз эликсири ҷовидонаи муҳаббати пок ба Бхагаван лабрез аст.
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        наимише—дар ҷангали муқаддаси Наимишаранйа; анимиша-кшетре—дар он сарзамини муқаддас, ки ҳамеша ба Парвардигор Вишнуи (Viṣṇu) бедор дӯстдошта аст; ришаяҳ—ришиҳои муҳтарам; шаунака-адайаҳ—сарварии Кулапати Шаунака (Kulapati Śaunaka); сатрам—маросими бузурги қурбонӣ; сваргая локая—барои некӯаҳволии рӯҳонӣ ва баланд бардоштани ҳамаи оламҳо; сахасра-самам—ҳазор сол давом кардан; асата—ба ӯҳда гирифт ва иҷро кард.
+        <div class="verse-synonyms-body text-stone-700">
+          наимише—дар ҷангали муқаддаси Наимишаранйа; анимиша-кшетре—дар он сарзамини муқаддас, ки ҳамеша ба Парвардигор Вишнуи (Viṣṇu) бедор дӯстдошта аст; ришаяҳ—ришиҳои муҳтарам; шаунака-адайаҳ—сарварии Кулапати Шаунака (Kulapati Śaunaka); сатрам—маросими бузурги қурбонӣ; сваргая локая—барои некӯаҳволии рӯҳонӣ ва баланд бардоштани ҳамаи оламҳо; сахасра-самам—ҳазор сол давом кардан; асата—ба ӯҳда гирифт ва иҷро кард.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Як бор, дар ҷангали муқаддаси Наимишаранйа — сарзамине, ки ҳамеша ба Парвардигор Вишнуи бедор дӯстдошта аст — ришиҳои бузург бо сарварии Кулапати Шаунака ҷамъ омаданд, то як қурбонии бузургро, ки ҳазор сол давом мекард, бахшида ба некӯаҳволии рӯҳонӣ ва баланд бардоштани ҳамаи оламҳо иҷро кунанд.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        те—онҳо (ришиҳо); екада—як субҳ; ту—пас; мунаяҳ—ришиҳо (muni); пратаҳ—дар субҳ; ҳута-ҳута-агнаяҳ—пас аз эҳтиромона анҷом додани қурбониҳои худ ба оташҳои муқаддаси қурбонӣ; сат-критам—гарм ва эҳтиромона қадр карда шуд; сутам—Шрила Сута Госвами; асинам—бароҳат дар курсии баланди шараф нишаста; папрачҳуҳ—пурсиданд; идам—ин; адарат—бо эҳтироми амиқ ва фурӯтанӣ.
+        <div class="verse-synonyms-body text-stone-700">
+          те—онҳо (ришиҳо); екада—як субҳ; ту—пас; мунаяҳ—ришиҳо (muni); пратаҳ—дар субҳ; ҳута-ҳута-агнаяҳ—пас аз эҳтиромона анҷом додани қурбониҳои худ ба оташҳои муқаддаси қурбонӣ; сат-критам—гарм ва эҳтиромона қадр карда шуд; сутам—Шрила Сута Госвами; асинам—бароҳат дар курсии баланди шараф нишаста; папрачҳуҳ—пурсиданд; идам—ин; адарат—бо эҳтироми амиқ ва фурӯтанӣ.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Як субҳ, пас аз эҳтиромона анҷом додани қурбониҳои худ ба оташҳои муқаддаси қурбонӣ, ришиҳо ба Шрила Сута Госвами курсии баланди шараф пешниҳод карданд ва бо дилҳои пур аз фурӯтанӣ ва эҳтиром, бо эҳтироми амиқ ба ӯ муроҷиат карданд.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        ришаяҳ учуҳ—ришиҳои муҳтарам гуфтанд; твая—аз ҷониби шумо; халу—дар ҳақиқат; пуранани—ҳамаи Пуранаҳои (Purāṇa) қадимаи муқаддас; са-итиҳасани—дар баробари достонҳо ва таърихҳои илоҳӣ; ча—ва; анагҳа—Эй бегуноҳ ва пок; акхятани—содиқона шарҳ дода шудаанд; апи—инчунин; адҳитани—боғайратона омӯхта ва зиндагӣ карда шудаанд; дхарма-шастрани—қонунҳои абадии рафтори одилона; яни—ки; ута—ғайр аз ин.
+        <div class="verse-synonyms-body text-stone-700">
+          ришаяҳ учуҳ—ришиҳои муҳтарам гуфтанд; твая—аз ҷониби шумо; халу—дар ҳақиқат; пуранани—ҳамаи Пуранаҳои (Purāṇa) қадимаи муқаддас; са-итиҳасани—дар баробари достонҳо ва таърихҳои илоҳӣ; ча—ва; анагҳа—Эй бегуноҳ ва пок; акхятани—содиқона шарҳ дода шудаанд; апи—инчунин; адҳитани—боғайратона омӯхта ва зиндагӣ карда шудаанд; дхарма-шастрани—қонунҳои абадии рафтори одилона; яни—ки; ута—ғайр аз ин.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ришиҳо гуфтанд: Эй Сутаи (Sūta) бегуноҳ ва муҳтарам, шумо ҳамаи Пуранаҳои муқаддас, достонҳои қадимӣ ва қонунҳои абадии Дхармаро содиқона омӯхта, зиндагӣ карда ва шарҳ додаед.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        яни—ки; веда-видам—аз онҳое, ки дар дониши муқаддаси Ведӣ моҳиранд; шрештҳаҳ—пешво; бхагаван—муҳтарам; бадараянаҳ—Маҳарши Ведавяса; анйе—дигарон; ча—ва; мунаяҳ—ришиҳои равшанфикр; сута—Эй Сута; паравара-видаҳ—онҳое, ки ҳам ҷаҳони намоён ва ҳам Ҳақиқати олии рӯҳониро дарк мекунанд; видуҳ—мефаҳманд.
+        <div class="verse-synonyms-body text-stone-700">
+          яни—ки; веда-видам—аз онҳое, ки дар дониши муқаддаси Ведӣ моҳиранд; шрештҳаҳ—пешво; бхагаван—муҳтарам; бадараянаҳ—Маҳарши Ведавяса; анйе—дигарон; ча—ва; мунаяҳ—ришиҳои равшанфикр; сута—Эй Сута; паравара-видаҳ—онҳое, ки ҳам ҷаҳони намоён ва ҳам Ҳақиқати олии рӯҳониро дарк мекунанд; видуҳ—мефаҳманд.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Шумо бо ҳама чизҳое, ки аз ҷониби пешвоёни биноёни Ведӣ, Маҳарши Бадараяна Вясаи (Maharṣi Bādarāyaṇa Vyāsa) муҳтарам, инчунин ҳикмати амиқи дигар ришиҳои равшанфикр, ки ҳам ҷаҳони намоён ва ҳам Ҳақиқати олии рӯҳониро медонанд, комилан огоҳед.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +841,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        веттҳа—шумо медонед; твам—шумо; саумйа—Эй ришии меҳрубон ва бофайз; тат сарвам—ҳамаи он ҳақиқатҳои амиқ; таттватаҳ—дар ҳақиқат, дар моҳияти ботинии онҳо; тат-ануграҳат—бо файз ва баракатҳои устодони шумо; брююҳ—онҳо табиатан мебахшанд; снигдҳася—ба як шогирди меҳрубон, самимӣ ва покдил; шишяся—шогирд; гураваҳ—устодони рӯҳонии пурмуҳаббат; гуҳям—даркҳои махфӣ ва пинҳонӣ; апи—ҳатто; ута—дар ҳақиқат.
+        <div class="verse-synonyms-body text-stone-700">
+          веттҳа—шумо медонед; твам—шумо; саумйа—Эй ришии меҳрубон ва бофайз; тат сарвам—ҳамаи он ҳақиқатҳои амиқ; таттватаҳ—дар ҳақиқат, дар моҳияти ботинии онҳо; тат-ануграҳат—бо файз ва баракатҳои устодони шумо; брююҳ—онҳо табиатан мебахшанд; снигдҳася—ба як шогирди меҳрубон, самимӣ ва покдил; шишяся—шогирд; гураваҳ—устодони рӯҳонии пурмуҳаббат; гуҳям—даркҳои махфӣ ва пинҳонӣ; апи—ҳатто; ута—дар ҳақиқат.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Эй ришии меҳрубон ва бофайз, шумо моҳияти ботинии ҳамаи ин ҳақиқатҳои амиқро ба воситаи баракатҳои устодони худ дар ҳақиқат медонед. Зеро устодони рӯҳонии пурмуҳаббат ҳатто даркҳои махфӣ ва пинҳонии худро ба шогирди содиқ ва покдил табиатан ошкор месозанд.
         </p>
       </div>
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        татра татра—дар ҳар яке аз он китобҳои муқаддас; анҷаса—равшан ва қатъӣ; айушман—Эй баракатёфта бо умри дароз; бхавата—аз ҷониби шахсияти неки шумо; ят—ки; винишчитам—бо яқин муайян карда шудааст; пумсам—барои тамоми инсоният; екантатаҳ—мутлақ, бечунучаро; шреяҳ—некии олии рӯҳонӣ; тат—он; наҳ—ба мо; шамситум арҳаси—шумо бояд меҳрубонона ошкор кунед.
+        <div class="verse-synonyms-body text-stone-700">
+          татра татра—дар ҳар яке аз он китобҳои муқаддас; анҷаса—равшан ва қатъӣ; айушман—Эй баракатёфта бо умри дароз; бхавата—аз ҷониби шахсияти неки шумо; ят—ки; винишчитам—бо яқин муайян карда шудааст; пумсам—барои тамоми инсоният; екантатаҳ—мутлақ, бечунучаро; шреяҳ—некии олии рӯҳонӣ; тат—он; наҳ—ба мо; шамситум арҳаси—шумо бояд меҳрубонона ошкор кунед.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Аз ин рӯ, эй муҳтарам, ки бо умри дароз баракат ёфтаед, мо самимона дуо мекунем, ки шумо ба мо он чизеро, ки шумо бо яқин ҳамчун некии ниҳоӣ ва бечунучаро (шреяс (śreyas)) барои рӯҳи инсоният муайян кардаед, равшан ошкор кунед.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        прайена—аксаран; алпа-айушаҳ—умри кӯтоҳ; сабҳя—Эй ришии наҷиб; калау—дар ин асри оҳани Кали (Kali); асмин—дар ин; юге—аср; ҷанаҳ—одамон; мандаҳ—суст ва беҳавас ба ҳаёти рӯҳонӣ; суманда-матайаҳ—дар ақл гумроҳ ва ошуфта; манда-бҳагяҳ—аз ҷиҳати рӯҳонӣ бадбахт; ҳи—албатта; упадрутаҳ—доимо аз ташвишҳо ва изтиробҳо азият мекашанд.
+        <div class="verse-synonyms-body text-stone-700">
+          прайена—аксаран; алпа-айушаҳ—умри кӯтоҳ; сабҳя—Эй ришии наҷиб; калау—дар ин асри оҳани Кали (Kali); асмин—дар ин; юге—аср; ҷанаҳ—одамон; мандаҳ—суст ва беҳавас ба ҳаёти рӯҳонӣ; суманда-матайаҳ—дар ақл гумроҳ ва ошуфта; манда-бҳагяҳ—аз ҷиҳати рӯҳонӣ бадбахт; ҳи—албатта; упадрутаҳ—доимо аз ташвишҳо ва изтиробҳо азият мекашанд.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
-          Эй ришии наҷиб, дар ин асри кунунии Кали, инсонҳо танҳо бо умри кӯтоҳ баракат ёфтаанд. Одамон табиатан беқарор, ба ҳаёти рӯҳонӣ суст, ба осонӣ гумроҳ, бадбахт ва доимо аз ташвишҳо ва изтиробҳо азият мекашанд.
+        <p class="translation-body font-normal sm:font-medium">
+          Эй ришии наҷиб, дар ин асри кунунии Кали, инсонҳо танҳо умри кӯтоҳ доранд. Одамон табиатан беқарор, ба ҳаёти рӯҳонӣ суст, ба осонӣ гумроҳ, бадбахт ва доимо аз ташвишҳо ва изтиробҳо азият мекашанд.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        бҳурини—бешумор; бҳури-кармани—вазифаҳои гуногунро муқаррар мекунанд; шротавяни—омӯхта ва шунида шаванд; вибҳагашаҳ—бо тақсимоти мунтазам; атаҳ—аз ин рӯ; садҳо—Эй ришии некӯкор ва муқаддас; атра—дар ин таълимот; ят—ки; сарам—моҳияти пок; самуддҳритя—истихроҷ кардан; манишая—бо ҳикмати равшани шумо; бруҳи—лутфан бигӯед; бҳадрая—барои некӯаҳволии муборак; бҳутанам—аз ҳамаи мавҷудоти зинда; йена—бо он; атма—рӯҳ; сампрасидати—комилан ором, шодмон ва қаноатманд мегардад.
+        <div class="verse-synonyms-body text-stone-700">
+          бҳурини—бешумор; бҳури-кармани—вазифаҳои гуногунро муқаррар мекунанд; шротавяни—омӯхта ва шунида шаванд; вибҳагашаҳ—бо тақсимоти мунтазам; атаҳ—аз ин рӯ; садҳо—Эй ришии некӯкор ва муқаддас; атра—дар ин таълимот; ят—ки; сарам—моҳияти пок; самуддҳритя—истихроҷ кардан; манишая—бо ҳикмати равшани шумо; бруҳи—лутфан бигӯед; бҳадрая—барои некӯаҳволии муборак; бҳутанам—аз ҳамаи мавҷудоти зинда; йена—бо он; атма—рӯҳ; сампрасидати—комилан ором, шодмон ва қаноатманд мегардад.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Китобҳои муқаддас васеъанд ва вазифаҳои гуногунро муқаррар мекунанд, ки фаҳмидан ва амалӣ карданашон душвор аст. Аз ин рӯ, эй ҷони некӯкор, лутфан бо ҳикмати равшани худ моҳияти аслии ҳамаи таълимотро барои некӯаҳволии мубораки ҳамаи мавҷудот истихроҷ кунед, то ки рӯҳ оромии комил ва қаноатмандӣ пайдо кунад.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1060,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        sūta—Эй Сута; jānāsi—ту медонӣ; bhadram te—ҳама баракатҳои муборак бар ту бод; bhagavān—Парвардигори Олӣ; sātvatām patiḥ—Парвардигор ва муҳофизи бахшидагон; devakyām—дар батни модар Деваки; vasudevasya—аз Васудева; jātaḥ—зуҳур кард; yasya—ки; cikīrṣayā—бо мақсади илоҳӣ барои иҷро кардан.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—Эй Сута; jānāsi—ту медонӣ; bhadram te—ҳама баракатҳои муборак бар ту бод; bhagavān—Парвардигори Олӣ; sātvatām patiḥ—Парвардигор ва муҳофизи бахшидагон; devakyām—дар батни модар Деваки; vasudevasya—аз Васудева; jātaḥ—зуҳур кард; yasya—ки; cikīrṣayā—бо мақсади илоҳӣ барои иҷро кардан.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Эй Сута, ҳама баракатҳои муборак бар ту бод! Ту бешубҳа мақсади илоҳиеро медонӣ, ки барои он Багаван Шри Кришна, Парвардигор ва муҳофизи бахшидагон, аз Васудева (Vasudeva) дар батни модар Деваки (Devakī) зуҳур кард.
         </p>
       </div>
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        tat—он; naḥ—ба мо; śuśrūṣamāṇānām—ки сахт майли шунидан доранд; arhasi—ту бояд; aṅga—эй ришии маҳбуб; anuvarṇitum—пайдарпай тасвир кардан; yasya—ки; avatāraḥ—зуҳури илоҳӣ ва таҷассум; bhūtānām—аз ҳама мавҷудот; kṣemāya—барои ҳифзи рӯҳонӣ ва шукуфоӣ; ca—ва; bhavāya—барои баланд бардоштан ва озодӣ; ca—ҳамчунин.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—он; naḥ—ба мо; śuśrūṣamāṇānām—ки сахт майли шунидан доранд; arhasi—ту бояд; aṅga—эй ришии маҳбуб; anuvarṇitum—пайдарпай тасвир кардан; yasya—ки; avatāraḥ—зуҳури илоҳӣ ва таҷассум; bhūtānām—аз ҳама мавҷудот; kṣemāya—барои ҳифзи рӯҳонӣ ва шукуфоӣ; ca—ва; bhavāya—барои баланд бардоштан ва озодӣ; ca—ҳамчунин.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Мо сахт майли шунидани инро дорем. Аз ин рӯ, эй ришии маҳбуб, лутфан ба мо шаҳомати зуҳури илоҳии Ӯро нақл кун, ки танҳо барои ҳифз, баланд бардоштани рӯҳонӣ ва озодии ниҳоии ҳама мавҷудот рух медиҳад.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        āpannaḥ—афтода ба; saṁsṛtim—уқёнуси таваллуд ва марг; ghorām—даҳшатнок ва тарснок; yat-nāma—номи муқаддаси Ӯ; vivaśaḥ—ҳатто беихтиёр ё нохост; gṛṇan—ба забон овардан ё зикр кардан; tataḥ—аз он; sadyaḥ—фавран; vimucyeta—наҷот ва озод мешавад; yat—ки; bibheti—аз тарс меларзад; svayam—шахсан; bhayam—худи тарс.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—афтода ба; saṁsṛtim—уқёнуси таваллуд ва марг; ghorām—даҳшатнок ва тарснок; yat-nāma—номи муқаддаси Ӯ; vivaśaḥ—ҳатто беихтиёр ё нохост; gṛṇan—ба забон овардан ё зикр кардан; tataḥ—аз он; sadyaḥ—фавран; vimucyeta—наҷот ва озод мешавад; yat—ки; bibheti—аз тарс меларзад; svayam—шахсан; bhayam—худи тарс.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ҷоне, ки дар уқёнуси даҳшатноки таваллуд ва марг гирифтор аст, фавран наҷот меёбад, агар ӯ ҳатто беихтиёр номи муқаддаси Парвардигорро зикр кунад — зеро худи тарс аз Ӯ меларзад.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        yat-pāda-saṁśrayāḥ—онҳое, ки дар пойҳои нилуфарини Ӯ паноҳ бурдаанд; sūta—Эй Сута; munayaḥ—бахшидагони муқаддас ва ришиҳо; praśama-ayanāḥ—дар сулҳи олии рӯҳонӣ қарор доранд; sadyaḥ—фавран; punanti—пок мекунанд; upaspṛṣṭāḥ—танҳо бо ламс ё ҳузури муқаддаси онҳо; svardhunī-āpaḥ—обҳои муқаддаси дарёи осмонӣ (Ганга); anusevayā—танҳо пас аз оббозӣ ва хидмати пайваста.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—онҳое, ки дар пойҳои нилуфарини Ӯ паноҳ бурдаанд; sūta—Эй Сута; munayaḥ—бахшидагони муқаддас ва ришиҳо; praśama-ayanāḥ—дар сулҳи олии рӯҳонӣ қарор доранд; sadyaḥ—фавран; punanti—пок мекунанд; upaspṛṣṭāḥ—танҳо бо ламс ё ҳузури муқаддаси онҳо; svardhunī-āpaḥ—обҳои муқаддаси дарёи осмонӣ (Ганга); anusevayā—танҳо пас аз оббозӣ ва хидмати пайваста.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Эй Сута, бахшидагони муқаддас, ки дар пойҳои нилуфарини Парвардигор паноҳ бурдаанд, дилро дар ҳамон лаҳзае, ки кас ба ҳузури онҳо меояд, пок мекунанд, дар ҳоле ки обҳои муқаддаси Гангаи (Gaṅgā) осмонӣ танҳо пас аз оббозӣ ва хидмати тӯлонӣ пок месозанд.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        kaḥ—кӣ; vā—дар ҳақиқат; bhagavataḥ—аз Парвардигори Олӣ; tasya—аз Ӯ; puṇya-śloka-īḍya-karmaṇaḥ—ки аъмоли илоҳии Ӯ дар сурудҳои муқаддас аз ҷониби бахшидагони муқаддас ситоиш мешавад; śuddhi-kāmoḥ—касе, ки ба покдомани рӯҳонӣ ташна аст; na śṛṇuyāt—ҳеҷ гоҳ аз шунидан хаста намешавад; yaśaḥ—шуҳрати муқаддаскунанда; kali-mala-apaham—ки ҳама нопокиҳои асри Калиро аз байн мебарад.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—кӣ; vā—дар ҳақиқат; bhagavataḥ—аз Парвардигори Олӣ; tasya—аз Ӯ; puṇya-śloka-īḍya-karmaṇaḥ—ки аъмоли илоҳии Ӯ дар сурудҳои муқаддас аз ҷониби бахшидагони муқаддас ситоиш мешавад; śuddhi-kāmoḥ—касе, ки ба покдомани рӯҳонӣ ташна аст; na śṛṇuyāt—ҳеҷ гоҳ аз шунидан хаста намешавад; yaśaḥ—шуҳрати муқаддаскунанда; kali-mala-apaham—ки ҳама нопокиҳои асри Калиро аз байн мебарад.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Кӣ, ки воқеан ба покдомани рӯҳонӣ ташна аст, ҳеҷ гоҳ аз шунидани шаҳомати муқаддаскунандаи Парвардигори Олӣ, ки аъмоли Ӯ аз ҷониби муқаддастарин ҷонҳо ситоиш мешавад ва шуҳрати муқаддаси Ӯ ҳама нопокиҳои асри Калиро мешуяд, хаста мешавад?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        tasya—аъмоли Ӯ; karmāṇi—фаъолиятҳо ва машғулиятҳои илоҳӣ; udārāṇi—саховатманд ва наҷиб; parigītāni—бо муҳаббат суруда шудаанд; sūribhiḥ—аз ҷониби бинандагони равшанфикр; brūhi—лутфан нақл кун; naḥ—ба мо; śraddadhānānām—ки бо дилҳои боимон ва бахшидашуда гӯш медиҳанд; līlayā—бо иродаи илоҳии бозичаи Ӯ; dadhataḥ—зуҳуркунанда; kalāḥ—аватарҳои илоҳӣ ва шаклҳои пурраи Ӯ.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—аъмоли Ӯ; karmāṇi—фаъолиятҳо ва машғулиятҳои илоҳӣ; udārāṇi—саховатманд ва наҷиб; parigītāni—бо муҳаббат суруда шудаанд; sūribhiḥ—аз ҷониби бинандагони равшанфикр; brūhi—лутфан нақл кун; naḥ—ба мо; śraddadhānānām—ки бо дилҳои боимон ва бахшидашуда гӯш медиҳанд; līlayā—бо иродаи илоҳии бозичаи Ӯ; dadhataḥ—зуҳуркунанда; kalāḥ—аватарҳои илоҳӣ ва шаклҳои пурраи Ӯ.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Аъмоли наҷиб ва саховатмандонаи Ӯ ҳамеша бо муҳаббат аз ҷониби бинандагони равшанфикр суруда мешаванд. Лутфан онҳоро ба мо, ки бо дилҳои боимон ва қабулкунанда гӯш медиҳем, нақл кун, ки чӣ гуна Парвардигор аватарҳои илоҳии Худро зуҳур медиҳад.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,20 +1384,22 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        atha—акнун; ākhyāhi—нақл кун; hareḥ—аз Лорд Шри Ҳари; dhīman—эй ришии доно ва бофаҳм; avatāra-kathāḥ—ҳикояҳои аватарҳои трансценденталӣ; śubhāḥ—ҳама муборак; līlāḥ—машғулиятҳои илоҳӣ; vidadhataḥ—иҷрокунанда; svairam—бо иродаи олии мустақили Ӯ; īśvarasya—аз Ҳокими Олӣ; ātma-māyayā—бо қудрати рӯҳонӣ ва илоҳии Худаш.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—акнун; ākhyāhi—нақл кун; hareḥ—аз Лорд Шри Ҳари; dhīman—эй ришии доно ва бофаҳм; avatāra-kathāḥ—ҳикояҳои аватарҳои трансценденталӣ; śubhāḥ—ҳама муборак; līlāḥ—машғулиятҳои илоҳӣ; vidadhataḥ—иҷрокунанда; svairam—бо иродаи олии мустақили Ӯ; īśvarasya—аз Ҳокими Олӣ; ātma-māyayā—бо қудрати рӯҳонӣ ва илоҳии Худаш.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
-          Аз ин рӯ, эй ришии доно, ба мо машғулиятҳои ҳама мубораки таҷассумҳои трансценденталии Лорд Шри Ҳариро (Худованд Śrī Hari) нақл кун, ки тавассути онҳо Парвардигори Олӣ бозиҳои илоҳии Худро бо қудрати рӯҳонии Худаш иҷро мекунад.
+        <p class="translation-body font-normal sm:font-medium">
+          Аз ин рӯ, эй ришии доно, ба мо машғулиятҳои ҳама мубораки таҷассумҳои фаротарӣ Парвардигор Шри Ҳариро (Худованд Śrī Hari) нақл кун, ки тавассути онҳо Парвардигори Олӣ бозиҳои илоҳии Худро бо қудрати рӯҳонии Худаш иҷро мекунад.
         </p>
       </div>
 
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        vayam—мо; tu—дар ҳақиқат; na vitṛpyāmaḥ—ҳеҷ гоҳ сер намешавем; uttama-śloka-vikrame—дар шунидани машғулиятҳои қаҳрамонона ва аҷиби Парвардигор, ки бо сурудҳои илоҳии интихобшуда ситоиш мешаванд; yat—ки; śṛṇvatām—барои онҳое, ки пайваста гӯш медиҳанд; rasa-jñānām—ки нектари рӯҳониро қадр мекунанд; svādu svādu—ҳар қадар ширинтар ва ширинтар; pade pade—дар ҳар қадами минбаъда.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—мо; tu—дар ҳақиқат; na vitṛpyāmaḥ—ҳеҷ гоҳ сер намешавем; uttama-śloka-vikrame—дар шунидани машғулиятҳои қаҳрамонона ва аҷиби Парвардигор, ки бо сурудҳои илоҳии интихобшуда ситоиш мешаванд; yat—ки; śṛṇvatām—барои онҳое, ки пайваста гӯш медиҳанд; rasa-jñānām—ки нектари рӯҳониро қадр мекунанд; svādu svādu—ҳар қадар ширинтар ва ширинтар; pade pade—дар ҳар қадами минбаъда.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Мо ҳеҷ гоҳ аз шунидани машғулиятҳои олии аҷиби Парвардигор, ки бо баландтарин сурудҳои илоҳӣ ситоиш мешавад, сер намешавем. Барои онҳое, ки иштиҳо ба нектари рӯҳонӣ доранд, ҳар калима дар ҳар қадам ширинтар ва тару тозатар менамояд!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,20 +1492,22 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        kṛtavān—иҷро кард; atha—пас; karmāṇi—аъмол; saha rāmeṇa—ҳамроҳи Лорд Баларама; keśavaḥ—Лорд Кешава (Шри Кришна); ati-martyāni—аз ҳама қобилияти миранда болотар; bhagavān—Парвардигори Олӣ; gūḍhaḥ—илоҳияти Худро пинҳон карда; kapaṭa-mānuṣaḥ—дар шакли инсонӣ пинҳон шуда.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—иҷро кард; atha—пас; karmāṇi—аъмол; saha rāmeṇa—ҳамроҳи Лорд Баларама; keśavaḥ—Лорд Кешава (Шри Кришна); ati-martyāni—аз ҳама қобилияти миранда болотар; bhagavān—Парвардигори Олӣ; gūḍhaḥ—илоҳияти Худро пинҳон карда; kapaṭa-mānuṣaḥ—дар шакли инсонӣ пинҳон шуда.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
-          Илоҳияти олии Худро пинҳон карда ва дар миёни мо дар шакли инсонӣ пинҳон шуда, Лорд Кешава (Худованд Keśava), ҳамроҳи Лорд Баларама (Худованд Balarāma), аъмоли мӯъҷизавиеро иҷро кард, ки аз ҳама қудратҳои миранда хеле болотар буданд.
+        <p class="translation-body font-normal sm:font-medium">
+          Илоҳияти олии Худро пинҳон карда ва дар миёни мо дар шакли инсонӣ пинҳон шуда, Парвардигор Кешава (Худованд Keśava), ҳамроҳи Парвардигор Баларама (Худованд Balarāma), аъмоли мӯъҷизавиеро иҷро кард, ки аз ҳама қудратҳои миранда хеле болотар буданд.
         </p>
       </div>
 
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,20 +1546,22 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        kalim—асри Кали; āgatam—омада; ājñāya—хуб дониста; kṣetre—дар ин маъбади муқаддас; asmin—дар ин; vaiṣṇave—муқаддас ба Лорд Вишну; vayam—мо; āsīnāḥ—якҷоя нишаста; dīrgha-satreṇa—дар ин маросими қурбонии тӯлонӣ; kathāyām—дар муҳокимаҳои машғулиятҳои илоҳӣ; sa-kṣaṇāḥ—бо вақти холӣ ва имконияти тиллоӣ баракат ёфта; hareḥ—аз Лорд Шри Ҳари.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—асри Кали; āgatam—омада; ājñāya—хуб дониста; kṣetre—дар ин маъбади муқаддас; asmin—дар ин; vaiṣṇave—муқаддас ба Лорд Вишну; vayam—мо; āsīnāḥ—якҷоя нишаста; dīrgha-satreṇa—дар ин маросими қурбонии тӯлонӣ; kathāyām—дар муҳокимаҳои машғулиятҳои илоҳӣ; sa-kṣaṇāḥ—бо вақти холӣ ва имконияти тиллоӣ баракат ёфта; hareḥ—аз Лорд Шри Ҳари.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
-          Бо донистани он ки асри торики Кали фаро расидааст, мо дар ин маъбади муқаддаси Лорд Вишну (Худованд Viṣṇu) барои ин қурбонии тӯлонӣ ҷамъ омадаем ва худро бо ин вақти гаронбаҳо баракатёфта мешуморем, то дилҳои худро дар шаҳомати илоҳии Шри Ҳари ғарқ созем.
+        <p class="translation-body font-normal sm:font-medium">
+          Бо донистани он ки асри торики Кали фаро расидааст, мо дар ин маъбади муқаддаси Парвардигор Вишну (Худованд Viṣṇu) барои ин қурбонии тӯлонӣ ҷамъ омадаем ва худро бо ин вақти гаронбаҳо баракатёфта мешуморем, то дилҳои худро дар шаҳомати илоҳии Шри Ҳари ғарқ созем.
         </p>
       </div>
 
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        tvam—ту; naḥ—ба мо; sandarśitaḥ—ба назари мо оварда шуд; dhātrā—аз ҷониби Тақдири илоҳӣ; dustaram—гузаштан хеле душвор; nistitīrṣatām—хоҳиши бартараф кардан; kalim—асри Кали; sattva-haram—ки инсониятро аз некӣ, фазилат ва нури рӯҳонии худ маҳрум мекунад; puṁsām—аз инсоният; karṇa-dhāraḥ—як роҳбари моҳир / капитан; iva—мисли; arṇavam—уқёнуси васеъ ва хатарнок.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—ту; naḥ—ба мо; sandarśitaḥ—ба назари мо оварда шуд; dhātrā—аз ҷониби Тақдири илоҳӣ; dustaram—гузаштан хеле душвор; nistitīrṣatām—хоҳиши бартараф кардан; kalim—асри Кали; sattva-haram—ки инсониятро аз некӣ, фазилат ва нури рӯҳонии худ маҳрум мекунад; puṁsām—аз инсоният; karṇa-dhāraḥ—як роҳбари моҳир / капитан; iva—мисли; arṇavam—уқёнуси васеъ ва хатарнок.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Мо бовар дорем, ки Тақдири илоҳӣ туро ба мо мисли як роҳбари моҳир овардааст, то онҳоеро, ки мехоҳанд аз уқёнуси хатарнок ва пурталотуми Кали гузаранд, роҳнамоӣ кунад, асре, ки инсониятро аз некӣ, фазилат ва нури рӯҳонии худ маҳрум месозад.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Маънои калимаҳо:
         </span>
-        brūhi—ба мо бигӯ; yoga-īśvare—вақте ки Устоди Олии ҳама йога; kṛṣṇe—Шри Кришна; brahmaṇye—муҳофизи ҳикмати илоҳӣ ва тақво; dharma-varmaṇi—сипари илоҳии Дхарма; svām kāṣṭhām—ба сӯи макони абадии Худаш; adhunā—акнун; apete—рафта; dharmaḥ—адолат ва Дхарма; kam—киро; śaraṇam—паноҳгоҳ; gataḥ—гирифтааст.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—ба мо бигӯ; yoga-īśvare—вақте ки Устоди Олии ҳама йога; kṛṣṇe—Шри Кришна; brahmaṇye—муҳофизи ҳикмати илоҳӣ ва тақво; dharma-varmaṇi—сипари илоҳии Дхарма; svām kāṣṭhām—ба сӯи макони абадии Худаш; adhunā—акнун; apete—рафта; dharmaḥ—адолат ва Дхарма; kam—киро; śaraṇam—паноҳгоҳ; gataḥ—гирифтааст.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Тарҷума:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Лутфан ба мо бигӯ, эй доно: акнун, ки Шри Кришна (Śrī Kṛṣṇa), Устоди Олии ҳама йога ва сипари илоҳии Дхарма, ба макони абадии Худаш баргаштааст, принсипҳои Дхарма акнун ба паноҳи кӣ рафтаанд?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_tg.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Боби оянда</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

@@ -1,0 +1,27 @@
+{
+  "language": "Armenian",
+  "lang_code": "hy",
+  "score": 88,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but contains a critical omission of a mandatory Sanskrit term and an untranslated English word.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "այդ Գերագույն Ճշմարտության վրա մենք խորհում ենք",
+      "fix": "այդ Գերագույն Ճշմարտության (Սակշատ Պարաբրահմա) վրա մենք խորհում ենք",
+      "short_note": "Missing mandatory IAST"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "Պուրանաները-ը",
+      "fix": "Պուրանաները",
+      "short_note": "Redundant definite article"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "ընկալունակ",
+      "fix": "ընդունող",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

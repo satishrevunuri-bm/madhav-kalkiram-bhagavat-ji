@@ -1,0 +1,21 @@
+{
+  "language": "Chinese (zh)",
+  "lang_code": "zh",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally reverent and accurate, but contains a missing sacred Sanskrit term and an unfaithful addition to the Lord's description.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "——我们冥想那至高无上的真理。",
+      "fix": "——我们冥想那至高无上的真理 (Sākṣāt Parabrahma)。",
+      "short_note": "Missing Sanskrit term"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "既然室利·奎師那，這位所有瑜伽的至尊主宰、神聖智慧與虔誠的保護者、達爾瑪 的神聖盾牌",
+      "fix": "既然室利·奎師那，這位所有瑜伽的至尊主宰、達爾瑪 的神聖盾牌",
+      "short_note": "Added phrase not in source"
+    }
+  ]
+}

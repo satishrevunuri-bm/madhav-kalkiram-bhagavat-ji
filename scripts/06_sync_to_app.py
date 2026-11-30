@@ -24,16 +24,20 @@ def sync_html_files():
         print(f"[ERROR] dist_html does not exist at: {DIST_DIR}")
         return
 
-    html_files = list(DIST_DIR.rglob("*.html"))
-    if not html_files:
-        print("[WARN] No HTML files found in dist_html to sync.")
+    extensions = ["*.html", "*.webp", "*.jpg", "*.png", "*.avif"]
+    all_files = []
+    for ext in extensions:
+        all_files.extend(DIST_DIR.rglob(ext))
+
+    if not all_files:
+        print("[WARN] No files found in dist_html to sync.")
         return
 
-    print(f"[INFO] Syncing {len(html_files)} HTML files to {PUBLIC_BHAGAVATAM_DIR}...")
+    print(f"[INFO] Syncing {len(all_files)} files to {PUBLIC_BHAGAVATAM_DIR}...")
     PUBLIC_BHAGAVATAM_DIR.mkdir(parents=True, exist_ok=True)
 
     synced_count = 0
-    for src_file in html_files:
+    for src_file in all_files:
         rel_path = src_file.relative_to(DIST_DIR)
         dest_file = PUBLIC_BHAGAVATAM_DIR / rel_path
         dest_file.parent.mkdir(parents=True, exist_ok=True)

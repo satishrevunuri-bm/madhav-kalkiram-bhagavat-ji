@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,34 +173,53 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Halitta (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Halitta
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Babi na 1 · Shlokas 23
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Babi na 1: Tambayoyi daga Ṛṣis
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Tambayoyi daga Ṛṣis
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Takaitaccen Bayanin Babi</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
-        A cikin dajin Naimiṣāraṇya mai tsarki da wuce gona da iri, ṛṣis masu daraja karkashin jagorancin Kulapati Śaunaka suna gudanar da yajna na shekara dubu don jin dadin duniya baki daya. Bayan sun gaishe da Śrīla Sūta Gosvāmī mai daraja da girmamawa mai zurfi, sun gabatar da tambayoyi shida na asali na falsafa game da makomar karshe ta bil'adama, ainihin dukkan littattafai masu tsarki, mafificin manufar zuwan Śrī Kṛṣṇa na wuce gona da iri, da kuma mafakar Dharma ta har abada bayan dawowar Ubangiji zuwa masarautarsa ta sama.
+      <p class="overview-text">
+        A cikin dajin Naimiṣāraṇya mai tsarki kuma maɗaukaki, ṛṣis masu daraja karkashin jagorancin Kulapati Śaunaka suna gudanar da yajna na shekara dubu don jin dadin duniya baki daya. Bayan sun gaishe da Śrīla Sūta Gosvāmī mai daraja da girmamawa mai zurfi, sun gabatar da tambayoyi shida na asali na falsafa game da makomar karshe ta bil'adama, ainihin dukkan littattafai masu tsarki, mafificin manufar zuwan Śrī Kṛṣṇa na ruhaniya, da kuma mafakar Dharma ta har abada bayan dawowar Ubangiji zuwa masarautarsa ta sama.
       </p>
     </div>
   </header>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        om—Ya Maɗaukakin Maɗaukaki; namaḥ—sujada mai zurfi da miƙa kai cikin tawali'u; bhagavate—zuwa ga Bhagavān, Ubangiji Maɗaukaki Mai Cike da Soyayya; vāsudevāya—zuwa ga Śrī Vāsudeva (Śrī Kṛṣṇa, Ruhin da ke zaune a cikin dukkan halitta); janma-ādi—halitta, kiyayewa, da narkarwa; asya—na wannan sararin samaniya; yataḥ—daga gare Shi; anvayāt—kai tsaye (a matsayin tushen sani); itarataḥ—a kaikaice (ta hanyar ka'idodin sararin samaniya); ca—kuma; artheṣu—a cikin dukkan abubuwan da suka bayyana; abhijñaḥ—mai ilimin komai da sanin komai koyaushe; svarāṭ—mai cikakken haske da kansa kuma mai zaman kansa; tene—ya bayyana; brahma—hikimar Vedic mai tsarki; hṛdā—ta hanyar zuciya; yaḥ—wanda; ādi-kavaye—zuwa ga Brahmā; muhyanti—suna ruɗewa; yat—game da shi; sūrayaḥ—manyan masu gani da halittu na sama; tejaḥ-vāri-mṛdām—na wuta (haske), ruwa, da ƙasa; yathā—kamar yadda; vinimayaḥ—haɗuwa da ruɗi na juna (kamar fatamorgana a kan yashi na hamada, ko kuma bene mai sheki da aka ɗauka ruwa ne); yatra—inda; tri-sargaḥ—halittar sararin samaniya mai kashi uku na yanayin abu; amṛṣā—yana bayyana na gaske, duk da cewa mai wucewa ne; dhāmnā—ta wurin matsayinsa na ruhaniya da ɗaukakarsa ta Ubangiji; svena—nasa; sadā—har abada; nirasta-kuhakam—yana kawar da dukkan ruɗi har abada; satyam param—Gaskiya Maɗaukakiya (Sākṣāt Parabrahma); dhīmahi—muna yin zuzzurfan tunani a kai.
+        <div class="verse-synonyms-body text-stone-700">
+          om—Ya Maɗaukakin Maɗaukaki; namaḥ—sujada mai zurfi da miƙa kai cikin tawali'u; bhagavate—zuwa ga Bhagavān, Ubangiji Maɗaukaki Mai Cike da Soyayya; vāsudevāya—zuwa ga Śrī Vāsudeva (Śrī Kṛṣṇa, Ruhin da ke zaune a cikin dukkan halitta); janma-ādi—halitta, kiyayewa, da narkarwa; asya—na wannan sararin samaniya; yataḥ—daga gare Shi; anvayāt—kai tsaye (a matsayin tushen sani); itarataḥ—a kaikaice (ta hanyar ka'idodin sararin samaniya); ca—kuma; artheṣu—a cikin dukkan abubuwan da suka bayyana; abhijñaḥ—mai ilimin komai da sanin komai koyaushe; svarāṭ—mai cikakken haske da kansa kuma mai zaman kansa; tene—ya bayyana; brahma—hikimar Vedic mai tsarki; hṛdā—ta hanyar zuciya; yaḥ—wanda; ādi-kavaye—zuwa ga Brahmā; muhyanti—suna ruɗewa; yat—game da shi; sūrayaḥ—manyan masu gani da halittu na sama; tejaḥ-vāri-mṛdām—na wuta (haske), ruwa, da ƙasa; yathā—kamar yadda; vinimayaḥ—haɗuwa da ruɗi na juna (kamar fatamorgana a kan yashi na hamada, ko kuma bene mai sheki da aka ɗauka ruwa ne); yatra—inda; tri-sargaḥ—halittar sararin samaniya mai kashi uku na yanayin abu; amṛṣā—yana bayyana na gaske, duk da cewa mai wucewa ne; dhāmnā—ta wurin matsayinsa na ruhaniya da ɗaukakarsa ta Ubangiji; svena—nasa; sadā—har abada; nirasta-kuhakam—yana kawar da dukkan ruɗi har abada; satyam param—Gaskiya Maɗaukakiya (Sākṣāt Parabrahma); dhīmahi—muna yin zuzzurfan tunani a kai.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. Da zurfin girmamawa da ibada, muna miƙa sujadarmu mai tawali'u ga Bhagavān Śrī Vāsudeva. Muna yin zuzzurfan tunani a kan wannan Gaskiya Maɗaukakiya, Mai Wucewa—tushen farko daga gare Shi ne halitta, kiyayewa, da narkarwar wannan sararin samaniya mai bayyana suka samo asali. Shi ne mai sanin kai tsaye da a kaikaice na dukkan abin da ke wanzuwa, mai haske da kansa koyaushe kuma mai cikakken 'yanci. Shi ne wanda, ta hanyar zuciya, ya bayyana hikimar Vedic mai tsarki ga Brahmā—wani asiri da ke ruɗar da har ma da mafi hikimar masu gani da halittu na sama. Kamar yadda haske, ruwa, da ƙasa ke haifar da ruɗi na juna—kamar fatamorgana na ruwa da ke walƙiya a kan yashi na hamada, ko kuma bene mai sheki da aka ɗauka ruwa ne—haka ma wannan halittar abu mai kashi uku tana bayyana na gaske ne kawai ta wurin kasancewarsa na Ubangiji da haƙiƙaninsa. An kafa Shi har abada a cikin matsayinsa na ruhaniya mai haske da kansa, yana kawar da dukkan ruɗi na sararin samaniya har abada—a kan wannan Gaskiya Maɗaukakiya, muna yin zuzzurfan tunani.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. Da zurfin girmamawa da ibada, muna miƙa sujadarmu mai tawali'u ga Bhagavān Śrī Vāsudeva. Muna yin zuzzurfan tunani a kan wannan Gaskiya Maɗaukakiya, Mai Wucewa—tushen farko daga gare Shi ne halitta, kiyayewa, da narkarwar wannan sararin samaniya mai bayyana suka samo asali. Shi ne mai sanin kai tsaye da a kaikaice na dukkan abin da ke wanzuwa, mai haske da kansa koyaushe kuma mai cikakken 'yanci. Shi ne wanda, ta hanyar zuciya, ya bayyana hikimar Vedic mai tsarki ga Brahmā—wani asiri da ke ruɗar da har ma da mafi hikimar masu gani da halittu na sama. Kamar yadda haske, ruwa, da ƙasa ke haifar da ruɗi na juna—kamar fatamorgana na ruwa da ke walƙiya a kan yashi na hamada, ko kuma bene mai sheki da aka ɗauka ruwa ne—haka ma wannan halittar abu mai kashi uku tana bayyana na gaske ne kawai ta wurin kasancewarsa na Ubangiji da haƙiƙaninsa. An kafa Shi har abada a cikin madafarsa ta ruhaniya mai haske da kansa, yana kawar da dukkan ruɗi na sararin samaniya har abada—a kan wannan Gaskiya Maɗaukakiya, muna yin zuzzurfan tunani.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,19 +515,21 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        dharmaḥ—dharma mai tsarki na ruhaniya; projjhita—an yi watsi da shi gaba ɗaya kuma an jefar da shi; kaitavaḥ—wanda ya samo asali daga yaudara, burin duniya, ko sha'awar 'yanci; atra—a nan (a cikin wannan littafi mai tsarki); paramaḥ—mafifici kuma marar gurbata; nirmatsarāṇām—na waɗanda ba su da hassada ko kaɗan; satām—na masu daraja, masu tsarkakakkiyar zuciya; vedyam—mai fahimta da sananne; vāstavam—na gaskiya da na har abada; atra—a nan; vastu—Maɗaukakin Abu; śivadam—yana ba da mafificin alheri da rahama; tāpa-traya-unmūlanam—yana kawar da wahalhalu uku na rayuwa; śrīmad-bhāgavate—a cikin Śrīmad Bhāgavata Mahāpurāṇa mai girma; mahā-muni-kṛte—wanda Maharṣi Vedavyāsa mai daraja ya tattara; kim vā—me ake bukata; paraiḥ—da sauran littattafai masu tsarki; īśvaraḥ—Ubangiji Maɗaukaki; sadyaḥ—nan da nan; hṛdi—a cikin zuciya; avarudhyate—yana zama mai ɗaurewa da soyayya kuma an fahimce shi; atra—a nan; kṛtibhiḥ—ta wurin masu ibada da masu tsoron Allah; śuśrūṣubhiḥ—ta wurin waɗanda ke da sha'awar ji da girmamawa; tat-kṣaṇāt—a daidai wannan lokacin.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma mai tsarki na ruhaniya; projjhita—an yi watsi da shi gaba ɗaya kuma an jefar da shi; kaitavaḥ—wanda ya samo asali daga yaudara, burin duniya, ko sha'awar 'yanci; atra—a nan (a cikin wannan littafi mai tsarki); paramaḥ—mafifici kuma marar gurbata; nirmatsarāṇām—na waɗanda ba su da hassada ko kaɗan; satām—na masu daraja, masu tsarkakakkiyar zuciya; vedyam—mai fahimta da sananne; vāstavam—na gaskiya da na har abada; atra—a nan; vastu—Maɗaukakin Abu; śivadam—yana ba da mafificin alheri da rahama; tāpa-traya-unmūlanam—yana kawar da wahalhalu uku na rayuwa; śrīmad-bhāgavate—a cikin Śrīmad Bhāgavata Mahāpurāṇa mai girma; mahā-muni-kṛte—wanda Maharṣi Vedavyāsa mai daraja ya tattara; kim vā—me ake bukata; paraiḥ—da sauran littattafai masu tsarki; īśvaraḥ—Ubangiji Maɗaukaki; sadyaḥ—nan da nan; hṛdi—a cikin zuciya; avarudhyate—yana zama mai ɗaurewa da soyayya kuma an fahimce shi; atra—a nan; kṛtibhiḥ—ta wurin masu ibada da masu tsoron Allah; śuśrūṣubhiḥ—ta wurin waɗanda ke da sha'awar ji da girmamawa; tat-kṣaṇāt—a daidai wannan lokacin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Gaba ɗaya an jefar da dukkan son kai, yaudara, da kuma dalilai na neman lada, wannan Śrīmad-Bhāgavatam mai girma yana shelanta mafificin, marar aibi na ruhaniya Dharma. Wannan gaskiya ta har abada an yi ta ne ga masu tsarkakakkiyar zuciya, masu tsarki waɗanda ba su da hassada ko kaɗan. A nan ne aka bayyana Gaskiya ta karshe wacce ke ba da cikakken alheri kuma tana kawar da wahalhalu uku na rayuwar duniya har abada. Wanda Maharṣi Vedavyāsa mai daraja ya tattara a kololuwar fahimtarsa ta ruhaniya, me ake bukata da wani littafi mai tsarki? A daidai lokacin da rai mai gaskiya ya ji wannan saƙo na Ubangiji da girmamawa mai soyayya, Ubangiji Maɗaukaki yana zama mai ɗaurewa da soyayya kuma an fahimce shi a cikin zuciya.
         </p>
       </div>
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        nigama-kalpa-taroḥ—na itacen buri na dukkan hikimar Vedic; galitam phalam—'ya'yan itace mai cikakken girma, mai zaki; śuka-mukhāt—daga bakin tsarki na mai hikima mai 'yanci Śrī Śukadeva; amṛta-drava-saṁyutam—cike da ruwan zuma na rashin mutuwa da soyayya ta Ubangiji; pibata—sha sosai kuma ku ji daɗi; bhāgavatam—ruwan zuma na Bhāgavatam; rasam—ainihin motsin rai na ruhaniya; ālayam—har zuwa 'yanci, ko ba tare da tsayawa ba; muhuḥ—akwai kuma akwai; aho—Ya!; rasikāḥ—masu sanin ruwan zuma na Ubangiji; bhuvi—a kan wannan duniya; bhāvukāḥ—masu tunani da masu ibada.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—na itacen buri na dukkan hikimar Vedic; galitam phalam—'ya'yan itace mai cikakken girma, mai zaki; śuka-mukhāt—daga bakin tsarki na mai hikima mai 'yanci Śrī Śukadeva; amṛta-drava-saṁyutam—cike da ruwan zuma na rashin mutuwa da soyayya ta Ubangiji; pibata—sha sosai kuma ku ji daɗi; bhāgavatam—ruwan zuma na Bhāgavatam; rasam—ainihin motsin rai na ruhaniya; ālayam—har zuwa 'yanci, ko ba tare da tsayawa ba; muhuḥ—akwai kuma akwai; aho—Ya!; rasikāḥ—masu sanin ruwan zuma na Ubangiji; bhuvi—a kan wannan duniya; bhāvukāḥ—masu tunani da masu ibada.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
-          Ya ku masu sanin ruwan zuma na Ubangiji, ya ku masu tunani da masu ibada a duniya, ku sha sosai kuma ba tare da tsayawa ba daga ruwan zuma mai zaki na Śrīmad-Bhāgavatam! Shi ne 'ya'yan itace mai cikakken girma da ya faɗo daga itacen Vedas mai ba da buri. Bayan ya fito daga bakin tsarki na mai hikima mai daraja Śrī Śukadeva, ya zama cike da zaki mai wuce gona da iri, yana cike da ruwan zuma na rashin mutuwa na soyayya mai tsarki ga Bhagavān.
+        <p class="translation-body font-normal sm:font-medium">
+          Ya ku masu sanin ruwan rashin mutuwa na Ubangiji, ya ku masu tunani da masu ibada a duniya, ku sha sosai kuma ba tare da tsayawa ba daga ruwan rashin mutuwa mai zaki na Śrīmad-Bhāgavatam! Shi ne 'ya'yan itace mai cikakken girma da ya faɗo daga itacen Vedas mai ba da buri. Bayan ya fito daga bakin tsarki na mai hikima mai daraja Śrī Śukadeva, ya zama cike da zaki na ruhaniya, yana cike da ruwan zuma na rashin mutuwa na soyayya mai tsarki ga Bhagavān.
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        naimiṣe—a cikin dajin Naimiṣāraṇya mai tsarki; animiṣa-kṣetre—a cikin wannan yanki mai tsarki wanda Ubangiji Viṣṇu mai lura da hankali yake so koyaushe; ṛṣayaḥ—ṛṣis masu daraja; śaunaka-ādayaḥ—karkashin jagorancin Kulapati Śaunaka; satram—wani babban al'adar yajna; svargāya lokāya—don jin dadin ruhaniya da ɗaukakar dukkan duniya; sahasra-samam—mai ɗorewa na shekara dubu; āsata—sun gudanar kuma sun yi.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—a cikin dajin Naimiṣāraṇya mai tsarki; animiṣa-kṣetre—a cikin wannan yanki mai tsarki wanda Ubangiji Viṣṇu mai lura da hankali yake so koyaushe; ṛṣayaḥ—ṛṣis masu daraja; śaunaka-ādayaḥ—karkashin jagorancin Kulapati Śaunaka; satram—wani babban al'adar yajna; svargāya lokāya—don jin dadin ruhaniya da ɗaukakar dukkan duniya; sahasra-samam—mai ɗorewa na shekara dubu; āsata—sun gudanar kuma sun yi.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Wata rana, a cikin dajin Naimiṣāraṇya mai tsarki—wani yanki mai tsarki wanda Ubangiji Viṣṇu mai lura da hankali yake so koyaushe—manyan ṛṣis karkashin jagorancin Kulapati Śaunaka sun taru don gudanar da babban yajna mai ɗorewa na shekara dubu, wanda aka keɓe don jin dadin ruhaniya da ɗaukakar dukkan duniya.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        te—su (ṛṣis); ekadā—wani safiya; tu—sai; munayaḥ—ṛṣis; prātaḥ—da asuba; huta-huta-agnayaḥ—bayan sun kammala hadayunsu cikin girmamawa a cikin wutar yajna mai tsarki; sat-kṛtam—an girmama shi da dumi da girmamawa; sūtam—Śrīla Sūta Gosvāmī; āsīnam—zaune cikin kwanciyar hankali a kan kujera mai daraja; papracchuḥ—sun tambaya; idam—wannan; ādarāt—da girmamawa mai zurfi da tawali'u.
+        <div class="verse-synonyms-body text-stone-700">
+          te—su (ṛṣis); ekadā—wani safiya; tu—sai; munayaḥ—ṛṣis; prātaḥ—da asuba; huta-huta-agnayaḥ—bayan sun kammala hadayunsu cikin girmamawa a cikin wutar yajna mai tsarki; sat-kṛtam—an girmama shi da dumi da girmamawa; sūtam—Śrīla Sūta Gosvāmī; āsīnam—zaune cikin kwanciyar hankali a kan kujera mai daraja; papracchuḥ—sun tambaya; idam—wannan; ādarāt—da girmamawa mai zurfi da tawali'u.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Wani safiya, bayan sun kammala hadayunsu cikin girmamawa a cikin wutar yajna mai tsarki, ṛṣis sun ba da kujera mai daraja ga Śrīla Sūta Gosvāmī mai ilimi kuma, da zukata cike da tawali'u da girmamawa, sun yi masa magana da girmamawa mai zurfi.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        ṛṣayaḥ ūcuḥ—ṛṣis masu daraja sun ce; tvayā—ta wurinka; khalu—hakika; purāṇāni—dukan Purāṇas masu tsarki na da; sa-itihāsāni—tare da manyan labarai da tarihi na Ubangiji; ca—kuma; anagha—Ya kai marar zunubi kuma mai tsarki; ākhyātāni—an bayyana su da aminci; api—kuma; adhītāni—an yi nazari kuma an rayu da su da himma; dharma-śāstrāṇi—ka'idodin har abada na halin kirki; yāni—waɗanda; uta—haka kuma.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—ṛṣis masu daraja sun ce; tvayā—ta wurinka; khalu—hakika; purāṇāni—dukan Purāṇas masu tsarki na da; sa-itihāsāni—tare da manyan labarai da tarihi na Ubangiji; ca—kuma; anagha—Ya kai marar zunubi kuma mai tsarki; ākhyātāni—an bayyana su da aminci; api—kuma; adhītāni—an yi nazari kuma an rayu da su da himma; dharma-śāstrāṇi—ka'idodin har abada na halin kirki; yāni—waɗanda; uta—haka kuma.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ṛṣis sun ce: Ya kai Sūta marar zunubi kuma mai daraja, ka yi nazari, ka rayu, kuma ka bayyana dukkan Purāṇas masu tsarki, manyan labarai na da, da kuma ka'idodin Dharma na har abada da aminci.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        yāni—waɗanda; veda-vidām—na waɗanda suka ƙware a cikin ilimin Vedic mai tsarki; śreṣṭhaḥ—mafifici; bhagavān—mai daraja; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—wasu; ca—kuma; munayaḥ—ṛṣis masu haske; sūta—Ya kai Sūta; parāvara-vidaḥ—waɗanda suka fahimci duka duniyar da ake gani da kuma mafi girman Gaskiya ta ruhaniya; viduḥ—sun fahimta.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—waɗanda; veda-vidām—na waɗanda suka ƙware a cikin ilimin Vedic mai tsarki; śreṣṭhaḥ—mafifici; bhagavān—mai daraja; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—wasu; ca—kuma; munayaḥ—ṛṣis masu haske; sūta—Ya kai Sūta; parāvara-vidaḥ—waɗanda suka fahimci duka duniyar da ake gani da kuma mafi girman Gaskiya ta ruhaniya; viduḥ—sun fahimta.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ka san dukkan abin da mafifici a cikin masu gani na Vedic suka sani, Maharṣi Bādarāyaṇa Vyāsa mai daraja, da kuma zurfin hikimar sauran ṛṣis masu haske waɗanda suka san duka duniyar da ake gani da kuma mafi girman Gaskiya ta ruhaniya.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +841,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        vettha—ka sani; tvam—kai; saumya—Ya kai mai hikima mai laushi da alheri; tat sarvam—dukan waɗannan gaskiya masu zurfi; tattvataḥ—da gaske, a cikin ainihin su; tat-anugrahāt—ta wurin alheri da albarkar malamanka; brūyuḥ—suna ba da; snigdhasya—ga mai soyayya, mai gaskiya, da mai tsarkakakkiyar zuciya; śiṣyasya—ɗalibi; guravo—malamai na ruhaniya masu soyayya; guhyam—fahimtar sirri da boye; api—har ma; uta—hakika.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—ka sani; tvam—kai; saumya—Ya kai mai hikima mai laushi da alheri; tat sarvam—dukan waɗannan gaskiya masu zurfi; tattvataḥ—da gaske, a cikin ainihin su; tat-anugrahāt—ta wurin alheri da albarkar malamanka; brūyuḥ—suna ba da; snigdhasya—ga mai soyayya, mai gaskiya, da mai tsarkakakkiyar zuciya; śiṣyasya—ɗalibi; guravo—malamai na ruhaniya masu soyayya; guhyam—fahimtar sirri da boye; api—har ma; uta—hakika.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ya kai mai hikima mai laushi da alheri, ka san ainihin dukkan waɗannan gaskiya masu zurfi ta wurin albarkar malamanka. Domin malamai na ruhaniya masu soyayya suna bayyana har ma da mafi sirrinsu da fahimtar da suka fi kiyayewa ga ɗalibi mai ibada da tsarkakakkiyar zuciya.
         </p>
       </div>
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        tatra tatra—a cikin kowane ɗayan waɗannan littattafai masu tsarki; añjasā—a fili kuma a ƙarshe; āyuṣman—Ya kai mai albarka da tsawon rai; bhavatā—ta wurin kanka mai kyau; yat—wanda; viniścitam—an tabbatar da shi da tabbas; puṁsām—ga dukkan bil'adama; ekāntataḥ—cikakken, marar sharadi; śreyaḥ—mafificin alheri na ruhaniya; tat—wannan; naḥ—gare mu; śaṁsitum arhasi—ya kamata ka bayyana da alheri.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—a cikin kowane ɗayan waɗannan littattafai masu tsarki; añjasā—a fili kuma a ƙarshe; āyuṣman—Ya kai mai albarka da tsawon rai; bhavatā—ta wurin kanka mai kyau; yat—wanda; viniścitam—an tabbatar da shi da tabbas; puṁsām—ga dukkan bil'adama; ekāntataḥ—cikakken, marar sharadi; śreyaḥ—mafificin alheri na ruhaniya; tat—wannan; naḥ—gare mu; śaṁsitum arhasi—ya kamata ka bayyana da alheri.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Saboda haka, ya kai mai daraja mai albarka da tsawon rai, muna roƙonka da gaske ka bayyana mana a fili abin da ka tabbatar da tabbas cewa shi ne mafificin, marar sharadi alheri (śreyas) ga ran bil'adama.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,19 +949,21 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        prāyeṇa—galibi; alpa-āyuṣaḥ—gajeren rayuwa; sabhya—Ya kai mai hikima mai daraja; kalau—a cikin wannan zamanin ƙarfe na Kali; asmin—a cikin wannan; yuge—zamani; janāḥ—mutane; mandāḥ—masu kasala kuma marasa sha'awar rayuwar ruhaniya; sumanda-matayaḥ—masu kuskure da rikicewa a hankali; manda-bhāgyāḥ—marasa sa'a a ruhaniya; hi—hakika; upadrutāḥ—koyaushe suna fama da damuwa da tashin hankali.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—galibi; alpa-āyuṣaḥ—gajeren rayuwa; sabhya—Ya kai mai hikima mai daraja; kalau—a cikin wannan zamanin ƙarfe na Kali; asmin—a cikin wannan; yuge—zamani; janāḥ—mutane; mandāḥ—masu kasala kuma marasa sha'awar rayuwar ruhaniya; sumanda-matayaḥ—masu kuskure da rikicewa a hankali; manda-bhāgyāḥ—marasa sa'a a ruhaniya; hi—hakika; upadrutāḥ—koyaushe suna fama da damuwa da tashin hankali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ya kai mai hikima mai daraja, a cikin wannan zamanin Kali na yanzu, mutane suna da gajeren rayuwa ne kawai. Mutane a dabi'ance suna da rashin natsuwa, masu kasala ga rayuwar ruhaniya, masu sauƙin kuskure, marasa sa'a, kuma koyaushe suna fama da damuwa da wahalhalu.
         </p>
       </div>
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        bhūrīṇi—marasa adadi; bhūri-karmāṇi—yana ba da ayyuka daban-daban; śrotavyāni—don a yi nazari kuma a ji; vibhāgaśaḥ—ta hanyar rarraba tsari; ataḥ—saboda haka; sādho—Ya kai mai hikima mai kyawawan halaye da tsarki; atra—a cikin waɗannan koyarwa; yat—wanda; sāram—ainihin tsarki; samuddhṛtya—yana cirewa; manīṣayā—ta wurin hikimarka mai haske; brūhi—don Allah ka yi magana; bhadrāya—don jin dadin alheri; bhūtānām—na dukkan halittu masu rai; yena—ta wurin wanda; ātmā—rai; samprasīdati—yana zama cikakken natsuwa, mai farin ciki, kuma mai cikawa.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—marasa adadi; bhūri-karmāṇi—yana ba da ayyuka daban-daban; śrotavyāni—don a yi nazari kuma a ji; vibhāgaśaḥ—ta hanyar rarraba tsari; ataḥ—saboda haka; sādho—Ya kai mai hikima mai kyawawan halaye da tsarki; atra—a cikin waɗannan koyarwa; yat—wanda; sāram—ainihin tsarki; samuddhṛtya—yana cirewa; manīṣayā—ta wurin hikimarka mai haske; brūhi—don Allah ka yi magana; bhadrāya—don jin dadin alheri; bhūtānām—na dukkan halittu masu rai; yena—ta wurin wanda; ātmā—rai; samprasīdati—yana zama cikakken natsuwa, mai farin ciki, kuma mai cikawa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Littattafai masu tsarki suna da yawa kuma suna ba da ayyuka daban-daban waɗanda ke da wuyar fahimta da aiwatarwa. Saboda haka, ya kai rai mai kyawawan halaye, don Allah ka cire ta wurin hikimarka mai haske ainihin dukkan koyarwa don jin dadin alheri na dukkan halittu, domin rai ya sami cikakken salama da cikawa.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1060,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        sūta—Ya Sūta; jānāsi—ka sani; bhadram te—fatan alheri ya tabbata a gare ka; bhagavān—Maɗaukakin Ubangiji; sātvatām patiḥ—Ubangiji kuma mai kare masu bauta; devakyām—a cikin mahaifar uwa Devakī; vasudevasya—daga Vasudeva; jātaḥ—ya bayyana; yasya—na wanda; cikīrṣayā—da nufin Ubangiji mai tsarki don cimmawa.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—Ya Sūta; jānāsi—ka sani; bhadram te—fatan alheri ya tabbata a gare ka; bhagavān—Maɗaukakin Ubangiji; sātvatām patiḥ—Ubangiji kuma mai kare masu bauta; devakyām—a cikin mahaifar uwa Devakī; vasudevasya—daga Vasudeva; jātaḥ—ya bayyana; yasya—na wanda; cikīrṣayā—da nufin Ubangiji mai tsarki don cimmawa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ya Sūta, fatan alheri ya tabbata a gare ka! Tabbas ka san nufin Ubangiji mai tsarki wanda saboda shi Maɗaukakin Ubangiji Śrī Kṛṣṇa, Ubangiji kuma mai kare masu bauta, ya bayyana daga Vasudeva a cikin mahaifar uwa Devakī.
         </p>
       </div>
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        tat—wannan; naḥ—a gare mu; śuśrūṣamāṇānām—waɗanda ke da matuƙar sha'awar sauraro; arhasi—ya kamata ka; aṅga—Ya masoyin mai hikima; anuvarṇitum—don bayyanawa a jere; yasya—wanda; avatāraḥ—saukowar Ubangiji da bayyanarsa; bhūtānām—na dukkan halittu; kṣemāya—don kariya ta ruhaniya da wadata; ca—kuma; bhavāya—don ɗaukaka da 'yanci; ca—kuma.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—wannan; naḥ—a gare mu; śuśrūṣamāṇānām—waɗanda ke da matuƙar sha'awar sauraro; arhasi—ya kamata ka; aṅga—Ya masoyin mai hikima; anuvarṇitum—don bayyanawa a jere; yasya—wanda; avatāraḥ—saukowar Ubangiji da bayyanarsa; bhūtānām—na dukkan halittu; kṣemāya—don kariya ta ruhaniya da wadata; ca—kuma; bhavāya—don ɗaukaka da 'yanci; ca—kuma.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Muna da matuƙar sha'awar jin wannan. Saboda haka, ya masoyin mai hikima, don Allah ka ba mu labarin ɗaukakar saukowarSa ta Ubangiji, wanda ke faruwa ne kawai don kariya, ɗaukaka ta ruhaniya, da kuma 'yanci na ƙarshe ga dukkan halittu masu rai.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        āpannaḥ—ya faɗa cikin; saṁsṛtim—teku mai ban tsoro na haihuwa da mutuwa; ghorām—mai ban tsoro da firgitarwa; yat-nāma—sunansa mai tsarki; vivaśaḥ—ko da ba tare da taimako ba ko ba da son rai ba; gṛṇan—furtawa ko rera waƙa; tataḥ—daga wannan; sadyaḥ—nan take; vimucyeta—yana samun ceto da 'yanci; yat—na wanda; bibheti—yana rawa da tsoro; svayam—da kansa; bhayam—tsoro da kansa.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—ya faɗa cikin; saṁsṛtim—teku mai ban tsoro na haihuwa da mutuwa; ghorām—mai ban tsoro da firgitarwa; yat-nāma—sunansa mai tsarki; vivaśaḥ—ko da ba tare da taimako ba ko ba da son rai ba; gṛṇan—furtawa ko rera waƙa; tataḥ—daga wannan; sadyaḥ—nan take; vimucyeta—yana samun ceto da 'yanci; yat—na wanda; bibheti—yana rawa da tsoro; svayam—da kansa; bhayam—tsoro da kansa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Rai da ya shiga cikin teku mai ban tsoro na haihuwa da mutuwa yana samun ceto nan take idan har ya furta sunan Ubangiji mai tsarki ko da ba tare da taimako ba—domin tsoro da kansa yana rawa da tsoronSa.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        yat-pāda-saṁśrayāḥ—waɗanda suka nemi cikakken mafaka a ƙafafunsa na lotus; sūta—Ya Sūta; munayaḥ—masu bautar Ubangiji masu tsarki da masu hikima; praśama-ayanāḥ—suna zaune cikin zaman lafiya na ruhaniya mai girma; sadyaḥ—nan take; punanti—suna tsarkakewa; upaspṛṣṭāḥ—kawai ta hanyar taɓawarsu mai tsarki ko kasancewarsu; svardhunī-āpaḥ—ruwan tsarki na kogin sama (Gaṅgā); anusevayā—sai bayan ci gaba da wanka da hidima.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—waɗanda suka nemi cikakken mafaka a ƙafafunsa na lotus; sūta—Ya Sūta; munayaḥ—masu bautar Ubangiji masu tsarki da masu hikima; praśama-ayanāḥ—suna zaune cikin zaman lafiya na ruhaniya mai girma; sadyaḥ—nan take; punanti—suna tsarkakewa; upaspṛṣṭāḥ—kawai ta hanyar taɓawarsu mai tsarki ko kasancewarsu; svardhunī-āpaḥ—ruwan tsarki na kogin sama (Gaṅgā); anusevayā—sai bayan ci gaba da wanka da hidima.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ya Sūta, masu bautar Ubangiji masu tsarki waɗanda suka nemi cikakken mafaka a ƙafafun lotus na Ubangiji suna tsarkake zuciya a daidai lokacin da mutum ya zo gabansu, yayin da ruwan tsarki na kogin Gaṅgā na sama ke tsarkakewa ne kawai bayan dogon wanka da hidima.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        kaḥ—wa; vā—lalle; bhagavataḥ—na Maɗaukakin Ubangiji; tasya—na Shi; puṇya-śloka-īḍya-karmaṇaḥ—wanda ayyukansa na Ubangiji ake yabo a cikin waƙoƙi masu tsarki ta masu bautar Ubangiji masu tsarki; śuddhi-kāmaḥ—mai sha'awar tsarki na ruhaniya; na śṛṇuyāt—zai taɓa gajiya da sauraro; yaśaḥ—sunan da ke tsarkakewa; kali-mala-apaham—wanda ke kawar da dukkan ƙazantar zamanin Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—wa; vā—lalle; bhagavataḥ—na Maɗaukakin Ubangiji; tasya—na Shi; puṇya-śloka-īḍya-karmaṇaḥ—wanda ayyukansa na Ubangiji ake yabo a cikin waƙoƙi masu tsarki ta masu bautar Ubangiji masu tsarki; śuddhi-kāmaḥ—mai sha'awar tsarki na ruhaniya; na śṛṇuyāt—zai taɓa gajiya da sauraro; yaśaḥ—sunan da ke tsarkakewa; kali-mala-apaham—wanda ke kawar da dukkan ƙazantar zamanin Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Wanene mai matuƙar sha'awar tsarki na ruhaniya zai taɓa gajiya da jin ɗaukakar Maɗaukakin Ubangiji mai tsarkakewa, wanda ayyukansa ke yabo ta mafi tsarkakan rayuka kuma wanda sunansa mai tsarki ke wanke dukkan ƙazantar zamanin Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        tasya—Ayyukansa; karmāṇi—ayyukan Ubangiji da wasanninsa; udārāṇi—masu girma da daraja; parigītāni—ana rera su da soyayya; sūribhiḥ—ta masu hangen nesa masu haske; brūhi—don Allah ka ba da labari; naḥ—a gare mu; śraddadhānānām—waɗanda ke sauraro da zukata masu imani da ibada; līlayā—ta hanyar nufinsa na wasa na Ubangiji; dadhataḥ—yana bayyanawa; kalāḥ—avataransa na Ubangiji da cikakkun siffofinsa.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Ayyukansa; karmāṇi—ayyukan Ubangiji da wasanninsa; udārāṇi—masu girma da daraja; parigītāni—ana rera su da soyayya; sūribhiḥ—ta masu hangen nesa masu haske; brūhi—don Allah ka ba da labari; naḥ—a gare mu; śraddadhānānām—waɗanda ke sauraro da zukata masu imani da ibada; līlayā—ta hanyar nufinsa na wasa na Ubangiji; dadhataḥ—yana bayyanawa; kalāḥ—avataransa na Ubangiji da cikakkun siffofinsa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ayyukansa masu daraja da girma koyaushe ana rera su da soyayya ta masu hangen nesa masu haske. Don Allah ka ba mu labarinsu, mu waɗanda ke sauraro da zukata masu imani da karɓa, kana bayyana yadda Ubangiji ke bayyana avataransa na Ubangiji.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,20 +1384,22 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        atha—yanzu; ākhyāhi—ka ba da labari; hareḥ—na Ubangiji Śrī Hari; dhīman—Ya mai hikima da mai fahimta; avatāra-kathāḥ—labaran avataras masu wuce gona da iri; śubhāḥ—masu albarka; līlāḥ—wasannin Ubangiji; vidadhataḥ—yana aikatawa; svairam—da nufinsa mai zaman kansa; īśvarasya—na Maɗaukakin Sarki; ātma-māyayā—da ikonSa na ruhaniya da Ubangiji.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—yanzu; ākhyāhi—ka ba da labari; hareḥ—na Ubangiji Śrī Hari; dhīman—Ya mai hikima da mai fahimta; avatāra-kathāḥ—labaran avataras masu wuce gona da iri; śubhāḥ—masu albarka; līlāḥ—wasannin Ubangiji; vidadhataḥ—yana aikatawa; svairam—da nufinsa mai zaman kansa; īśvarasya—na Maɗaukakin Sarki; ātma-māyayā—da ikonSa na ruhaniya da Ubangiji.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
-          Saboda haka, ya mai hikima, ka ba mu labarin wasannin Ubangiji masu albarka na bayyanar Ubangiji Śrī Hari, ta hanyar waɗanda Maɗaukakin Ubangiji ke aikata wasanninsa na Ubangiji da ikonSa na ruhaniya.
+        <p class="translation-body font-normal sm:font-medium">
+          Saboda haka, ya mai hikima, ka ba mu labarin wasannin Ubangiji masu albarka na saukowar Ubangiji Śrī Hari na ruhaniya, ta hanyar waɗanda Maɗaukakin Ubangiji ke aikata wasanninsa na Ubangiji da ikonSa na ruhaniya.
         </p>
       </div>
 
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,20 +1438,22 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        vayam—mu; tu—lalle; na vitṛpyāmaḥ—ba za mu taɓa kosawa ba; uttama-śloka-vikrame—a cikin jin labarin jaruntaka da ban mamaki na Ubangiji da ake yabo da zaɓaɓɓun waƙoƙin Ubangiji; yat—wanda; śṛṇvatām—ga waɗanda ke ci gaba da sauraro; rasa-jñānām—waɗanda ke jin daɗin ruwan zuma na ruhaniya; svādu svādu—yana daɗaɗa daɗi; pade pade—a kowane mataki mai zuwa.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—mu; tu—lalle; na vitṛpyāmaḥ—ba za mu taɓa kosawa ba; uttama-śloka-vikrame—a cikin jin labarin jaruntaka da ban mamaki na Ubangiji da ake yabo da zaɓaɓɓun waƙoƙin Ubangiji; yat—wanda; śṛṇvatām—ga waɗanda ke ci gaba da sauraro; rasa-jñānām—waɗanda ke jin daɗin ruwan zuma na ruhaniya; svādu svādu—yana daɗaɗa daɗi; pade pade—a kowane mataki mai zuwa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
-          Ba za mu taɓa kosawa ba wajen sauraron wasannin Ubangiji masu girma da ban mamaki, wanda ake ɗaukaka da mafi girman waƙoƙin Ubangiji. Ga waɗanda ke da sha'awar ruwan zuma na ruhaniya, kowace kalma tana daɗaɗa daɗi da sabo a kowane mataki!
+        <p class="translation-body font-normal sm:font-medium">
+          Ba za mu taɓa kosawa ba wajen sauraron wasannin Ubangiji masu girma da ban mamaki, wanda ake ɗaukaka da mafi girman waƙoƙin Ubangiji. Ga waɗanda ke da sha'awar ruwan rashin mutuwa na ruhaniya, kowace kalma tana daɗaɗa daɗi da sabo a kowane mataki!
         </p>
       </div>
 
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        kṛtavān—ya aikata; atha—sa'an nan; karmāṇi—ayyuka; saha rāmeṇa—tare da Ubangiji Balarāma; keśavaḥ—Ubangiji Keśava (Śrī Kṛṣṇa); ati-martyāni—ya wuce dukkan iyawar mutum; bhagavān—Maɗaukakin Ubangiji; gūḍhaḥ—yana ɓoye Ubangijinsa; kapaṭa-mānuṣaḥ—ya ɓoye a cikin siffar ɗan adam.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—ya aikata; atha—sa'an nan; karmāṇi—ayyuka; saha rāmeṇa—tare da Ubangiji Balarāma; keśavaḥ—Ubangiji Keśava (Śrī Kṛṣṇa); ati-martyāni—ya wuce dukkan iyawar mutum; bhagavān—Maɗaukakin Ubangiji; gūḍhaḥ—yana ɓoye Ubangijinsa; kapaṭa-mānuṣaḥ—ya ɓoye a cikin siffar ɗan adam.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Yana ɓoye Ubangijinsa na sama kuma yana tafiya a tsakaninmu a ɓoye a matsayin ɗan adam, Ubangiji Keśava, tare da Ubangiji Balarāma, ya aikata ayyuka masu ban mamaki waɗanda suka wuce dukkan ikon mutum.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        kalim—zamanin Kali; āgatam—ya iso; ājñāya—yana sane da kyau; kṣetre—a cikin wannan wuri mai tsarki; asmin—a cikin wannan; vaiṣṇave—mai tsarki ga Ubangiji Viṣṇu; vayam—mu; āsīnāḥ—muna zaune tare; dīrgha-satreṇa—a cikin wannan dogon bikin hadaya; kathāyām—a cikin tattaunawar wasannin Ubangiji; sa-kṣaṇāḥ—an albarkace mu da lokaci da damar zinariya; hareḥ—na Ubangiji Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—zamanin Kali; āgatam—ya iso; ājñāya—yana sane da kyau; kṣetre—a cikin wannan wuri mai tsarki; asmin—a cikin wannan; vaiṣṇave—mai tsarki ga Ubangiji Viṣṇu; vayam—mu; āsīnāḥ—muna zaune tare; dīrgha-satreṇa—a cikin wannan dogon bikin hadaya; kathāyām—a cikin tattaunawar wasannin Ubangiji; sa-kṣaṇāḥ—an albarkace mu da lokaci da damar zinariya; hareḥ—na Ubangiji Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Da yake mun san cewa zamanin Kali mai duhu ya iso, mun taru a nan a cikin wannan wuri mai tsarki na Ubangiji Viṣṇu don wannan dogon hadaya, muna ɗaukar kanmu a matsayin waɗanda aka albarkace su da wannan lokaci mai daraja don nutsar da zukatanmu cikin ɗaukakar Ubangiji ta Śrī Hari.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        tvam—kai; naḥ—a gare mu; sandarśitaḥ—an kawo ka a idonmu; dhātrā—ta hanyar ikon Ubangiji; dustaram—mafi wuyar ketarawa; nistitīrṣatām—masu son shawo kan; kalim—zamanin Kali; sattva-haram—wanda ke kwace wa ɗan adam nagartarsa, ɗabi'arsa, da haskensa na ruhaniya; puṁsām—na ɗan adam; karṇa-dhāraḥ—mai tuƙi gwani / kyaftin; iva—kamar; arṇavam—teku mai faɗi da haɗari.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—kai; naḥ—a gare mu; sandarśitaḥ—an kawo ka a idonmu; dhātrā—ta hanyar ikon Ubangiji; dustaram—mafi wuyar ketarawa; nistitīrṣatām—masu son shawo kan; kalim—zamanin Kali; sattva-haram—wanda ke kwace wa ɗan adam nagartarsa, ɗabi'arsa, da haskensa na ruhaniya; puṁsām—na ɗan adam; karṇa-dhāraḥ—mai tuƙi gwani / kyaftin; iva—kamar; arṇavam—teku mai faɗi da haɗari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mun yi imani cewa ikon Ubangiji ya kawo ka gare mu kamar mai tuƙi gwani don jagorantar mu waɗanda ke sha'awar ketare teku mai haɗari, mai tashin hankali na Kali, wani zamani da ke kwace wa ɗan adam nagartarsa, ɗabi'arsa, da haskensa na ruhaniya.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ma'anonin Kalmomi:
         </span>
-        brūhi—ka gaya mana; yoga-īśvare—lokacin da Maɗaukakin Jagoran dukkan yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—mai kare hikimar Ubangiji da tsoron Allah; dharma-varmaṇi—garkuwar Dharma ta Ubangiji; svām kāṣṭhām—zuwa madafarsa ta har abada; adhunā—yanzu; apete—da ya tafi; dharmaḥ—adalci da Dharma; kam—wa; śaraṇam—mafaka; gataḥ—ya tafi.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—ka gaya mana; yoga-īśvare—lokacin da Maɗaukakin Jagoran dukkan yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—mai kare hikimar Ubangiji da tsoron Allah; dharma-varmaṇi—garkuwar Dharma ta Ubangiji; svām kāṣṭhām—zuwa madafarsa ta har abada; adhunā—yanzu; apete—da ya tafi; dharmaḥ—adalci da Dharma; kam—wa; śaraṇam—mafaka; gataḥ—ya tafi.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Fassara:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Don Allah ka gaya mana, ya mai hikima: yanzu da Śrī Kṛṣṇa, Maɗaukakin Jagoran dukkan yoga da garkuwar Dharma ta Ubangiji, ya koma madafarsa ta har abada, a ƙarƙashin mafakar waɗanne ka'idodin Dharma suka nemi mafaka yanzu?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_ha.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Babi na Gaba</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

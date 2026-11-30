@@ -1,0 +1,21 @@
+{
+  "language": "Belarusian",
+  "lang_code": "be",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but contains a critical omission of a mandatory Sanskrit term and a semantic blunder regarding lifespan in Kali-yuga.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "над гэтай Вышэйшай Ісцінай мы разважаем (медытуем).",
+      "fix": "над гэтай Вышэйшай Ісцінай (Sākṣāt Parabrahma) мы разважаем (медытуем).",
+      "short_note": "Missing Sanskrit term"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "людзі надзелены толькі кароткім жыццём.",
+      "fix": "людзі маюць толькі кароткае жыццё.",
+      "short_note": "Semantic blunder: 'blessed with'"
+    }
+  ]
+}

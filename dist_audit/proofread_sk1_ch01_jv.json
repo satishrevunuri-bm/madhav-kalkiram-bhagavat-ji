@@ -1,0 +1,45 @@
+{
+  "language": "Javanese",
+  "lang_code": "jv",
+  "score": 70,
+  "status": "MUST_FIX",
+  "summary": "The translation contains several critical errors, including missing divine names, theological inaccuracies, and formatting issues with Sanskrit transliterations.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "ngaturaken salam",
+      "fix": "ngaturaken pakurmatan",
+      "short_note": "More reverential term"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "dhateng Sri (Wasudewa)",
+      "fix": "dhateng Bhagavān Śrī (Vāsudeva)",
+      "short_note": "Missing 'Bhagavān'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "wahyu kawicaksanan Weda ingkang suci dhateng—satunggaling misteri",
+      "fix": "wahyu kawicaksanan Weda ingkang suci dhateng Brahmā—satunggaling misteri",
+      "short_note": "Missing 'Brahmā'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "((Saksat Parabrahma))",
+      "fix": "(Saksat Parabrahma)",
+      "short_note": "Incorrect parentheses"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "Maharṣi Vedavyāsa",
+      "fix": "Maharṣi (Bādarāyaṇa Vyāsa)",
+      "short_note": "Inconsistent name"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "saking Vasudeva",
+      "fix": "minangka putranipun Vasudeva",
+      "short_note": "Theologically inaccurate"
+    }
+  ]
+}

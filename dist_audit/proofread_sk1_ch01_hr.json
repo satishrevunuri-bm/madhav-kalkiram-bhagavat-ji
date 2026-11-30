@@ -1,0 +1,99 @@
+{
+  "language": "Croatian",
+  "lang_code": "hr",
+  "score": 65,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally understandable but contains several semantic inaccuracies, awkward phrasings, and a critical omission, requiring careful revision for spiritual precision and reverence.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "ponizne poklone",
+      "fix": "ponizne prostracije",
+      "short_note": "More reverent term"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "vidiocce",
+      "fix": "vidioce",
+      "short_note": "Typographical error"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "na tu Vrhovnu Istinu, mi meditiramo.",
+      "fix": "na tu Vrhovnu Istinu (Sākṣāt Parabrahma), mi meditiramo.",
+      "short_note": "Missing sacred Sanskrit"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "nagradom motivirane pobude",
+      "fix": "pobude vođene željom za nagradom",
+      "short_note": "Improved phrasing"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "apsolutnu povoljnost",
+      "fix": "apsolutnu blagodat",
+      "short_note": "Weak word for auspiciousness"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "budnom Gospodinu Viṣṇuu",
+      "fix": "uvijek budnom Gospodinu Viṣṇuu",
+      "short_note": "Missing 'sleeplessly'"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "ljubazni duhovni učitelji",
+      "fix": "duhovni učitelji puni ljubavi",
+      "short_note": "More accurate for 'loving'"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "o časni blagoslovljen dugim životom",
+      "fix": "o časni, blagoslovljen dugim životom",
+      "short_note": "Grammar flow"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "blagoslovljena samo kratkim životnim vijekom",
+      "fix": "obdarena samo kratkim životnim vijekom",
+      "short_note": "Short lifespan not blessing"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "povoljno dobro",
+      "fix": "blagodat",
+      "short_note": "Weak word for welfare"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "svi povoljni blagoslovi",
+      "fix": "svi blagoslovi",
+      "short_note": "Weak word, redundant"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "Mi to željno želimo čuti",
+      "fix": "Mi to silno želimo čuti",
+      "short_note": "Repetitive, stronger word"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "svepovoljne zabave",
+      "fix": "sveblagodatne zabave",
+      "short_note": "Weak word for auspicious"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "u čije su utočište sada otišla načela Dharme?",
+      "fix": "u čije su utočište sada našla načela Dharme?",
+      "short_note": "More precise for 'taken refuge'"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "Prvog Canta",
+      "fix": "Prvog Kanta",
+      "short_note": "Untranslated English term"
+    }
+  ]
+}

@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,52 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Penciptaan (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Penciptaan
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Bab 1 · 23 Shloka
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Bab 1: Pertanyaan-pertanyaan oleh Para Resi
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Pertanyaan-pertanyaan oleh Para Resi
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Ikhtisar Bab</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         Di hutan suci dan transenden Naimiṣāraṇya, para resi yang dihormati, dipimpin oleh Kulapati Śaunaka, melakukan yajña seribu tahun demi kesejahteraan semesta. Dengan penghargaan yang mendalam, mereka menyambut Śrīla Sūta Gosvāmī yang mulia dan mengajukan enam pertanyaan filosofis mendasar mengenai takdir tertinggi umat manusia, hakikat semua kitab suci yang diwahyukan, tujuan tertinggi kedatangan transendental Śrī Kṛṣṇa, dan perlindungan abadi Dharma setelah Tuhan kembali ke alam tertinggi-Nya.
       </p>
     </div>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,19 +459,21 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        om—Wahai Yang Mahamutlak Tertinggi; namaḥ—sujud bakti penuh hormat dan penyerahan diri yang rendah hati; bhagavate—kepada Bhagavān, Tuhan Yang Mahatinggi yang Maha Penyayang; vāsudevāya—kepada Śrī Vāsudeva (Śrī Kṛṣṇa, Jiwa yang bersemayam dalam seluruh ciptaan); janma-ādi—penciptaan, pemeliharaan, dan peleburan; asya—dari alam semesta kosmis ini; yataḥ—dari siapa; anvayāt—secara langsung (sebagai sumber kesadaran); itarataḥ—secara tidak langsung (melalui prinsip-prinsip kosmis); ca—dan; artheṣu—dalam semua realitas yang termanifestasi; abhijñaḥ—senantiasa mahatahu dan sadar; svarāṭ—sepenuhnya bersinar sendiri dan mandiri; tene—menyingkapkan; brahma—kebijaksanaan Veda yang suci; hṛdā—melalui hati; yaḥ—yang; ādi-kavaye—kepada Brahmā; muhyanti—terbingungkan; yat—mengenai siapa; sūrayaḥ—para resi agung dan makhluk surgawi; tejaḥ-vāri-mṛdām—dari api (cahaya), air, dan tanah; yathā—sama seperti; vinimayaḥ—superimposisi dan ilusi timbal balik (seperti fatamorgana di atas pasir gurun, atau lantai kristal yang dipoles disalahartikan sebagai air); yatra—di mana; tri-sargaḥ—ciptaan kosmis rangkap tiga dari sifat-sifat material; amṛṣā—tampak nyata, meskipun fana; dhāmnā—oleh kediaman transendental-Nya dan kemuliaan ilahi-Nya; svena—milik-Nya sendiri; sadā—secara abadi; nirasta-kuhakam—selamanya menghilangkan semua ilusi; satyam param—Kebenaran Tertinggi (Sākṣāt Parabrahma); dhīmahi—kami merenungkan.
+        <div class="verse-synonyms-body text-stone-700">
+          om—Wahai Yang Mahamutlak Tertinggi; namaḥ—sujud bakti penuh hormat dan penyerahan diri yang rendah hati; bhagavate—kepada Bhagavān, Tuhan Yang Mahatinggi yang Maha Penyayang; vāsudevāya—kepada Śrī Vāsudeva (Śrī Kṛṣṇa, Jiwa yang bersemayam dalam seluruh ciptaan); janma-ādi—penciptaan, pemeliharaan, dan peleburan; asya—dari alam semesta kosmis ini; yataḥ—dari siapa; anvayāt—secara langsung (sebagai sumber kesadaran); itarataḥ—secara tidak langsung (melalui prinsip-prinsip kosmis); ca—dan; artheṣu—dalam semua realitas yang termanifestasi; abhijñaḥ—senantiasa mahatahu dan sadar; svarāṭ—sepenuhnya bersinar sendiri dan mandiri; tene—menyingkapkan; brahma—kebijaksanaan Veda yang suci; hṛdā—melalui hati; yaḥ—yang; ādi-kavaye—kepada Brahmā; muhyanti—terbingungkan; yat—mengenai siapa; sūrayaḥ—para resi agung dan makhluk surgawi; tejaḥ-vāri-mṛdām—dari api (cahaya), air, dan tanah; yathā—sama seperti; vinimayaḥ—superimposisi dan ilusi timbal balik (seperti fatamorgana di atas pasir gurun, atau lantai kristal yang dipoles disalahartikan sebagai air); yatra—di mana; tri-sargaḥ—ciptaan kosmis rangkap tiga dari sifat-sifat material; amṛṣā—tampak nyata, meskipun fana; dhāmnā—oleh kediaman transendental-Nya dan kemuliaan ilahi-Nya; svena—milik-Nya sendiri; sadā—secara abadi; nirasta-kuhakam—selamanya menghilangkan semua ilusi; satyam param—Kebenaran Tertinggi (Sākṣāt Parabrahma); dhīmahi—kami merenungkan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Oṁ. Dengan penghormatan dan bhakti yang mendalam, kami mempersembahkan sujud bakti kami yang rendah hati kepada Bhagavān Śrī Vāsudeva. Kami merenungkan Kebenaran Tertinggi, Transenden itu—sumber purba dari mana berasal penciptaan, pemeliharaan, dan peleburan alam semesta yang termanifestasi ini. Beliau secara langsung dan tidak langsung menyadari semua yang ada, senantiasa bersinar sendiri dan sepenuhnya mandiri. Beliaulah yang, melalui hati, menyingkapkan kebijaksanaan Veda yang suci kepada Brahmā—sebuah misteri yang membingungkan bahkan para resi dan makhluk surgawi yang paling bijaksana. Sama seperti cahaya, air, dan tanah menimbulkan ilusi timbal balik—seperti fatamorgana air yang berkilauan di atas pasir gurun, atau lantai kristal yang dipoles disalahartikan sebagai air—demikian pula ciptaan material rangkap tiga ini tampak nyata hanya oleh kehadiran dan realitas ilahi-Nya. Secara abadi bersemayam dalam kediaman transendental-Nya yang bersinar sendiri, selamanya menghilangkan semua ilusi kosmis—atas Kebenaran Tertinggi itu, kami merenungkan.
         </p>
       </div>
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,19 +515,21 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        dharmaḥ—dharma spiritual murni; projjhita—sepenuhnya ditolak dan disingkirkan; kaitavaḥ—dimotivasi oleh tipu daya, ambisi duniawi, atau keinginan untuk pembebasan; atra—di sini (dalam kitab suci ini); paramaḥ—yang tertinggi dan murni; nirmatsarāṇām—dari mereka yang sepenuhnya bebas dari rasa iri; satām—dari jiwa-jiwa yang mulia, berhati murni; vedyam—dapat dipahami dan diketahui; vāstavam—nyata dan abadi; atra—di sini; vastu—Substansi Tertinggi; śivadam—menganugerahkan keberuntungan dan rahmat tertinggi; tāpa-traya-unmūlanam—mencabut akar tiga jenis penderitaan eksistensi; śrīmad-bhāgavate—dalam Śrīmad Bhāgavata Mahāpurāṇa yang mulia; mahā-muni-kṛte—disusun oleh Maharṣi Vedavyāsa yang mulia; kim vā—apa perlunya; paraiḥ—dengan kitab suci lainnya; īśvaraḥ—Tuhan Yang Mahatinggi; sadyaḥ—seketika; hṛdi—di dalam hati; avarudhyate—menjadi terikat dan disadari dengan penuh kasih; atra—di sini; kṛtibhiḥ—oleh jiwa-jiwa yang saleh dan taat; śuśrūṣubhiḥ—oleh mereka yang bersemangat untuk mendengar dengan hormat; tat-kṣaṇāt—saat itu juga.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma spiritual murni; projjhita—sepenuhnya ditolak dan disingkirkan; kaitavaḥ—dimotivasi oleh tipu daya, ambisi duniawi, atau keinginan untuk pembebasan; atra—di sini (dalam kitab suci ini); paramaḥ—yang tertinggi dan murni; nirmatsarāṇām—dari mereka yang sepenuhnya bebas dari rasa iri; satām—dari jiwa-jiwa yang mulia, berhati murni; vedyam—dapat dipahami dan diketahui; vāstavam—nyata dan abadi; atra—di sini; vastu—Substansi Tertinggi; śivadam—menganugerahkan keberuntungan dan rahmat tertinggi; tāpa-traya-unmūlanam—mencabut akar tiga jenis penderitaan eksistensi; śrīmad-bhāgavate—dalam Śrīmad Bhāgavata Mahāpurāṇa yang mulia; mahā-muni-kṛte—disusun oleh Maharṣi Vedavyāsa yang mulia; kim vā—apa perlunya; paraiḥ—dengan kitab suci lainnya; īśvaraḥ—Tuhan Yang Mahatinggi; sadyaḥ—seketika; hṛdi—di dalam hati; avarudhyate—menjadi terikat dan disadari dengan penuh kasih; atra—di sini; kṛtibhiḥ—oleh jiwa-jiwa yang saleh dan taat; śuśrūṣubhiḥ—oleh mereka yang bersemangat untuk mendengar dengan hormat; tat-kṣaṇāt—saat itu juga.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Dengan sepenuhnya menyingkirkan semua motif egois, menipu, dan mencari pahala, Śrīmad-Bhāgavatam yang mulia ini menyatakan Dharma spiritual tertinggi yang tanpa noda. Kebenaran abadi ini ditujukan bagi jiwa-jiwa suci yang berhati murni dan sepenuhnya bebas dari rasa iri. Di sini diungkapkan Realitas tertinggi yang menganugerahkan keberuntungan mutlak dan secara permanen mencabut akar tiga jenis penderitaan eksistensi material. Disusun oleh Maharṣi Vedavyāsa yang mulia pada puncak realisasi spiritualnya, apa perlunya kitab suci lain? Pada saat yang sama ketika jiwa yang tulus mendengar pesan ilahi ini dengan hormat dan penuh kasih, Tuhan Yang Mahatinggi menjadi terikat dan disadari dengan penuh kasih di dalam hati.
         </p>
       </div>
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,19 +569,21 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        nigama-kalpa-taroḥ—dari pohon keinginan semua kebijaksanaan Veda; galitam phalam—buah yang matang sempurna, manis; śuka-mukhāt—dari bibir suci resi yang terbebaskan Śrī Śukadeva; amṛta-drava-saṁyutam—terpenuhi dengan cairan nektar keabadian dan cinta ilahi; pibata—minumlah dalam-dalam dan nikmatilah; bhāgavatam—amrita dari Bhāgavatam; rasam—intisari emosi spiritual; ālayam—sampai pembebasan, atau tanpa henti; muhuḥ—berulang kali; aho—Wahai!; rasikāḥ—para penikmat nektar ilahi; bhuvi—di bumi ini; bhāvukāḥ—jiwa-jiwa yang bijaksana dan penuh bakti.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—dari pohon keinginan semua kebijaksanaan Veda; galitam phalam—buah yang matang sempurna, manis; śuka-mukhāt—dari bibir suci resi yang terbebaskan Śrī Śukadeva; amṛta-drava-saṁyutam—terpenuhi dengan cairan nektar keabadian dan cinta ilahi; pibata—minumlah dalam-dalam dan nikmatilah; bhāgavatam—amrita dari Bhāgavatam; rasam—intisari emosi spiritual; ālayam—sampai pembebasan, atau tanpa henti; muhuḥ—berulang kali; aho—Wahai!; rasikāḥ—para penikmat nektar ilahi; bhuvi—di bumi ini; bhāvukāḥ—jiwa-jiwa yang bijaksana dan penuh bakti.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Wahai para penikmat nektar ilahi, wahai jiwa-jiwa yang bijaksana dan penuh bakti di bumi, minumlah dalam-dalam dan tanpa henti amrita manis Śrīmad-Bhāgavatam! Ini adalah buah yang matang sempurna yang jatuh dari pohon keinginan Veda. Setelah mengalir dari bibir suci resi agung Śrī Śukadeva, ia telah dipenuhi dengan kemanisan transendental yang lebih besar lagi, meluap dengan eliksir abadi cinta murni kepada Bhagavān.
         </p>
       </div>
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        naimiṣe—di hutan suci Naimiṣāraṇya; animiṣa-kṣetre—di alam suci yang selalu disayangi oleh Tuhan Viṣṇu yang senantiasa berjaga; ṛṣayaḥ—para resi yang mulia; śaunaka-ādayaḥ—dipimpin oleh Kulapati Śaunaka; satram—upacara yajña agung; svargāya lokāya—demi kesejahteraan spiritual dan peningkatan semua alam; sahasra-samam—berlangsung selama seribu tahun; āsata—melaksanakan dan melakukan.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—di hutan suci Naimiṣāraṇya; animiṣa-kṣetre—di alam suci yang selalu disayangi oleh Tuhan Viṣṇu yang senantiasa berjaga; ṛṣayaḥ—para resi yang mulia; śaunaka-ādayaḥ—dipimpin oleh Kulapati Śaunaka; satram—upacara yajña agung; svargāya lokāya—demi kesejahteraan spiritual dan peningkatan semua alam; sahasra-samam—berlangsung selama seribu tahun; āsata—melaksanakan dan melakukan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Pada suatu ketika, di hutan suci Naimiṣāraṇya—sebuah alam suci yang selalu disayangi oleh Tuhan Viṣṇu yang senantiasa berjaga—para resi agung yang dipimpin oleh Kulapati Śaunaka berkumpul untuk melakukan yajña agung yang berlangsung seribu tahun, didedikasikan untuk kesejahteraan spiritual dan peningkatan semua alam.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        te—mereka (para resi); ekadā—suatu pagi; tu—kemudian; munayaḥ—para resi; prātaḥ—saat fajar; huta-huta-agnayaḥ—setelah dengan hormat menyelesaikan persembahan mereka ke dalam api yajña suci; sat-kṛtam—dihormati dengan hangat dan penuh hormat; sūtam—Śrīla Sūta Gosvāmī; āsīnam—duduk dengan nyaman di atas tempat duduk kehormatan yang ditinggikan; papracchuḥ—bertanya; idam—ini; ādarāt—dengan hormat dan kerendahan hati yang mendalam.
+        <div class="verse-synonyms-body text-stone-700">
+          te—mereka (para resi); ekadā—suatu pagi; tu—kemudian; munayaḥ—para resi; prātaḥ—saat fajar; huta-huta-agnayaḥ—setelah dengan hormat menyelesaikan persembahan mereka ke dalam api yajña suci; sat-kṛtam—dihormati dengan hangat dan penuh hormat; sūtam—Śrīla Sūta Gosvāmī; āsīnam—duduk dengan nyaman di atas tempat duduk kehormatan yang ditinggikan; papracchuḥ—bertanya; idam—ini; ādarāt—dengan hormat dan kerendahan hati yang mendalam.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Suatu pagi, setelah dengan hormat menyelesaikan persembahan mereka ke dalam api yajña suci, para resi mempersembahkan tempat duduk kehormatan yang ditinggikan kepada Śrīla Sūta Gosvāmī yang terpelajar dan, dengan hati yang penuh kerendahan hati dan rasa hormat, menyapa beliau dengan penghormatan yang mendalam.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        ṛṣayaḥ ūcuḥ—para resi yang mulia berkata; tvayā—oleh Anda; khalu—sesungguhnya; purāṇāni—semua Purāṇa suci kuno; sa-itihāsāni—bersama dengan epos dan sejarah ilahi; ca—dan; anagha—Wahai yang tanpa dosa dan murni; ākhyātāni—dijelaskan dengan setia; api—juga; adhītāni—dipelajari dan dihayati dengan tekun; dharma-śāstrāṇi—kode etik perilaku yang benar dan abadi; yāni—yang; uta—selain itu.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—para resi yang mulia berkata; tvayā—oleh Anda; khalu—sesungguhnya; purāṇāni—semua Purāṇa suci kuno; sa-itihāsāni—bersama dengan epos dan sejarah ilahi; ca—dan; anagha—Wahai yang tanpa dosa dan murni; ākhyātāni—dijelaskan dengan setia; api—juga; adhītāni—dipelajari dan dihayati dengan tekun; dharma-śāstrāṇi—kode etik perilaku yang benar dan abadi; yāni—yang; uta—selain itu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Para resi berkata: Wahai Sūta yang tanpa dosa dan dihormati, Anda telah dengan setia mempelajari, menghayati, dan menjelaskan semua Purāṇa suci, epos kuno, dan kode etik Dharma yang abadi.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        yāni—yang; veda-vidām—dari mereka yang mahir dalam pengetahuan Veda yang suci; śreṣṭhaḥ—yang terkemuka; bhagavān—yang mulia; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—lainnya; ca—dan; munayaḥ—para resi yang tercerahkan; sūta—Wahai Sūta; parāvara-vidaḥ—mereka yang memahami baik dunia yang terlihat maupun Realitas spiritual tertinggi; viduḥ—memahami.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—yang; veda-vidām—dari mereka yang mahir dalam pengetahuan Veda yang suci; śreṣṭhaḥ—yang terkemuka; bhagavān—yang mulia; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—lainnya; ca—dan; munayaḥ—para resi yang tercerahkan; sūta—Wahai Sūta; parāvara-vidaḥ—mereka yang memahami baik dunia yang terlihat maupun Realitas spiritual tertinggi; viduḥ—memahami.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Anda sepenuhnya menguasai semua yang diketahui oleh yang terkemuka di antara para resi Veda, Maharṣi Bādarāyaṇa Vyāsa yang mulia, serta kebijaksanaan mendalam dari para resi tercerahkan lainnya yang mengetahui baik dunia yang terlihat maupun Realitas spiritual tertinggi.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +841,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        vettha—Anda mengetahui; tvam—Anda; saumya—Wahai resi yang lembut dan ramah; tat sarvam—semua kebenaran mendalam itu; tattvataḥ—sesungguhnya, dalam hakikat terdalamnya; tat-anugrahāt—oleh rahmat dan berkah para guru Anda; brūyuḥ—mereka secara alami menyampaikan; snigdhasya—kepada seorang yang penuh kasih sayang, tulus, dan berhati murni; śiṣyasya—murid; guravaḥ—para guru spiritual yang penuh kasih; guhyam—realisasi rahasia dan pribadi; api—bahkan; uta—sesungguhnya.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—Anda mengetahui; tvam—Anda; saumya—Wahai resi yang lembut dan ramah; tat sarvam—semua kebenaran mendalam itu; tattvataḥ—sesungguhnya, dalam hakikat terdalamnya; tat-anugrahāt—oleh rahmat dan berkah para guru Anda; brūyuḥ—mereka secara alami menyampaikan; snigdhasya—kepada seorang yang penuh kasih sayang, tulus, dan berhati murni; śiṣyasya—murid; guravaḥ—para guru spiritual yang penuh kasih; guhyam—realisasi rahasia dan pribadi; api—bahkan; uta—sesungguhnya.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Wahai resi yang lembut dan ramah, Anda sungguh mengetahui hakikat terdalam dari semua kebenaran mendalam ini melalui berkah para guru Anda. Sebab, para guru spiritual yang penuh kasih secara alami mengungkapkan bahkan realisasi mereka yang paling terjaga dan rahasia kepada seorang murid yang setia dan berhati murni.
         </p>
       </div>
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        tatra tatra—dalam setiap kitab suci itu; añjasā—dengan jelas dan meyakinkan; āyuṣman—Wahai yang diberkahi umur panjang; bhavatā—oleh diri Anda yang baik; yat—yang; viniścitam—dipastikan dengan keyakinan; puṁsām—bagi seluruh umat manusia; ekāntataḥ—yang mutlak, tanpa syarat; śreyaḥ—kebaikan spiritual tertinggi; tat—itu; naḥ—kepada kami; śaṁsitum arhasi—Anda seharusnya dengan baik hati mengungkapkan.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—dalam setiap kitab suci itu; añjasā—dengan jelas dan meyakinkan; āyuṣman—Wahai yang diberkahi umur panjang; bhavatā—oleh diri Anda yang baik; yat—yang; viniścitam—dipastikan dengan keyakinan; puṁsām—bagi seluruh umat manusia; ekāntataḥ—yang mutlak, tanpa syarat; śreyaḥ—kebaikan spiritual tertinggi; tat—itu; naḥ—kepada kami; śaṁsitum arhasi—Anda seharusnya dengan baik hati mengungkapkan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Oleh karena itu, wahai yang mulia yang diberkahi umur panjang, kami dengan sungguh-sungguh memohon agar Anda dengan jelas mengungkapkan kepada kami apa yang telah Anda pastikan dengan keyakinan sebagai kebaikan tertinggi dan tanpa syarat (śreyas) bagi jiwa umat manusia.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        prāyeṇa—kebanyakan; alpa-āyuṣaḥ—berumur pendek; sabhya—Wahai resi yang mulia; kalau—di zaman besi Kali ini; asmin—di ini; yuge—zaman; janāḥ—manusia; mandāḥ—lamban dan tidak bersemangat terhadap kehidupan spiritual; sumanda-matayaḥ—tersesat dan bingung dalam kecerdasan; manda-bhāgyāḥ—tidak beruntung secara spiritual; hi—tentu saja; upadrutāḥ—terus-menerus menderita oleh kecemasan dan gangguan.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—kebanyakan; alpa-āyuṣaḥ—berumur pendek; sabhya—Wahai resi yang mulia; kalau—di zaman besi Kali ini; asmin—di ini; yuge—zaman; janāḥ—manusia; mandāḥ—lamban dan tidak bersemangat terhadap kehidupan spiritual; sumanda-matayaḥ—tersesat dan bingung dalam kecerdasan; manda-bhāgyāḥ—tidak beruntung secara spiritual; hi—tentu saja; upadrutāḥ—terus-menerus menderita oleh kecemasan dan gangguan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
-          Wahai resi yang mulia, di zaman Kali ini, manusia diberkahi dengan umur yang pendek. Manusia secara alami gelisah, lamban terhadap kehidupan spiritual, mudah tersesat, tidak beruntung, dan terus-menerus disiksa oleh kecemasan dan penderitaan.
+        <p class="translation-body font-normal sm:font-medium">
+          Wahai resi yang mulia, di zaman Kali ini, manusia memiliki umur yang pendek. Manusia secara alami gelisah, lamban terhadap kehidupan spiritual, mudah tersesat, tidak beruntung, dan terus-menerus disiksa oleh kecemasan dan penderitaan.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        bhūrīṇi—tak terhitung; bhūri-karmāṇi—menetapkan berbagai tugas; śrotavyāni—untuk dipelajari dan didengar; vibhāgaśaḥ—dengan pembagian sistematis; ataḥ—oleh karena itu; sādho—Wahai resi yang berbudi luhur dan suci; atra—dalam ajaran-ajaran ini; yat—yang; sāram—intisari murni; samuddhṛtya—mengambil; manīṣayā—dengan kebijaksanaan Anda yang tercerahkan; brūhi—mohon sampaikan; bhadrāya—demi kesejahteraan yang menguntungkan; bhūtānām—dari semua makhluk hidup; yena—dengan mana; ātmā—jiwa; samprasīdati—menjadi sepenuhnya tenang, gembira, dan terpenuhi.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—tak terhitung; bhūri-karmāṇi—menetapkan berbagai tugas; śrotavyāni—untuk dipelajari dan didengar; vibhāgaśaḥ—dengan pembagian sistematis; ataḥ—oleh karena itu; sādho—Wahai resi yang berbudi luhur dan suci; atra—dalam ajaran-ajaran ini; yat—yang; sāram—intisari murni; samuddhṛtya—mengambil; manīṣayā—dengan kebijaksanaan Anda yang tercerahkan; brūhi—mohon sampaikan; bhadrāya—demi kesejahteraan yang menguntungkan; bhūtānām—dari semua makhluk hidup; yena—dengan mana; ātmā—jiwa; samprasīdati—menjadi sepenuhnya tenang, gembira, dan terpenuhi.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kitab-kitab suci sangat luas dan menetapkan berbagai tugas yang sulit dipahami dan dipraktikkan. Oleh karena itu, wahai jiwa yang berbudi luhur, mohon ekstrak dengan kebijaksanaan Anda yang tercerahkan intisari dari semua ajaran demi kesejahteraan yang menguntungkan bagi semua makhluk, agar jiwa dapat menemukan kedamaian dan kepuasan yang sempurna.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1060,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        sūta—Wahai Sūta; jānāsi—Anda mengetahui; bhadram te—semoga segala berkah keberuntungan menyertai Anda; bhagavān—Tuhan Yang Mahakuasa; sātvatām patiḥ—Tuhan dan pelindung para penyembah; devakyām—dalam rahim ibu Devakī; vasudevasya—dari Vasudeva; jātaḥ—muncul; yasya—yang; cikīrṣayā—dengan tujuan ilahi untuk mencapai.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—Wahai Sūta; jānāsi—Anda mengetahui; bhadram te—semoga segala berkah keberuntungan menyertai Anda; bhagavān—Tuhan Yang Mahakuasa; sātvatām patiḥ—Tuhan dan pelindung para penyembah; devakyām—dalam rahim ibu Devakī; vasudevasya—dari Vasudeva; jātaḥ—muncul; yasya—yang; cikīrṣayā—dengan tujuan ilahi untuk mencapai.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Wahai Sūta, semoga segala berkah keberuntungan menyertai Anda! Anda tentu mengetahui tujuan ilahi mengapa Bhagavān Śrī Kṛṣṇa, Tuhan dan pelindung para penyembah, muncul dari Vasudeva dalam rahim ibu Devakī.
         </p>
       </div>
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        tat—itu; naḥ—kepada kami; śuśrūṣamāṇānām—yang sangat ingin mendengarkan; arhasi—Anda seharusnya; aṅga—Wahai resi yang terkasih; anuvarṇitum—untuk menjelaskan secara berurutan; yasya—yang; avatāraḥ—penurunan dan inkarnasi ilahi; bhūtānām—dari semua makhluk; kṣemāya—demi perlindungan spiritual dan kemakmuran; ca—dan; bhavāya—demi pencerahan dan pembebasan; ca—juga.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—itu; naḥ—kepada kami; śuśrūṣamāṇānām—yang sangat ingin mendengarkan; arhasi—Anda seharusnya; aṅga—Wahai resi yang terkasih; anuvarṇitum—untuk menjelaskan secara berurutan; yasya—yang; avatāraḥ—penurunan dan inkarnasi ilahi; bhūtānām—dari semua makhluk; kṣemāya—demi perlindungan spiritual dan kemakmuran; ca—dan; bhavāya—demi pencerahan dan pembebasan; ca—juga.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kami sangat ingin mendengar tentang hal ini. Oleh karena itu, wahai resi yang terkasih, mohon ceritakanlah kepada kami kemuliaan penurunan ilahi-Nya, yang terjadi semata-mata demi perlindungan, pencerahan spiritual, dan pembebasan tertinggi bagi semua makhluk hidup.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        āpannaḥ—terjatuh ke dalam; saṁsṛtim—samudra kelahiran dan kematian; ghorām—mengerikan dan menakutkan; yat-nāma—nama suci-Nya; vivaśaḥ—bahkan tanpa daya atau tanpa sengaja; gṛṇan—mengucapkan atau melantunkan; tataḥ—dari itu; sadyaḥ—seketika; vimucyeta—menjadi terbebaskan; yat—yang; bibheti—gemetar ketakutan; svayam—secara pribadi; bhayam—ketakutan itu sendiri.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—terjatuh ke dalam; saṁsṛtim—samudra kelahiran dan kematian; ghorām—mengerikan dan menakutkan; yat-nāma—nama suci-Nya; vivaśaḥ—bahkan tanpa daya atau tanpa sengaja; gṛṇan—mengucapkan atau melantunkan; tataḥ—dari itu; sadyaḥ—seketika; vimucyeta—menjadi terbebaskan; yat—yang; bibheti—gemetar ketakutan; svayam—secara pribadi; bhayam—ketakutan itu sendiri.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Jiwa yang terjerat dalam samudra kelahiran dan kematian yang mengerikan akan segera terbebaskan jika ia bahkan tanpa daya melantunkan nama suci Tuhan—karena ketakutan itu sendiri gemetar di hadapan-Nya.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        yat-pāda-saṁśrayāḥ—mereka yang telah berlindung sepenuhnya di kaki padma-Nya; sūta—Wahai Sūta; munayaḥ—para penyembah suci dan resi; praśama-ayanāḥ—bersemayam dalam kedamaian spiritual yang luhur; sadyaḥ—seketika; punanti—menyucikan; upaspṛṣṭāḥ—hanya dengan sentuhan atau kehadiran suci mereka; svardhunī-āpaḥ—air suci sungai surgawi (Gangga); anusevayā—hanya setelah mandi dan pelayanan terus-menerus.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—mereka yang telah berlindung sepenuhnya di kaki padma-Nya; sūta—Wahai Sūta; munayaḥ—para penyembah suci dan resi; praśama-ayanāḥ—bersemayam dalam kedamaian spiritual yang luhur; sadyaḥ—seketika; punanti—menyucikan; upaspṛṣṭāḥ—hanya dengan sentuhan atau kehadiran suci mereka; svardhunī-āpaḥ—air suci sungai surgawi (Gangga); anusevayā—hanya setelah mandi dan pelayanan terus-menerus.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Wahai Sūta, para penyembah suci yang telah berlindung sepenuhnya di kaki padma Tuhan menyucikan hati seketika seseorang berada di hadapan mereka, sedangkan air suci Gangga surgawi menyucikan hanya setelah mandi dan pelayanan yang berkepanjangan.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        kaḥ—siapa; vā—sesungguhnya; bhagavataḥ—dari Tuhan Yang Mahakuasa; tasya—dari Dia; puṇya-śloka-īḍya-karmaṇaḥ—yang perbuatan ilahi-Nya dipuji dalam himne-himne suci oleh para penyembah; śuddhi-kāmo—seseorang yang merindukan kemurnian spiritual; na śṛṇuyāt—akan pernah bosan mendengar; yaśaḥ—kemasyhuran yang menyucikan; kali-mala-apaham—yang melenyapkan semua kenajisan zaman Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—siapa; vā—sesungguhnya; bhagavataḥ—dari Tuhan Yang Mahakuasa; tasya—dari Dia; puṇya-śloka-īḍya-karmaṇaḥ—yang perbuatan ilahi-Nya dipuji dalam himne-himne suci oleh para penyembah; śuddhi-kāmo—seseorang yang merindukan kemurnian spiritual; na śṛṇuyāt—akan pernah bosan mendengar; yaśaḥ—kemasyhuran yang menyucikan; kali-mala-apaham—yang melenyapkan semua kenajisan zaman Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Siapakah yang benar-benar merindukan kemurnian spiritual akan pernah bosan mendengar kemuliaan menyucikan dari Tuhan Yang Mahakuasa, yang perbuatan-Nya dirayakan oleh jiwa-jiwa paling suci dan yang kemasyhuran suci-Nya menghanyutkan semua kenajisan zaman Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,20 +1330,22 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        tasya—Perbuatan-Nya; karmāṇi—aktivitas dan leela ilahi; udārāṇi—mulia dan agung; parigītāni—dinyanyikan dengan cinta; sūribhiḥ—oleh para resi yang tercerahkan; brūhi—mohon ceritakan; naḥ—kepada kami; śraddadhānānām—yang mendengarkan dengan hati yang penuh keyakinan dan bakti; līlayā—oleh kehendak leela ilahi-Nya; dadhataḥ—memanifestasikan; kalāḥ—avatara ilahi-Nya dan wujud-wujud paripurna-Nya.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Perbuatan-Nya; karmāṇi—aktivitas dan leela ilahi; udārāṇi—mulia dan agung; parigītāni—dinyanyikan dengan cinta; sūribhiḥ—oleh para resi yang tercerahkan; brūhi—mohon ceritakan; naḥ—kepada kami; śraddadhānānām—yang mendengarkan dengan hati yang penuh keyakinan dan bakti; līlayā—oleh kehendak leela ilahi-Nya; dadhataḥ—memanifestasikan; kalāḥ—avatara ilahi-Nya dan wujud-wujud paripurna-Nya.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
-          Perbuatan-perbuatan-Nya yang mulia dan agung senantiasa dinyanyikan dengan cinta oleh para resi yang tercerahkan. Mohon ceritakanlah kepada kami, yang mendengarkan dengan hati yang penuh keyakinan dan reseptif, bagaimana Tuhan memanifestasikan avatara-avatara ilahi-Nya.
+        <p class="translation-body font-normal sm:font-medium">
+          Perbuatan-perbuatan-Nya yang mulia dan agung senantiasa dinyanyikan dengan cinta oleh para resi yang tercerahkan. Mohon ceritakanlah kepada kami, yang mendengarkan dengan hati yang penuh keyakinan dan terbuka, bagaimana Tuhan memanifestasikan avatara-avatara ilahi-Nya.
         </p>
       </div>
 
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,19 +1384,21 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        atha—sekarang; ākhyāhi—kisahkanlah; hareḥ—dari Tuhan Śrī Hari; dhīman—Wahai resi yang bijaksana dan berwawasan; avatāra-kathāḥ—kisah-kisah avatara transendental; śubhāḥ—penuh keberuntungan; līlāḥ—leela ilahi; vidadhataḥ—melakukan; svairam—atas kehendak independen-Nya yang tertinggi; īśvarasya—dari Penguasa Tertinggi; ātma-māyayā—oleh potensi spiritual dan ilahi-Nya sendiri.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—sekarang; ākhyāhi—kisahkanlah; hareḥ—dari Tuhan Śrī Hari; dhīman—Wahai resi yang bijaksana dan berwawasan; avatāra-kathāḥ—kisah-kisah avatara transendental; śubhāḥ—penuh keberuntungan; līlāḥ—leela ilahi; vidadhataḥ—melakukan; svairam—atas kehendak independen-Nya yang tertinggi; īśvarasya—dari Penguasa Tertinggi; ātma-māyayā—oleh potensi spiritual dan ilahi-Nya sendiri.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Oleh karena itu, wahai resi yang bijaksana, kisahkanlah kepada kami leela-leela yang penuh keberuntungan dari inkarnasi-inkarnasi transendental Tuhan Śrī Hari, melalui mana Tuhan Yang Mahakuasa melakukan leela ilahi-Nya dengan potensi spiritual-Nya sendiri.
         </p>
       </div>
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        vayam—kami; tu—sesungguhnya; na vitṛpyāmaḥ—tidak pernah merasa puas; uttama-śloka-vikrame—dalam mendengar leela-leela heroik dan menakjubkan Tuhan yang dipuji oleh himne-himne ilahi pilihan; yat—yang; śṛṇvatām—bagi mereka yang terus-menerus mendengarkan; rasa-jñānām—yang menghargai nektar spiritual; svādu svādu—terasa semakin manis; pade pade—pada setiap langkah berikutnya.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—kami; tu—sesungguhnya; na vitṛpyāmaḥ—tidak pernah merasa puas; uttama-śloka-vikrame—dalam mendengar leela-leela heroik dan menakjubkan Tuhan yang dipuji oleh himne-himne ilahi pilihan; yat—yang; śṛṇvatām—bagi mereka yang terus-menerus mendengarkan; rasa-jñānām—yang menghargai nektar spiritual; svādu svādu—terasa semakin manis; pade pade—pada setiap langkah berikutnya.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kami tidak pernah merasa puas mendengarkan leela-leela Tuhan yang luhur dan menakjubkan, yang dimuliakan oleh himne-himne ilahi tertinggi. Bagi mereka yang memiliki selera akan nektar spiritual, setiap kata terasa semakin manis dan segar pada setiap langkah!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        kṛtavān—melakukan; atha—kemudian; karmāṇi—perbuatan; saha rāmeṇa—bersama dengan Tuhan Balarāma; keśavaḥ—Tuhan Keśava (Śrī Kṛṣṇa); ati-martyāni—melampaui semua kemampuan fana; bhagavān—Tuhan Yang Mahakuasa; gūḍhaḥ—menyembunyikan keilahian-Nya; kapaṭa-mānuṣaḥ—menyamar dalam wujud seperti manusia.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—melakukan; atha—kemudian; karmāṇi—perbuatan; saha rāmeṇa—bersama dengan Tuhan Balarāma; keśavaḥ—Tuhan Keśava (Śrī Kṛṣṇa); ati-martyāni—melampaui semua kemampuan fana; bhagavān—Tuhan Yang Mahakuasa; gūḍhaḥ—menyembunyikan keilahian-Nya; kapaṭa-mānuṣaḥ—menyamar dalam wujud seperti manusia.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Menyembunyikan keilahian tertinggi-Nya dan bergerak di antara kita menyamar sebagai manusia, Tuhan Keśava, ditemani oleh Tuhan Balarāma, melakukan perbuatan-perbuatan ajaib yang jauh melampaui semua kekuatan fana.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        kalim—zaman Kali; āgatam—telah tiba; ājñāya—mengetahui dengan baik; kṣetre—di tempat suci ini; asmin—ini; vaiṣṇave—suci bagi Tuhan Viṣṇu; vayam—kami; āsīnāḥ—duduk bersama; dīrgha-satreṇa—dalam upacara yajna yang diperpanjang ini; kathāyām—dalam diskusi tentang leela ilahi; sa-kṣaṇāḥ—diberkahi dengan waktu luang dan kesempatan emas; hareḥ—dari Tuhan Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—zaman Kali; āgatam—telah tiba; ājñāya—mengetahui dengan baik; kṣetre—di tempat suci ini; asmin—ini; vaiṣṇave—suci bagi Tuhan Viṣṇu; vayam—kami; āsīnāḥ—duduk bersama; dīrgha-satreṇa—dalam upacara yajna yang diperpanjang ini; kathāyām—dalam diskusi tentang leela ilahi; sa-kṣaṇāḥ—diberkahi dengan waktu luang dan kesempatan emas; hareḥ—dari Tuhan Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Menyadari bahwa zaman kegelapan Kali telah tiba, kami telah berkumpul di tempat suci Tuhan Viṣṇu ini untuk yajna yang diperpanjang ini, menganggap diri kami diberkahi dengan waktu berharga ini untuk menenggelamkan hati kami dalam kemuliaan ilahi Śrī Hari.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        tvam—Anda; naḥ—kepada kami; sandarśitaḥ—dibawa ke hadapan kami; dhātrā—oleh Takdir Ilahi; dustaram—sangat sulit diseberangi; nistitīrṣatām—berkeinginan untuk mengatasi; kalim—zaman Kali; sattva-haram—yang merampas kebaikan, kebajikan, dan cahaya spiritual umat manusia; puṁsām—dari umat manusia; karṇa-dhāraḥ—seorang jurumudi/kapten ahli; iva—seperti; arṇavam—samudra yang luas dan berbahaya.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—Anda; naḥ—kepada kami; sandarśitaḥ—dibawa ke hadapan kami; dhātrā—oleh Takdir Ilahi; dustaram—sangat sulit diseberangi; nistitīrṣatām—berkeinginan untuk mengatasi; kalim—zaman Kali; sattva-haram—yang merampas kebaikan, kebajikan, dan cahaya spiritual umat manusia; puṁsām—dari umat manusia; karṇa-dhāraḥ—seorang jurumudi/kapten ahli; iva—seperti; arṇavam—samudra yang luas dan berbahaya.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Kami percaya bahwa Takdir Ilahi telah membawa Anda kepada kami seperti seorang jurumudi ahli untuk membimbing kami yang merindukan untuk menyeberangi samudra Kali yang berbahaya dan bergejolak, sebuah zaman yang merampas kebaikan, kebajikan, dan cahaya spiritual umat manusia.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Makna Kata:
         </span>
-        brūhi—beritahukan kepada kami; yoga-īśvare—ketika Penguasa Tertinggi semua yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—pelindung kebijaksanaan ilahi dan kesalehan; dharma-varmaṇi—perisai ilahi Dharma; svām kāṣṭhām—ke kediaman abadi-Nya sendiri; adhunā—sekarang; apete—setelah pergi; dharmaḥ—kebenaran dan Dharma; kam—siapa; śaraṇam—perlindungan; gataḥ—telah pergi.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—beritahukan kepada kami; yoga-īśvare—ketika Penguasa Tertinggi semua yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—pelindung kebijaksanaan ilahi dan kesalehan; dharma-varmaṇi—perisai ilahi Dharma; svām kāṣṭhām—ke kediaman abadi-Nya sendiri; adhunā—sekarang; apete—setelah pergi; dharmaḥ—kebenaran dan Dharma; kam—siapa; śaraṇam—perlindungan; gataḥ—telah pergi.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Terjemahan:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mohon beritahukan kepada kami, wahai yang bijaksana: sekarang setelah Śrī Kṛṣṇa, Penguasa Tertinggi semua yoga dan perisai ilahi Dharma, telah kembali ke kediaman abadi-Nya sendiri, kepada perlindungan siapakah prinsip-prinsip Dharma kini berlindung?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_id.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Bab Berikutnya</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,34 +173,53 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Kreyasyon (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Kreyasyon
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Chapit 1 · 23 Shloka
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Chapit 1: Kesyon Saj Yo Poze
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Kesyon Saj Yo Poze
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Apèsi sou Chapit la</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
-        Nan forè sakre ak transandan Naimisharanya, saj respekte yo, ki te dirije pa Kulapati Shaunaka, ap fè yon sakrifis mil ane pou byennèt inivèsèl. Lè yo salye venerab Shrila Suta Gosvami avèk gwo estim, yo poze sis kesyon filozofik fondamantal konsènan desten final limanite, sans tout ekriti revele yo, objektif siprèm avènement transandantal Shri Krishna, ak abri etènèl Dharma lè Senyè a retounen nan domèn siprèm Li.
+      <p class="overview-text">
+        Nan forè sakre ak transandan (Naimiṣāraṇya), saj respekte yo, ki te dirije pa Kulapati (Śaunaka), ap fè yon sakrifis mil ane pou byennèt inivèsèl. Lè yo salye venerab (Śrīla Sūta Gosvāmī) avèk gwo estim, yo poze sis kesyon filozofik fondamantal konsènan desten final limanite, sans tout ekriti revele yo, objektif siprèm avènement transandantal (Śrī Kṛṣṇa), ak abri etènèl (Dharma) lè Senyè a retounen nan domèn siprèm Li.
       </p>
     </div>
   </header>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        om—O Siprèm Absoli; namaḥ—pwostènasyon reveransye ak imil soumèt; bhagavate—bay Bhagavān, Senyè Siprèm Tout-Renmen an; vāsudevāya—bay Śrī Vāsudeva (Śrī Kṛṣṇa, Nanm ki abite nan tout kreyasyon); janma-ādi—kreyasyon, antretyen, ak disolisyon; asya—nan inivè kozmik sa a; yataḥ—soti nan ki moun; anvayāt—dirèkteman (kòm sous konsyan an); itarataḥ—endirekteman (atravè prensip kozmik); ca—ak; artheṣu—nan tout reyalite manifeste; abhijñaḥ—toujou omnisyan ak konsyan; svarāṭ—konplètman pwòp tèt li klere ak endepandan; tene—revele; brahma—sajès sakre Vedik la; hṛdā—atravè kè a; yaḥ—ki moun; ādi-kavaye—bay Brahmā; muhyanti—konfonn; yat—konsènan ki moun; sūrayaḥ—gran pwofèt ak èt selès; tejaḥ-vāri-mṛdām—nan dife (limyè), dlo, ak tè; yathā—menm jan; vinimayaḥ—sipèpozisyon mityèl ak ilizyon (tankou yon miraj sou sab dezè, oswa yon etaj kristal poli ki pran pou dlo); yatra—kote; tri-sargaḥ—kreyasyon kozmik trip mòd materyèl yo; amṛṣā—parèt reyèl, menm si pasajè; dhāmnā—pa abita transandantal Li ak glwa diven Li; svena—pwòp Li; sadā—etènèlman; nirasta-kuhakam—pou tout tan disipe tout ilizyon; satyam param—Verite Siprèm (Sākṣāt Parabrahma); dhīmahi—nou medite sou.
+        <div class="verse-synonyms-body text-stone-700">
+          om—O Siprèm Absoli; namaḥ—pwostènasyon reveransye ak imil soumèt; bhagavate—bay Bhagavān, Senyè Siprèm Tout-Renmen an; vāsudevāya—bay Śrī Vāsudeva (Śrī Kṛṣṇa, Nanm ki abite nan tout kreyasyon); janma-ādi—kreyasyon, antretyen, ak disolisyon; asya—nan inivè kozmik sa a; yataḥ—soti nan ki moun; anvayāt—dirèkteman (kòm sous konsyan an); itarataḥ—endirekteman (atravè prensip kozmik); ca—ak; artheṣu—nan tout reyalite manifeste; abhijñaḥ—toujou omnisyan ak konsyan; svarāṭ—konplètman pwòp tèt li klere ak endepandan; tene—revele; brahma—sajès sakre Vedik la; hṛdā—atravè kè a; yaḥ—ki moun; ādi-kavaye—bay Brahmā; muhyanti—konfonn; yat—konsènan ki moun; sūrayaḥ—gran pwofèt ak èt selès; tejaḥ-vāri-mṛdām—nan dife (limyè), dlo, ak tè; yathā—menm jan; vinimayaḥ—sipèpozisyon mityèl ak ilizyon (tankou yon miraj sou sab dezè, oswa yon etaj kristal poli ki pran pou dlo); yatra—kote; tri-sargaḥ—kreyasyon kozmik trip mòd materyèl yo; amṛṣā—parèt reyèl, menm si pasajè; dhāmnā—pa abita transandantal Li ak glwa diven Li; svena—pwòp Li; sadā—etènèlman; nirasta-kuhakam—pou tout tan disipe tout ilizyon; satyam param—Verite Siprèm (Sākṣāt Parabrahma); dhīmahi—nou medite sou.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Om. Avèk gwo reverans ak devosyon, nou ofri imil obezyans nou bay Bhagavān Śrī Vāsudeva. Nou medite sou Verite Siprèm, Transandan sa a—sous orijinal la ki soti nan li kreyasyon, antretyen, ak disolisyon inivè manifeste sa a soti. Li konnen dirèkteman ak endirèkteman tout sa ki egziste, toujou pwòp tèt li klere ak konplètman endepandan. Se Li menm ki, atravè kè a, te revele sajès sakre Vedik la bay Brahmā—yon mistè ki konfonn menm pi saj pwofèt yo ak èt selès yo. Menm jan limyè, dlo, ak tè bay monte ilizyon mityèl—tankou yon miraj dlo k ap briye sou sab dezè, oswa yon etaj kristal poli ki pran pou dlo—konsa tou kreyasyon materyèl trip sa a parèt reyèl sèlman pa prezans diven Li ak reyalite Li. Etabli etènèlman nan abita transandantal pwòp tèt li klere Li, pou tout tan disipe tout ilizyon kozmik—sou Verite Siprèm sa a, nou medite.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. Avèk gwo reverans ak devosyon, nou ofri imil obezyans nou bay Bhagavān Śrī Vāsudeva. Nou medite sou Verite Siprèm, Transandan sa a—sous orijinal la ki soti nan li kreyasyon, antretyen, ak disolisyon inivè manifeste sa a soti. Li konnen dirèkteman ak endirèkteman tout sa ki egziste, toujou pwòp tèt li klere ak konplètman endepandan. Se Li menm ki, atravè kè a, te revele sajès sakre Vedik la bay Brahmā—yon mistè ki konfonn menm pi saj pwofèt yo ak èt selès yo. Menm jan limyè, dlo, ak tè bay monte ilizyon mityèl—tankou yon miraj dlo k ap briye sou sab dezè, oswa yon etaj kristal poli ki pran pou dlo—konsa tou kreyasyon materyèl trip sa a parèt reyèl sèlman pa prezans diven Li ak reyalite Li. Etabli etènèlman nan abita transandantal pwòp tèt li klere Li, pou tout tan disipe tout ilizyon kozmik—sou Verite Siprèm sa a (Sākṣāt Parabrahma), nou medite.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,20 +515,22 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        dharmaḥ—dharma espirityèl pi; projjhita—totalman rejte ak jete; kaitavaḥ—motive pa twonpe, anbisyon mondèn, oswa dezi pou liberasyon; atra—isit la (nan ekriti sa a); paramaḥ—siprèm ak san melanj; nirmatsarāṇām—nan moun ki totalman san jalouzi; satām—nan nanm nòb, ki gen kè pi; vedyam—konprann ak konnen; vāstavam—reyèl ak etènèl; atra—isit la; vastu—Sibstans Siprèm nan; śivadam—ki bay gwo bonè ak favè; tāpa-traya-unmūlanam—ki derasinen twa kalite mizè egzistans yo; śrīmad-bhāgavate—nan bèl bagay Shrimad Bhagavatam Mahapurana; mahā-muni-kṛte—konpile pa venerab Maharshi Vedavyasa; kim vā—ki bezwen genyen; paraiḥ—ak lòt ekriti; īśvaraḥ—Senyè Siprèm nan; sadyaḥ—toudabò; hṛdi—nan kè a; avarudhyate—vin mare ak reyalize avèk lanmou; atra—isit la; kṛtibhiḥ—pa nanm ki relijye ak devwe; śuśrūṣubhiḥ—pa moun ki anvi tande avèk reverans; tat-kṣaṇāt—nan menm moman sa a.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma espirityèl pi; projjhita—totalman rejte ak jete; kaitavaḥ—motive pa twonpe, anbisyon mondèn, oswa dezi pou liberasyon; atra—isit la (nan ekriti sa a); paramaḥ—siprèm ak san melanj; nirmatsarāṇām—nan moun ki totalman san jalouzi; satām—nan nanm nòb, ki gen kè pi; vedyam—konprann ak konnen; vāstavam—reyèl ak etènèl; atra—isit la; vastu—Sibstans Siprèm nan; śivadam—ki bay gwo bonè ak favè; tāpa-traya-unmūlanam—ki derasinen twa kalite mizè egzistans yo; śrīmad-bhāgavate—nan bèl bagay Shrimad Bhagavatam Mahapurana; mahā-muni-kṛte—konpile pa venerab Maharshi Vedavyasa; kim vā—ki bezwen genyen; paraiḥ—ak lòt ekriti; īśvaraḥ—Senyè Siprèm nan; sadyaḥ—toudabò; hṛdi—nan kè a; avarudhyate—vin mare ak reyalize avèk lanmou; atra—isit la; kṛtibhiḥ—pa nanm ki relijye ak devwe; śuśrūṣubhiḥ—pa moun ki anvi tande avèk reverans; tat-kṣaṇāt—nan menm moman sa a.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Lè li jete tout motif egoyis, twonpè, ak k ap chèche rekonpans, bèl bagay Shrimad-Bhagavatam sa a pwoklame Dharma espirityèl siprèm, san tach la. Verite etènèl sa a fèt pou nanm ki gen kè pi, ki sen, ki totalman lib de jalouzi. Isit la revele Reyalite final la ki bay bonè absoli ak derasinen pou tout tan twa kalite mizè egzistans materyèl la. Konpile pa venerab Maharshi Vedavyasa nan somè realizasyon espirityèl li, ki bezwen genyen pou nenpòt lòt ekriti? Nan menm moman yon nanm sensè tande mesaj diven sa a avèk reverans ak lanmou, Senyè Siprèm nan vin mare avèk afeksyon ak reyalize nan kè a.
+        <p class="translation-body font-normal sm:font-medium">
+          Lè li jete tout motif egoyis, twonpè, ak k ap chèche rekonpans, bèl bagay (Śrīmad-Bhāgavatam) sa a pwoklame (Dharma) espirityèl siprèm, san tach la. Verite etènèl sa a fèt pou nanm ki gen kè pi, ki sen, ki totalman lib de jalouzi. Isit la revele Reyalite final la ki bay bonè absoli ak derasinen pou tout tan twa kalite mizè egzistans materyèl la. Konpile pa venerab (Maharṣi Vedavyāsa) nan somè realizasyon espirityèl li, ki bezwen genyen pou nenpòt lòt ekriti? Nan menm moman yon nanm sensè tande mesaj diven sa a avèk reverans ak lanmou, Senyè Siprèm nan vin mare avèk afeksyon ak reyalize nan kè a.
         </p>
       </div>
 
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        nigama-kalpa-taroḥ—nan pye bwa dezi tout sajès Vedik la; galitam phalam—fwi ki mi nèt, dous la; śuka-mukhāt—soti nan bouch sakre saj libere Shri Shukadeva; amṛta-drava-saṁyutam—sature ak likid nektaryen imòtalite ak lanmou diven; pibata—bwè an pwofondè epi goute; bhāgavatam—anbrozi Bhagavatam la; rasam—kwintesans emosyon espirityèl la; ālayam—jiskaske liberasyon, oswa san rete; muhuḥ—ankò e ankò; aho—O!; rasikāḥ—konèsè nektar diven; bhuvi—sou tè sa a; bhāvukāḥ—nanm ki reflechi ak devwe.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—nan pye bwa dezi tout sajès Vedik la; galitam phalam—fwi ki mi nèt, dous la; śuka-mukhāt—soti nan bouch sakre saj libere Shri Shukadeva; amṛta-drava-saṁyutam—sature ak likid nektaryen imòtalite ak lanmou diven; pibata—bwè an pwofondè epi goute; bhāgavatam—anbrozi Bhagavatam la; rasam—kwintesans emosyon espirityèl la; ālayam—jiskaske liberasyon, oswa san rete; muhuḥ—ankò e ankò; aho—O!; rasikāḥ—konèsè nektar diven; bhuvi—sou tè sa a; bhāvukāḥ—nanm ki reflechi ak devwe.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          O konèsè nektar diven, O nanm ki reflechi ak devwe sou tè a, bwè an pwofondè e san rete nan dous anbrozi Shrimad-Bhagavatam! Se fwi ki mi nèt ki tonbe soti nan pye bwa dezi Veda yo. Lè li koule soti nan bouch sakre saj egzalte Shri Shukadeva, li vin genyen yon dous transandantal menm pi gran, k ap debòde ak eliksir imòtèl lanmou pi pou Bhagavan.
+        <p class="translation-body font-normal sm:font-medium">
+          O konèsè nektar diven, O nanm ki reflechi ak devwe sou tè a, bwè an pwofondè e san rete nan dous anbrozi (Śrīmad-Bhāgavatam)! Se fwi ki mi nèt ki tonbe soti nan pye bwa dezi (Vedas). Lè li koule soti nan bouch sakre saj egzalte (Śrī Śukadeva), li vin genyen yon dous transandantal menm pi gran, k ap debòde ak eliksir imòtèl lanmou pi pou (Bhagavān).
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,20 +623,22 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        naimiṣe—nan forè sakre Naimisharanya; animiṣa-kṣetre—nan domèn sanktifye sa a ki toujou chè pou Senyè Vishnu ki veye san rete; ṛṣayaḥ—saj venerab; śaunaka-ādayaḥ—ki te dirije pa Kulapati Shaunaka; satram—yon gwo rit sakrifis; svargāya lokāya—pou byennèt espirityèl ak elevasyon tout mond yo; sahasra-samam—ki dire mil ane; āsata—antreprann ak fè.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—nan forè sakre Naimisharanya; animiṣa-kṣetre—nan domèn sanktifye sa a ki toujou chè pou Senyè Vishnu ki veye san rete; ṛṣayaḥ—saj venerab; śaunaka-ādayaḥ—ki te dirije pa Kulapati Shaunaka; satram—yon gwo rit sakrifis; svargāya lokāya—pou byennèt espirityèl ak elevasyon tout mond yo; sahasra-samam—ki dire mil ane; āsata—antreprann ak fè.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Yon fwa, nan forè sakre Naimisharanya—yon domèn sanktifye ki toujou chè pou Senyè Vishnu ki veye san rete—gran saj yo, ki te dirije pa Kulapati Shaunaka, te rasanble pou fè yon gwo sakrifis ki te dire mil ane, dedye a byennèt espirityèl ak elevasyon tout mond yo.
+        <p class="translation-body font-normal sm:font-medium">
+          Yon fwa, nan forè sakre (Naimiṣāraṇya)—yon domèn sanktifye ki toujou chè pou Senyè (Viṣṇu) ki veye san rete—gran saj yo, ki te dirije pa (Kulapati Śaunaka), te rasanble pou fè yon gwo sakrifis ki te dire mil ane, dedye a byennèt espirityèl ak elevasyon tout mond yo.
         </p>
       </div>
 
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,20 +677,22 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        te—yo (saj yo); ekadā—yon maten; tu—lè sa a; munayaḥ—saj yo; prātaḥ—nan douvanjou; huta-huta-agnayaḥ—lè yo te fin fè ofrann yo avèk reverans nan dife sakrifis sakre yo; sat-kṛtam—chaleureusement ak reverans onore; sūtam—Shrila Suta Gosvami; āsīnam—chita alèz sou yon chèz onè ki wo; papracchuḥ—mande; idam—sa a; ādarāt—avèk gwo reverans ak imilite.
+        <div class="verse-synonyms-body text-stone-700">
+          te—yo (saj yo); ekadā—yon maten; tu—lè sa a; munayaḥ—saj yo; prātaḥ—nan douvanjou; huta-huta-agnayaḥ—lè yo te fin fè ofrann yo avèk reverans nan dife sakrifis sakre yo; sat-kṛtam—chaleureusement ak reverans onore; sūtam—Shrila Suta Gosvami; āsīnam—chita alèz sou yon chèz onè ki wo; papracchuḥ—mande; idam—sa a; ādarāt—avèk gwo reverans ak imilite.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Yon maten, apre yo te fin fè ofrann yo avèk reverans nan dife sakrifis sakre yo, saj yo te ofri yon chèz onè ki wo bay savan Shrila Suta Gosvami epi, avèk kè plen imilite ak respè, yo te adrese l avèk gwo reverans.
+        <p class="translation-body font-normal sm:font-medium">
+          Yon maten, apre yo te fin fè ofrann yo avèk reverans nan dife sakrifis sakre yo, saj yo te ofri yon chèz onè ki wo bay savan (Śrīla Sūta Gosvāmī) epi, avèk kè plen imilite ak respè, yo te adrese l avèk gwo reverans.
         </p>
       </div>
 
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,20 +733,22 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        ṛṣayaḥ ūcuḥ—saj venerab yo te di; tvayā—pa ou; khalu—vreman; purāṇāni—tout ansyen Purana sakre yo; sa-itihāsāni—ansanm ak epope diven yo ak istwa yo; ca—epi; anagha—O ou menm ki san peche ak pi; ākhyātāni—fidèlman eksplike; api—tou; adhītāni—etidye ak viv avèk dilijans; dharma-śāstrāṇi—kòd etènèl konduit dwat yo; yāni—ki; uta—anplis.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—saj venerab yo te di; tvayā—pa ou; khalu—vreman; purāṇāni—tout ansyen Purana sakre yo; sa-itihāsāni—ansanm ak epope diven yo ak istwa yo; ca—epi; anagha—O ou menm ki san peche ak pi; ākhyātāni—fidèlman eksplike; api—tou; adhītāni—etidye ak viv avèk dilijans; dharma-śāstrāṇi—kòd etènèl konduit dwat yo; yāni—ki; uta—anplis.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Saj yo te di: O Suta ki san peche ak respekte, ou te etidye, viv, ak eksplike fidèlman tout Purana sakre yo, ansyen epope yo, ak kòd etènèl Dharma yo.
+        <p class="translation-body font-normal sm:font-medium">
+          Saj yo te di: O (Sūta) ki san peche ak respekte, ou te etidye, viv, ak eksplike fidèlman tout (Purāṇas) sakre yo, ansyen epope yo, ak kòd etènèl (Dharma) yo.
         </p>
       </div>
 
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,20 +787,22 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        yāni—ki; veda-vidām—nan moun ki konnen ansyen sajès Vedik la; śreṣṭhaḥ—pi devan an; bhagavān—venerab la; bādarāyaṇaḥ—Maharshi Vedavyasa; anye—lòt; ca—epi; munayaḥ—saj eklere; sūta—O Suta; parāvara-vidaḥ—moun ki konprann tou de mond vizib la ak pi gwo Reyalite espirityèl la; viduḥ—konprann.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—ki; veda-vidām—nan moun ki konnen ansyen sajès Vedik la; śreṣṭhaḥ—pi devan an; bhagavān—venerab la; bādarāyaṇaḥ—Maharshi Vedavyasa; anye—lòt; ca—epi; munayaḥ—saj eklere; sūta—O Suta; parāvara-vidaḥ—moun ki konprann tou de mond vizib la ak pi gwo Reyalite espirityèl la; viduḥ—konprann.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Ou konnen tout sa ki konnen pa pi devan nan saj Vedik yo, venerab Maharshi Badarayana Vyasa, ansanm ak sajès pwofon lòt saj eklere ki konnen tou de mond vizib la ak pi gwo Reyalite espirityèl la.
+        <p class="translation-body font-normal sm:font-medium">
+          Ou konnen tout sa ki konnen pa pi devan nan saj Vedik yo, venerab (Maharṣi Bādarāyaṇa Vyāsa), ansanm ak sajès pwofon lòt saj eklere ki konnen tou de mond vizib la ak pi gwo Reyalite espirityèl la.
         </p>
       </div>
 
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +841,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        vettha—ou konnen; tvam—ou; saumya—O saj dou ak grasyeu; tat sarvam—tout verite pwofon sa yo; tattvataḥ—vreman, nan sans pi pwofon yo; tat-anugrahāt—pa favè ak benediksyon preseptè ou yo; brūyuḥ—yo natirèlman transmèt; snigdhasya—bay yon disip ki gen afeksyon, sensè, ak kè pi; śiṣyasya—disip; guravaḥ—preseptè espirityèl ki renmen; guhyam—realizasyon konfidansyèl ak sekrè; api—menm; uta—vreman.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—ou konnen; tvam—ou; saumya—O saj dou ak grasyeu; tat sarvam—tout verite pwofon sa yo; tattvataḥ—vreman, nan sans pi pwofon yo; tat-anugrahāt—pa favè ak benediksyon preseptè ou yo; brūyuḥ—yo natirèlman transmèt; snigdhasya—bay yon disip ki gen afeksyon, sensè, ak kè pi; śiṣyasya—disip; guravaḥ—preseptè espirityèl ki renmen; guhyam—realizasyon konfidansyèl ak sekrè; api—menm; uta—vreman.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O saj dou ak grasyeu, ou vrèman konnen sans pi pwofon tout verite sa yo atravè benediksyon preseptè ou yo. Paske mèt espirityèl ki renmen yo natirèlman revele menm realizasyon ki pi veye ak konfidansyèl yo bay yon disip devwe ak kè pi.
         </p>
       </div>
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,20 +895,22 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        tatra tatra—nan chak nan ekriti sakre sa yo; añjasā—klèman ak definitivman; āyuṣman—O ou menm ki beni ak yon lavi long; bhavatā—pa bon moun ou; yat—ki; viniścitam—detèmine avèk sètitid; puṁsām—pou tout limanite; ekāntataḥ—absoli, san kondisyon; śreyaḥ—byennèt espirityèl siprèm; tat—sa; naḥ—pou nou; śaṁsitum arhasi—ou ta dwe jantiman revele.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—nan chak nan ekriti sakre sa yo; añjasā—klèman ak definitivman; āyuṣman—O ou menm ki beni ak yon lavi long; bhavatā—pa bon moun ou; yat—ki; viniścitam—detèmine avèk sètitid; puṁsām—pou tout limanite; ekāntataḥ—absoli, san kondisyon; śreyaḥ—byennèt espirityèl siprèm; tat—sa; naḥ—pou nou; śaṁsitum arhasi—ou ta dwe jantiman revele.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Se poutèt sa, O venerab ou menm ki beni ak yon lavi long, nou priye avèk senserite pou ou revele nou klèman sa ou te detèmine avèk sètitid kòm byennèt final, san kondisyon (shreyas) pou nanm limanite.
+        <p class="translation-body font-normal sm:font-medium">
+          Se poutèt sa, O venerab ou menm ki beni ak yon lavi long, nou priye avèk senserite pou ou revele nou klèman sa ou te detèmine avèk sètitid kòm byennèt final, san kondisyon (śreyas) pou nanm limanite.
         </p>
       </div>
 
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        prāyeṇa—sitou; alpa-āyuṣaḥ—ki gen yon lavi kout; sabhya—O saj nòb; kalau—nan laj fè sa a nan Kali; asmin—nan sa a; yuge—laj; janāḥ—moun; mandāḥ—parese ak san aspirasyon pou lavi espirityèl; sumanda-matayaḥ—mal gide ak konfonn nan entèlijans; manda-bhāgyāḥ—malere espirityèlman; hi—sèten; upadrutāḥ—toujou aflije pa enkyetid ak twoub.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—sitou; alpa-āyuṣaḥ—ki gen yon lavi kout; sabhya—O saj nòb; kalau—nan laj fè sa a nan Kali; asmin—nan sa a; yuge—laj; janāḥ—moun; mandāḥ—parese ak san aspirasyon pou lavi espirityèl; sumanda-matayaḥ—mal gide ak konfonn nan entèlijans; manda-bhāgyāḥ—malere espirityèlman; hi—sèten; upadrutāḥ—toujou aflije pa enkyetid ak twoub.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          O saj nòb, nan laj Kali sa a, èt imen yo beni ak yon lavi kout sèlman. Moun yo natirèlman ajite, parese anvè lavi espirityèl, fasil pou yo mal gide, malere, epi toujou tourmante pa enkyetid ak afliksyon.
+        <p class="translation-body font-normal sm:font-medium">
+          O saj nòb, nan laj (Kali) sa a, èt imen yo gen yon lavi kout sèlman. Moun yo natirèlman ajite, parese anvè lavi espirityèl, fasil pou yo mal gide, malere, epi toujou tourmante pa enkyetid ak afliksyon.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        bhūrīṇi—inonbrabl; bhūri-karmāṇi—ki preskri anpil devwa; śrotavyāni—pou yo etidye ak tande; vibhāgaśaḥ—pa divizyon sistematik; ataḥ—se poutèt sa; sādho—O saj vètye ak sen; atra—nan ansèyman sa yo; yat—ki; sāram—sans pi a; samuddhṛtya—ekstrè; manīṣayā—pa sajès eklere ou; brūhi—tanpri pale; bhadrāya—pou byennèt favorab; bhūtānām—nan tout èt vivan; yena—pa ki; ātmā—nanm nan; samprasīdati—vin totalman seren, jwaye, ak akonpli.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—inonbrabl; bhūri-karmāṇi—ki preskri anpil devwa; śrotavyāni—pou yo etidye ak tande; vibhāgaśaḥ—pa divizyon sistematik; ataḥ—se poutèt sa; sādho—O saj vètye ak sen; atra—nan ansèyman sa yo; yat—ki; sāram—sans pi a; samuddhṛtya—ekstrè; manīṣayā—pa sajès eklere ou; brūhi—tanpri pale; bhadrāya—pou byennèt favorab; bhūtānām—nan tout èt vivan; yena—pa ki; ātmā—nanm nan; samprasīdati—vin totalman seren, jwaye, ak akonpli.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ekriti yo vas e yo preskri anpil devwa ki difisil pou konprann ak pratike. Se poutèt sa, O nanm vètye, tanpri ekstrè pa sajès eklere ou sans menm tout ansèyman yo pou byennèt favorab tout èt, pou nanm nan ka jwenn lapè ak akonplisman total.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,20 +1060,22 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        sūta—O Sūta; jānāsi—ou konnen; bhadram te—se pou tout benediksyon favorab yo sou ou; bhagavān—Senyè Siprèm nan; sātvatām patiḥ—Senyè ak pwotektè devwe yo; devakyām—nan vant manman Devakī; vasudevasya—soti nan Vasudeva; jātaḥ—parèt; yasya—nan ki moun; cikīrṣayā—ak objektif diven pou akonpli.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—O Sūta; jānāsi—ou konnen; bhadram te—se pou tout benediksyon favorab yo sou ou; bhagavān—Senyè Siprèm nan; sātvatām patiḥ—Senyè ak pwotektè devwe yo; devakyām—nan vant manman Devakī; vasudevasya—soti nan Vasudeva; jātaḥ—parèt; yasya—nan ki moun; cikīrṣayā—ak objektif diven pou akonpli.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          O Sūta, se pou tout benediksyon favorab yo sou ou! Ou konnen toutbon objektif diven pou ki Bhagavān Śrī Kṛṣṇa, Senyè ak pwotektè devwe yo, te parèt soti nan Vasudeva nan vant manman Devakī.
+        <p class="translation-body font-normal sm:font-medium">
+          O (Sūta), se pou tout benediksyon favorab yo sou ou! Ou konnen toutbon objektif diven pou ki Bhagavān Śrī Kṛṣṇa, Senyè ak pwotektè devwe yo, te parèt soti nan (Vāsudeva) nan vant manman (Devakī).
         </p>
       </div>
 
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        tat—sa; naḥ—pou nou; śuśrūṣamāṇānām—ki anvi anpil pou koute; arhasi—ou ta dwe; aṅga—O saj byenneme; anuvarṇitum—pou dekri youn apre lòt; yasya—ki moun; avatāraḥ—desant diven ak enkarnasyon; bhūtānām—nan tout èt; kṣemāya—pou pwoteksyon espirityèl ak pwosperite; ca—epi; bhavāya—pou elèvasyon ak liberasyon; ca—tou.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—sa; naḥ—pou nou; śuśrūṣamāṇānām—ki anvi anpil pou koute; arhasi—ou ta dwe; aṅga—O saj byenneme; anuvarṇitum—pou dekri youn apre lòt; yasya—ki moun; avatāraḥ—desant diven ak enkarnasyon; bhūtānām—nan tout èt; kṣemāya—pou pwoteksyon espirityèl ak pwosperite; ca—epi; bhavāya—pou elèvasyon ak liberasyon; ca—tou.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Nou anvi anpil pou nou tande sa. Se poutèt sa, saj byenneme, tanpri rakonte nou tout glwa desant diven Li a, ki fèt sèlman pou pwoteksyon, elèvasyon espirityèl, ak liberasyon final tout èt vivan yo.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        āpannaḥ—tonbe nan; saṁsṛtim—oseyan nesans ak lanmò; ghorām—terib ak pè; yat-nāma—ki gen non sen; vivaśaḥ—menm san fòs oswa envolontèman; gṛṇan—pwononse oswa chante; tataḥ—soti nan sa; sadyaḥ—imedyatman; vimucyeta—vin delivre ak libere; yat—nan ki moun; bibheti—tranble ak laperèz; svayam—pèsonèlman; bhayam—laperèz li menm.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—tonbe nan; saṁsṛtim—oseyan nesans ak lanmò; ghorām—terib ak pè; yat-nāma—ki gen non sen; vivaśaḥ—menm san fòs oswa envolontèman; gṛṇan—pwononse oswa chante; tataḥ—soti nan sa; sadyaḥ—imedyatman; vimucyeta—vin delivre ak libere; yat—nan ki moun; bibheti—tranble ak laperèz; svayam—pèsonèlman; bhayam—laperèz li menm.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Yon nanm ki anmele nan oseyan terib nesans ak lanmò a delivre imedyatman si li menm san fòs chante non sen Senyè a—paske laperèz li menm tranble ak laperèz pou Li.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,20 +1222,22 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        yat-pāda-saṁśrayāḥ—moun ki pran refij konplè nan pye lotus li; sūta—O Sūta; munayaḥ—devwe sen ak saj; praśama-ayanāḥ—ki rete nan lapè espirityèl sublime; sadyaḥ—imedyatman; punanti—pirifye; upaspṛṣṭāḥ—senpleman pa manyen sen yo oswa prezans yo; svardhunī-āpaḥ—dlo sakre rivyè selès syèl la (Gaṅgā); anusevayā—sèlman apre benyen ak sèvis kontinyèl.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—moun ki pran refij konplè nan pye lotus li; sūta—O Sūta; munayaḥ—devwe sen ak saj; praśama-ayanāḥ—ki rete nan lapè espirityèl sublime; sadyaḥ—imedyatman; punanti—pirifye; upaspṛṣṭāḥ—senpleman pa manyen sen yo oswa prezans yo; svardhunī-āpaḥ—dlo sakre rivyè selès syèl la (Gaṅgā); anusevayā—sèlman apre benyen ak sèvis kontinyèl.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          O Sūta, devwe sen ki pran refij konplè nan pye lotus Senyè a pirifye kè a menm moman yon moun antre nan prezans yo, alòske dlo sakre Gaṅgā selès la pirifye sèlman apre benyen ak sèvis pwolonje.
+        <p class="translation-body font-normal sm:font-medium">
+          O (Sūta), devwe sen ki pran refij konplè nan pye lotus Senyè a pirifye kè a menm moman yon moun antre nan prezans yo, alòske dlo sakre (Gaṅgā) selès la pirifye sèlman apre benyen ak sèvis pwolonje.
         </p>
       </div>
 
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,20 +1276,22 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        kaḥ—ki moun; vā—toutbon; bhagavataḥ—nan Senyè Siprèm nan; tasya—nan Li; puṇya-śloka-īḍya-karmaṇaḥ—ki gen aksyon diven yo louwe nan imn sen pa devwe sen; śuddhi-kāmaḥ—yon moun ki anvi pite espirityèl; na śṛṇuyāt—ta janm bouke tande; yaśaḥ—glwa ki sanktifye a; kali-mala-apaham—ki elimine tout enpurte laj Kali a.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—ki moun; vā—toutbon; bhagavataḥ—nan Senyè Siprèm nan; tasya—nan Li; puṇya-śloka-īḍya-karmaṇaḥ—ki gen aksyon diven yo louwe nan imn sen pa devwe sen; śuddhi-kāmaḥ—yon moun ki anvi pite espirityèl; na śṛṇuyāt—ta janm bouke tande; yaśaḥ—glwa ki sanktifye a; kali-mala-apaham—ki elimine tout enpurte laj Kali a.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Ki moun ki vrèman anvi pite espirityèl ta janm bouke tande glwa sanktifyan Senyè Siprèm nan, ki gen aksyon yo selebre pa nanm ki pi sen yo e ki gen renome sen lave tout enpurte laj Kali a?
+        <p class="translation-body font-normal sm:font-medium">
+          Ki moun ki vrèman anvi pite espirityèl ta janm bouke tande glwa sanktifyan Senyè Siprèm nan, ki gen aksyon yo selebre pa nanm ki pi sen yo e ki gen renome sen lave tout enpurte laj (Kali) a?
         </p>
       </div>
 
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,20 +1330,22 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        tasya—Li; karmāṇi—aktivite diven ak pastan; udārāṇi—magnanim ak nòb; parigītāni—chante ak lanmou; sūribhiḥ—pa vwayan eklere; brūhi—tanpri rakonte; naḥ—pou nou; śraddadhānānām—ki koute ak kè fidèl ak devwe; līlayā—pa volonte diven espòtif Li; dadhataḥ—manifeste; kalāḥ—avatara diven Li yo ak fòm plenyè yo.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Li; karmāṇi—aktivite diven ak pastan; udārāṇi—magnanim ak nòb; parigītāni—chante ak lanmou; sūribhiḥ—pa vwayan eklere; brūhi—tanpri rakonte; naḥ—pou nou; śraddadhānānām—ki koute ak kè fidèl ak devwe; līlayā—pa volonte diven espòtif Li; dadhataḥ—manifeste; kalāḥ—avatara diven Li yo ak fòm plenyè yo.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Aksyon nòb ak magnanim Li yo toujou chante ak lanmou pa vwayan eklere. Tanpri rakonte yo pou nou, ki koute ak kè fidèl ak reseptif, dekri kijan Senyè a manifeste avatara diven Li yo.
+        <p class="translation-body font-normal sm:font-medium">
+          Aksyon nòb ak magnanim Li yo toujou chante ak lanmou pa vwayan eklere. Tanpri rakonte yo pou nou, ki koute ak kè fidèl ak ki ouvè, dekri kijan Senyè a manifeste avatara diven Li yo.
         </p>
       </div>
 
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,19 +1384,21 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        atha—kounye a; ākhyāhi—rakonte; hareḥ—nan Senyè Śrī Hari; dhīman—O saj ki gen sajès ak disènman; avatāra-kathāḥ—rakont avatara transandantal yo; śubhāḥ—tout favorab; līlāḥ—pastan diven yo; vidadhataḥ—fè; svairam—nan volonte siprèm endepandan Li; īśvarasya—nan Souvren Siprèm nan; ātma-māyayā—pa pwòp potansyèl espirityèl ak diven Li.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—kounye a; ākhyāhi—rakonte; hareḥ—nan Senyè Śrī Hari; dhīman—O saj ki gen sajès ak disènman; avatāra-kathāḥ—rakont avatara transandantal yo; śubhāḥ—tout favorab; līlāḥ—pastan diven yo; vidadhataḥ—fè; svairam—nan volonte siprèm endepandan Li; īśvarasya—nan Souvren Siprèm nan; ātma-māyayā—pa pwòp potansyèl espirityèl ak diven Li.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Se poutèt sa, O saj ki gen sajès, rakonte nou pastan tout favorab enkarnasyon transandantal Senyè Śrī Hari yo, atravè ki Senyè Siprèm nan fè jwèt diven Li pa pwòp potansyèl espirityèl Li.
         </p>
       </div>
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        vayam—nou; tu—toutbon; na vitṛpyāmaḥ—pa ka janm santi nou satisfè; uttama-śloka-vikrame—nan tande pastan ewoyik ak mèvèye Senyè a louwe pa imn diven chwazi; yat—ki; śṛṇvatām—pou moun ki koute kontinyèlman; rasa-jñānām—ki apresye nèktar espirityèl; svādu svādu—goute pi dous ak pi dous; pade pade—nan chak etap ki vin apre.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—nou; tu—toutbon; na vitṛpyāmaḥ—pa ka janm santi nou satisfè; uttama-śloka-vikrame—nan tande pastan ewoyik ak mèvèye Senyè a louwe pa imn diven chwazi; yat—ki; śṛṇvatām—pou moun ki koute kontinyèlman; rasa-jñānām—ki apresye nèktar espirityèl; svādu svādu—goute pi dous ak pi dous; pade pade—nan chak etap ki vin apre.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Nou pa ka janm santi nou satisfè ap koute pastan sublime ak mèvèye Senyè a, ki glorifye pa imn diven ki pi wo yo. Pou moun ki gen yon apeti pou nèktar espirityèl, chak mo goute pi dous ak pi fre nan chak etap!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,20 +1492,22 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        kṛtavān—fè; atha—lè sa a; karmāṇi—aksyon; saha rāmeṇa—ansanm ak Senyè Balarāma; keśavaḥ—Senyè Keśava (Śrī Kṛṣṇa); ati-martyāni—transandan tout kapasite mòtèl; bhagavān—Senyè Siprèm nan; gūḍhaḥ—kache divinite Li; kapaṭa-mānuṣaḥ—degize nan yon fòm ki sanble ak moun.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—fè; atha—lè sa a; karmāṇi—aksyon; saha rāmeṇa—ansanm ak Senyè Balarāma; keśavaḥ—Senyè Keśava (Śrī Kṛṣṇa); ati-martyāni—transandan tout kapasite mòtèl; bhagavān—Senyè Siprèm nan; gūḍhaḥ—kache divinite Li; kapaṭa-mānuṣaḥ—degize nan yon fòm ki sanble ak moun.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Kache divinite siprèm Li epi k ap deplase pami nou degize kòm yon èt imen, Senyè Keśava, akonpaye pa Senyè Balarāma, te fè aksyon mirak ki depase tout pouvwa mòtèl.
+        <p class="translation-body font-normal sm:font-medium">
+          Kache divinite siprèm Li epi k ap deplase pami nou degize kòm yon èt imen, Senyè (Keśava), akonpaye pa Senyè (Balarāma), te fè aksyon mirak ki depase tout pouvwa mòtèl.
         </p>
       </div>
 
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,20 +1546,22 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        kalim—laj Kali a; āgatam—rive; ājñāya—konnen byen; kṣetre—nan sanktyè sakre sa a; asmin—nan sa a; vaiṣṇave—sakre pou Senyè Viṣṇu; vayam—nou; āsīnāḥ—chita ansanm; dīrgha-satreṇa—nan seremoni sakrifis pwolonje sa a; kathāyām—nan diskisyon sou pastan diven yo; sa-kṣaṇāḥ—beni ak tan lib ak opòtinite an lò; hareḥ—nan Senyè Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—laj Kali a; āgatam—rive; ājñāya—konnen byen; kṣetre—nan sanktyè sakre sa a; asmin—nan sa a; vaiṣṇave—sakre pou Senyè Viṣṇu; vayam—nou; āsīnāḥ—chita ansanm; dīrgha-satreṇa—nan seremoni sakrifis pwolonje sa a; kathāyām—nan diskisyon sou pastan diven yo; sa-kṣaṇāḥ—beni ak tan lib ak opòtinite an lò; hareḥ—nan Senyè Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Konnen ke laj nwa Kali a rive, nou rasanble isit la nan sanktyè sakre Senyè Viṣṇu sa a pou sakrifis pwolonje sa a, nou konsidere tèt nou beni ak tan presye sa a pou plonje kè nou nan glwa diven Śrī Hari.
+        <p class="translation-body font-normal sm:font-medium">
+          Konnen ke laj nwa (Kali) a rive, nou rasanble isit la nan sanktyè sakre Senyè (Viṣṇu) sa a pou sakrifis pwolonje sa a, nou konsidere tèt nou beni ak tan presye sa a pou plonje kè nou nan glwa diven Śrī Hari.
         </p>
       </div>
 
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,20 +1600,22 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        tvam—ou; naḥ—pou nou; sandarśitaḥ—pote nan je nou; dhātrā—pa Providence diven; dustaram—pi difisil pou travèse; nistitīrṣatām—ki vle simonte; kalim—laj Kali a; sattva-haram—ki vòlè limanite bonte li, vèti li, ak limyè espirityèl li; puṁsām—nan limanite; karṇa-dhāraḥ—yon gouvènè ekspè / kòmandan; iva—tankou; arṇavam—oseyan vas ak danjere a.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—ou; naḥ—pou nou; sandarśitaḥ—pote nan je nou; dhātrā—pa Providence diven; dustaram—pi difisil pou travèse; nistitīrṣatām—ki vle simonte; kalim—laj Kali a; sattva-haram—ki vòlè limanite bonte li, vèti li, ak limyè espirityèl li; puṁsām—nan limanite; karṇa-dhāraḥ—yon gouvènè ekspè / kòmandan; iva—tankou; arṇavam—oseyan vas ak danjere a.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Nou kwè ke Providence te mennen ou vin jwenn nou tankou yon gouvènè ekspè pou gide moun nan nou ki anvi travèse oseyan danjere ak ajite Kali a, yon laj ki vòlè limanite bonte li, vèti li, ak limyè espirityèl li.
+        <p class="translation-body font-normal sm:font-medium">
+          Nou kwè ke Providence te mennen ou vin jwenn nou tankou yon gouvènè ekspè pou gide moun nan nou ki anvi travèse oseyan danjere ak ajite (Kali) a, yon laj ki vòlè limanite bonte li, vèti li, ak limyè espirityèl li.
         </p>
       </div>
 
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,20 +1654,22 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Sans Mo Yo:
         </span>
-        brūhi—di nou; yoga-īśvare—lè Mèt Siprèm tout yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—pwotektè sajès diven ak pyete; dharma-varmaṇi—boukliye diven Dharma a; svām kāṣṭhām—nan pwòp abita etènèl Li; adhunā—kounye a; apete—ki fin ale; dharmaḥ—dwa ak Dharma; kam—ki moun; śaraṇam—refij; gataḥ—ale.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—di nou; yoga-īśvare—lè Mèt Siprèm tout yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—pwotektè sajès diven ak pyete; dharma-varmaṇi—boukliye diven Dharma a; svām kāṣṭhām—nan pwòp abita etènèl Li; adhunā—kounye a; apete—ki fin ale; dharmaḥ—dwa ak Dharma; kam—ki moun; śaraṇam—refij; gataḥ—ale.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Tradiksyon:
         </span>
-        <p class="font-medium text-stone-800">
-          Tanpri di nou, O saj: kounye a ke Śrī Kṛṣṇa, Mèt Siprèm tout yoga ak boukliye diven Dharma a, retounen nan pwòp abita etènèl Li, nan refij ki moun prensip Dharma yo pran refij kounye a?
+        <p class="translation-body font-normal sm:font-medium">
+          Tanpri di nou, O saj: kounye a ke Śrī Kṛṣṇa, Mèt Siprèm tout yoga ak boukliye diven (Dharma) a, retounen nan pwòp abita etènèl Li, nan refij ki moun prensip (Dharma) yo pran refij kounye a?
         </p>
       </div>
 
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_ht.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Pwochen Chapit</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>
@@ -1591,7 +1708,7 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
         ॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे प्रथमोऽध्यायः ॥
       </p>
       <p class="italic">
-        Konsa fini Premye Chapit Premye Canto nan bèl bagay Shrimad Bhagavatam Mahapurana, ki gen tit "Kesyon Saj Yo Poze."
+        Konsa fini Premye Chapit Premye Canto nan bèl bagay (Śrīmad Bhāgavata Mahāpurāṇa), ki gen tit "Kesyon Saj Yo Poze."
       </p>
     </div>
   </footer>

@@ -1,0 +1,15 @@
+{
+  "language": "Estonian",
+  "lang_code": "et",
+  "score": 70,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally reverent and accurate, but contains a critical typo in a key spiritual term.",
+  "issues": [
+    {
+      "verse": "v15_translation",
+      "error": "lootusjalgade",
+      "fix": "lootosjalgade",
+      "short_note": "Typo: 'hope' instead of 'lotus'"
+    }
+  ]
+}

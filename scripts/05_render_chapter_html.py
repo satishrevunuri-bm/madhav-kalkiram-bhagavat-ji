@@ -21,6 +21,66 @@ TEMPLATES_DIR = SRC_DIR / "templates"
 JSONS_DIR = SRC_DIR / "jsons"
 DIST_DIR = PROJECT_ROOT / "dist_html"
 
+NATIVE_SCRIPTURE_TITLES = {
+    "hi": "श्रीमद्भागवत महापुराण",
+    "sa": "श्रीमद्भागवतम्",
+    "te": "శ్రీమద్భాగవత మహాపురాణము",
+    "en": "Śrīmad Bhāgavata Mahāpurāṇa",
+    "ru": "Шримад-Бхагавата Махапурана",
+    "bn": "শ্রীমদ্ভাগবত মহাপুরাণ",
+    "or": "ଶ୍ରୀମଦ୍ଭାଗବତ ମହାପୁରାଣ",
+    "ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+    "kn": "ಶ್ರೀಮದ್ ಭಾಗವತ ಮಹಾಪುರಾಣ",
+    "ml": "ശ്രീമദ് ഭാഗവത മഹാപുരാണം",
+    "gu": "શ્રીમદ્ ભાગવત મહાપુરાણ",
+    "mr": "श्रीमद्भागवत महापुराण",
+    "pa": "ਸ਼੍ਰੀਮਦ ਭਾਗਵਤ ਮਹਾਪੁਰਾਣ",
+    "as": "শ্রীমদ্ভাগৱত মহাপুৰাণ",
+    "ne": "श्रीमद्भागवत महापुराण",
+    "bho": "श्रीमद्भागवत महापुराण",
+    "awa": "श्रीमद्भागवत महापुराण",
+    "bra": "श्रीमद्भागवत महापुराण",
+    "mai": "श्रीमद्भागवत महापुराण",
+    "mag": "श्रीमद्भागवत महापुराण",
+    "hne": "श्रीमद्भागवत महापुराण",
+    "bgc": "श्रीमद्भागवत महापुराण",
+    "mwr": "श्रीमद्भागवत महापुराण",
+    "raj": "श्रीमद्भागवत महापुराण",
+    "doi": "श्रीमद्भागवत महापुराण",
+    "kok": "श्रीमद्भागवत महापुराण",
+    "ks-deva": "श्रीमद्भागवत महापुराण",
+    "sd-deva": "श्रीमद्भागवत महापुराण",
+    "new": "श्रीमद्भागवत महापुराण",
+    "brx": "श्रीमद्भागवत महापुराण",
+    "tcy": "ಶ್ರೀಮದ್ ಭಾಗವತ ಮಹಾಪುರಾಣ",
+    "ar": "شريمد بهاغافاتا ماهابورانا",
+    "fa": "شریماد باگاواتا ماهاپورانا",
+    "ur": "شریمد بھاگوت مہاپُران",
+    "uk": "Шрімад-Бгаґавата Магапурана",
+    "be": "Шрымад-Бхагавата Махапурана",
+    "bg": "Шримад Бхагавата Махапурана",
+    "zh": "博伽梵往世书",
+    "ja": "シュリーマド・バーガヴァタ・マハープラーナ",
+    "ko": "슈리마드 바가바타 마하푸라나",
+    "th": "ศรีมัท ภควาต มหาปุราณะ"
+}
+
+NATIVE_INVOCATIONS = {
+    "te": "॥ ఓం నమో భగవతే వాసుదేవాయ ॥",
+    "ta": "॥ ஓம் நமோ பகவதே வாஸுதேவாய ॥",
+    "kn": "॥ ಓಂ ನಮೋ ಭಗವತೇ ವಾಸುದೇವಾಯ ॥",
+    "ml": "॥ ഓം നമോ ഭഗവതേ వాസുదేവായ ॥",
+    "bn": "॥ ওঁ নমো ভগবতে বাসুদেবায় ॥",
+    "as": "॥ ওঁ নমো ভগৱতে বাসুদেৱায় ॥",
+    "or": "॥ ଓଁ ନମୋ ଭଗବତେ ବାସୁଦେବାୟ ॥",
+    "gu": "॥ ૐ નમો ભગవતે વાસુદેવાય ॥",
+    "pa": "॥ ੴ ਨਮੋ ਭਗਵਤੇ ਵਾਸੁਦੇਵਾਯ ॥",
+    "tcy": "॥ ಓಂ ನಮೋ ಭಗವತೇ ವಾಸುದೇವಾಯ ॥",
+    "sat": "॥ ᱚᱢ ᱱᱚᱢᱳ ᱵᱷᱚᱜᱚᱵᱚᱛᱮ ᱵᱟᱥᱩᱫᱮᱵᱟᱭ ॥",
+    "sd": "॥ اوم نمو بھگوتے واسودیواے ॥",
+}
+DEFAULT_INVOCATION = "॥ ॐ नमो भगवते वासुदेवाय ॥"
+
 def render_chapter(skandha: int, chapter: int, lang_code: str = "en") -> bool:
     ch_str = f"ch{chapter:02d}"
     json_path = JSONS_DIR / f"sk{skandha}" / ch_str / f"{lang_code}_base.json"
@@ -35,11 +95,31 @@ def render_chapter(skandha: int, chapter: int, lang_code: str = "en") -> bool:
     env = Environment(loader=FileSystemLoader(str(TEMPLATES_DIR)), autoescape=False)
     template = env.get_template("chapter_template.html.j2")
 
+    native_title = NATIVE_SCRIPTURE_TITLES.get(lang_code, "Śrīmad Bhāgavata Mahāpurāṇa")
+    native_inv = NATIVE_INVOCATIONS.get(lang_code, DEFAULT_INVOCATION)
+
+    # Extract clean chapter topic (stripping repetitive "Chapter 1:" / "అధ్యాయము 1:" prefix)
+    full_title = data.get("translate", {}).get("chapter_title", "")
+    if ":" in full_title:
+        chapter_topic = full_title.split(":", 1)[1].strip()
+    elif "：" in full_title:
+        chapter_topic = full_title.split("：", 1)[1].strip()
+    else:
+        chapter_topic = full_title
+
+    # Check if next chapter actually exists on disk
+    next_ch_dir = JSONS_DIR / f"sk{skandha}" / f"ch{chapter+1:02d}"
+    has_next_chapter = next_ch_dir.exists()
+
     rendered_html = template.render(
         meta=data.get("meta", {}),
         translate=data.get("translate", {}),
         transliterate=data.get("transliterate", {}),
-        lang_code=lang_code
+        lang_code=lang_code,
+        native_scripture_title=native_title,
+        native_invocation=native_inv,
+        has_next_chapter=has_next_chapter,
+        chapter_topic=chapter_topic
     )
 
     out_dir = DIST_DIR / f"sk{skandha}" / ch_str

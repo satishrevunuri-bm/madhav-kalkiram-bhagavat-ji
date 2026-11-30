@@ -1,0 +1,33 @@
+{
+  "language": "Cebuano",
+  "lang_code": "ceb",
+  "score": 84,
+  "status": "MUST_FIX",
+  "summary": "The translation generally uses reverential language but contains a few untranslated English words and some semantic/theological inaccuracies.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "mutual nga mga ilusyon",
+      "fix": "mga ilusyon sa usag usa",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "mahinungdanon",
+      "fix": "mahunahunaon",
+      "short_note": "Semantic blunder"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "gipanalanginan lamang og mubo nga gitas-on sa kinabuhi",
+      "fix": "adunay mubo lamang nga gitas-on sa kinabuhi",
+      "short_note": "Theological distortion"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "Providence",
+      "fix": "Balaang Pagbuot",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

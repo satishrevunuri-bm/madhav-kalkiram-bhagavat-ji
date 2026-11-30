@@ -1,0 +1,141 @@
+{
+  "language": "Welsh",
+  "lang_code": "cy",
+  "score": 78,
+  "status": "MUST_FIX",
+  "summary": "The translation has several semantic inaccuracies, particularly with spiritual terms like 'transcendent', and some grammatical errors, requiring careful revision.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "trawsffiniol",
+      "fix": "uwch-fydol",
+      "short_note": "Incorrect for 'transcendent'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "tynged eithafol",
+      "fix": "tynged eithaf",
+      "short_note": "Better for 'ultimate destiny'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "dyfodiad trawsffiniol",
+      "fix": "dyfodiad uwch-fydol",
+      "short_note": "Incorrect for 'transcendental'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "offrymaf",
+      "fix": "offrymwn",
+      "short_note": "Plural 'we offer'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "Trawsffiniol",
+      "fix": "Uwch-fydol",
+      "short_note": "Incorrect for 'Transcendent'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "drigfan drawsffiniol",
+      "fix": "drigfan uwch-fydol",
+      "short_note": "Incorrect for 'transcendental'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": ", Ymgnawdoliad personol y Gwirionedd Absolwt",
+      "fix": "",
+      "short_note": "Unwarranted theological insertion"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "Realiti eithafol",
+      "fix": "Realiti eithaf",
+      "short_note": "Better for 'ultimate Reality'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "cynheiliaid",
+      "fix": "gwerthfawrogwyr",
+      "short_note": "Incorrect for 'connoisseurs'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ffrwyth aeddfed yn llawn",
+      "fix": "ffrwyth llawn-aeddfed",
+      "short_note": "More concise 'fully ripened'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "melyster trawsffiniol",
+      "fix": "melyster uwch-fydol",
+      "short_note": "Incorrect for 'transcendental'"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "talaith sancteiddiedig",
+      "fix": "parth sancteiddiedig",
+      "short_note": "Better for 'sanctified realm'"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "byw",
+      "fix": "wedi byw",
+      "short_note": "Past participle 'lived'"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "gwylwyr",
+      "fix": "gweledyddion",
+      "short_note": "Better for 'seers'"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "daioni eithafol",
+      "fix": "daioni eithaf",
+      "short_note": "Better for 'ultimate good'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "dim ond bywyd byr sydd gan",
+      "fix": "wedi eu bendithio â bywyd byr yn unig",
+      "short_note": "Missing 'blessed with' nuance"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "awspis",
+      "fix": "ffafriol",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "dynion doeth goleuedig",
+      "fix": "gweledyddion goleuedig",
+      "short_note": "Better for 'enlightened seers'"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "derbyniol",
+      "fix": "derbynfawr",
+      "short_note": "Better for 'receptive'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "trawsfynol",
+      "fix": "uwch-fydol",
+      "short_note": "Consistency for 'transcendental'"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "deimlo'n ddigonol",
+      "fix": "gael digon",
+      "short_note": "Better for 'feel satiated'"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "cysegr sanctaidd",
+      "fix": "cysegr",
+      "short_note": "Redundant 'sacred sanctuary'"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "language": "Sindhi with Devanagari Script",
+  "lang_code": "sd-deva",
+  "score": 75,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good with reverent tone, but contains a critical semantic blunder regarding the Lord's attributes and a minor phrasing issue.",
+  "issues": [
+    {
+      "verse": "v4_translation",
+      "error": "बेख़बर भगवान विष्णु",
+      "fix": "सदा जागृत भगवान विष्णु",
+      "short_note": "Mistranslation: sleeplessly watchful"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "जो दृश्यमान दुनिया ऐं परम आध्यात्मिक वास्तविकता बियन खे जाणनि था, से जाणनि था.",
+      "fix": "जो दृश्यमान दुनिया ऐं परम आध्यात्मिक वास्तविकता खे जाणनि था.",
+      "short_note": "Redundant words, clunky phrasing"
+    }
+  ]
+}

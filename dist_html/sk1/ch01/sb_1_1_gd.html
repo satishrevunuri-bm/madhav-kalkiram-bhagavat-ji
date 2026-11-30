@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,52 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Cruthachadh (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Cruthachadh
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Caibideil 1 · 23 Shlokas
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Caibideil 1: Ceistean leis na Saoidhean
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Ceistean leis na Saoidhean
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Sealladh Farsaing air a' Chaibideil</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         Ann an coille naomh is thar-saoghalta Naimiṣāraṇya, tha saoidhean urramach air an stiùireadh le Kulapati Śaunaka a' coileanadh ìobairt mìle bliadhna airson mathas uile-choitcheann. A' cur fàilte air an urramach Śrīla Sūta Gosvāmī le spèis dhomhainn, chuir iad air adhart sia ceistean feallsanachail bunaiteach a thaobh dàn deireannach daonnachd, brìgh nan sgriobtar uile a chaidh fhoillseachadh, adhbhar uasal teachd thar-saoghalta Śrī Kṛṣṇa, agus fasgadh sìorraidh Dharma nuair a thilleas an Tighearna chun a rìoghachd uachdarain.
       </p>
     </div>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,19 +459,21 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        om—O Uachdaran Absalùideach; namaḥ—ùmhlachd urramach agus gèilleadh iriosal; bhagavate—do Bhagavān, an Tighearna Uachdaran Uile-ghràdhach; vāsudevāya—do Śrī Vāsudeva (Śrī Kṛṣṇa, Anam a-staigh gach cruthachaidh); janma-ādi—cruthachadh, cumail suas, agus sgaoileadh; asya—den chruinne-cè chosmach seo; yataḥ—bhuaithe; anvayāt—gu dìreach (mar an tùs mothachail); itarataḥ—gu neo-dhìreach (tro phrionnsapalan cosmach); ca—agus; artheṣu—anns a h-uile fìrinn fhoillsichte; abhijñaḥ—an-còmhnaidh uile-eòlach agus mothachail; svarāṭ—làn-fèin-shoilleir agus neo-eisimeileach; tene—nochd; brahma—an gliocas Naomh Vedic; hṛdā—tro chridhe; yaḥ—cò; ādi-kavaye—do Brahmā; muhyanti—air an cur tro chèile; yat—mu dheidhinn cò; sūrayaḥ—fàidhean mòra agus creutairean nèamhaidh; tejaḥ-vāri-mṛdām—de theine (solas), uisge, agus talamh; yathā—dìreach mar; vinimayaḥ—tar-chur agus mealladh dha chèile (mar mheall-dhealbhan uisge thairis air gainmheach an fhàsaich, no làr criostail snasta air a mhearachdachadh airson uisge); yatra—anns a bheil; tri-sargaḥ—an cruthachadh cosmach trì-fhillte de na modhan stuthan; amṛṣā—a tha a' nochdadh fìor, ged a tha e sealach; dhāmnā—le a àite-còmhnaidh tar-ghnèitheach agus a ghlòir dhiadhaidh; svena—a chuid fhèin; sadā—gu sìorraidh; nirasta-kuhakam—a' sgaoileadh gach mealladh gu bràth; satyam param—an Fhìrinn Uachdaran (Sākṣāt Parabrahma); dhīmahi—bidh sinn a' meòrachadh air.
+        <div class="verse-synonyms-body text-stone-700">
+          om—O Uachdaran Absalùideach; namaḥ—ùmhlachd urramach agus gèilleadh iriosal; bhagavate—do Bhagavān, an Tighearna Uachdaran Uile-ghràdhach; vāsudevāya—do Śrī Vāsudeva (Śrī Kṛṣṇa, Anam a-staigh gach cruthachaidh); janma-ādi—cruthachadh, cumail suas, agus sgaoileadh; asya—den chruinne-cè chosmach seo; yataḥ—bhuaithe; anvayāt—gu dìreach (mar an tùs mothachail); itarataḥ—gu neo-dhìreach (tro phrionnsapalan cosmach); ca—agus; artheṣu—anns a h-uile fìrinn fhoillsichte; abhijñaḥ—an-còmhnaidh uile-eòlach agus mothachail; svarāṭ—làn-fèin-shoilleir agus neo-eisimeileach; tene—nochd; brahma—an gliocas Naomh Vedic; hṛdā—tro chridhe; yaḥ—cò; ādi-kavaye—do Brahmā; muhyanti—air an cur tro chèile; yat—mu dheidhinn cò; sūrayaḥ—fàidhean mòra agus creutairean nèamhaidh; tejaḥ-vāri-mṛdām—de theine (solas), uisge, agus talamh; yathā—dìreach mar; vinimayaḥ—tar-chur agus mealladh dha chèile (mar mheall-dhealbhan uisge thairis air gainmheach an fhàsaich, no làr criostail snasta air a mhearachdachadh airson uisge); yatra—anns a bheil; tri-sargaḥ—an cruthachadh cosmach trì-fhillte de na modhan stuthan; amṛṣā—a tha a' nochdadh fìor, ged a tha e sealach; dhāmnā—le a àite-còmhnaidh tar-ghnèitheach agus a ghlòir dhiadhaidh; svena—a chuid fhèin; sadā—gu sìorraidh; nirasta-kuhakam—a' sgaoileadh gach mealladh gu bràth; satyam param—an Fhìrinn Uachdaran (Sākṣāt Parabrahma); dhīmahi—bidh sinn a' meòrachadh air.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Oṁ. Le urram domhain agus diadhachd, tha sinn a' tabhann ar n-ùmhlachd iriosal do Bhagavān Śrī Vāsudeva. Bidh sinn a' meòrachadh air an Fhìrinn Uachdaran, Tar-ghnèitheach sin—an tùs prìomhaideach às a bheil cruthachadh, cumail suas, agus sgaoileadh na cruinne-cè foillsichte seo a' tighinn. Tha Esan gu dìreach agus gu neo-dhìreach mothachail air a h-uile càil a tha ann, an-còmhnaidh fèin-shoilleir agus gu tur neo-eisimeileach. Is Esan a nochd, tro chridhe, an gliocas Naomh Vedic do Brahmā—dìomhaireachd a tha a' cur tro chèile eadhon na fàidhean as glice agus na creutairean nèamhaidh. Dìreach mar a tha solas, uisge, agus talamh a' toirt a-mach mealladh dha chèile—leithid meall-dhealbhan uisge a' deàrrsadh thairis air gainmheach an fhàsaich, no làr criostail snasta air a mhearachdachadh airson uisge—mar sin cuideachd tha an cruthachadh stuthan trì-fhillte seo a' nochdadh fìor a-mhàin le a làthaireachd dhiadhaidh agus a fhìrinn. Gu sìorraidh stèidhichte na àite-còmhnaidh tar-ghnèitheach fèin-shoilleir, a' sgaoileadh gach mealladh cosmach gu bràth—air an Fhìrinn Uachdaran sin, Sākṣāt Parabrahma, bidh sinn a' meòrachadh.
         </p>
       </div>
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,19 +515,21 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        dharmaḥ—dharma spioradail fìor-ghlan; projjhita—air a dhiùltadh gu tur agus air a thilgeil air falbh; kaitavaḥ—air a bhrosnachadh le foill, àrd-mhiann saoghalta, no miann airson saorsa; atra—an seo (anns an sgriobtar seo); paramaḥ—an t-uachdaran agus gun mheasgachadh; nirmatsarāṇām—dheth an fheadhainn a tha gu tur saor bho fharmad; satām—de dh'anaman uasal, fìor-chridheach; vedyam—so-thuigsinn agus so-aithnichte; vāstavam—fìor agus sìorraidh; atra—an seo; vastu—an Stuth Uachdarach; śivadam—a' toirt seachad beannachd agus gràs uachdarach; tāpa-traya-unmūlanam—a' spìonadh a-mach na trì-fhillte truaighean a th' ann; śrīmad-bhāgavate—anns an Śrīmad Bhāgavata Mahāpurāṇa ghlòrmhor; mahā-muni-kṛte—air a chur ri chèile leis an urramach Maharṣi Vedavyāsa; kim vā—dè an fheum a th' ann; paraiḥ—le sgriobtar eile; īśvaraḥ—an Tighearna Uachdarach; sadyaḥ—sa bhad; hṛdi—taobh a-staigh a' chridhe; avarudhyate—a' fàs ceangailte gu gràdhach agus air a thuigsinn; atra—an seo; kṛtibhiḥ—le anaman diadhaidh agus dìleas; śuśrūṣubhiḥ—leis an fheadhainn a tha deònach èisteachd le urram; tat-kṣaṇāt—an dearbh mhionaid sin.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma spioradail fìor-ghlan; projjhita—air a dhiùltadh gu tur agus air a thilgeil air falbh; kaitavaḥ—air a bhrosnachadh le foill, àrd-mhiann saoghalta, no miann airson saorsa; atra—an seo (anns an sgriobtar seo); paramaḥ—an t-uachdaran agus gun mheasgachadh; nirmatsarāṇām—dheth an fheadhainn a tha gu tur saor bho fharmad; satām—de dh'anaman uasal, fìor-chridheach; vedyam—so-thuigsinn agus so-aithnichte; vāstavam—fìor agus sìorraidh; atra—an seo; vastu—an Stuth Uachdarach; śivadam—a' toirt seachad beannachd agus gràs uachdarach; tāpa-traya-unmūlanam—a' spìonadh a-mach na trì-fhillte truaighean a th' ann; śrīmad-bhāgavate—anns an Śrīmad Bhāgavata Mahāpurāṇa ghlòrmhor; mahā-muni-kṛte—air a chur ri chèile leis an urramach Maharṣi Vedavyāsa; kim vā—dè an fheum a th' ann; paraiḥ—le sgriobtar eile; īśvaraḥ—an Tighearna Uachdarach; sadyaḥ—sa bhad; hṛdi—taobh a-staigh a' chridhe; avarudhyate—a' fàs ceangailte gu gràdhach agus air a thuigsinn; atra—an seo; kṛtibhiḥ—le anaman diadhaidh agus dìleas; śuśrūṣubhiḥ—leis an fheadhainn a tha deònach èisteachd le urram; tat-kṣaṇāt—an dearbh mhionaid sin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           A' tilgeil air falbh gu tur gach adhbhar fèin-thoileil, mealltach, agus a' sireadh duais, tha an Śrīmad-Bhāgavatam ghlòrmhor seo ag ainmeachadh an Dharma spioradail uachdarach, gun smal. Tha an fhìrinn shìorraidh seo an dùil do dh'anaman naomh, fìor-chridheach a tha gu tur saor bho fharmad. An seo tha an Fìrinn dheireannach air a nochdadh a tha a' toirt seachad beannachd iomlan agus a' spìonadh a-mach gu buan na trì-fhillte truaighean a th' ann. Air a chur ri chèile leis an urramach Maharṣi Vedavyāsa aig àirde a thuigse spioradail, dè an fheum a th' ann airson sgriobtar sam bith eile? An dearbh mhionaid a chluinneas anam dùrachdach an teachdaireachd dhiadhaidh seo le urram gràdhach, bidh an Tighearna Uachdarach air a cheangal gu gràdhach agus air a thuigsinn taobh a-staigh a' chridhe.
         </p>
       </div>
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,19 +569,21 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        nigama-kalpa-taroḥ—de chraobh-mhiann gach gliocais Vedic; galitam phalam—am meas milis, làn abaich; śuka-mukhāt—bho bhilean naomha an t-saoidh shaoraichte Śrī Śukadeva; amṛta-drava-saṁyutam—sàthaichte le lionn neachtair na neo-bhàsmhorachd agus gràdh diadhaidh; pibata—òl gu domhainn agus blais; bhāgavatam—ambrosia a' Bhāgavatam; rasam—bun-bhrìgh faireachdainn spioradail; ālayam—gus an saoradh, no gun stad; muhuḥ—a-rithist is a-rithist; aho—O!; rasikāḥ—luchd-eòlais neachtair dhiadhaidh; bhuvi—air an talamh seo; bhāvukāḥ—anaman smaoineachail agus dìleas.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—de chraobh-mhiann gach gliocais Vedic; galitam phalam—am meas milis, làn abaich; śuka-mukhāt—bho bhilean naomha an t-saoidh shaoraichte Śrī Śukadeva; amṛta-drava-saṁyutam—sàthaichte le lionn neachtair na neo-bhàsmhorachd agus gràdh diadhaidh; pibata—òl gu domhainn agus blais; bhāgavatam—ambrosia a' Bhāgavatam; rasam—bun-bhrìgh faireachdainn spioradail; ālayam—gus an saoradh, no gun stad; muhuḥ—a-rithist is a-rithist; aho—O!; rasikāḥ—luchd-eòlais neachtair dhiadhaidh; bhuvi—air an talamh seo; bhāvukāḥ—anaman smaoineachail agus dìleas.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O luchd-eòlais neachtair dhiadhaidh, O anaman smaoineachail agus dìleas air an talamh, òlaibh gu domhainn agus gun stad de ambrosia milis Śrīmad-Bhāgavatam! Is e am meas làn abaich a thuit bho chraobh-mhiann nam Vedas. An dèidh sruthadh bho bhilean naomha an t-saoidh àrd-inbheach Śrī Śukadeva, tha e air a lìonadh le milis thar-saoghalta nas motha buileach, a' cur thairis le elixir neo-bhàsmhor de ghràdh fìor do Bhagavān.
         </p>
       </div>
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        naimiṣe—ann an coille naomh Naimiṣāraṇya; animiṣa-kṣetre—anns an rìoghachd naomhaichte sin a tha a-riamh gràdhach don Tighearna Viṣṇu a tha a' cumail sùil gun chadal; ṛṣayaḥ—saoidhean urramach; śaunaka-ādayaḥ—air an stiùireadh le Kulapati Śaunaka; satram—deas-ghnàth ìobairteach mòr; svargāya lokāya—airson mathas spioradail agus àrdachadh gach saoghail; sahasra-samam—a' mairsinn mìle bliadhna; āsata—ghabh iad os làimh agus rinn iad.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—ann an coille naomh Naimiṣāraṇya; animiṣa-kṣetre—anns an rìoghachd naomhaichte sin a tha a-riamh gràdhach don Tighearna Viṣṇu a tha a' cumail sùil gun chadal; ṛṣayaḥ—saoidhean urramach; śaunaka-ādayaḥ—air an stiùireadh le Kulapati Śaunaka; satram—deas-ghnàth ìobairteach mòr; svargāya lokāya—airson mathas spioradail agus àrdachadh gach saoghail; sahasra-samam—a' mairsinn mìle bliadhna; āsata—ghabh iad os làimh agus rinn iad.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Aon uair, ann an coille naomh Naimiṣāraṇya—rìoghachd naomhaichte a tha a-riamh gràdhach don Tighearna Viṣṇu a tha a' cumail sùil gun chadal—chruinnich saoidhean mòra air an stiùireadh le Kulapati Śaunaka gus ìobairt mhòr a dhèanamh a mhair mìle bliadhna, coisrigte do mhathas spioradail agus àrdachadh gach saoghail.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        te—iad (na saoidhean); ekadā—aon mhadainn; tu—an uairsin; munayaḥ—na saoidhean; prātaḥ—aig briseadh an latha; huta-huta-agnayaḥ—an dèidh dhaibh na tairgsean aca a chrìochnachadh le urram anns na teintean ìobairteach naomha; sat-kṛtam—air an urramachadh gu blàth agus le urram; sūtam—Śrīla Sūta Gosvāmī; āsīnam—na shuidhe gu comhfhurtail air cathair urraim àrdaichte; papracchuḥ—dh'fhaighnich; idam—seo; ādarāt—le urram domhainn agus irioslachd.
+        <div class="verse-synonyms-body text-stone-700">
+          te—iad (na saoidhean); ekadā—aon mhadainn; tu—an uairsin; munayaḥ—na saoidhean; prātaḥ—aig briseadh an latha; huta-huta-agnayaḥ—an dèidh dhaibh na tairgsean aca a chrìochnachadh le urram anns na teintean ìobairteach naomha; sat-kṛtam—air an urramachadh gu blàth agus le urram; sūtam—Śrīla Sūta Gosvāmī; āsīnam—na shuidhe gu comhfhurtail air cathair urraim àrdaichte; papracchuḥ—dh'fhaighnich; idam—seo; ādarāt—le urram domhainn agus irioslachd.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Aon mhadainn, an dèidh dhaibh na tairgsean aca a chrìochnachadh le urram anns na teintean ìobairteach naomha, thairg na saoidhean cathair urraim àrdaichte don Śrīla Sūta Gosvāmī ionnsaichte agus, le cridheachan làn irioslachd agus spèis, bhruidhinn iad ris le urram domhainn.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        ṛṣayaḥ ūcuḥ—thuirt na saoidhean urramach; tvayā—leatsa; khalu—gu dearbh; purāṇāni—na Purāṇas naomha àrsaidh uile; sa-itihāsāni—còmhla ris na h-epics agus na h-eachdraidhean diadhaidh; ca—agus; anagha—O fhear gun pheacadh agus fìor-ghlan; ākhyātāni—air an cur an cèill gu dìleas; api—cuideachd; adhītāni—air an sgrùdadh agus air an cleachdadh gu dìcheallach; dharma-śāstrāṇi—na còdan sìorraidh de ghiùlan ceart; yāni—a tha; uta—a bharrachd air sin.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—thuirt na saoidhean urramach; tvayā—leatsa; khalu—gu dearbh; purāṇāni—na Purāṇas naomha àrsaidh uile; sa-itihāsāni—còmhla ris na h-epics agus na h-eachdraidhean diadhaidh; ca—agus; anagha—O fhear gun pheacadh agus fìor-ghlan; ākhyātāni—air an cur an cèill gu dìleas; api—cuideachd; adhītāni—air an sgrùdadh agus air an cleachdadh gu dìcheallach; dharma-śāstrāṇi—na còdan sìorraidh de ghiùlan ceart; yāni—a tha; uta—a bharrachd air sin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Thuirt na saoidhean: O Sūta gun pheacadh agus urramach, tha thu air sgrùdadh, beò, agus air cur an cèill gu dìleas na Purāṇas naomha uile, na h-epics àrsaidh, agus na còdan sìorraidh de Dharma.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        yāni—a tha; veda-vidām—dheth an fheadhainn a tha eòlach air an eòlas Vedic naomh; śreṣṭhaḥ—an tè as fheàrr; bhagavān—an t-urramach; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—eile; ca—agus; munayaḥ—saoidhean soillsichte; sūta—O Sūta; parāvara-vidaḥ—an fheadhainn a tha a' tuigsinn an dà chuid an saoghal faicsinneach agus an Fhìrinn spioradail as àirde; viduḥ—a' tuigsinn.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—a tha; veda-vidām—dheth an fheadhainn a tha eòlach air an eòlas Vedic naomh; śreṣṭhaḥ—an tè as fheàrr; bhagavān—an t-urramach; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—eile; ca—agus; munayaḥ—saoidhean soillsichte; sūta—O Sūta; parāvara-vidaḥ—an fheadhainn a tha a' tuigsinn an dà chuid an saoghal faicsinneach agus an Fhìrinn spioradail as àirde; viduḥ—a' tuigsinn.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Tha thu gu tur eòlach air gach nì a tha aithnichte leis an fheadhainn as fheàrr am measg luchd-seallaidh Vedic, an t-urramach Maharṣi Bādarāyaṇa Vyāsa, a bharrachd air gliocas domhainn saoidhean soillsichte eile a tha eòlach air an dà chuid an saoghal faicsinneach agus an Fhìrinn spioradail as àirde.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +841,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        vettha—tha fios agad; tvam—thu; saumya—O shaoi shocair agus ghràsmhor; tat sarvam—na fìrinnean domhainn sin uile; tattvataḥ—gu fìrinneach, nan bun-bhrìgh as doimhne; tat-anugrahāt—le gràs agus beannachdan do luchd-teagaisg; brūyuḥ—bidh iad gu nàdarra a' toirt seachad; snigdhasya—do neach gràdhach, dùrachdach, agus fìor-chridheach; śiṣyasya—deisciobal; guravaḥ—luchd-teagaisg spioradail gràdhach; guhyam—tuigsean dìomhair agus falaichte; api—eadhon; uta—gu dearbh.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—tha fios agad; tvam—thu; saumya—O shaoi shocair agus ghràsmhor; tat sarvam—na fìrinnean domhainn sin uile; tattvataḥ—gu fìrinneach, nan bun-bhrìgh as doimhne; tat-anugrahāt—le gràs agus beannachdan do luchd-teagaisg; brūyuḥ—bidh iad gu nàdarra a' toirt seachad; snigdhasya—do neach gràdhach, dùrachdach, agus fìor-chridheach; śiṣyasya—deisciobal; guravaḥ—luchd-teagaisg spioradail gràdhach; guhyam—tuigsean dìomhair agus falaichte; api—eadhon; uta—gu dearbh.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O shaoi shocair agus ghràsmhor, tha fios agad gu fìrinneach air bun-bhrìgh as doimhne nan fìrinnean domhainn sin uile tro bheannachdan do luchd-teagaisg. Oir bidh maighstirean spioradail gràdhach gu nàdarra a' nochdadh eadhon na tuigsean as dìonaiche agus as dìomhaire aca do dheisciobal dìleas agus fìor-chridheach.
         </p>
       </div>
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        tatra tatra—anns gach aon de na sgriobtar naomha sin; añjasā—gu soilleir agus gu cinnteach; āyuṣman—O bheannaichte le beatha fhada; bhavatā—le do dheagh fhèin; yat—a tha; viniścitam—air a dhearbhadh le cinnt; puṁsām—airson a' chinne-daonna gu lèir; ekāntataḥ—an t-iomlan, gun chumha; śreyaḥ—math spioradail uachdarach; tat—sin; naḥ—dhuinn; śaṁsitum arhasi—bu chòir dhut gu coibhneil fhoillseachadh.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—anns gach aon de na sgriobtar naomha sin; añjasā—gu soilleir agus gu cinnteach; āyuṣman—O bheannaichte le beatha fhada; bhavatā—le do dheagh fhèin; yat—a tha; viniścitam—air a dhearbhadh le cinnt; puṁsām—airson a' chinne-daonna gu lèir; ekāntataḥ—an t-iomlan, gun chumha; śreyaḥ—math spioradail uachdarach; tat—sin; naḥ—dhuinn; śaṁsitum arhasi—bu chòir dhut gu coibhneil fhoillseachadh.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mar sin, O urramach a tha beannaichte le beatha fhada, tha sinn gu dùrachdach ag ùrnaigh gun nochd thu gu soilleir dhuinn an rud a tha thu air a dhearbhadh le cinnt mar am math deireannach, gun chumha (śreyas) airson anam a' chinne-daonna.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        prāyeṇa—mar as trice; alpa-āyuṣaḥ—goirid ann am beatha; sabhya—O shaoi uasal; kalau—anns an aois iarainn seo de Kali; asmin—anns an seo; yuge—aois; janāḥ—daoine; mandāḥ—slaodach agus gun mhiann a dh'ionnsaigh beatha spioradail; sumanda-matayaḥ—air an treòrachadh gu ceàrr agus air an cur tro chèile ann an inntinn; manda-bhāgyāḥ—gu spioradail mì-fhortanach; hi—gu cinnteach; upadrutāḥ—air an sàrachadh gu cunbhalach le iomagain agus buaireadh.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—mar as trice; alpa-āyuṣaḥ—goirid ann am beatha; sabhya—O shaoi uasal; kalau—anns an aois iarainn seo de Kali; asmin—anns an seo; yuge—aois; janāḥ—daoine; mandāḥ—slaodach agus gun mhiann a dh'ionnsaigh beatha spioradail; sumanda-matayaḥ—air an treòrachadh gu ceàrr agus air an cur tro chèile ann an inntinn; manda-bhāgyāḥ—gu spioradail mì-fhortanach; hi—gu cinnteach; upadrutāḥ—air an sàrachadh gu cunbhalach le iomagain agus buaireadh.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
-          O shaoi uasal, anns an aois Kali seo, chan eil daoine beannaichte ach le beatha ghoirid. Tha daoine gu nàdarra mì-sheasmhach, slaodach a dh'ionnsaigh beatha spioradail, furasta an treòrachadh gu ceàrr, mì-fhortanach, agus air an sàrachadh gu cunbhalach le iomagain agus buaireadh.
+        <p class="translation-body font-normal sm:font-medium">
+          O shaoi uasal, anns an aois Kali seo, chan eil daoine ach le beatha ghoirid. Tha daoine gu nàdarra mì-sheasmhach, slaodach a dh'ionnsaigh beatha spioradail, furasta an treòrachadh gu ceàrr, mì-fhortanach, agus air an sàrachadh gu cunbhalach le iomagain agus buaireadh.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        bhūrīṇi—gun àireamh; bhūri-karmāṇi—a' òrdachadh iomadh dleastanas; śrotavyāni—ri sgrùdadh agus ri chluinntinn; vibhāgaśaḥ—le roinn shiostamach; ataḥ—mar sin; sādho—O shaoi bhuadhach agus naomh; atra—anns na teagasgan seo; yat—a tha; sāram—am bun-bhrìgh fìor-ghlan; samuddhṛtya—a' toirt a-mach; manīṣayā—le do ghliocas soillsichte; brūhi—feuch bruidhinn; bhadrāya—airson a' mhathais bheannaichte; bhūtānām—de gach creutair beò; yena—leis a bheil; ātmā—an t-anam; samprasīdati—a' fàs gu tur socair, aoibhneach, agus coileanta.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—gun àireamh; bhūri-karmāṇi—a' òrdachadh iomadh dleastanas; śrotavyāni—ri sgrùdadh agus ri chluinntinn; vibhāgaśaḥ—le roinn shiostamach; ataḥ—mar sin; sādho—O shaoi bhuadhach agus naomh; atra—anns na teagasgan seo; yat—a tha; sāram—am bun-bhrìgh fìor-ghlan; samuddhṛtya—a' toirt a-mach; manīṣayā—le do ghliocas soillsichte; brūhi—feuch bruidhinn; bhadrāya—airson a' mhathais bheannaichte; bhūtānām—de gach creutair beò; yena—leis a bheil; ātmā—an t-anam; samprasīdati—a' fàs gu tur socair, aoibhneach, agus coileanta.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Tha na sgriobtar mòr agus a' òrdachadh iomadh dleastanas a tha doirbh a thuigsinn agus a chleachdadh. Mar sin, O anam bhuadhach, feuch gun toir thu a-mach le do ghliocas soillsichte fìor bhun-bhrìgh gach teagaisg airson mathas beannaichte gach creutair, gus am faigh an t-anam sìth agus coileanadh iomlan.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,19 +1060,21 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        sūta—A Shūta; jānāsi—tha fios agad; bhadram te—gum bi gach beannachd shoirbheachail ort; bhagavān—am Bhagavān; sātvatām patiḥ—Tighearna agus dìonadair nan diadhairean; devakyām—ann am broinn na màthar Devakī; vasudevasya—bho Vasudeva; jātaḥ—nochd; yasya—cò; cikīrṣayā—leis an adhbhar dhiadhaidh ri choileanadh.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—A Shūta; jānāsi—tha fios agad; bhadram te—gum bi gach beannachd shoirbheachail ort; bhagavān—am Bhagavān; sātvatām patiḥ—Tighearna agus dìonadair nan diadhairean; devakyām—ann am broinn na màthar Devakī; vasudevasya—bho Vasudeva; jātaḥ—nochd; yasya—cò; cikīrṣayā—leis an adhbhar dhiadhaidh ri choileanadh.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           A Shūta, gum bi gach beannachd shoirbheachail ort! Tha fios agad gu cinnteach air an adhbhar dhiadhaidh airson an do nochd Bhagavān Śrī Kṛṣṇa, Tighearna agus dìonadair nan diadhairean, bho Vasudeva ann am broinn na màthar Devakī.
         </p>
       </div>
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        tat—sin; naḥ—dhuinne; śuśrūṣamāṇānām—a tha gu dùrachdach deònach èisteachd; arhasi—bu chòir dhut; aṅga—A shaoi ghràdhaich; anuvarṇitum—ri innse ann an òrdugh; yasya—cò; avatāraḥ—teàrnadh diadhaidh agus ionchòrnachadh; bhūtānām—de gach creutair; kṣemāya—airson dìon spioradail agus soirbheachas; ca—agus; bhavāya—airson àrdachadh agus saoradh; ca—cuideachd.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—sin; naḥ—dhuinne; śuśrūṣamāṇānām—a tha gu dùrachdach deònach èisteachd; arhasi—bu chòir dhut; aṅga—A shaoi ghràdhaich; anuvarṇitum—ri innse ann an òrdugh; yasya—cò; avatāraḥ—teàrnadh diadhaidh agus ionchòrnachadh; bhūtānām—de gach creutair; kṣemāya—airson dìon spioradail agus soirbheachas; ca—agus; bhavāya—airson àrdachadh agus saoradh; ca—cuideachd.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Tha sinn gu dùrachdach deònach èisteachd ri seo. Mar sin, a shaoi ghràdhaich, innis dhuinn gu coibhneil glòir a theàrnaidh dhiadhaidh, a thachras a-mhàin airson dìon, àrdachadh spioradail, agus saoradh deireannach gach creutair beò.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        āpannaḥ—air tuiteam a-steach do; saṁsṛtim—cuan a' bhreith agus a' bhàis; ghorām—uamhasach agus eagallach; yat-nāma—cò an t-ainm naomh; vivaśaḥ—eadhon gu neo-chuideachail no gu neo-thoileach; gṛṇan—ag ràdh no a' seinn; tataḥ—à sin; sadyaḥ—sa bhad; vimucyeta—bidh e air a shaoradh agus air a leigeil ma sgaoil; yat—cò; bibheti—a' crith le eagal; svayam—gu pearsanta; bhayam—eagal fhèin.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—air tuiteam a-steach do; saṁsṛtim—cuan a' bhreith agus a' bhàis; ghorām—uamhasach agus eagallach; yat-nāma—cò an t-ainm naomh; vivaśaḥ—eadhon gu neo-chuideachail no gu neo-thoileach; gṛṇan—ag ràdh no a' seinn; tataḥ—à sin; sadyaḥ—sa bhad; vimucyeta—bidh e air a shaoradh agus air a leigeil ma sgaoil; yat—cò; bibheti—a' crith le eagal; svayam—gu pearsanta; bhayam—eagal fhèin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Tha anam a tha an sàs ann an cuan uamhasach a' bhreith agus a' bhàis air a shaoradh sa bhad ma sheinneas e eadhon gu neo-chuideachail ainm naomh an Tighearna—oir tha eagal fhèin a' crith le eagal roimhe.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        yat-pāda-saṁśrayāḥ—an fheadhainn a tha air fasgadh iomlan a ghabhail aig a chasan-lotus; sūta—A Shūta; munayaḥ—diadhairean naomha agus saoi; praśama-ayanāḥ—a' fuireach ann an sìth spioradail àrd-ìre; sadyaḥ—sa bhad; punanti—a' glanadh; upaspṛṣṭāḥ—dìreach le an suathadh naomh no an làthaireachd; svardhunī-āpaḥ—uisgeachan naomh na h-aibhne nèamhaidh (Gaṅgā); anusevayā—dìreach an dèidh snàmh agus seirbheis leantainneach.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—an fheadhainn a tha air fasgadh iomlan a ghabhail aig a chasan-lotus; sūta—A Shūta; munayaḥ—diadhairean naomha agus saoi; praśama-ayanāḥ—a' fuireach ann an sìth spioradail àrd-ìre; sadyaḥ—sa bhad; punanti—a' glanadh; upaspṛṣṭāḥ—dìreach le an suathadh naomh no an làthaireachd; svardhunī-āpaḥ—uisgeachan naomh na h-aibhne nèamhaidh (Gaṅgā); anusevayā—dìreach an dèidh snàmh agus seirbheis leantainneach.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           A Shūta, bidh diadhairean naomha a tha air fasgadh iomlan a ghabhail aig casan-lotus an Tighearna a' glanadh a' chridhe an dearbh mhionaid a thig duine nan làthaireachd, fhad 's nach glan uisgeachan naomh na Gaṅgā nèamhaidh ach an dèidh snàmh agus seirbheis fhada.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        kaḥ—cò; vā—gu dearbh; bhagavataḥ—den Bhagavān; tasya—dheth; puṇya-śloka-īḍya-karmaṇaḥ—cò an gnìomhan diadhaidh a tha air am moladh ann an laoidhean naomha le diadhairean naomha; śuddhi-kāmo—neach a tha ag iarraidh purrachd spioradail; na śṛṇuyāt—nach biodh sgìth a-riamh de bhith ag èisteachd; yaśaḥ—an cliù naomhachaidh; kali-mala-apaham—a tha a' cur às do gach neo-ghlanachd ann an aois Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—cò; vā—gu dearbh; bhagavataḥ—den Bhagavān; tasya—dheth; puṇya-śloka-īḍya-karmaṇaḥ—cò an gnìomhan diadhaidh a tha air am moladh ann an laoidhean naomha le diadhairean naomha; śuddhi-kāmo—neach a tha ag iarraidh purrachd spioradail; na śṛṇuyāt—nach biodh sgìth a-riamh de bhith ag èisteachd; yaśaḥ—an cliù naomhachaidh; kali-mala-apaham—a tha a' cur às do gach neo-ghlanachd ann an aois Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Cò a tha gu fìrinneach ag iarraidh purrachd spioradail a bhiodh sgìth a-riamh de bhith ag èisteachd ri glòir naomhachaidh an Bhagavān, cò an gnìomhan a tha air an comharrachadh leis na h-anaman as naomha agus cò an cliù naomh a tha a' nighe air falbh gach neo-ghlanachd ann an aois Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        tasya—Aige; karmāṇi—gnìomhan diadhaidh agus leela; udārāṇi—fialaidh agus uasal; parigītani—air an seinn le gaol; sūribhiḥ—le seallaidhean soillsichte; brūhi—innis, mas e do thoil e; naḥ—dhuinne; śraddadhānānām—a tha ag èisteachd le cridheachan dìleas agus diadhaidh; līlayā—le a thoil dhiadhaidh spòrsail; dadhataḥ—a' nochdadh; kalāḥ—a avataras diadhaidh agus foirmean iomlan.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Aige; karmāṇi—gnìomhan diadhaidh agus leela; udārāṇi—fialaidh agus uasal; parigītani—air an seinn le gaol; sūribhiḥ—le seallaidhean soillsichte; brūhi—innis, mas e do thoil e; naḥ—dhuinne; śraddadhānānām—a tha ag èisteachd le cridheachan dìleas agus diadhaidh; līlayā—le a thoil dhiadhaidh spòrsail; dadhataḥ—a' nochdadh; kalāḥ—a avataras diadhaidh agus foirmean iomlan.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Tha a ghnìomhan uasal agus fialaidh air an seinn gu bràth le gaol le seallaidhean soillsichte. Innis dhuinn iad, mas e do thoil e, dhuinne a tha ag èisteachd le cridheachan dìleas agus gabhail, a' toirt cunntas air mar a tha an Tighearna a' nochdadh a avataras diadhaidh.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,19 +1384,21 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        atha—a-nis; ākhyāhi—ath-aithris; hareḥ—den Tighearna Śrī Hari; dhīman—A shaoi ghlic agus thuigseach; avatāra-kathāḥ—cunntasan nan avataras tar-saoghalta; śubhāḥ—uile-bheannachail; līlāḥ—na leela diadhaidh; vidadhataḥ—a' coileanadh; svairam—aig a thoil neo-eisimeileach uachdarain; īśvarasya—den Uachdaran Uile-chumhachdach; ātma-māyayā—le a chumhachd spioradail agus diadhaidh fhèin.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—a-nis; ākhyāhi—ath-aithris; hareḥ—den Tighearna Śrī Hari; dhīman—A shaoi ghlic agus thuigseach; avatāra-kathāḥ—cunntasan nan avataras tar-saoghalta; śubhāḥ—uile-bheannachail; līlāḥ—na leela diadhaidh; vidadhataḥ—a' coileanadh; svairam—aig a thoil neo-eisimeileach uachdarain; īśvarasya—den Uachdaran Uile-chumhachdach; ātma-māyayā—le a chumhachd spioradail agus diadhaidh fhèin.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mar sin, a shaoi ghlic, ath-aithris dhuinn leela uile-bheannachail ionchòrnachaidhean tar-saoghalta an Tighearna Śrī Hari, tro bheil an Tighearna Uile-chumhachdach a' coileanadh a leela dhiadhaidh le a chumhachd spioradail fhèin.
         </p>
       </div>
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        vayam—sinne; tu—gu dearbh; na vitṛpyāmaḥ—chan urrainn dhuinn a-riamh a bhith sàthaichte; uttama-śloka-vikrame—ann a bhith ag èisteachd ri leela gaisgeil agus iongantach an Tighearna air am moladh le laoidhean diadhaidh taghte; yat—a tha; śṛṇvatām—dhaibhsan a tha ag èisteachd gu leantainneach; rasa-jñānām—a tha a' cur luach air neachtar spioradail; svādu svādu—a' blasad nas milse agus nas milse; pade pade—aig gach ceum a thig às a dhèidh.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—sinne; tu—gu dearbh; na vitṛpyāmaḥ—chan urrainn dhuinn a-riamh a bhith sàthaichte; uttama-śloka-vikrame—ann a bhith ag èisteachd ri leela gaisgeil agus iongantach an Tighearna air am moladh le laoidhean diadhaidh taghte; yat—a tha; śṛṇvatām—dhaibhsan a tha ag èisteachd gu leantainneach; rasa-jñānām—a tha a' cur luach air neachtar spioradail; svādu svādu—a' blasad nas milse agus nas milse; pade pade—aig gach ceum a thig às a dhèidh.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Chan urrainn dhuinn a-riamh a bhith sàthaichte ag èisteachd ri leela àrd-ìre, iongantach an Tighearna, a tha air a ghlòrachadh leis na laoidhean diadhaidh as àirde. Dhaibhsan aig a bheil miann airson neachtar spioradail, bidh gach facal a' blasad nas milse agus nas ùire aig gach ceum!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        kṛtavān—rinn; atha—an uairsin; karmāṇi—gnìomhan; saha rāmeṇa—còmhla ris an Tighearna Balarāma; keśavaḥ—an Tighearna Keśava (Śrī Kṛṣṇa); ati-martyāni—a' dol thairis air gach comas bàsmhor; bhagavān—am Bhagavān; gūḍhaḥ—a' falach a dhiadhachd; kapaṭa-mānuṣaḥ—air a chòmhdach ann an cruth daonna.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—rinn; atha—an uairsin; karmāṇi—gnìomhan; saha rāmeṇa—còmhla ris an Tighearna Balarāma; keśavaḥ—an Tighearna Keśava (Śrī Kṛṣṇa); ati-martyāni—a' dol thairis air gach comas bàsmhor; bhagavān—am Bhagavān; gūḍhaḥ—a' falach a dhiadhachd; kapaṭa-mānuṣaḥ—air a chòmhdach ann an cruth daonna.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           A' falach a dhiadhachd uachdarain agus a' gluasad nar measg air a chòmhdach mar dhuine, rinn an Tighearna Keśava, còmhla ris an Tighearna Balarāma, gnìomhan mìorbhaileach a bha fada a' dol thairis air gach cumhachd bàsmhor.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        kalim—aois Kali; āgatam—air ruighinn; ājñāya—le deagh fhios; kṣetre—anns an ionad naomh seo; asmin—anns an seo; vaiṣṇave—naomh don Tighearna Viṣṇu; vayam—sinne; āsīnāḥ—nar suidhe còmhla; dīrgha-satreṇa—anns an t-seirbheis ìobairteach leudaichte seo; kathāyām—ann an còmhraidhean mu na leela diadhaidh; sa-kṣaṇāḥ—air ar beannachadh leis an ùine shaor agus an cothrom òir; hareḥ—den Tighearna Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—aois Kali; āgatam—air ruighinn; ājñāya—le deagh fhios; kṣetre—anns an ionad naomh seo; asmin—anns an seo; vaiṣṇave—naomh don Tighearna Viṣṇu; vayam—sinne; āsīnāḥ—nar suidhe còmhla; dīrgha-satreṇa—anns an t-seirbheis ìobairteach leudaichte seo; kathāyām—ann an còmhraidhean mu na leela diadhaidh; sa-kṣaṇāḥ—air ar beannachadh leis an ùine shaor agus an cothrom òir; hareḥ—den Tighearna Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Le fios gun tàinig aois dhorcha Kali, tha sinn air cruinneachadh an seo anns an ionad naomh seo den Tighearna Viṣṇu airson an t-seirbheis ìobairteach leudaichte seo, a' cunntadh sinn fhèin beannaichte leis an ùine luachmhor seo gus ar cridheachan a bhogadh ann an glòir dhiadhaidh Śrī Hari.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        tvam—thu; naḥ—dhuinne; sandarśitaḥ—air a thoirt nar sealladh; dhātrā—le Fhreasdal diadhaidh; dustaram—as duilghe a dhol thairis; nistitīrṣatām—ag iarraidh faighinn thairis air; kalim—aois Kali; sattva-haram—a tha a' goid a mhaitheas, a bhuadhan, agus a sholas spioradail bho chinne-daonna; puṁsām—de chinne-daonna; karṇa-dhāraḥ—stiùiriche eòlach / caiptean; iva—mar; arṇavam—an cuan mòr agus cunnartach.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—thu; naḥ—dhuinne; sandarśitaḥ—air a thoirt nar sealladh; dhātrā—le Fhreasdal diadhaidh; dustaram—as duilghe a dhol thairis; nistitīrṣatām—ag iarraidh faighinn thairis air; kalim—aois Kali; sattva-haram—a tha a' goid a mhaitheas, a bhuadhan, agus a sholas spioradail bho chinne-daonna; puṁsām—de chinne-daonna; karṇa-dhāraḥ—stiùiriche eòlach / caiptean; iva—mar; arṇavam—an cuan mòr agus cunnartach.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Tha sinn a' creidsinn gun tug Fhreasdal thu thugainn mar stiùiriche eòlach gus an fheadhainn againn a tha ag iarraidh a dhol thairis air cuan cunnartach, buaireasach Kali, aois a tha a' goid a mhaitheas, a bhuadhan, agus a sholas spioradail bho chinne-daonna, a stiùireadh.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ciall Fhaclan:
         </span>
-        brūhi—innis dhuinn; yoga-īśvare—nuair a tha Maighstir Uile-chumhachdach gach yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—dìonadair gliocais dhiadhaidh agus diadhachd; dharma-varmaṇi—sgiath dhiadhaidh Dharma; svām kāṣṭhām—chun a dhachaigh shìorraidh fhèin; adhunā—a-nis; apete—air falbh; dharmaḥ—fìreantachd agus Dharma; kam—cò; śaraṇam—fasgadh; gataḥ—air falbh.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—innis dhuinn; yoga-īśvare—nuair a tha Maighstir Uile-chumhachdach gach yoga; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—dìonadair gliocais dhiadhaidh agus diadhachd; dharma-varmaṇi—sgiath dhiadhaidh Dharma; svām kāṣṭhām—chun a dhachaigh shìorraidh fhèin; adhunā—a-nis; apete—air falbh; dharmaḥ—fìreantachd agus Dharma; kam—cò; śaraṇam—fasgadh; gataḥ—air falbh.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Eadar-theangachadh:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Innis dhuinn, mas e do thoil e, a shaoi ghlic: a-nis gu bheil Śrī Kṛṣṇa, Maighstir Uile-chumhachdach gach yoga agus sgiath dhiadhaidh Dharma, air tilleadh chun a dhachaigh shìorraidh fhèin, cò an fasgadh a tha prionnsapalan Dharma air a ghabhail a-nis?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_gd.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>An Ath Chaibideil</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

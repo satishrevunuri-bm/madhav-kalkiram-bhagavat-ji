@@ -1,0 +1,21 @@
+{
+  "language": "Haryanvi",
+  "lang_code": "bgc",
+  "score": 95,
+  "status": "MUST_FIX",
+  "summary": "The Haryanvi translation is of high spiritual quality and flows well, with only minor adjustments needed for precision.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "इब उस परम वास्तविकता का खुलासा हो सै",
+      "fix": "इसमें उस परम वास्तविकता का खुलासा हो सै",
+      "short_note": "Contextual meaning"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "भगवान् अपनी दिव्य कलाएं किस तरियां प्रकट करैं सैं।",
+      "fix": "भगवान् अपने दिव्य अवतार किस तरियां प्रकट करैं सैं।",
+      "short_note": "More precise term"
+    }
+  ]
+}

@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,52 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Isi Akwụkwọ Nke 1 · Okike (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Isi Akwụkwọ Nke 1 · Okike
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Isi Nke 1 · Shloka 23
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Isi Nke 1: Ajụjụ Ndị Amamihe Jụrụ
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Ajụjụ Ndị Amamihe Jụrụ
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Nchịkọta Isi Akwụkwọ</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         N'ime oke ọhịa dị nsọ na nke karịrị mmadụ nke Naimiṣāraṇya, ndị amamihe a na-asọpụrụ, ndị Kulapati Śaunaka na-edu, na-eme àjà puku afọ maka ọdịmma ụwa niile. Ha ji nkwanye ùgwù dị ukwuu kelee onye a na-asọpụrụ, Śrīla Sūta Gosvāmī, ma jụọ ajụjụ isii bụ isi gbasara akara aka ikpeazụ nke mmadụ, ihe kachasị mkpa n'ime akwụkwọ nsọ niile ekpughere, ebumnuche kachasị elu nke ọbịbịa dị elu nke Śrī Kṛṣṇa, na ebe mgbaba ebighi ebi nke Dharma mgbe Onyenwe anyị laghachiri n'alaeze Ya kachasị elu.
       </p>
     </div>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        om—O Kasị Elu Kpamkpam; namaḥ—ịkpọ isi ala n'ụzọ nkwanye ùgwù na nrubeisi dị umeala; bhagavate—nye Bhagavān, Onyenwe anyị Kasị Elu nke Hụrụ Ihe Niile n'Anya; vāsudevāya—nye Śrī Vāsudeva (Śrī Kṛṣṇa, Mkpụrụ Obi bi n'ime ihe niile e kere eke); janma-ādi—okike, nkwado, na mgbasa; asya—nke eluigwe na ụwa a; yataḥ—site n'aka onye; anvayāt—ozugbo (dị ka isi iyi nke mmụọ); itarataḥ—n'ụzọ na-apụtaghị ìhè (site na ụkpụrụ eluigwe); ca—na; artheṣu—n'eziokwu niile pụtara ìhè; abhijñaḥ—onye maara ihe niile na onye maara ihe mgbe niile; svarāṭ—onye na-enwu gbaa kpamkpam ma nwee onwe ya; tene—kpughere; brahma—amamihe Vedic dị nsọ; hṛdā—site n'obi; yaḥ—onye; ādi-kavaye—nye Brahmā; muhyanti—na-agbagwoju anya; yat—gbasara onye; sūrayaḥ—ndị na-ahụ ụzọ dị ukwuu na ndị dị elu; tejaḥ-vāri-mṛdām—nke ọkụ (ìhè), mmiri, na ụwa; yathā—dị ka; vinimayaḥ—ịdị n'elu ibe ya na nro (dị ka mirage n'elu ájá ọzara, ma ọ bụ ala kristal a chachara achacha e chere na ọ bụ mmiri); yatra—nke; tri-sargaḥ—okike eluigwe na ụwa atọ nke ụdị ihe onwunwe; amṛṣā—na-egosi na ọ bụ eziokwu, n'agbanyeghị na ọ na-adịru nwa oge; dhāmnā—site n'ebe obibi Ya dị elu na ebube Chineke; svena—nke Ya onwe ya; sadā—ruo mgbe ebighị ebi; nirasta-kuhakam—na-achụpụ nro niile ruo mgbe ebighị ebi; satyam param—Eziokwu Kasị Elu (Sākṣāt Parabrahma); dhīmahi—anyị na-atụgharị uche na ya.
+        <div class="verse-synonyms-body text-stone-700">
+          om—O Kasị Elu Kpamkpam; namaḥ—ịkpọ isi ala n'ụzọ nkwanye ùgwù na nrubeisi dị umeala; bhagavate—nye Bhagavān, Onyenwe anyị Kasị Elu nke Hụrụ Ihe Niile n'Anya; vāsudevāya—nye Śrī Vāsudeva (Śrī Kṛṣṇa, Mkpụrụ Obi bi n'ime ihe niile e kere eke); janma-ādi—okike, nkwado, na mgbasa; asya—nke eluigwe na ụwa a; yataḥ—site n'aka onye; anvayāt—ozugbo (dị ka isi iyi nke mmụọ); itarataḥ—n'ụzọ na-apụtaghị ìhè (site na ụkpụrụ eluigwe); ca—na; artheṣu—n'eziokwu niile pụtara ìhè; abhijñaḥ—onye maara ihe niile na onye maara ihe mgbe niile; svarāṭ—onye na-enwu gbaa kpamkpam ma nwee onwe ya; tene—kpughere; brahma—amamihe Vedic dị nsọ; hṛdā—site n'obi; yaḥ—onye; ādi-kavaye—nye Brahmā; muhyanti—na-agbagwoju anya; yat—gbasara onye; sūrayaḥ—ndị na-ahụ ụzọ dị ukwuu na ndị dị elu; tejaḥ-vāri-mṛdām—nke ọkụ (ìhè), mmiri, na ụwa; yathā—dị ka; vinimayaḥ—ịdị n'elu ibe ya na nro (dị ka mirage n'elu ájá ọzara, ma ọ bụ ala kristal a chachara achacha e chere na ọ bụ mmiri); yatra—nke; tri-sargaḥ—okike eluigwe na ụwa atọ nke ụdị ihe onwunwe; amṛṣā—na-egosi na ọ bụ eziokwu, n'agbanyeghị na ọ na-adịru nwa oge; dhāmnā—site n'ebe obibi Ya dị elu na ebube Chineke; svena—nke Ya onwe ya; sadā—ruo mgbe ebighị ebi; nirasta-kuhakam—na-achụpụ nro niile ruo mgbe ebighị ebi; satyam param—Eziokwu Kasị Elu (Sākṣāt Parabrahma); dhīmahi—anyị na-atụgharị uche na ya.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. Site n'ịkwanyere ùgwù na nraranye dị ukwuu, ana m enye Bhagavān Śrī Vāsudeva nsọpụrụ m dị umeala n'obi. Anyị na-atụgharị uche na Eziokwu Kasị Elu, nke Karịrị Ihe Niile—isi iyi mbụ nke sitere na ya okike, nkwado, na mgbasa nke eluigwe na ụwa a pụtara ìhè. Ọ maara ihe niile dị adị ozugbo na n'ụzọ na-apụtaghị ìhè, na-enwu gbaa mgbe niile ma nwee onwe ya kpamkpam. Ọ bụ Ya, site n'obi, kpugheere Brahmā amamihe Vedic dị nsọ—ihe omimi nke na-agbagwoju anya ọbụna ndị amamihe kachasị mara ihe na ndị eluigwe. Dị ka ìhè, mmiri, na ụwa na-ebute aghụghọ n'etiti onwe ha—dị ka mmiri na-egbu maramara n'elu ájá ọzara, ma ọ bụ ala kristal a chachara acha ewere maka mmiri—otu ahụ ka ihe okike ihe onwunwe a atọ na-egosi na ọ bụ eziokwu naanị site n'ọnụnọ na eziokwu Chineke Ya. N'ịbụ onye e guzobere ruo mgbe ebighi ebi n'ebe obibi Ya dị elu nke na-enwu gbaa n'onwe ya, na-achụpụ aghụghọ eluigwe na ụwa niile ruo mgbe ebighi ebi—na Eziokwu Kasị Elu ahụ, Nnọchiteanya Onwe Onye nke Eziokwu Kpamkpam, anyị na-atụgharị uche.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. Site n'ịkwanyere ùgwù na nraranye dị ukwuu, anyị na-enye Bhagavān Śrī Vāsudeva nsọpụrụ m dị umeala n'obi. Anyị na-atụgharị uche na Eziokwu Kasị Elu, nke Karịrị Ihe Niile—isi iyi mbụ nke sitere na ya okike, nkwado, na mgbasa nke eluigwe na ụwa a pụtara ìhè. Ọ maara ihe niile dị adị ozugbo na n'ụzọ na-apụtaghị ìhè, na-enwu gbaa mgbe niile ma nwee onwe ya kpamkpam. Ọ bụ Ya, site n'obi, kpugheere Brahmā amamihe Vedic dị nsọ—ihe omimi nke na-agbagwoju anya ọbụna ndị amamihe kachasị mara ihe na ndị eluigwe. Dị ka ìhè, mmiri, na ụwa na-ebute aghụghọ n'etiti onwe ha—dị ka mmiri na-egbu maramara n'elu ájá ọzara, ma ọ bụ ala kristal a chachara acha ewere maka mmiri—otu ahụ ka ihe okike ihe onwunwe a atọ na-egosi na ọ bụ eziokwu naanị site n'ọnụnọ na eziokwu Chineke Ya. N'ịbụ onye e guzobere ruo mgbe ebighi ebi n'ebe obibi Ya dị elu nke na-enwu gbaa n'onwe ya, na-achụpụ aghụghọ eluigwe na ụwa niile ruo mgbe ebighi ebi—na Eziokwu Kasị Elu ahụ, anyị na-atụgharị uche.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,20 +515,22 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        dharmaḥ—dharma ime mmụọ dị ọcha; projjhita—ajụrụ kpamkpam ma tụfuo; kaitavaḥ—nke aghụghọ, ọchịchọ ụwa, ma ọ bụ ọchịchọ maka nnwere onwe kpaliri; atra—n'ime nke a (n'ime akwụkwọ nsọ a); paramaḥ—nke kachasị elu na nke na-enweghị ntụpọ; nirmatsarāṇām—nke ndị na-enweghị anyaụfụ kpamkpam; satām—nke mkpụrụ obi dị mma, dị ọcha; vedyam—nke a pụrụ ịghọta na ịmara; vāstavam—eziokwu na ebighi ebi; atra—ebe a; vastu—Ihe Kasị Elu; śivadam—na-enye ezi ihe kachasị elu na amara; tāpa-traya-unmūlanam—na-akwatu nhụjuanya atọ nke ịdị adị; śrīmad-bhāgavate—n'ime Śrīmad Bhāgavata Mahāpurāṇa dị ebube; mahā-muni-kṛte—nke Maharṣi Vedavyāsa a na-asọpụrụ chịkọtara; kim vā—mkpa dị aṅaa dị; paraiḥ—na akwụkwọ nsọ ndị ọzọ; īśvaraḥ—Onyenwe Anyị Kasị Elu; sadyaḥ—ozugbo; hṛdi—n'ime obi; avarudhyate—na-ejikọta n'ịhụnanya ma ghọta; atra—n'ime nke a; kṛtibhiḥ—site n'aka mkpụrụ obi dị nsọ na ndị raara onwe ha nye; śuśrūṣubhiḥ—site n'aka ndị na-achọsi ike ịnụ ihe na nkwanye ùgwù; tat-kṣaṇāt—n'otu oge ahụ.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—dharma ime mmụọ dị ọcha; projjhita—ajụrụ kpamkpam ma tụfuo; kaitavaḥ—nke aghụghọ, ọchịchọ ụwa, ma ọ bụ ọchịchọ maka nnwere onwe kpaliri; atra—n'ime nke a (n'ime akwụkwọ nsọ a); paramaḥ—nke kachasị elu na nke na-enweghị ntụpọ; nirmatsarāṇām—nke ndị na-enweghị anyaụfụ kpamkpam; satām—nke mkpụrụ obi dị mma, dị ọcha; vedyam—nke a pụrụ ịghọta na ịmara; vāstavam—eziokwu na ebighi ebi; atra—ebe a; vastu—Ihe Kasị Elu; śivadam—na-enye ezi ihe kachasị elu na amara; tāpa-traya-unmūlanam—na-akwatu nhụjuanya atọ nke ịdị adị; śrīmad-bhāgavate—n'ime Śrīmad Bhāgavata Mahāpurāṇa dị ebube; mahā-muni-kṛte—nke Maharṣi Vedavyāsa a na-asọpụrụ chịkọtara; kim vā—mkpa dị aṅaa dị; paraiḥ—na akwụkwọ nsọ ndị ọzọ; īśvaraḥ—Onyenwe Anyị Kasị Elu; sadyaḥ—ozugbo; hṛdi—n'ime obi; avarudhyate—na-ejikọta n'ịhụnanya ma ghọta; atra—n'ime nke a; kṛtibhiḥ—site n'aka mkpụrụ obi dị nsọ na ndị raara onwe ha nye; śuśrūṣubhiḥ—site n'aka ndị na-achọsi ike ịnụ ihe na nkwanye ùgwù; tat-kṣaṇāt—n'otu oge ahụ.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
-          N'ịhapụ kpamkpam ebumnuche niile na-achọ ọdịmma onwe onye, aghụghọ, na nke na-achọ ụgwọ ọrụ, Śrīmad-Bhāgavatam a dị ebube na-ekwusa Dharma ime mmụọ kachasị elu, nke na-enweghị ntụpọ. Eziokwu ebighi ebi a bụ maka mkpụrụ obi dị ọcha, ndị nsọ bụ ndị na-enweghị anyaụfụ kpamkpam. N'ime nke a ka ekpughere Eziokwu kachasị nke na-enye ezi ihe zuru oke ma na-akwatu nhụjuanya atọ nke ịdị adị ihe onwunwe ruo mgbe ebighi ebi. Nke Maharṣi Vedavyāsa a na-asọpụrụ chịkọtara n'elu mmezu ime mmụọ ya, mkpa dị aṅaa dị maka akwụkwọ nsọ ọ bụla ọzọ? Ozugbo mkpụrụ obi na-anụ ọkụ n'obi nụrụ ozi Chineke a na nkwanye ùgwù ịhụnanya, Onyenwe Anyị Kasị Elu na-ejikọta n'ịhụnanya ma ghọta n'ime obi.
+        <p class="translation-body font-normal sm:font-medium">
+          N'ịhapụ kpamkpam ebumnuche niile na-achọ ọdịmma onwe onye, aghụghọ, na nke na-achọ ụgwọ ọrụ, Śrīmad-Bhāgavatam a dị ebube na-ekwusa Dharma ime mmụọ kachasị elu, nke na-enweghị ntụpọ. Eziokwu ebighi ebi a bụ maka mkpụrụ obi dị ọcha, ndị nsọ bụ ndị na-enweghị anyaụfụ kpamkpam. N'ime nke a ka ekpughere Eziokwu kachasị nke na-enye ezi ihe zuru oke ma na-akwatu nhụjuanya atọ nke ịdị adị ihe onwunwe ruo mgbe ebighi ebi. Nke Maharṣi Vedavyāsa a na-asọpụrụ chịkọtara na njedebe kachasị elu nke mmezu ime mmụọ ya, mkpa dị aṅaa dị maka akwụkwọ nsọ ọ bụla ọzọ? Ozugbo mkpụrụ obi na-anụ ọkụ n'obi nụrụ ozi Chineke a na nkwanye ùgwù ịhụnanya, Onyenwe Anyị Kasị Elu na-ejikọta n'ịhụnanya ma ghọta n'ime obi.
         </p>
       </div>
 
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,20 +569,22 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        nigama-kalpa-taroḥ—nke osisi ọchịchọ nke amamihe Vedic niile; galitam phalam—mkpụrụ chara acha, dị ụtọ; śuka-mukhāt—site n'egbugbere ọnụ dị nsọ nke onye amamihe nwere onwe ya Śrī Śukadeva; amṛta-drava-saṁyutam—jupụtara na mmiri nectar nke anwụghị anwụ na ịhụnanya Chineke; pibata—ṅụọ nke ọma ma nwee obi ụtọ; bhāgavatam—ambrosia nke Bhāgavatam; rasam—ihe kachasị mkpa nke mmetụta ime mmụọ; ālayam—ruo mgbe nnwere onwe, ma ọ bụ n'akwụsịghị akwụsị; muhuḥ—ugboro ugboro; aho—O!; rasikāḥ—ndị maara nectar Chineke; bhuvi—n'ụwa a; bhāvukāḥ—mkpụrụ obi na-eche echiche na ndị raara onwe ha nye.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—nke osisi ọchịchọ nke amamihe Vedic niile; galitam phalam—mkpụrụ chara acha, dị ụtọ; śuka-mukhāt—site n'egbugbere ọnụ dị nsọ nke onye amamihe nwere onwe ya Śrī Śukadeva; amṛta-drava-saṁyutam—jupụtara na mmiri nectar nke anwụghị anwụ na ịhụnanya Chineke; pibata—ṅụọ nke ọma ma nwee obi ụtọ; bhāgavatam—ambrosia nke Bhāgavatam; rasam—ihe kachasị mkpa nke mmetụta ime mmụọ; ālayam—ruo mgbe nnwere onwe, ma ọ bụ n'akwụsịghị akwụsị; muhuḥ—ugboro ugboro; aho—O!; rasikāḥ—ndị maara nectar Chineke; bhuvi—n'ụwa a; bhāvukāḥ—mkpụrụ obi na-eche echiche na ndị raara onwe ha nye.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
-          O ndị maara nectar Chineke, O mkpụrụ obi na-eche echiche na ndị raara onwe ha nye n'ụwa, ṅụọ nke ọma ma n'akwụsịghị akwụsị ambrosia dị ụtọ nke Śrīmad-Bhāgavatam! Ọ bụ mkpụrụ chara acha nke si n'osisi na-enye ọchịchọ nke Vedas daa. N'ịbụ onye si n'egbugbere ọnụ dị nsọ nke onye amamihe dị elu Śrī Śukadeva si pụta, ọ ghọwo ihe jupụtara na ụtọ dị elu karịa, na-ejupụta na elixir anwụghị anwụ nke ịhụnanya dị ọcha maka Bhagavān.
+        <p class="translation-body font-normal sm:font-medium">
+          O ndị maara nectar Chineke, O mkpụrụ obi na-eche echiche na ndị raara onwe ha nye n'ụwa, ṅụọ nke ọma ma n'akwụsịghị akwụsị ambrosia dị ụtọ nke Śrīmad-Bhāgavatam! Ọ bụ mkpụrụ chara acha nke si n'osisi na-enye ọchịchọ nke Vedas daa. N'ịbụ onye si n'egbugbere ọnụ dị nsọ nke onye amamihe dị elu Śrī Śukadeva si pụta, ọ ghọwo ihe jupụtara na ụtọ karịrị mmadụ karịa, na-ejupụta na elixir anwụghị anwụ nke ịhụnanya dị ọcha maka Bhagavān.
         </p>
       </div>
 
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,19 +623,21 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        naimiṣe—n'ime oke ọhịa dị nsọ nke Naimiṣāraṇya; animiṣa-kṣetre—n'alaeze ahụ dị nsọ nke Onyenwe Anyị Viṣṇu na-eche nche n'akwụsịghị akwụsị hụrụ n'anya mgbe niile; ṛṣayaḥ—ndị amamihe a na-asọpụrụ; śaunaka-ādayaḥ—nke Kulapati Śaunaka na-edu; satram—emume àjà dị ukwuu; svargāya lokāya—maka ọdịmma ime mmụọ na ịdị elu nke ụwa niile; sahasra-samam—na-adịru puku afọ; āsata—malitere ma mee.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—n'ime oke ọhịa dị nsọ nke Naimiṣāraṇya; animiṣa-kṣetre—n'alaeze ahụ dị nsọ nke Onyenwe Anyị Viṣṇu na-eche nche n'akwụsịghị akwụsị hụrụ n'anya mgbe niile; ṛṣayaḥ—ndị amamihe a na-asọpụrụ; śaunaka-ādayaḥ—nke Kulapati Śaunaka na-edu; satram—emume àjà dị ukwuu; svargāya lokāya—maka ọdịmma ime mmụọ na ịdị elu nke ụwa niile; sahasra-samam—na-adịru puku afọ; āsata—malitere ma mee.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Otu oge, n'ime oke ọhịa dị nsọ nke Naimiṣāraṇya—alaeze dị nsọ nke Onyenwe Anyị Viṣṇu na-eche nche n'akwụsịghị akwụsị hụrụ n'anya mgbe niile—ndị amamihe ukwu, ndị Kulapati Śaunaka na-edu, zukọrọ ime nnukwu àjà ga-adịru puku afọ, raara onwe ya nye maka ọdịmma ime mmụọ na ịdị elu nke ụwa niile.
         </p>
       </div>
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        te—ha (ndị amamihe); ekadā—otu ụtụtụ; tu—mgbe ahụ; munayaḥ—ndị amamihe; prātaḥ—n'isi ụtụtụ; huta-huta-agnayaḥ—n'ịbụ ndị ji nkwanye ùgwù mezue onyinye ha n'ime ọkụ àjà dị nsọ; sat-kṛtam—nke e ji obi ụtọ na nkwanye ùgwù sọpụrụ; sūtam—Śrīla Sūta Gosvāmī; āsīnam—nọdụ ala nke ọma n'oche nsọpụrụ dị elu; papracchuḥ—jụrụ; idam—nke a; ādarāt—na nkwanye ùgwù na ịdị umeala n'obi dị ukwuu.
+        <div class="verse-synonyms-body text-stone-700">
+          te—ha (ndị amamihe); ekadā—otu ụtụtụ; tu—mgbe ahụ; munayaḥ—ndị amamihe; prātaḥ—n'isi ụtụtụ; huta-huta-agnayaḥ—n'ịbụ ndị ji nkwanye ùgwù mezue onyinye ha n'ime ọkụ àjà dị nsọ; sat-kṛtam—nke e ji obi ụtọ na nkwanye ùgwù sọpụrụ; sūtam—Śrīla Sūta Gosvāmī; āsīnam—nọdụ ala nke ọma n'oche nsọpụrụ dị elu; papracchuḥ—jụrụ; idam—nke a; ādarāt—na nkwanye ùgwù na ịdị umeala n'obi dị ukwuu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Otu ụtụtụ, n'ịbụ ndị ji nkwanye ùgwù mezue onyinye ha n'ime ọkụ àjà dị nsọ, ndị amamihe ahụ nyere onye maara ihe, Śrīla Sūta Gosvāmī, oche nsọpụrụ dị elu ma, jiri obi jupụtara n'ịdị umeala n'obi na nkwanye ùgwù, gwa ya okwu na nkwanye ùgwù dị ukwuu.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,20 +733,22 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        ṛṣayaḥ ūcuḥ—ndị amamihe a na-asọpụrụ kwuru; tvayā—site n'aka gị; khalu—n'ezie; purāṇāni—Purāṇa (Purāṇa) dị nsọ niile oge ochie; sa-itihāsāni—ya na akụkọ ifo na akụkọ ihe mere eme Chineke; ca—na; anagha—O onye na-enweghị mmehie na onye dị ọcha; ākhyātāni—kọwara n'eziokwu; api—nakwa; adhītāni—mụọ ma bie ndụ nke ọma; dharma-śāstrāṇi—iwu ebighi ebi nke omume ziri ezi; yāni—nke; uta—ọzọkwa.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—ndị amamihe a na-asọpụrụ kwuru; tvayā—site n'aka gị; khalu—n'ezie; purāṇāni—Purāṇa (Purāṇa) dị nsọ niile oge ochie; sa-itihāsāni—ya na akụkọ ifo na akụkọ ihe mere eme Chineke; ca—na; anagha—O onye na-enweghị mmehie na onye dị ọcha; ākhyātāni—kọwara n'eziokwu; api—nakwa; adhītāni—mụọ ma bie ndụ nke ọma; dharma-śāstrāṇi—iwu ebighi ebi nke omume ziri ezi; yāni—nke; uta—ọzọkwa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
-          Ndị amamihe ahụ kwuru: O Sūta na-enweghị mmehie na onye a na-asọpụrụ, ị mụọla, bie ndụ, ma kọwaa n'eziokwu Purāṇa dị nsọ niile, akụkọ ifo oge ochie, na iwu ebighi ebi nke Dharma.
+        <p class="translation-body font-normal sm:font-medium">
+          Ndị amamihe ahụ kwuru: O Sūta na-enweghị mmehie na onye a na-asọpụrụ, ị mụọla, bie ndụ, ma kọwaa n'eziokwu Purāṇa dị nsọ niile, akụkọ ochie dị nsọ, na iwu ebighi ebi nke Dharma.
         </p>
       </div>
 
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        yāni—nke; veda-vidām—nke ndị maara ihe ọmụma Vedic dị nsọ; śreṣṭhaḥ—onye kachasị; bhagavān—onye a na-asọpụrụ; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—ndị ọzọ; ca—na; munayaḥ—ndị amamihe nwere nghọta; sūta—O Sūta; parāvara-vidaḥ—ndị na-aghọta ma ụwa a na-ahụ anya na Eziokwu ime mmụọ kachasị elu; viduḥ—ghọta.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—nke; veda-vidām—nke ndị maara ihe ọmụma Vedic dị nsọ; śreṣṭhaḥ—onye kachasị; bhagavān—onye a na-asọpụrụ; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—ndị ọzọ; ca—na; munayaḥ—ndị amamihe nwere nghọta; sūta—O Sūta; parāvara-vidaḥ—ndị na-aghọta ma ụwa a na-ahụ anya na Eziokwu ime mmụọ kachasị elu; viduḥ—ghọta.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ị maara nke ọma ihe niile onye kachasị n'etiti ndị amamihe Vedic, Maharṣi Bādarāyaṇa Vyāsa a na-asọpụrụ, maara, yana amamihe dị omimi nke ndị amamihe ndị ọzọ nwere nghọta bụ ndị maara ma ụwa a na-ahụ anya na Eziokwu ime mmụọ kachasị elu.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,19 +841,21 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        vettha—ị maara; tvam—gị; saumya—O onye amamihe dị nwayọọ na onye amara; tat sarvam—eziokwu ndị ahụ niile dị omimi; tattvataḥ—n'ezie, n'ime ihe kachasị mkpa ha; tat-anugrahāt—site n'amara na ngọzi nke ndị nkuzi gị; brūyuḥ—ha na-enye n'ụzọ nkịtị; snigdhasya—nye onye nwere ịhụnanya, onye eziokwu, na onye dị ọcha; śiṣyasya—nwa akwụkwọ; guravaḥ—ndị nkuzi ime mmụọ na-ahụ n'anya; guhyam—mmezu nzuzo na nke nzuzo; api—ọbụna; uta—n'ezie.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—ị maara; tvam—gị; saumya—O onye amamihe dị nwayọọ na onye amara; tat sarvam—eziokwu ndị ahụ niile dị omimi; tattvataḥ—n'ezie, n'ime ihe kachasị mkpa ha; tat-anugrahāt—site n'amara na ngọzi nke ndị nkuzi gị; brūyuḥ—ha na-enye n'ụzọ nkịtị; snigdhasya—nye onye nwere ịhụnanya, onye eziokwu, na onye dị ọcha; śiṣyasya—nwa akwụkwọ; guravaḥ—ndị nkuzi ime mmụọ na-ahụ n'anya; guhyam—mmezu nzuzo na nke nzuzo; api—ọbụna; uta—n'ezie.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O onye amamihe dị nwayọọ na onye amara, ị maara n'ezie ihe kachasị mkpa n'ime eziokwu ndị a niile dị omimi site na ngọzi nke ndị nkuzi gị. N'ihi na ndị nkuzi ime mmụọ na-ahụ n'anya na-ekpughe n'ụzọ nkịtị ọbụna mmezu ha kachasị echebe na nke nzuzo nye nwa akwụkwọ raara onwe ya nye na onye dị ọcha.
         </p>
       </div>
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,19 +895,21 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        tatra tatra—n'ime akwụkwọ nsọ ọ bụla n'ime ndị ahụ; añjasā—n'ụzọ doro anya na nke doro anya; āyuṣman—O onye a gọziri agọzi na ogologo ndụ; bhavatā—site n'aka onwe gị dị mma; yat—nke; viniścitam—chọpụtara n'ezie; puṁsām—maka mmadụ niile; ekāntataḥ—nke zuru oke, nke na-enweghị ọnọdụ; śreyaḥ—ezi ihe ime mmụọ kachasị elu; tat—nke ahụ; naḥ—nye anyị; śaṁsitum arhasi—ị kwesịrị iji obiọma kpughee.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—n'ime akwụkwọ nsọ ọ bụla n'ime ndị ahụ; añjasā—n'ụzọ doro anya na nke doro anya; āyuṣman—O onye a gọziri agọzi na ogologo ndụ; bhavatā—site n'aka onwe gị dị mma; yat—nke; viniścitam—chọpụtara n'ezie; puṁsām—maka mmadụ niile; ekāntataḥ—nke zuru oke, nke na-enweghị ọnọdụ; śreyaḥ—ezi ihe ime mmụọ kachasị elu; tat—nke ahụ; naḥ—nye anyị; śaṁsitum arhasi—ị kwesịrị iji obiọma kpughee.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ya mere, O onye a na-asọpụrụ a gọziri agọzi na ogologo ndụ, anyị ji obi anyị niile na-ekpe ekpere ka ị kpugheere anyị n'ụzọ doro anya ihe ị chọpụtara n'ezie na ọ bụ ezi ihe kachasị, nke na-enweghị ọnọdụ (śreyas) maka mkpụrụ obi mmadụ.
         </p>
       </div>
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        prāyeṇa—nke ka ukwuu; alpa-āyuṣaḥ—ndụ dị mkpụmkpụ; sabhya—O onye amamihe dị mma; kalau—n'oge a nke Kali; asmin—n'ime nke a; yuge—oge; janāḥ—ndị mmadụ; mandāḥ—ndị na-adịghị arụ ọrụ ma na-enweghị ọchịchọ maka ndụ ime mmụọ; sumanda-matayaḥ—ndị e duhiere ma gbagwojuru anya n'uche; manda-bhāgyāḥ—ndị na-enweghị ihu ọma n'ime mmụọ; hi—n'ezie; upadrutāḥ—ndị nchegbu na nsogbu na-enye nsogbu mgbe niile.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—nke ka ukwuu; alpa-āyuṣaḥ—ndụ dị mkpụmkpụ; sabhya—O onye amamihe dị mma; kalau—n'oge a nke Kali; asmin—n'ime nke a; yuge—oge; janāḥ—ndị mmadụ; mandāḥ—ndị na-adịghị arụ ọrụ ma na-enweghị ọchịchọ maka ndụ ime mmụọ; sumanda-matayaḥ—ndị e duhiere ma gbagwojuru anya n'uche; manda-bhāgyāḥ—ndị na-enweghị ihu ọma n'ime mmụọ; hi—n'ezie; upadrutāḥ—ndị nchegbu na nsogbu na-enye nsogbu mgbe niile.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
-          O onye amamihe dị mma, n'oge a nke Kali, ụmụ mmadụ nwere naanị ndụ dị mkpụmkpụ. Ndị mmadụ na-enweghị izu ike n'ụzọ nkịtị, na-adịghị arụ ọrụ maka ndụ ime mmụọ, na-adị mfe iduhie, na-enweghị ihu ọma, ma nchegbu na nhụjuanya na-enye ha nsogbu mgbe niile.
+        <p class="translation-body font-normal sm:font-medium">
+          O onye amamihe dị mma, n'oge a nke Kali, ụmụ mmadụ nwere ngọzi nke ndụ dị mkpụmkpụ. Ndị mmadụ na-enweghị izu ike n'ụzọ nkịtị, na-adịghị arụ ọrụ maka ndụ ime mmụọ, na-adị mfe iduhie, na-enweghị ihu ọma, ma nchegbu na nhụjuanya na-enye ha nsogbu mgbe niile.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,19 +1006,21 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        bhūrīṇi—ọtụtụ; bhūri-karmāṇi—na-enye ọtụtụ ọrụ; śrotavyāni—a ga-amụ ma nụ; vibhāgaśaḥ—site na nkewa usoro; ataḥ—ya mere; sādho—O onye amamihe dị mma na onye nsọ; atra—n'ime ozizi ndị a; yat—nke; sāram—ihe dị ọcha; samuddhṛtya—na-ewepụta; manīṣayā—site n'amamihe gị na-enwu gbaa; brūhi—biko kwuo; bhadrāya—maka ọdịmma dị mma; bhūtānām—nke ihe niile dị ndụ; yena—site na nke; ātmā—mkpụrụ obi; samprasīdati—na-aghọ onye dị jụụ kpamkpam, onye nwere ọṅụ, na onye mezuru.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—ọtụtụ; bhūri-karmāṇi—na-enye ọtụtụ ọrụ; śrotavyāni—a ga-amụ ma nụ; vibhāgaśaḥ—site na nkewa usoro; ataḥ—ya mere; sādho—O onye amamihe dị mma na onye nsọ; atra—n'ime ozizi ndị a; yat—nke; sāram—ihe dị ọcha; samuddhṛtya—na-ewepụta; manīṣayā—site n'amamihe gị na-enwu gbaa; brūhi—biko kwuo; bhadrāya—maka ọdịmma dị mma; bhūtānām—nke ihe niile dị ndụ; yena—site na nke; ātmā—mkpụrụ obi; samprasīdati—na-aghọ onye dị jụụ kpamkpam, onye nwere ọṅụ, na onye mezuru.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Akwụkwọ nsọ dị ukwuu ma na-enye ọtụtụ ọrụ ndị siri ike ịghọta na ime. Ya mere, O mkpụrụ obi dị mma, biko wepụta site n'amamihe gị na-enwu gbaa ihe kachasị mkpa n'ime ozizi niile maka ọdịmma dị mma nke ihe niile dị ndụ, ka mkpụrụ obi wee nweta udo na mmezu zuru oke.
         </p>
       </div>
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,20 +1060,22 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        sūta—O Sūta; jānāsi—ị ma; bhadram te—ka ngọzi niile dị mma dịrị gị; bhagavān—Onye-nwe Kasị Elu; sātvatām patiḥ—Onye-nwe na onye nchebe nke ndị bhakta; devakyām—n'afọ nne Devakī; vasudevasya—site n'aka Vasudeva; jātaḥ—pụtara; yasya—nke onye; cikīrṣayā—site n'ebumnuche Chineke imezu.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—O Sūta; jānāsi—ị ma; bhadram te—ka ngọzi niile dị mma dịrị gị; bhagavān—Onye-nwe Kasị Elu; sātvatām patiḥ—Onye-nwe na onye nchebe nke ndị bhakta; devakyām—n'afọ nne Devakī; vasudevasya—site n'aka Vasudeva; jātaḥ—pụtara; yasya—nke onye; cikīrṣayā—site n'ebumnuche Chineke imezu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
-          O Sūta, ka ngọzi niile dị mma dịrị gị! N'ezie, ị maara ebumnuche Chineke nke mere na Bhagavān Śrī Kṛṣṇa, Onye-nwe na onye nchebe nke ndị bhakta, si n'aka Vasudeva pụta n'afọ nne Devakī.
+        <p class="translation-body font-normal sm:font-medium">
+          O Sūta, ka ngọzi niile dị mma dịrị gị! N'ezie, ị maara ebumnuche Chineke nke mere na Bhagavān Śrī Kṛṣṇa, Onye-nwe na onye nchebe nke ndị bhakta, nke Vasudeva mụrụ n'afọ nne Devakī.
         </p>
       </div>
 
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,19 +1114,21 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        tat—nke ahụ; naḥ—nye anyị; śuśrūṣamāṇānām—ndị na-achọsi ike ige ntị; arhasi—ị kwesịrị; aṅga—O onye amamihe a hụrụ n'anya; anuvarṇitum—ịkọwa n'usoro; yasya—nke onye; avatāraḥ—mgbada Chineke na mmezu; bhūtānām—nke ihe niile dị ndụ; kṣemāya—maka nchebe ime mmụọ na ọganihu; ca—na; bhavāya—maka nkwalite na nnapụta; ca—kwa.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—nke ahụ; naḥ—nye anyị; śuśrūṣamāṇānām—ndị na-achọsi ike ige ntị; arhasi—ị kwesịrị; aṅga—O onye amamihe a hụrụ n'anya; anuvarṇitum—ịkọwa n'usoro; yasya—nke onye; avatāraḥ—mgbada Chineke na mmezu; bhūtānām—nke ihe niile dị ndụ; kṣemāya—maka nchebe ime mmụọ na ọganihu; ca—na; bhavāya—maka nkwalite na nnapụta; ca—kwa.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Anyị na-achọsi ike ige ntị n'ihe a. Ya mere, onye amamihe a hụrụ n'anya, biko kọọrọ anyị ebube nke mgbada Chineke Ya, nke na-eme naanị maka nchebe, nkwalite ime mmụọ, na nnapụta ikpeazụ nke ihe niile dị ndụ.
         </p>
       </div>
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        āpannaḥ—daba n'ime; saṁsṛtim—oké osimiri nke ọmụmụ na ọnwụ; ghorām—na-atụ egwu ma na-eyi egwu; yat-nāma—aha ya dị nsọ; vivaśaḥ—ọbụna n'enweghị enyemaka ma ọ bụ n'amaghị ama; gṛṇan—ịkpọ ma ọ bụ ịgụ abụ; tataḥ—site na nke ahụ; sadyaḥ—ozugbo; vimucyeta—a napụtara ma tọhapụ ya; yat—nke onye; bibheti—na-ama jijiji n'ụjọ; svayam—n'onwe ya; bhayam—egwu n'onwe ya.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—daba n'ime; saṁsṛtim—oké osimiri nke ọmụmụ na ọnwụ; ghorām—na-atụ egwu ma na-eyi egwu; yat-nāma—aha ya dị nsọ; vivaśaḥ—ọbụna n'enweghị enyemaka ma ọ bụ n'amaghị ama; gṛṇan—ịkpọ ma ọ bụ ịgụ abụ; tataḥ—site na nke ahụ; sadyaḥ—ozugbo; vimucyeta—a napụtara ma tọhapụ ya; yat—nke onye; bibheti—na-ama jijiji n'ụjọ; svayam—n'onwe ya; bhayam—egwu n'onwe ya.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mkpuru obi tọrọ atọ n'oké osimiri na-atụ egwu nke ọmụmụ na ọnwụ na-enweta nnapụta ozugbo ma ọ bụrụ na ọbụna ọ kpọọ aha dị nsọ nke Onye-nwe n'enweghị enyemaka—n'ihi na egwu n'onwe ya na-ama jijiji n'ụjọ Ya.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        yat-pāda-saṁśrayāḥ—ndị chere ebe nchekwa zuru oke n'ụkwụ lotus ya; sūta—O Sūta; munayaḥ—ndị bhakta dị nsọ na ndị amamihe; praśama-ayanāḥ—na-ebi n'udo ime mmụọ dị elu; sadyaḥ—ozugbo; punanti—na-asacha; upaspṛṣṭāḥ—naanị site na mmetụ ma ọ bụ ọnụnọ ha dị nsọ; svardhunī-āpaḥ—mmiri dị nsọ nke osimiri eluigwe (Gaṅgā); anusevayā—naanị mgbe ịsa ahụ na ijere ozi na-aga n'ihu.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—ndị chere ebe nchekwa zuru oke n'ụkwụ lotus ya; sūta—O Sūta; munayaḥ—ndị bhakta dị nsọ na ndị amamihe; praśama-ayanāḥ—na-ebi n'udo ime mmụọ dị elu; sadyaḥ—ozugbo; punanti—na-asacha; upaspṛṣṭāḥ—naanị site na mmetụ ma ọ bụ ọnụnọ ha dị nsọ; svardhunī-āpaḥ—mmiri dị nsọ nke osimiri eluigwe (Gaṅgā); anusevayā—naanị mgbe ịsa ahụ na ijere ozi na-aga n'ihu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O Sūta, ndị bhakta dị nsọ ndị chere ebe nchekwa zuru oke n'ụkwụ lotus nke Onye-nwe na-asacha obi ozugbo mmadụ batara n'ihu ha, ebe mmiri dị nsọ nke Gaṅgā nke eluigwe na-asacha naanị mgbe ịsa ahụ na ijere ozi ogologo oge gasịrị.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        kaḥ—onye; vā—n'ezie; bhagavataḥ—nke Onye-nwe Kasị Elu; tasya—nke Ya; puṇya-śloka-īḍya-karmaṇaḥ—onye omume Chineke ya ka ndị bhakta dị nsọ na-eto n'abụ dị nsọ; śuddhi-kāmo na śṛṇuyāt—onye na-achọ ịdị ọcha ime mmụọ ọ ga-agwụ ike ige ntị; yaśaḥ—ebube na-asacha; kali-mala-apaham—nke na-ewepụ adịghị ọcha niile nke oge Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—onye; vā—n'ezie; bhagavataḥ—nke Onye-nwe Kasị Elu; tasya—nke Ya; puṇya-śloka-īḍya-karmaṇaḥ—onye omume Chineke ya ka ndị bhakta dị nsọ na-eto n'abụ dị nsọ; śuddhi-kāmo na śṛṇuyāt—onye na-achọ ịdị ọcha ime mmụọ ọ ga-agwụ ike ige ntị; yaśaḥ—ebube na-asacha; kali-mala-apaham—nke na-ewepụ adịghị ọcha niile nke oge Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Onye na-achọsi ike ịdị ọcha ime mmụọ n'ezie ọ ga-agwụ ike ige ntị n'ebube na-asacha nke Onye-nwe Kasị Elu, onye omume ya ka mkpuru obi ndị kasị nsọ na-eto ma onye aha ya dị nsọ na-asacha adịghị ọcha niile nke oge Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        tasya—Ya; karmāṇi—omume Chineke na oge ntụrụndụ; udārāṇi—na-emesapụ aka ma dị mma; parigītani—eji ịhụnanya gụọ; sūribhiḥ—site n'aka ndị amamihe nwere nghọta; brūhi—biko kọọ; naḥ—nye anyị; śraddadhānānām—ndị na-ege ntị n'obi kwesịrị ntụkwasị obi na nke raara onwe ya nye; līlayā—site n'uche egwuregwu Chineke Ya; dadhataḥ—na-egosipụta; kalāḥ—avataras Chineke Ya na ụdị zuru oke.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Ya; karmāṇi—omume Chineke na oge ntụrụndụ; udārāṇi—na-emesapụ aka ma dị mma; parigītani—eji ịhụnanya gụọ; sūribhiḥ—site n'aka ndị amamihe nwere nghọta; brūhi—biko kọọ; naḥ—nye anyị; śraddadhānānām—ndị na-ege ntị n'obi kwesịrị ntụkwasị obi na nke raara onwe ya nye; līlayā—site n'uche egwuregwu Chineke Ya; dadhataḥ—na-egosipụta; kalāḥ—avataras Chineke Ya na ụdị zuru oke.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Omume Ya dị mma ma na-emesapụ aka ka ndị amamihe nwere nghọta na-eji ịhụnanya agụ mgbe niile. Biko kọọrọ anyị ha, anyị ndị na-ege ntị n'obi kwesịrị ntụkwasị obi na nke na-anabata, na-akọwa otú Onye-nwe si egosipụta avataras Chineke Ya.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,20 +1384,22 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        atha—ugbu a; ākhyāhi—kọọ; hareḥ—nke Onye-nwe Śrī Hari; dhīman—O onye amamihe ma nwee nghọta; avatāra-kathāḥ—akụkọ banyere avataras karịrị mmadụ; śubhāḥ—niile dị mma; līlāḥ—oge ntụrụndụ Chineke; vidadhataḥ—na-eme; svairam—site n'uche Ya kachasị elu na nke nweere onwe ya; īśvarasya—nke Onye-ọchịchị Kasị Elu; ātma-māyayā—site n'ike ime mmụọ na Chineke nke Ya.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—ugbu a; ākhyāhi—kọọ; hareḥ—nke Onye-nwe Śrī Hari; dhīman—O onye amamihe ma nwee nghọta; avatāra-kathāḥ—akụkọ banyere avataras karịrị mmadụ; śubhāḥ—niile dị mma; līlāḥ—oge ntụrụndụ Chineke; vidadhataḥ—na-eme; svairam—site n'uche Ya kachasị elu na nke nweere onwe ya; īśvarasya—nke Onye-ọchịchị Kasị Elu; ātma-māyayā—site n'ike ime mmụọ na Chineke nke Ya.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
-          Ya mere, O onye amamihe, kọọrọ anyị oge ntụrụndụ niile dị mma nke mmezu karịrị mmadụ nke Onye-nwe Śrī Hari, site na nke Onye-nwe Kasị Elu na-eme egwuregwu Chineke Ya site n'ike ime mmụọ nke Ya.
+        <p class="translation-body font-normal sm:font-medium">
+          Ya mere, O onye amamihe, kọọrọ anyị oge ntụrụndụ niile dị mma nke ọbịbịa karịrị mmadụ nke Onye-nwe Śrī Hari, site na nke Onye-nwe Kasị Elu na-eme egwuregwu Chineke Ya site n'ike ime mmụọ nke Ya.
         </p>
       </div>
 
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        vayam—anyị; tu—n'ezie; na vitṛpyāmaḥ—enweghị ike inwe afọ ojuju; uttama-śloka-vikrame—n'ige ntị n'oge ntụrụndụ dike na ihe ịtụnanya nke Onye-nwe nke abụ Chineke kacha mma na-eto; yat—nke; śṛṇvatām—maka ndị na-ege ntị mgbe niile; rasa-jñānām—ndị na-enwe ekele maka mmiri dị ụtọ ime mmụọ; svādu svādu—na-atọ ụtọ karịa ma na-atọ ụtọ karịa; pade pade—na nzọụkwụ ọ bụla na-esote.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—anyị; tu—n'ezie; na vitṛpyāmaḥ—enweghị ike inwe afọ ojuju; uttama-śloka-vikrame—n'ige ntị n'oge ntụrụndụ dike na ihe ịtụnanya nke Onye-nwe nke abụ Chineke kacha mma na-eto; yat—nke; śṛṇvatām—maka ndị na-ege ntị mgbe niile; rasa-jñānām—ndị na-enwe ekele maka mmiri dị ụtọ ime mmụọ; svādu svādu—na-atọ ụtọ karịa ma na-atọ ụtọ karịa; pade pade—na nzọụkwụ ọ bụla na-esote.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Anyị enweghị ike inwe afọ ojuju ige ntị n'oge ntụrụndụ dị elu, ihe ịtụnanya nke Onye-nwe, onye abụ Chineke kachasị elu na-eto. Maka ndị nwere agụụ maka mmiri dị ụtọ ime mmụọ, okwu ọ bụla na-atọ ụtọ ma dị ọhụrụ na nzọụkwụ ọ bụla!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        kṛtavān—mere; atha—mgbe ahụ; karmāṇi—omume; saha rāmeṇa—ya na Onye-nwe Balarāma; keśavaḥ—Onye-nwe Keśava (Śrī Kṛṣṇa); ati-martyāni—na-agabiga ikike mmadụ niile; bhagavān—Onye-nwe Kasị Elu; gūḍhaḥ—na-ezochi Chineke Ya; kapaṭa-mānuṣaḥ—ezochiri n'ụdị mmadụ.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—mere; atha—mgbe ahụ; karmāṇi—omume; saha rāmeṇa—ya na Onye-nwe Balarāma; keśavaḥ—Onye-nwe Keśava (Śrī Kṛṣṇa); ati-martyāni—na-agabiga ikike mmadụ niile; bhagavān—Onye-nwe Kasị Elu; gūḍhaḥ—na-ezochi Chineke Ya; kapaṭa-mānuṣaḥ—ezochiri n'ụdị mmadụ.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Na-ezochi Chineke Ya kachasị elu ma na-agagharị n'etiti anyị ezochiri dị ka mmadụ, Onye-nwe Keśava, ya na Onye-nwe Balarāma, mere omume ọrụ ebube karịrị ike mmadụ niile.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        kalim—oge Kali; āgatam—rutere; ājñāya—ịmara nke ọma; kṣetre—n'ebe nsọ a; asmin—n'ime nke a; vaiṣṇave—dị nsọ nye Onye-nwe Viṣṇu; vayam—anyị; āsīnāḥ—nọkọọ ọnụ; dīrgha-satreṇa—n'ememe àjà a gbatịrị agbatị; kathāyām—na mkparịta ụka banyere oge ntụrụndụ Chineke; sa-kṣaṇāḥ—eji oge ezumike na ohere ọlaedo gọzie; hareḥ—nke Onye-nwe Śrī Hari.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—oge Kali; āgatam—rutere; ājñāya—ịmara nke ọma; kṣetre—n'ebe nsọ a; asmin—n'ime nke a; vaiṣṇave—dị nsọ nye Onye-nwe Viṣṇu; vayam—anyị; āsīnāḥ—nọkọọ ọnụ; dīrgha-satreṇa—n'ememe àjà a gbatịrị agbatị; kathāyām—na mkparịta ụka banyere oge ntụrụndụ Chineke; sa-kṣaṇāḥ—eji oge ezumike na ohere ọlaedo gọzie; hareḥ—nke Onye-nwe Śrī Hari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           N'ịmara na oge gbara ọchịchịrị nke Kali eruola, anyị agbakọọla ebe a n'ebe nsọ a nke Onye-nwe Viṣṇu maka ememe àjà a gbatịrị agbatị, na-agụ onwe anyị dị ka ndị eji oge a dị oké ọnụ ahịa gọzie iji mikpuo obi anyị n'ebube Chineke nke Śrī Hari.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        tvam—ị; naḥ—nye anyị; sandarśitaḥ—eweta n'anya anyị; dhātrā—site n'aka Chineke Providence; dustaram—kasị sie ike ịgafe; nistitīrṣatām—na-achọ imeri; kalim—oge Kali; sattva-haram—nke na-apụnara mmadụ ịdị mma ya, omume ọma ya, na ìhè ime mmụọ ya; puṁsām—nke mmadụ; karṇa-dhāraḥ—onye ọkwọ ụgbọ mmiri maara ihe / onyeisi; iva—dị ka; arṇavam—oké osimiri sara mbara ma dị egwu.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—ị; naḥ—nye anyị; sandarśitaḥ—eweta n'anya anyị; dhātrā—site n'aka Chineke Providence; dustaram—kasị sie ike ịgafe; nistitīrṣatām—na-achọ imeri; kalim—oge Kali; sattva-haram—nke na-apụnara mmadụ ịdị mma ya, omume ọma ya, na ìhè ime mmụọ ya; puṁsām—nke mmadụ; karṇa-dhāraḥ—onye ọkwọ ụgbọ mmiri maara ihe / onyeisi; iva—dị ka; arṇavam—oké osimiri sara mbara ma dị egwu.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Anyị kwenyere na Providence Chineke ewetala gị n'aka anyị dị ka onye ọkwọ ụgbọ mmiri maara ihe iji duzie ndị anyị na-achọ ịgafe oké osimiri Kali dị egwu, nke na-agba aghara, oge na-apụnara mmadụ ịdị mma ya, omume ọma ya, na ìhè ime mmụọ ya.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,19 +1654,21 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Ihe Okwu Pụtara:
         </span>
-        brūhi—gwa anyị; yoga-īśvare—mgbe Onye-isi Kasị Elu nke yoga niile; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—onye nchebe nke amamihe Chineke na nsọpụrụ; dharma-varmaṇi—ọta Chineke nke Dharma; svām kāṣṭhām—nye ebe obibi Ya ebighi ebi; adhunā—ugbu a; apete—ịhapụ; dharmaḥ—ezi omume na Dharma; kam—nke onye; śaraṇam—ebe nchekwa; gataḥ—agaala.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—gwa anyị; yoga-īśvare—mgbe Onye-isi Kasị Elu nke yoga niile; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—onye nchebe nke amamihe Chineke na nsọpụrụ; dharma-varmaṇi—ọta Chineke nke Dharma; svām kāṣṭhām—nye ebe obibi Ya ebighi ebi; adhunā—ugbu a; apete—ịhapụ; dharmaḥ—ezi omume na Dharma; kam—nke onye; śaraṇam—ebe nchekwa; gataḥ—agaala.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Nsụgharị:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Biko gwa anyị, O onye amamihe: ugbu a na Śrī Kṛṣṇa, Onye-isi Kasị Elu nke yoga niile na ọta Chineke nke Dharma, alaghachila n'ebe obibi Ya ebighi ebi, n'ebe nchekwa onye ka ụkpụrụ nke Dharma chere ugbu a?
         </p>
       </div>
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_ig.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Isi Akwụkwọ Na-abịa</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

@@ -1,0 +1,33 @@
+{
+  "language": "Ukrainian",
+  "lang_code": "uk",
+  "score": 73,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but contains a few critical semantic blunders and omissions of mandatory Sanskrit terms, requiring revision.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "на ту Верховну Істину ми медитуємо.",
+      "fix": "на ту Верховну Істину (Sākṣāt Parabrahma) ми медитуємо.",
+      "short_note": "Missing Sanskrit transliteration"
+    },
+    {
+      "verse": "v7_translation",
+      "error": ", о Сута.",
+      "fix": "",
+      "short_note": "Extra word not in source"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "людські істоти благословенні лише коротким життям.",
+      "fix": "людські істоти наділені лише коротким життям.",
+      "short_note": "Semantic blunder: short life"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "сприйнятливими",
+      "fix": "відкритими",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

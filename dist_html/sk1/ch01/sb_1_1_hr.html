@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,33 +173,52 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ Canto 1 · Stvaranje (Adhikāra-līlā)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ Canto 1 · Stvaranje
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         Poglavlje 1 · 23 Shloke
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      Poglavlje 1: Pitanja mudraca
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      Pitanja mudraca
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>Pregled poglavlja</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
+      <p class="overview-text">
         U svetoj i transcendentnoj šumi Naimiṣāraṇye, poštovani mudraci predvođeni Kulapatijem Śaunakaom obavljaju tisućugodišnju žrtvu za opće dobro. Pozdravljajući časnog Śrīlu Sūtu Gosvāmīja s dubokim poštovanjem, postavljaju šest temeljnih filozofskih pitanja koja se tiču krajnje sudbine čovječanstva, suštine svih objavljenih spisa, vrhovne svrhe transcendentalnog dolaska Śrī Kṛṣṇe i vječnog utočišta Dharme po Gospodinovom povratku u Njegovo vrhovno carstvo.
       </p>
     </div>
@@ -365,7 +436,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -377,7 +449,7 @@
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 oṁ namo bhagavate vāsudevāya
 janmādy asya yato 'nvayād itarataś cārtheṣv abhijñaḥ svarāṭ
 tene brahma hṛdā ya ādi-kavaye muhyanti yat sūrayaḥ
@@ -387,20 +459,22 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        om—O Vrhovni Apsolut; namaḥ—pobožna prostracija i ponizna predaja; bhagavate—Bhagavānu, Svevoljenom Vrhovnom Gospodinu; vāsudevāya—Śrī Vāsudevi (Śrī Kṛšni, unutarnjoj Duši svekolike kreacije); janma-ādi—stvaranje, održavanje i raspuštanje; asya—ovog kozmičkog svemira; yataḥ—od koga; anvayāt—izravno (kao svjesni izvor); itarataḥ—neizravno (kroz kozmička načela); ca—i; artheṣu—u svoj manifestiranoj stvarnosti; abhijñaḥ—uvijek sveznajući i svjestan; svarāṭ—potpuno samosvjetleći i neovisan; tene—otkrio; brahma—svetu vedsku mudrost; hṛdā—kroz srce; yaḥ—koji; ādi-kavaye—Brahmī; muhyanti—su zbunjeni; yat—u vezi s kim; sūrayaḥ—veliki vidioci i nebeska bića; tejaḥ-vāri-mṛdām—vatre (svjetlosti), vode i zemlje; yathā—baš kao; vinimayaḥ—međusobno preklapanje i iluzija (poput fatamorgane nad pustinjskim pijeskom, ili uglačanog kristalnog poda zamijenjenog za vodu); yatra—gdje; tri-sargaḥ—trostruka kozmička kreacija materijalnih guna; amṛṣā—izgleda stvarno, iako prolazno; dhāmnā—Njegovim transcendentalnim prebivalištem i božanskom slavom; svena—Njegovim vlastitim; sadā—vječno; nirasta-kuhakam—zauvijek raspršujući svu iluziju; satyam param—Vrhovna Istina (Sākṣāt Parabrahma); dhīmahi—mi meditiramo.
+        <div class="verse-synonyms-body text-stone-700">
+          om—O Vrhovni Apsolut; namaḥ—pobožna prostracija i ponizna predaja; bhagavate—Bhagavānu, Svevoljenom Vrhovnom Gospodinu; vāsudevāya—Śrī Vāsudevi (Śrī Kṛšni, unutarnjoj Duši svekolike kreacije); janma-ādi—stvaranje, održavanje i raspuštanje; asya—ovog kozmičkog svemira; yataḥ—od koga; anvayāt—izravno (kao svjesni izvor); itarataḥ—neizravno (kroz kozmička načela); ca—i; artheṣu—u svoj manifestiranoj stvarnosti; abhijñaḥ—uvijek sveznajući i svjestan; svarāṭ—potpuno samosvjetleći i neovisan; tene—otkrio; brahma—svetu vedsku mudrost; hṛdā—kroz srce; yaḥ—koji; ādi-kavaye—Brahmī; muhyanti—su zbunjeni; yat—u vezi s kim; sūrayaḥ—veliki vidioci i nebeska bića; tejaḥ-vāri-mṛdām—vatre (svjetlosti), vode i zemlje; yathā—baš kao; vinimayaḥ—međusobno preklapanje i iluzija (poput fatamorgane nad pustinjskim pijeskom, ili uglačanog kristalnog poda zamijenjenog za vodu); yatra—gdje; tri-sargaḥ—trostruka kozmička kreacija materijalnih guna; amṛṣā—izgleda stvarno, iako prolazno; dhāmnā—Njegovim transcendentalnim prebivalištem i božanskom slavom; svena—Njegovim vlastitim; sadā—vječno; nirasta-kuhakam—zauvijek raspršujući svu iluziju; satyam param—Vrhovna Istina (Sākṣāt Parabrahma); dhīmahi—mi meditiramo.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          Oṁ. S dubokim poštovanjem i predanošću, nudimo naše ponizne poklone Bhagavānu Śrī Vāsudevi. Meditiramo na tu Vrhovnu, Transcendentnu Istinu—iskonski izvor iz kojeg proizlazi stvaranje, održavanje i raspuštanje ovog manifestiranog svemira. On je izravno i neizravno svjestan svega što postoji, uvijek samosvjetleći i potpuno neovisan. On je taj koji je, kroz srce, otkrio svetu vedsku mudrost Brahmī—misterij koji zbunjuje čak i najmudrije vidiocce i nebeska bića. Kao što svjetlost, voda i zemlja stvaraju međusobne iluzije—poput fatamorgane vode koja treperi nad pustinjskim pijeskom, ili uglačanog kristalnog poda zamijenjenog za vodu—tako se i ova trostruka materijalna kreacija čini stvarnom samo Njegovom božanskom prisutnošću i stvarnošću. Vječno uspostavljen u Svom samosvjetlećem transcendentalnom prebivalištu, zauvijek raspršujući svu kozmičku iluziju—na tu Vrhovnu Istinu, mi meditiramo.
+        <p class="translation-body font-normal sm:font-medium">
+          Oṁ. S dubokim poštovanjem i predanošću, nudimo naše ponizne prostracije Bhagavānu Śrī Vāsudevi. Meditiramo na tu Vrhovnu, Transcendentnu Istinu—iskonski izvor iz kojeg proizlazi stvaranje, održavanje i raspuštanje ovog manifestiranog svemira. On je izravno i neizravno svjestan svega što postoji, uvijek samosvjetleći i potpuno neovisan. On je taj koji je, kroz srce, otkrio svetu vedsku mudrost Brahmī—misterij koji zbunjuje čak i najmudrije vidioce i nebeska bića. Kao što svjetlost, voda i zemlja stvaraju međusobne iluzije—poput fatamorgane vode koja treperi nad pustinjskim pijeskom, ili uglačanog kristalnog poda zamijenjenog za vodu—tako se i ova trostruka materijalna kreacija čini stvarnom samo Njegovom božanskom prisutnošću i stvarnošću. Vječno uspostavljen u Svom samosvjetlećem transcendentalnom prebivalištu, zauvijek raspršujući svu kozmičku iluziju—na tu Vrhovnu Istinu (Sākṣāt Parabrahma), mi meditiramo.
         </p>
       </div>
 
@@ -420,7 +494,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -432,7 +506,7 @@ dhāmnā svena sadā nirasta-kuhakaṁ satyaṁ paraṁ dhīmahi (1)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 dharmaḥ projjhita-kaitavo 'tra paramo nirmatsarāṇāṁ satāṁ
 vedyaṁ vāstavam atra vastu śivadaṁ tāpa-trayonmūlanam
 śrīmad-bhāgavate mahā-muni-kṛte kiṁ vā parair īśvaraḥ
@@ -441,20 +515,22 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        dharmaḥ—čista duhovna dharma; projjhita—potpuno odbačena i uklonjena; kaitavaḥ—motiviran prijevarom, svjetovnom ambicijom ili željom za oslobođenjem; atra—ovdje (u ovom spisu); paramaḥ—vrhovna i nepatvorena; nirmatsarāṇām—onih potpuno lišenih zavisti; satām—plemenitih, čista srca duša; vedyam—razumljivo i spoznatljivo; vāstavam—stvarno i vječno; atra—ovdje; vastu—Vrhovna Supstanca; śivadam—koja daruje vrhunsku povoljnost i milost; tāpa-traya-unmūlanam—koja iskorjenjuje trostruke patnje postojanja; śrīmad-bhāgavate—u slavnoj Śrīmad Bhāgavata Mahāpurāṇi; mahā-muni-kṛte—sastavljenoj od strane časnog Maharṣija Vedavyāse; kim vā—što je potrebno; paraiḥ—s drugim spisima; īśvaraḥ—Vrhovni Gospodin; sadyaḥ—odmah; hṛdi—unutar srca; avarudhyate—postaje s ljubavlju vezan i spoznat; atra—ovdje; kṛtibhiḥ—od strane pobožnih i predanih duša; śuśrūṣubhiḥ—od strane onih koji željno slušaju s poštovanjem; tat-kṣaṇāt—tog istog trenutka.
+        <div class="verse-synonyms-body text-stone-700">
+          dharmaḥ—čista duhovna dharma; projjhita—potpuno odbačena i uklonjena; kaitavaḥ—motiviran prijevarom, svjetovnom ambicijom ili željom za oslobođenjem; atra—ovdje (u ovom spisu); paramaḥ—vrhovna i nepatvorena; nirmatsarāṇām—onih potpuno lišenih zavisti; satām—plemenitih, čista srca duša; vedyam—razumljivo i spoznatljivo; vāstavam—stvarno i vječno; atra—ovdje; vastu—Vrhovna Supstanca; śivadam—koja daruje vrhunsku povoljnost i milost; tāpa-traya-unmūlanam—koja iskorjenjuje trostruke patnje postojanja; śrīmad-bhāgavate—u slavnoj Śrīmad Bhāgavata Mahāpurāṇi; mahā-muni-kṛte—sastavljenoj od strane časnog Maharṣija Vedavyāse; kim vā—što je potrebno; paraiḥ—s drugim spisima; īśvaraḥ—Vrhovni Gospodin; sadyaḥ—odmah; hṛdi—unutar srca; avarudhyate—postaje s ljubavlju vezan i spoznat; atra—ovdje; kṛtibhiḥ—od strane pobožnih i predanih duša; śuśrūṣubhiḥ—od strane onih koji željno slušaju s poštovanjem; tat-kṣaṇāt—tog istog trenutka.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          Potpuno odbacujući sve sebične, obmanjujuće i nagradom motivirane pobude, ova slavna Śrīmad-Bhāgavatam proglašava vrhovnu, besprijekornu duhovnu Dharmu. Ova vječna istina namijenjena je svetim dušama čistog srca koje su potpuno oslobođene zavisti. Ovdje je otkrivena krajnja Stvarnost koja daruje apsolutnu povoljnost i trajno iskorjenjuje trostruke patnje materijalnog postojanja. Sastavljena od strane časnog Maharṣija Vedavyāse na vrhuncu njegove duhovne spoznaje, kakva je potreba za bilo kojim drugim spisom? Onog trenutka kada iskrena duša čuje ovu božansku poruku s ljubavlju i poštovanjem, Vrhovni Gospodin postaje s ljubavlju vezan i spoznat unutar srca.
+        <p class="translation-body font-normal sm:font-medium">
+          Potpuno odbacujući sve sebične, obmanjujuće i pobude vođene željom za nagradom, ova slavna Śrīmad-Bhāgavatam proglašava vrhovnu, besprijekornu duhovnu Dharmu. Ova vječna istina namijenjena je svetim dušama čistog srca koje su potpuno oslobođene zavisti. Ovdje je otkrivena krajnja Stvarnost koja daruje apsolutnu blagodat i trajno iskorjenjuje trostruke patnje materijalnog postojanja. Sastavljena od strane časnog Maharṣija Vedavyāse na vrhuncu njegove duhovne spoznaje, kakva je potreba za bilo kojim drugim spisom? Onog trenutka kada iskrena duša čuje ovu božansku poruku s ljubavlju i poštovanjem, Vrhovni Gospodin postaje s ljubavlju vezan i spoznat unutar srca.
         </p>
       </div>
 
@@ -474,7 +550,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -484,7 +560,7 @@ sadyo hṛdy avarudhyate 'tra kṛtibhiḥ śuśrūṣubhis tat-kṣaṇāt (2)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 nigama-kalpa-taror galitaṁ phalaṁ
 śuka-mukhād amṛta-drava-saṁyutam
 pibata bhāgavataṁ rasam ālayam
@@ -493,19 +569,21 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        nigama-kalpa-taroḥ—drveta želja sve vedske mudrosti; galitam phalam—potpuno zreo, sladak plod; śuka-mukhāt—s svetih usana oslobođenog mudraca Śrī Śukadeve; amṛta-drava-saṁyutam—zasićen nektarnom tekućinom besmrtnosti i božanske ljubavi; pibata—pijte duboko i uživajte; bhāgavatam—ambroziju Bhāgavatama; rasam—kvintesenciju duhovne emocije; ālayam—do oslobođenja, ili neprestano; muhuḥ—iznova i iznova; aho—O!; rasikāḥ—poznavatelji božanskog nektara; bhuvi—na ovoj zemlji; bhāvukāḥ—promišljene i predane duše.
+        <div class="verse-synonyms-body text-stone-700">
+          nigama-kalpa-taroḥ—drveta želja sve vedske mudrosti; galitam phalam—potpuno zreo, sladak plod; śuka-mukhāt—s svetih usana oslobođenog mudraca Śrī Śukadeve; amṛta-drava-saṁyutam—zasićen nektarnom tekućinom besmrtnosti i božanske ljubavi; pibata—pijte duboko i uživajte; bhāgavatam—ambroziju Bhāgavatama; rasam—kvintesenciju duhovne emocije; ālayam—do oslobođenja, ili neprestano; muhuḥ—iznova i iznova; aho—O!; rasikāḥ—poznavatelji božanskog nektara; bhuvi—na ovoj zemlji; bhāvukāḥ—promišljene i predane duše.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O poznavatelji božanskog nektara, o promišljene i predane duše na zemlji, pijte duboko i neprestano slatku ambroziju Śrīmad-Bhāgavatama! To je potpuno zreo plod koji je pao s drveta želja Veda. Potekavši sa svetih usana uzvišenog mudraca Śrī Śukadeve, postao je prožet još većom transcendentalnom slatkoćom, preplavljen besmrtnim eliksirom čiste ljubavi prema Bhagavānu.
         </p>
       </div>
@@ -526,7 +604,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -536,7 +614,7 @@ muhur aho rasikā bhuvi bhāvukāḥ (3)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 naimiṣe 'nimiṣa-kṣetre
 ṛṣayaḥ śaunakādayaḥ
 satraṁ svargāya lokāya
@@ -545,20 +623,22 @@ sahasra-samam āsata (4)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        naimiṣe—u svetoj šumi Naimiṣāraṇya; animiṣa-kṣetre—u tom posvećenom području uvijek dragom budnom Gospodinu Viṣṇuu; ṛṣayaḥ—časni mudraci; śaunaka-ādayaḥ—predvođeni Kulapatijem Śaunakaom; satram—veliki žrtveni obred; svargāya lokāya—za duhovno dobro i uzdizanje svih svjetova; sahasra-samam—koji traje tisuću godina; āsata—poduzeli i obavili.
+        <div class="verse-synonyms-body text-stone-700">
+          naimiṣe—u svetoj šumi Naimiṣāraṇya; animiṣa-kṣetre—u tom posvećenom području uvijek dragom budnom Gospodinu Viṣṇuu; ṛṣayaḥ—časni mudraci; śaunaka-ādayaḥ—predvođeni Kulapatijem Śaunakaom; satram—veliki žrtveni obred; svargāya lokāya—za duhovno dobro i uzdizanje svih svjetova; sahasra-samam—koji traje tisuću godina; āsata—poduzeli i obavili.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          Jednom, u svetoj šumi Naimiṣāraṇya – posvećenom području uvijek dragom budnom Gospodinu Viṣṇuu – veliki mudraci predvođeni Kulapatijem Śaunakaom okupili su se kako bi obavili veliku žrtvu koja je trajala tisuću godina, posvećenu duhovnom dobru i uzdizanju svih svjetova.
+        <p class="translation-body font-normal sm:font-medium">
+          Jednom, u svetoj šumi Naimiṣāraṇya – posvećenom području uvijek dragom uvijek budnom Gospodinu Viṣṇuu – veliki mudraci predvođeni Kulapatijem Śaunakaom okupili su se kako bi obavili veliku žrtvu koja je trajala tisuću godina, posvećenu duhovnom dobru i uzdizanju svih svjetova.
         </p>
       </div>
 
@@ -578,7 +658,7 @@ sahasra-samam āsata (4)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -588,7 +668,7 @@ sahasra-samam āsata (4)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ta ekadā tu munayaḥ
 prātar huta-hutāgnayaḥ
 sat-kṛtaṁ sūtam āsīnaṁ
@@ -597,19 +677,21 @@ papracchur idam ādarāt (5)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        te—oni (mudraci); ekadā—jednog jutra; tu—tada; munayaḥ—mudraci; prātaḥ—u zoru; huta-huta-agnayaḥ—pošto su pobožno završili svoje prinose u svete žrtvene vatre; sat-kṛtam—srdačno i s poštovanjem počašćen; sūtam—Śrīlu Sūtu Gosvāmīja; āsīnam—udobno smještenog na uzvišenom počasnom sjedalu; papracchuḥ—upitali; idam—ovo; ādarāt—s dubokim poštovanjem i poniznošću.
+        <div class="verse-synonyms-body text-stone-700">
+          te—oni (mudraci); ekadā—jednog jutra; tu—tada; munayaḥ—mudraci; prātaḥ—u zoru; huta-huta-agnayaḥ—pošto su pobožno završili svoje prinose u svete žrtvene vatre; sat-kṛtam—srdačno i s poštovanjem počašćen; sūtam—Śrīlu Sūtu Gosvāmīja; āsīnam—udobno smještenog na uzvišenom počasnom sjedalu; papracchuḥ—upitali; idam—ovo; ādarāt—s dubokim poštovanjem i poniznošću.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Jednog jutra, pošto su pobožno završili svoje prinose u svete žrtvene vatre, mudraci su ponudili uzvišeno počasno sjedalo učenom Śrīli Sūti Gosvāmīju i, srca punih poniznosti i poštovanja, obratili mu se s dubokim štovanjem.
         </p>
       </div>
@@ -630,7 +712,7 @@ papracchur idam ādarāt (5)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -641,7 +723,7 @@ papracchur idam ādarāt (5)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ṛṣaya ūcuḥ
 tvayā khalu purāṇāni
 setihāsāni cānagha
@@ -651,19 +733,21 @@ dharma-śāstrāṇi yāny uta (6)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        ṛṣayaḥ ūcuḥ—časni mudraci rekoše; tvayā—od tebe; khalu—zaista; purāṇāni—sve drevne svete Purāṇe; sa-itihāsāni—zajedno s božanskim epovima i povijestima; ca—i; anagha—O bezgrešni i čisti; ākhyātāni—vjerno izloženi; api—također; adhītāni—pažljivo proučeni i proživljeni; dharma-śāstrāṇi—vječni kodeksi pravednog ponašanja; yāni—koji; uta—štoviše.
+        <div class="verse-synonyms-body text-stone-700">
+          ṛṣayaḥ ūcuḥ—časni mudraci rekoše; tvayā—od tebe; khalu—zaista; purāṇāni—sve drevne svete Purāṇe; sa-itihāsāni—zajedno s božanskim epovima i povijestima; ca—i; anagha—O bezgrešni i čisti; ākhyātāni—vjerno izloženi; api—također; adhītāni—pažljivo proučeni i proživljeni; dharma-śāstrāṇi—vječni kodeksi pravednog ponašanja; yāni—koji; uta—štoviše.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Mudraci rekoše: O bezgrešni i poštovani Sūta, ti si vjerno proučio, proživio i izložio sve svete Purāṇe, drevne epove i vječne kodekse Dharme.
         </p>
       </div>
@@ -684,7 +768,7 @@ dharma-śāstrāṇi yāny uta (6)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -694,7 +778,7 @@ dharma-śāstrāṇi yāny uta (6)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yāni veda-vidāṁ śreṣṭho
 bhagavān bādarāyaṇaḥ
 anye ca munayaḥ sūta
@@ -703,19 +787,21 @@ parāvara-vido viduḥ (7)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        yāni—koji; veda-vidām—onih upućenih u sveto vedsko znanje; śreṣṭhaḥ—najistaknutiji; bhagavān—časni; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—drugi; ca—i; munayaḥ—prosvijetljeni mudraci; sūta—O Sūta; parāvara-vidaḥ—oni koji razumiju i vidljivi svijet i najvišu duhovnu Stvarnost; viduḥ—razumiju.
+        <div class="verse-synonyms-body text-stone-700">
+          yāni—koji; veda-vidām—onih upućenih u sveto vedsko znanje; śreṣṭhaḥ—najistaknutiji; bhagavān—časni; bādarāyaṇaḥ—Maharṣi Vedavyāsa; anye—drugi; ca—i; munayaḥ—prosvijetljeni mudraci; sūta—O Sūta; parāvara-vidaḥ—oni koji razumiju i vidljivi svijet i najvišu duhovnu Stvarnost; viduḥ—razumiju.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Ti si potpuno upućen u sve što je poznato najistaknutijima među vedskim vidiocima, časnom Maharṣiju Bādarāyaṇi Vyāsi, kao i u duboku mudrost drugih prosvijetljenih mudraca koji poznaju i vidljivi svijet i najvišu duhovnu Stvarnost.
         </p>
       </div>
@@ -736,7 +822,7 @@ parāvara-vido viduḥ (7)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -746,7 +832,7 @@ parāvara-vido viduḥ (7)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vettha tvaṁ saumya tat sarvaṁ
 tattvatas tad-anugrahāt
 brūyuḥ snigdhasya śiṣyasya
@@ -755,20 +841,22 @@ guravo guhyam apy uta (8)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        vettha—ti znaš; tvam—ti; saumya—O blagi i milostivi mudrače; tat sarvam—sve te duboke istine; tattvataḥ—istinski, u njihovoj najdubljoj suštini; tat-anugrahāt—milostima i blagoslovima tvojih učitelja; brūyuḥ—oni prirodno prenose; snigdhasya—privrženom, iskrenom i čista srca; śiṣyasya—učeniku; guravaḥ—ljubazni duhovni učitelji; guhyam—povjerljive i tajne spoznaje; api—čak; uta—zaista.
+        <div class="verse-synonyms-body text-stone-700">
+          vettha—ti znaš; tvam—ti; saumya—O blagi i milostivi mudrače; tat sarvam—sve te duboke istine; tattvataḥ—istinski, u njihovoj najdubljoj suštini; tat-anugrahāt—milostima i blagoslovima tvojih učitelja; brūyuḥ—oni prirodno prenose; snigdhasya—privrženom, iskrenom i čista srca; śiṣyasya—učeniku; guravaḥ—ljubazni duhovni učitelji; guhyam—povjerljive i tajne spoznaje; api—čak; uta—zaista.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          O blagi i milostivi mudrače, ti zaista poznaješ najdublju suštinu svih ovih dubokih istina zahvaljujući blagoslovima svojih učitelja. Jer ljubazni duhovni učitelji prirodno otkrivaju čak i svoje najčuvanije i najpovjerljivije spoznaje predanom učeniku čista srca.
+        <p class="translation-body font-normal sm:font-medium">
+          O blagi i milostivi mudrače, ti zaista poznaješ najdublju suštinu svih ovih dubokih istina zahvaljujući blagoslovima svojih učitelja. Jer duhovni učitelji puni ljubavi prirodno otkrivaju čak i svoje najčuvanije i najpovjerljivije spoznaje predanom učeniku čista srca.
         </p>
       </div>
 
@@ -788,7 +876,7 @@ guravo guhyam apy uta (8)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -798,7 +886,7 @@ guravo guhyam apy uta (8)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tatra tatrāñjasāyuṣman
 bhavatā yad viniścitam
 puṁsām ekāntataḥ śreyas
@@ -807,20 +895,22 @@ tan naḥ śaṁsitum arhasi (9)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        tatra tatra—u svakom od tih svetih spisa; añjasā—jasno i konačno; āyuṣman—O blagoslovljen dugim životom; bhavatā—od tebe; yat—koje; viniścitam—sa sigurnošću utvrđeno; puṁsām—za cijelo čovječanstvo; ekāntataḥ—apsolutno, bezuvjetno; śreyaḥ—vrhovno duhovno dobro; tat—to; naḥ—nama; śaṁsitum arhasi—trebao bi ljubazno otkriti.
+        <div class="verse-synonyms-body text-stone-700">
+          tatra tatra—u svakom od tih svetih spisa; añjasā—jasno i konačno; āyuṣman—O blagoslovljen dugim životom; bhavatā—od tebe; yat—koje; viniścitam—sa sigurnošću utvrđeno; puṁsām—za cijelo čovječanstvo; ekāntataḥ—apsolutno, bezuvjetno; śreyaḥ—vrhovno duhovno dobro; tat—to; naḥ—nama; śaṁsitum arhasi—trebao bi ljubazno otkriti.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          Stoga, o časni blagoslovljen dugim životom, iskreno te molimo da nam jasno otkriješ ono što si sa sigurnošću utvrdio kao krajnje, bezuvjetno dobro (śreyas) za dušu čovječanstva.
+        <p class="translation-body font-normal sm:font-medium">
+          Stoga, o časni, blagoslovljen dugim životom, iskreno te molimo da nam jasno otkriješ ono što si sa sigurnošću utvrdio kao krajnje, bezuvjetno dobro (śreyas) za dušu čovječanstva.
         </p>
       </div>
 
@@ -840,7 +930,7 @@ tan naḥ śaṁsitum arhasi (9)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -850,7 +940,7 @@ tan naḥ śaṁsitum arhasi (9)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 prāyeṇālpāyuṣaḥ sabhya
 kalāv asmin yuge janāḥ
 mandāḥ sumanda-matayo
@@ -859,20 +949,22 @@ manda-bhāgyā hy upadrutāḥ (10)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        prāyeṇa—uglavnom; alpa-āyuṣaḥ—kratkog životnog vijeka; sabhya—O plemeniti mudrače; kalau—u ovom željeznom dobu Kali; asmin—u ovom; yuge—dobu; janāḥ—ljudi; mandāḥ—tromi i bez težnje prema duhovnom životu; sumanda-matayaḥ—zavedeni i zbunjeni u intelektu; manda-bhāgyāḥ—duhovno nesretni; hi—zasigurno; upadrutāḥ—stalno pogođeni tjeskobama i smetnjama.
+        <div class="verse-synonyms-body text-stone-700">
+          prāyeṇa—uglavnom; alpa-āyuṣaḥ—kratkog životnog vijeka; sabhya—O plemeniti mudrače; kalau—u ovom željeznom dobu Kali; asmin—u ovom; yuge—dobu; janāḥ—ljudi; mandāḥ—tromi i bez težnje prema duhovnom životu; sumanda-matayaḥ—zavedeni i zbunjeni u intelektu; manda-bhāgyāḥ—duhovno nesretni; hi—zasigurno; upadrutāḥ—stalno pogođeni tjeskobama i smetnjama.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          O plemeniti mudrače, u ovom sadašnjem dobu Kali, ljudska bića su blagoslovljena samo kratkim životnim vijekom. Ljudi su prirodno nemirni, tromi prema duhovnom životu, lako zavedeni, nesretni i stalno mučeni tjeskobama i nevoljama.
+        <p class="translation-body font-normal sm:font-medium">
+          O plemeniti mudrače, u ovom sadašnjem dobu Kali, ljudska bića su obdarena samo kratkim životnim vijekom. Ljudi su prirodno nemirni, tromi prema duhovnom životu, lako zavedeni, nesretni i stalno mučeni tjeskobama i nevoljama.
         </p>
       </div>
 
@@ -892,7 +984,7 @@ manda-bhāgyā hy upadrutāḥ (10)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -903,7 +995,7 @@ manda-bhāgyā hy upadrutāḥ (10)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 bhūrīṇi bhūri-karmāṇi
 śrotavyāni vibhāgaśaḥ
 ataḥ sādho 'tra yat sāraṁ
@@ -914,20 +1006,22 @@ yenātmā samprasīdati (11)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        bhūrīṇi—bezbrojna; bhūri-karmāṇi—koja propisuju mnogostruke dužnosti; śrotavyāni—koja treba proučavati i slušati; vibhāgaśaḥ—sustavnom podjelom; ataḥ—stoga; sādho—O čestiti i sveti mudrače; atra—u ovim učenjima; yat—koje; sāram—čista suština; samuddhṛtya—izvlačeći; manīṣayā—svojom prosvijetljenom mudrošću; brūhi—molim te, govori; bhadrāya—za povoljno dobro; bhūtānām—svih živih bića; yena—čime; ātmā—duša; samprasīdati—postaje potpuno spokojna, radosna i ispunjena.
+        <div class="verse-synonyms-body text-stone-700">
+          bhūrīṇi—bezbrojna; bhūri-karmāṇi—koja propisuju mnogostruke dužnosti; śrotavyāni—koja treba proučavati i slušati; vibhāgaśaḥ—sustavnom podjelom; ataḥ—stoga; sādho—O čestiti i sveti mudrače; atra—u ovim učenjima; yat—koje; sāram—čista suština; samuddhṛtya—izvlačeći; manīṣayā—svojom prosvijetljenom mudrošću; brūhi—molim te, govori; bhadrāya—za povoljno dobro; bhūtānām—svih živih bića; yena—čime; ātmā—duša; samprasīdati—postaje potpuno spokojna, radosna i ispunjena.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          Spisi su opsežni i propisuju mnogostruke dužnosti koje je teško razumjeti i prakticirati. Stoga, o čestita dušo, molim te, svojom prosvijetljenom mudrošću izvuci samu suštinu svih učenja za povoljno dobro svih bića, kako bi duša pronašla potpuni mir i ispunjenje.
+        <p class="translation-body font-normal sm:font-medium">
+          Spisi su opsežni i propisuju mnogostruke dužnosti koje je teško razumjeti i prakticirati. Stoga, o čestita dušo, molim te, svojom prosvijetljenom mudrošću izvuci samu suštinu svih učenja za blagodat svih bića, kako bi duša pronašla potpuni mir i ispunjenje.
         </p>
       </div>
 
@@ -947,7 +1041,7 @@ yenātmā samprasīdati (11)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -957,7 +1051,7 @@ yenātmā samprasīdati (11)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 sūta jānāsi bhadraṁ te
 bhagavān sātvatāṁ patiḥ
 devakyāṁ vasudevasya
@@ -966,20 +1060,22 @@ jāto yasya cikīrṣayā (12)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        sūta—O Sūta; jānāsi—ti znaš; bhadram te—neka su ti svi povoljni blagoslovi; bhagavān—Vrhovni Gospodin; sātvatām patiḥ—Gospodin i zaštitnik bhakta; devakyām—u utrobi majke Devakī; vasudevasya—od Vasudeve; jātaḥ—pojavio se; yasya—čija; cikīrṣayā—s božanskom svrhom da se ostvari.
+        <div class="verse-synonyms-body text-stone-700">
+          sūta—O Sūta; jānāsi—ti znaš; bhadram te—neka su ti svi povoljni blagoslovi; bhagavān—Vrhovni Gospodin; sātvatām patiḥ—Gospodin i zaštitnik bhakta; devakyām—u utrobi majke Devakī; vasudevasya—od Vasudeve; jātaḥ—pojavio se; yasya—čija; cikīrṣayā—s božanskom svrhom da se ostvari.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          O Sūta, neka su ti svi povoljni blagoslovi! Ti zasigurno znaš božansku svrhu zbog koje se Bhagavān Śrī Kṛṣṇa, Gospodin i zaštitnik bhakta, pojavio od Vasudeve u utrobi majke Devakī.
+        <p class="translation-body font-normal sm:font-medium">
+          O Sūta, neka su ti svi blagoslovi! Ti zasigurno znaš božansku svrhu zbog koje se Bhagavān Śrī Kṛṣṇa, Gospodin i zaštitnik bhakta, pojavio od Vasudeve u utrobi majke Devakī.
         </p>
       </div>
 
@@ -999,7 +1095,7 @@ jāto yasya cikīrṣayā (12)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -1009,7 +1105,7 @@ jāto yasya cikīrṣayā (12)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tan naḥ śuśrūṣamāṇānām
 arhasy aṅgānuvarṇitum
 yasyāvatāro bhūtānāṁ
@@ -1018,20 +1114,22 @@ kṣemāya ca bhavāya ca (13)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        tat—to; naḥ—nama; śuśrūṣamāṇānām—koji željno slušamo; arhasi—trebao bi; aṅga—o voljeni mudrače; anuvarṇitum—opisati redom; yasya—čiji; avatāraḥ—božanski silazak i inkarnacija; bhūtānām—svih bića; kṣemāya—za duhovnu zaštitu i prosperitet; ca—i; bhavāya—za uzdizanje i oslobođenje; ca—također.
+        <div class="verse-synonyms-body text-stone-700">
+          tat—to; naḥ—nama; śuśrūṣamāṇānām—koji željno slušamo; arhasi—trebao bi; aṅga—o voljeni mudrače; anuvarṇitum—opisati redom; yasya—čiji; avatāraḥ—božanski silazak i inkarnacija; bhūtānām—svih bića; kṣemāya—za duhovnu zaštitu i prosperitet; ca—i; bhavāya—za uzdizanje i oslobođenje; ca—također.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          Mi to željno želimo čuti. Stoga, voljeni mudrače, molimo te, pripovijedaj nam o slavi Njegovog božanskog silaska, koji se događa isključivo radi zaštite, duhovnog uzdizanja i konačnog oslobođenja svih živih bića.
+        <p class="translation-body font-normal sm:font-medium">
+          Mi to silno želimo čuti. Stoga, voljeni mudrače, molimo te, pripovijedaj nam o slavi Njegovog božanskog silaska, koji se događa isključivo radi zaštite, duhovnog uzdizanja i konačnog oslobođenja svih živih bića.
         </p>
       </div>
 
@@ -1051,7 +1149,7 @@ kṣemāya ca bhavāya ca (13)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -1061,7 +1159,7 @@ kṣemāya ca bhavāya ca (13)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 āpannaḥ saṁsṛtiṁ ghorāṁ
 yan-nāma vivaśo gṛṇan
 tataḥ sadyo vimucyeta
@@ -1070,19 +1168,21 @@ yad bibheti svayaṁ bhayam (14)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        āpannaḥ—pao u; saṁsṛtim—ocean rađanja i smrti; ghorām—strašan i užasan; yat-nāma—čije sveto ime; vivaśaḥ—čak i bespomoćno ili nevoljno; gṛṇan—izgovarajući ili pjevajući; tataḥ—od toga; sadyaḥ—trenutno; vimucyeta—biva izbavljen i oslobođen; yat—od koga; bibheti—drhti od straha; svayam—osobno; bhayam—sam strah.
+        <div class="verse-synonyms-body text-stone-700">
+          āpannaḥ—pao u; saṁsṛtim—ocean rađanja i smrti; ghorām—strašan i užasan; yat-nāma—čije sveto ime; vivaśaḥ—čak i bespomoćno ili nevoljno; gṛṇan—izgovarajući ili pjevajući; tataḥ—od toga; sadyaḥ—trenutno; vimucyeta—biva izbavljen i oslobođen; yat—od koga; bibheti—drhti od straha; svayam—osobno; bhayam—sam strah.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Duša zapletena u zastrašujući ocean rađanja i smrti biva odmah oslobođena ako čak i bespomoćno pjeva sveto ime Gospodina — jer se sam strah trese od straha pred Njim.
         </p>
       </div>
@@ -1103,7 +1203,7 @@ yad bibheti svayaṁ bhayam (14)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1113,7 +1213,7 @@ yad bibheti svayaṁ bhayam (14)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 yat-pāda-saṁśrayāḥ sūta
 munayaḥ praśamāyanāḥ
 sadyaḥ punanty upaspṛṣṭāḥ
@@ -1122,19 +1222,21 @@ svardhuny-āpo 'nusevayā (15)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        yat-pāda-saṁśrayāḥ—oni koji su uzeli potpuno utočište kod čijih lotosovih stopala; sūta—O Sūta; munayaḥ—sveti bhakte i mudraci; praśama-ayanāḥ—prebivajući u uzvišenom duhovnom miru; sadyaḥ—odmah; punanti—pročišćavaju; upaspṛṣṭāḥ—jednostavno svojim svetim dodirom ili prisutnošću; svardhunī-āpaḥ—svete vode nebeske rijeke (Gange); anusevayā—tek nakon neprestanog kupanja i služenja.
+        <div class="verse-synonyms-body text-stone-700">
+          yat-pāda-saṁśrayāḥ—oni koji su uzeli potpuno utočište kod čijih lotosovih stopala; sūta—O Sūta; munayaḥ—sveti bhakte i mudraci; praśama-ayanāḥ—prebivajući u uzvišenom duhovnom miru; sadyaḥ—odmah; punanti—pročišćavaju; upaspṛṣṭāḥ—jednostavno svojim svetim dodirom ili prisutnošću; svardhunī-āpaḥ—svete vode nebeske rijeke (Gange); anusevayā—tek nakon neprestanog kupanja i služenja.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           O Sūta, sveti bhakte koji su uzeli potpuno utočište kod lotosovih stopala Gospodina pročišćavaju srce u samom trenutku kada se dođe u njihovu prisutnost, dok svete vode nebeske Gange pročišćavaju tek nakon dugotrajnog kupanja i služenja.
         </p>
       </div>
@@ -1155,7 +1257,7 @@ svardhuny-āpo 'nusevayā (15)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1165,7 +1267,7 @@ svardhuny-āpo 'nusevayā (15)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 ko vā bhagavatas tasya
 puṇya-ślokeḍya-karmaṇaḥ
 śuddhi-kāmo na śṛṇuyād
@@ -1174,19 +1276,21 @@ yaśaḥ kali-malāpaham (16)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        kaḥ—tko; vā—zaista; bhagavataḥ—Vrhovnog Gospodina; tasya—Njegovog; puṇya-śloka-īḍya-karmaṇaḥ—čija su božanska djela hvaljena u svetim himnama od strane svetih bhakta; śuddhi-kāmaḥ—onaj koji čezne za duhovnom čistoćom; na śṛṇuyāt—nikada se ne bi umorio slušajući; yaśaḥ—posvećujuću slavu; kali-mala-apaham—koja iskorjenjuje sve nečistoće doba Kali.
+        <div class="verse-synonyms-body text-stone-700">
+          kaḥ—tko; vā—zaista; bhagavataḥ—Vrhovnog Gospodina; tasya—Njegovog; puṇya-śloka-īḍya-karmaṇaḥ—čija su božanska djela hvaljena u svetim himnama od strane svetih bhakta; śuddhi-kāmaḥ—onaj koji čezne za duhovnom čistoćom; na śṛṇuyāt—nikada se ne bi umorio slušajući; yaśaḥ—posvećujuću slavu; kali-mala-apaham—koja iskorjenjuje sve nečistoće doba Kali.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Tko bi se, tko istinski čezne za duhovnom čistoćom, ikada umorio slušajući posvećujuće slave Vrhovnog Gospodina, čija djela slave najsvetije duše i čija sveta slava spira sve nečistoće doba Kali?
         </p>
       </div>
@@ -1207,7 +1311,7 @@ yaśaḥ kali-malāpaham (16)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1217,7 +1321,7 @@ yaśaḥ kali-malāpaham (16)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tasya karmāṇy udārāṇi
 parigītāni sūribhiḥ
 brūhi naḥ śraddadhānānāṁ
@@ -1226,19 +1330,21 @@ līlayā dadhataḥ kalāḥ (17)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        tasya—Njegova; karmāṇi—božanske aktivnosti i zabave; udārāṇi—velikodušna i plemenita; parigītāni—pjevana s ljubavlju; sūribhiḥ—od strane prosvijetljenih vidioca; brūhi—molimo, pripovijedaj; naḥ—nama; śraddadhānānām—koji slušamo s vjernim i predanim srcima; līlayā—Svojom božanskom sportskom voljom; dadhataḥ—manifestirajući; kalāḥ—Svoje božanske avatare i potpune oblike.
+        <div class="verse-synonyms-body text-stone-700">
+          tasya—Njegova; karmāṇi—božanske aktivnosti i zabave; udārāṇi—velikodušna i plemenita; parigītāni—pjevana s ljubavlju; sūribhiḥ—od strane prosvijetljenih vidioca; brūhi—molimo, pripovijedaj; naḥ—nama; śraddadhānānām—koji slušamo s vjernim i predanim srcima; līlayā—Svojom božanskom sportskom voljom; dadhataḥ—manifestirajući; kalāḥ—Svoje božanske avatare i potpune oblike.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Njegova plemenita i velikodušna djela uvijek s ljubavlju pjevaju prosvijetljeni vidioci. Molimo te, pripovijedaj nam, koji slušamo s vjernim i prijemčivim srcima, opisujući kako Gospodin manifestira Svoje božanske avatare.
         </p>
       </div>
@@ -1259,7 +1365,7 @@ līlayā dadhataḥ kalāḥ (17)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1269,7 +1375,7 @@ līlayā dadhataḥ kalāḥ (17)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 athākhyāhi harer dhīmann
 avatāra-kathāḥ śubhāḥ
 līlā vidadhataḥ svairam
@@ -1278,20 +1384,22 @@ līlā vidadhataḥ svairam
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        atha—sada; ākhyāhi—ispričaj; hareḥ—Gospodina Śrī Harija; dhīman—O mudri i pronicljivi mudrače; avatāra-kathāḥ—priče o transcendentalnim avatarima; śubhāḥ—svepovoljne; līlāḥ—božanske zabave; vidadhataḥ—izvodeći; svairam—po Svojoj vrhovnoj neovisnoj volji; īśvarasya—Vrhovnog Suverena; ātma-māyayā—Svojom vlastitom duhovnom i božanskom moći.
+        <div class="verse-synonyms-body text-stone-700">
+          atha—sada; ākhyāhi—ispričaj; hareḥ—Gospodina Śrī Harija; dhīman—O mudri i pronicljivi mudrače; avatāra-kathāḥ—priče o transcendentalnim avatarima; śubhāḥ—svepovoljne; līlāḥ—božanske zabave; vidadhataḥ—izvodeći; svairam—po Svojoj vrhovnoj neovisnoj volji; īśvarasya—Vrhovnog Suverena; ātma-māyayā—Svojom vlastitom duhovnom i božanskom moći.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          Stoga, o mudri mudrače, ispričaj nam svepovoljne zabave transcendentalnih inkarnacija Gospodina Śrī Harija, kroz koje Vrhovni Gospodin izvodi Svoju božansku igru Svojom vlastitom duhovnom moći.
+        <p class="translation-body font-normal sm:font-medium">
+          Stoga, o mudri mudrače, ispričaj nam sveblagodatne zabave transcendentalnih inkarnacija Gospodina Śrī Harija, kroz koje Vrhovni Gospodin izvodi Svoju božansku igru Svojom vlastitom duhovnom moći.
         </p>
       </div>
 
@@ -1311,7 +1419,7 @@ līlā vidadhataḥ svairam
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1321,7 +1429,7 @@ līlā vidadhataḥ svairam
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 vayaṁ tu na vitṛpyāma
 uttama-śloka-vikrame
 yac-chṛṇvatāṁ rasa-jñānāṁ
@@ -1330,19 +1438,21 @@ svādu svādu pade pade (19)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        vayam—mi; tu—zaista; na vitṛpyāmaḥ—nikada se ne možemo zasititi; uttama-śloka-vikrame—slušajući herojske i čudesne zabave Gospodina hvaljene odabranim božanskim himnama; yat—koje; śṛṇvatām—za one koji neprestano slušaju; rasa-jñānām—koji cijene duhovni nektar; svādu svādu—sve slađe i slađe; pade pade—na svakom sljedećem koraku.
+        <div class="verse-synonyms-body text-stone-700">
+          vayam—mi; tu—zaista; na vitṛpyāmaḥ—nikada se ne možemo zasititi; uttama-śloka-vikrame—slušajući herojske i čudesne zabave Gospodina hvaljene odabranim božanskim himnama; yat—koje; śṛṇvatām—za one koji neprestano slušaju; rasa-jñānām—koji cijene duhovni nektar; svādu svādu—sve slađe i slađe; pade pade—na svakom sljedećem koraku.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Nikada se ne možemo zasititi slušajući uzvišene, čudesne zabave Gospodina, koji je proslavljen najvišim božanskim himnama. Za one koji posjeduju apetit za duhovnim nektarom, svaka riječ je sve slađa i svježija na svakom koraku!
         </p>
       </div>
@@ -1363,7 +1473,7 @@ svādu svādu pade pade (19)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1373,7 +1483,7 @@ svādu svādu pade pade (19)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kṛtavān atha karmāṇi
 saha rāmeṇa keśavaḥ
 ati-martyāni bhagavān
@@ -1382,19 +1492,21 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        kṛtavān—izvršio; atha—tada; karmāṇi—djela; saha rāmeṇa—zajedno s Gospodinom Balarāmom; keśavaḥ—Gospodin Keśava (Śrī Kṛṣṇa); ati-martyāni—nadilazeći sve smrtne sposobnosti; bhagavān—Vrhovni Gospodin; gūḍhaḥ—skrivajući Svoju božanstvenost; kapaṭa-mānuṣaḥ—prerušen u ljudski oblik.
+        <div class="verse-synonyms-body text-stone-700">
+          kṛtavān—izvršio; atha—tada; karmāṇi—djela; saha rāmeṇa—zajedno s Gospodinom Balarāmom; keśavaḥ—Gospodin Keśava (Śrī Kṛṣṇa); ati-martyāni—nadilazeći sve smrtne sposobnosti; bhagavān—Vrhovni Gospodin; gūḍhaḥ—skrivajući Svoju božanstvenost; kapaṭa-mānuṣaḥ—prerušen u ljudski oblik.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Skrivajući Svoju vrhovnu božanstvenost i krećući se među nama prerušen u ljudsko biće, Gospodin Keśava, praćen Gospodinom Balarāmom, izvodio je čudesna djela koja daleko nadilaze sve smrtne moći.
         </p>
       </div>
@@ -1415,7 +1527,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1425,7 +1537,7 @@ gūḍhaḥ kapaṭa-mānuṣaḥ (20)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 kalim āgatam ājñāya
 kṣetre 'smin vaiṣṇave vayam
 āsīnā dīrgha-satreṇa
@@ -1434,19 +1546,21 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        kalim—doba Kali; āgatam—stiglo; ājñāya—dobro znajući; kṣetre—u ovom svetom utočištu; asmin—u ovom; vaiṣṇave—svetom Gospodinu Viṣṇuu; vayam—mi; āsīnāḥ—sjedeći zajedno; dīrgha-satreṇa—u ovoj produženoj žrtvenoj ceremoniji; kathāyām—u raspravama o božanskim zabavama; sa-kṣaṇāḥ—blagoslovljeni slobodnim vremenom i zlatnom prilikom; hareḥ—Gospodina Śrī Harija.
+        <div class="verse-synonyms-body text-stone-700">
+          kalim—doba Kali; āgatam—stiglo; ājñāya—dobro znajući; kṣetre—u ovom svetom utočištu; asmin—u ovom; vaiṣṇave—svetom Gospodinu Viṣṇuu; vayam—mi; āsīnāḥ—sjedeći zajedno; dīrgha-satreṇa—u ovoj produženoj žrtvenoj ceremoniji; kathāyām—u raspravama o božanskim zabavama; sa-kṣaṇāḥ—blagoslovljeni slobodnim vremenom i zlatnom prilikom; hareḥ—Gospodina Śrī Harija.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Svjesni da je stiglo mračno doba Kali, okupili smo se ovdje u ovom svetom utočištu Gospodina Viṣṇua za ovaj produženi žrtveni obred, smatrajući se blagoslovljenima ovim dragocjenim vremenom da uronimo svoja srca u božanske slave Śrī Harija.
         </p>
       </div>
@@ -1467,7 +1581,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1477,7 +1591,7 @@ kathāyāṁ sa-kṣaṇā hareḥ (21)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 tvaṁ naḥ sandarśito dhātrā
 dustaraṁ nistitīrṣatām
 kaliṁ sattva-haraṁ puṁsāṁ
@@ -1486,19 +1600,21 @@ karṇa-dhāra ivārṇavam (22)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        tvam—ti; naḥ—nama; sandarśitaḥ—doveden u naš vidokrug; dhātrā—božanskom Providnošću; dustaram—najteže za prijeći; nistitīrṣatām—onima koji žele prevladati; kalim—doba Kali; sattva-haram—koje čovječanstvu oduzima dobrotu, vrlinu i duhovno svjetlo; puṁsām—čovječanstva; karṇa-dhāraḥ—stručni kormilar / kapetan; iva—poput; arṇavam—prostranog i opasnog oceana.
+        <div class="verse-synonyms-body text-stone-700">
+          tvam—ti; naḥ—nama; sandarśitaḥ—doveden u naš vidokrug; dhātrā—božanskom Providnošću; dustaram—najteže za prijeći; nistitīrṣatām—onima koji žele prevladati; kalim—doba Kali; sattva-haram—koje čovječanstvu oduzima dobrotu, vrlinu i duhovno svjetlo; puṁsām—čovječanstva; karṇa-dhāraḥ—stručni kormilar / kapetan; iva—poput; arṇavam—prostranog i opasnog oceana.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           Vjerujemo da te je Providnost dovela k nama poput stručnog kormilara da vodiš one od nas koji čeznu prijeći opasni, turbulentni ocean Kali-yuge, doba koje čovječanstvu oduzima dobrotu, vrlinu i duhovno svjetlo.
         </p>
       </div>
@@ -1519,7 +1635,7 @@ karṇa-dhāra ivārṇavam (22)
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1529,7 +1645,7 @@ karṇa-dhāra ivārṇavam (22)
 
       <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
       
-      <div class="verse-iast text-center text-base sm:text-base md:text-lg text-stone-700 italic whitespace-pre-line mb-4 font-serif leading-relaxed tracking-normal sm:tracking-wide">
+      <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 brūhi yogeśvare kṛṣṇe
 brahmaṇye dharma-varmaṇi
 svāṁ kāṣṭhām adhunāpete
@@ -1538,20 +1654,22 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           Značenja riječi:
         </span>
-        brūhi—reci nam; yoga-īśvare—kada Vrhovni Gospodar svih yoge; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—zaštitnik božanske mudrosti i pobožnosti; dharma-varmaṇi—božanski štit Dharme; svām kāṣṭhām—u Svoje vječno prebivalište; adhunā—sada; apete—otišavši; dharmaḥ—pravednost i Dharma; kam—čije; śaraṇam—utočište; gataḥ—je otišla.
+        <div class="verse-synonyms-body text-stone-700">
+          brūhi—reci nam; yoga-īśvare—kada Vrhovni Gospodar svih yoge; kṛṣṇe—Śrī Kṛṣṇa; brahmaṇye—zaštitnik božanske mudrosti i pobožnosti; dharma-varmaṇi—božanski štit Dharme; svām kāṣṭhām—u Svoje vječno prebivalište; adhunā—sada; apete—otišavši; dharmaḥ—pravednost i Dharma; kam—čije; śaraṇam—utočište; gataḥ—je otišla.
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           Prijevod:
         </span>
-        <p class="font-medium text-stone-800">
-          Molimo te, reci nam, o mudri: sada kada se Śrī Kṛṣṇa, Vrhovni Gospodar svih yoge i božanski štit Dharme, vratio u Svoje vječno prebivalište, u čije su utočište sada otišla načela Dharme?
+        <p class="translation-body font-normal sm:font-medium">
+          Molimo te, reci nam, o mudri: sada kada se Śrī Kṛṣṇa, Vrhovni Gospodar svih yoge i božanski štit Dharme, vratio u Svoje vječno prebivalište, u čije su utočište sada našla načela Dharme?
         </p>
       </div>
 
@@ -1576,11 +1694,10 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_hr.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>Sljedeće poglavlje</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>
@@ -1591,7 +1708,7 @@ dharmaḥ kaṁ śaraṇaṁ gataḥ (23)
         ॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे प्रथमोऽध्यायः ॥
       </p>
       <p class="italic">
-        Tako završava Prvo poglavlje Prvog Canta slavne Śrīmad Bhāgavata Mahāpurāṇe, pod naslovom „Pitanja mudraca“.
+        Tako završava Prvo poglavlje Prvog Kanta slavne Śrīmad Bhāgavata Mahāpurāṇe, pod naslovom „Pitanja mudraca“.
       </p>
     </div>
   </footer>

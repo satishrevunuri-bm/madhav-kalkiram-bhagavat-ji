@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
       background-color: #fdfbf7;
       color: #292524;
       scroll-behavior: smooth;
     }
     .font-sanskrit {
-      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif', serif;
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
     }
     .font-title {
       font-family: 'Cinzel', serif;
@@ -32,6 +32,58 @@
         #16a34a 60%, #16a34a 80%,
         #0284c7 80%, #0284c7 100%
       );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
     }
     /* Hide scrollbar on verse quick-jump pill bar */
     .sticky-pills::-webkit-scrollbar {
@@ -121,34 +173,57 @@
 
   <!-- Header Section -->
   <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
-    <!-- Badges -->
-    <div class="flex items-center justify-center gap-2 mb-3 flex-wrap">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-100/80 text-amber-900 border border-amber-200">
-        🕉️ पहला सर्ग · सृष्टि (अधिकार-लीला)
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <div class="mb-6 flex flex-col items-center w-full">
+      <!-- Sacred Hero Artwork (Full width matching Chapter Overview, with golden border & dark frame) -->
+      <div class="mb-5 max-w-3xl w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-300/80 bg-stone-950">
+        <img src="srimad_bhagavatam_cover_page.jpg" 
+             alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa" 
+             class="w-full h-auto object-cover transform hover:scale-101 transition duration-500" 
+             loading="eager" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-amber-950 font-title tracking-wide mb-1">
+        श्रीमद्भागवत महापुराण
+      </h2>
+      
+      <div class="text-xs sm:text-sm font-semibold text-amber-800/80 tracking-wider font-title mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </div>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ पहला सर्ग · सृष्टि
       </span>
-      <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-stone-700 border border-stone-200">
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
         अध्याय 1 · 23 श्लोक
       </span>
     </div>
 
-    <!-- Main Headings -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-amber-950 font-title tracking-wide mb-1">
-      अध्याय 1: ऋषियें दे सवाल
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      ऋषियें दे सवाल
     </h1>
-    <p class="font-sanskrit text-lg sm:text-xl text-amber-800/90 font-medium mb-4">
-      अथ प्रथमोऽध्यायः - शौनकादीनां प्रश्नः
-    </p>
 
     <!-- Chapter Overview Box -->
     <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
-      <div class="flex items-center gap-2 text-xs font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
         </svg>
         <span>अध्याय दा सार</span>
       </div>
-      <p class="text-stone-700 text-sm sm:text-base leading-relaxed">
-        पवित्र ते दिव्य नैमिषारण्य दे जंगलै च, कुलपति शौनक दी अगुवाई च पूजनीय ऋषियें ने सार्वभौमिक कल्याण लेई इक हजार साल दा यज्ञ कीता। पूजनीय श्रीला सूत गोस्वामी दा गहरे सम्मान कन्नै स्वागत करदे होई, उने मानवता दे अंतिम भाग्य, सारे प्रकट शास्त्रें दे सार, श्री कृष्ण दे दिव्य अवतार दे सर्वोच्च उद्देश्य, ते भगवान दे अपने सर्वोच्च धाम च वापस औने पर धर्म दे शाश्वत आश्रय दे बारे च छह मौलिक दार्शनिक सवाल पुच्छे।
+      <p class="overview-text">
+        पवित्र ते दिव्य नैमिषारण्य दे पवित्र वन च, कुलपति शौनक दी अगुवाई च पूजनीय ऋषियें ने सार्वभौमिक कल्याण लेई इक हजार साल दा यज्ञ कीता। पूजनीय श्रीला सूत गोस्वामी दा गहरे सम्मान कन्नै स्वागत करदे होई, उने मानवता दे अंतिम भाग्य, सारे प्रकट शास्त्रें दे सार, श्री कृष्ण दे दिव्य अवतार दे सर्वोच्च उद्देश्य, ते भगवान दे अपने सर्वोच्च धाम च वापस औने पर धर्म दे शाश्वत आश्रय दे बारे च छह मौलिक दार्शनिक सवाल पुच्छे।
       </p>
     </div>
   </header>
@@ -365,7 +440,8 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+ॐ नमो भगवते वासुदेवाय ॥
 जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्
 तेने ब्रह्म हृदा य आदिकवये मुह्यन्ति यत् सूरयः ।
 तेजोवारिमृदां यथा विनिमयो यत्र त्रिसर्गोऽमृषा
@@ -379,19 +455,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        ॐ—हे परम निरपेक्ष; नमः—श्रद्धापूर्ण प्रणाम ते नम्र समर्पण; भगवते—भगवान् जो सारे प्रेमपूर्ण परमेश्वर हन, उनेंगी; वासुदेवाय—श्री वासुदेव (श्री कृष्ण, सारे सृष्टिए दी अंतर आत्मा) उनेंगी; जन्मादि—उत्पत्ति, पालन ते संहार; अस्य—इस ब्रह्मांड दा; यतः—जिस थमां; अन्वयात्—सीधे तौर पर (चेतन स्रोत दे रूप च); इतरतः—अप्रत्यक्ष रूप कन्नै (ब्रह्मांडीय सिद्धांतां दे माध्यम कन्नै); च—ते; अर्थेषु—सारे प्रकट यथार्थ च; अभिज्ञः—हमेशा सर्वज्ञ ते जानकार; स्वराट्—पूरी तरह कन्नै स्वयंप्रकाशित ते स्वतंत्र; तेने—प्रकट कीता; ब्रह्म—पवित्र वैदिक ज्ञान; हृदा—दिल दे माध्यम कन्नै; यः—जो; आदिकवये—ब्रह्मा गी; मुह्यन्ति—भ्रमित होई जंदे न; यत्—जिसदे बारे च; सूरयः—महान ऋषि ते स्वर्गीय प्राणी; तेजः-वारि-मृदाम्—अग्नि (प्रकाश), पानी ते धरती दा; यथा—जिस तरैं; विनिमयः—आपसी अधिरोपण ते भ्रम (जिस तरैं रेगिस्तान दी रेत पर मृगतृष्णा, जां पानी समझी जाने आह्ली चमकीली फर्श); यत्र—जिसदे च; त्रिसर्गः—भौतिक गुणां दी त्रैगुणी ब्रह्मांडीय रचना; अमृषा—असली लगदी ऐ, पर क्षणभंगुर ऐ; धाम्ना—उसदे दिव्य धाम ते दिव्य महिमा कन्नै; स्वेन—उसदे अपने; सदा—हमेशा; निरस्त-कुहकम्—हमेशा सारे भ्रम गी दूर करने आह्ले; सत्यं परम्—परम सत्य (साक्षात परमब्रह्म); धीमहि—अस्सैं ध्यान करदे आं।
+        <div class="verse-synonyms-body text-stone-700">
+          ॐ—हे परम निरपेक्ष; नमः—श्रद्धापूर्ण प्रणाम ते नम्र समर्पण; भगवते—भगवान् जो सारे प्रेमपूर्ण परमेश्वर हन, उनेंगी; वासुदेवाय—श्री वासुदेव (श्री कृष्ण, सारे सृष्टिए दी अंतर आत्मा) उनेंगी; जन्मादि—उत्पत्ति, पालन ते संहार; अस्य—इस ब्रह्मांड दा; यतः—जिस थमां; अन्वयात्—सीधे तौर पर (चेतन स्रोत दे रूप च); इतरतः—अप्रत्यक्ष रूप कन्नै (ब्रह्मांडीय सिद्धांतां दे माध्यम कन्नै); च—ते; अर्थेषु—सारे प्रकट यथार्थ च; अभिज्ञः—हमेशा सर्वज्ञ ते जानकार; स्वराट्—पूरी तरह कन्नै स्वयंप्रकाशित ते स्वतंत्र; तेने—प्रकट कीता; ब्रह्म—पवित्र वैदिक ज्ञान; हृदा—दिल दे माध्यम कन्नै; यः—जो; आदिकवये—ब्रह्मा गी; मुह्यन्ति—भ्रमित होई जंदे न; यत्—जिसदे बारे च; सूरयः—महान ऋषि ते स्वर्गीय प्राणी; तेजः-वारि-मृदाम्—अग्नि (प्रकाश), पानी ते धरती दा; यथा—जिस तरैं; विनिमयः—आपसी अधिरोपण ते भ्रम (जिस तरैं रेगिस्तान दी रेत पर मृगतृष्णा, जां पानी समझी जाने आह्ली चमकीली फर्श); यत्र—जिसदे च; त्रिसर्गः—भौतिक गुणां दी त्रैगुणी ब्रह्मांडीय रचना; अमृषा—असली लगदी ऐ, पर क्षणभंगुर ऐ; धाम्ना—उसदे दिव्य धाम ते दिव्य महिमा कन्नै; स्वेन—उसदे अपने; सदा—हमेशा; निरस्त-कुहकम्—हमेशा सारे भ्रम गी दूर करने आह्ले; सत्यं परम्—परम सत्य (साक्षात परमब्रह्म); धीमहि—अस्सैं ध्यान करदे आं।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ॐ। गहरी श्रद्धा ते भक्ति कन्नै, अस्सैं भगवान श्री वासुदेव गी अपने नम्र प्रणाम अर्पित करदे आं। अस्सैं उस परम, दिव्य सत्य पर ध्यान करदे आं—जो इस प्रकट ब्रह्मांड दी उत्पत्ति, पालन ते संहार दा मूल स्रोत ऐ। ओह् सीधे ते अप्रत्यक्ष रूप कन्नै हर उस चीज़ गी जानदे न जो मौजूद ऐ, हमेशा स्वयंप्रकाशित ते पूरी तरह कन्नै स्वतंत्र न। एह् ओह् न जिन्हां ने दिल दे माध्यम कन्नै ब्रह्मा गी पवित्र वैदिक ज्ञान प्रकट कीता—इक रहस्य जेह्ड़ा बुद्धिमान ऋषि ते स्वर्गीय प्राणियां गी बी भ्रमित करदा ऐ। जिस तरैं प्रकाश, पानी ते धरती आपसी भ्रम पैदा करदे न—जिन्नां च रेगिस्तान दी रेत पर पानी दी मृगतृष्णा, जां पानी समझी जाने आह्ली चमकीली फर्श शामल ऐ—उसी तरैं एह् त्रैगुणी भौतिक रचना बी सिर्फ उसदी दिव्य उपस्थिति ते यथार्थ कन्नै ही असली लगदी ऐ। अपने स्वयंप्रकाशित दिव्य धाम च हमेशा स्थापित, सारे ब्रह्मांडीय भ्रम गी हमेशा दूर करने आह्ले—उस परम सत्य (साक्षात परमब्रह्म) पर, अस्सैं ध्यान करदे आं।
         </p>
       </div>
@@ -412,7 +490,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां
 वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।
 श्रीमद्भागवते महामुनिकृते किं वा परैरीश्वरः
@@ -426,19 +504,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        धर्मः—शुद्ध आध्यात्मिक धर्म; प्रोज्झित—पूरी तरह कन्नै त्याग दित्ता गेआ ते परे सुट्ट दित्ता गेआ; कैतवः—छल, सांसारिक महत्वाकांक्षा, जां मोक्ष दी इच्छा कन्नै प्रेरित; अत्र—इत्थै (इस शास्त्र च); परमः—सर्वोच्च ते शुद्ध; निर्मत्सराणाम्—उनें दा जो पूरी तरह कन्नै ईर्ष्या थमां मुक्त न; सताम्—महान, शुद्ध-हृदय आत्मां दा; वेद्यम्—समझने योग्य ते जानने योग्य; वास्तवम्—असली ते शाश्वत; अत्र—इत्थै; वस्तु—परम पदार्थ; शिवदम्—परम शुभता ते कृपा प्रदान करन आह्ले; तापत्रयोन्मूलनम्—अस्तित्व दे त्रैगुणी दुखें गी जड़ थमां उखाड़ना; श्रीमद्भागवते—महान श्रीमद्भागवत महापुराण च; महामुनिकृते—पूजनीय महर्षि वेदव्यास द्वारा संकलित; किं वा—केह्ड़ी लोड़ ऐ; परैः—होरां शास्त्रें कन्नै; ईश्वरः—परमेश्वर; सद्यः—तुरंत; हृदि—दिल दे अंदर; अवरुध्यते—प्यार कन्नै बद्ध ते महसूस होंदा ऐ; अत्र—इत्थै; कृतिभिः—धार्मिक ते भक्त आत्मां द्वारा; शुश्रूषुभिः—उनें द्वारा जो श्रद्धा कन्नै सुन्नने लेई उत्सुक न; तत्क्षणात्—उसी पल।
+        <div class="verse-synonyms-body text-stone-700">
+          धर्मः—शुद्ध आध्यात्मिक धर्म; प्रोज्झित—पूरी तरह कन्नै त्याग दित्ता गेआ ते परे सुट्ट दित्ता गेआ; कैतवः—छल, सांसारिक महत्वाकांक्षा, जां मोक्ष दी इच्छा कन्नै प्रेरित; अत्र—इत्थै (इस शास्त्र च); परमः—सर्वोच्च ते शुद्ध; निर्मत्सराणाम्—उनें दा जो पूरी तरह कन्नै ईर्ष्या थमां मुक्त न; सताम्—महान, शुद्ध-हृदय आत्मां दा; वेद्यम्—समझने योग्य ते जानने योग्य; वास्तवम्—असली ते शाश्वत; अत्र—इत्थै; वस्तु—परम पदार्थ; शिवदम्—परम शुभता ते कृपा प्रदान करन आह्ले; तापत्रयोन्मूलनम्—अस्तित्व दे त्रैगुणी दुखें गी जड़ थमां उखाड़ना; श्रीमद्भागवते—महान श्रीमद्भागवत महापुराण च; महामुनिकृते—पूजनीय महर्षि वेदव्यास द्वारा संकलित; किं वा—केह्ड़ी लोड़ ऐ; परैः—होरां शास्त्रें कन्नै; ईश्वरः—परमेश्वर; सद्यः—तुरंत; हृदि—दिल दे अंदर; अवरुध्यते—प्यार कन्नै बद्ध ते महसूस होंदा ऐ; अत्र—इत्थै; कृतिभिः—धार्मिक ते भक्त आत्मां द्वारा; शुश्रूषुभिः—उनें द्वारा जो श्रद्धा कन्नै सुन्नने लेई उत्सुक न; तत्क्षणात्—उसी पल।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           सारे स्वार्थी, कपटी ते फल-प्राप्ति दी इच्छा आह्ले मकसदें गी पूरी तरह कन्नै त्यागदे होई, एह् महान श्रीमद्-भागवत सर्वोच्च, बेदाग आध्यात्मिक धर्म दा ऐलान करदा ऐ। एह् शाश्वत सत्य शुद्ध-हृदय, संत आत्मां लेई ऐ जो ईर्ष्या थमां पूरी तरह कन्नै मुक्त न। इत्थै परम वास्तविकता प्रकट कीती गेदी ऐ जेह्ड़ी परम शुभता प्रदान करदी ऐ ते भौतिक अस्तित्व दे त्रैगुणी दुखें गी स्थायी तौर पर जड़ थमां उखाड़दी ऐ। पूजनीय महर्षि वेदव्यास द्वारा अपनी आध्यात्मिक अनुभूति दे शिखर पर संकलित, होर कुसै शास्त्र दी केह् लोड़ ऐ? जिस पल इक सच्चा आत्मा इस दिव्य संदेश गी प्रेमपूर्ण श्रद्धा कन्नै सुणदा ऐ, परमेश्वर दिल दे अंदर प्यार कन्नै बद्ध ते महसूस होई जंदे न।
         </p>
       </div>
@@ -459,7 +539,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम् ।
 पिबत भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः ॥ 3 ॥
       </div>
@@ -471,19 +551,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        निगम-कल्प-तरोः—सारे वैदिक ज्ञान दे इच्छा-वृक्ष दा; गलितं फलम्—पूरी तरह कन्नै पक्केआ, मीठा फल; शुक-मुखात्—मुक्त ऋषि श्री शुकदेव दे पवित्र होंठें थमां; अमृत-द्रव-संयुतम्—अमरता ते दिव्य प्रेम दे अमृतमय द्रव कन्नै संतृप्त; पिबता—गहराई कन्नै पीओ ते आनंद लैओ; भागवतम्—भागवत दा अमृत; रसम्—आध्यात्मिक भावना दा सार; आलयम्—मुक्ति तगर, जां लगातार; मुहुः—बार-बार; अहो—ओ!; रसिकाः—दिव्य अमृत दे पारखी; भुवि—इस धरती पर; भावुकाः—विचारशील ते भक्त आत्मां।
+        <div class="verse-synonyms-body text-stone-700">
+          निगम-कल्प-तरोः—सारे वैदिक ज्ञान दे इच्छा-वृक्ष दा; गलितं फलम्—पूरी तरह कन्नै पक्केआ, मीठा फल; शुक-मुखात्—मुक्त ऋषि श्री शुकदेव दे पवित्र होंठें थमां; अमृत-द्रव-संयुतम्—अमरता ते दिव्य प्रेम दे अमृतमय द्रव कन्नै संतृप्त; पिबता—गहराई कन्नै पीओ ते आनंद लैओ; भागवतम्—भागवत दा अमृत; रसम्—आध्यात्मिक भावना दा सार; आलयम्—मुक्ति तगर, जां लगातार; मुहुः—बार-बार; अहो—ओ!; रसिकाः—दिव्य अमृत दे पारखी; भुवि—इस धरती पर; भावुकाः—विचारशील ते भक्त आत्मां।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ओ दिव्य अमृत दे पारखीओ, ओ धरती पर विचारशील ते भक्त आत्माओ, श्रीमद्-भागवत दे मीठे अमृत दा गहराई कन्नै ते लगातार पान करो! एह् वेदें दे इच्छा-पूरक वृक्ष थमां गिरेआ पूरी तरह कन्नै पक्केआ फल ऐ। पूजनीय ऋषि श्री शुकदेव दे पवित्र होंठें थमां निकलदे होई, एह् होर बी बड्डे दिव्य माधुर्य कन्नै भरि गेआ ऐ, भगवान् लेई शुद्ध प्रेम दे अमर अमृत कन्नै छलकदा ऐ।
         </p>
       </div>
@@ -504,7 +586,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 नैमिषेऽनिमिषक्षेत्रे ऋषयः शौनकादयः ।
 सत्रं स्वर्गाय लोकाय सहस्रसममासत ॥ 4 ॥
       </div>
@@ -516,20 +598,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        नैमिषे—नैमिषारण्य दे पवित्र जंगल च; अनिमिष-क्षेत्रे—उस पवित्र क्षेत्र च जो हमेशा जागदे रहने आह्ले भगवान् विष्णु गी प्यारा ऐ; ऋषयः—पूजनीय ऋषि; शौनकादयः—कुलपति शौनक दी अगुवाई च; सत्रम्—इक महान यज्ञ; स्वर्गाय लोकाय—सारे लोकें दे आध्यात्मिक कल्याण ते उत्थान लेई; सहस्र-समम्—इक हजार साल तगर चलने आह्ले; आसत—शुरू कीता ते कीता।
+        <div class="verse-synonyms-body text-stone-700">
+          नैमिषे—नैमिषारण्य दे पवित्र जंगल च; अनिमिष-क्षेत्रे—उस पवित्र क्षेत्र च जो हमेशा जागदे रहने आह्ले भगवान् विष्णु गी प्यारा ऐ; ऋषयः—पूजनीय ऋषि; शौनकादयः—कुलपति शौनक दी अगुवाई च; सत्रम्—इक महान यज्ञ; स्वर्गाय लोकाय—सारे लोकें दे आध्यात्मिक कल्याण ते उत्थान लेई; सहस्र-समम्—इक हजार साल तगर चलने आह्ले; आसत—शुरू कीता ते कीता।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
-          इक बारी, नैमिषारण्य दे पवित्र जंगल च—इक पवित्र क्षेत्र जेह्ड़ा हमेशा जागदे रहने आह्ले भगवान् विष्णु गी प्यारा ऐ—कुलपति शौनक दी अगुवाई च महान ऋषि सारे लोकें दे आध्यात्मिक कल्याण ते उत्थान लेई इक हजार साल तगर चलने आह्ले इक महान यज्ञ करन लेई इकट्ठे होई गे।
+        <p class="translation-body font-normal sm:font-medium">
+          इक बारी, नैमिषारण्य दे पवित्र वन च—इक पवित्र क्षेत्र जेह्ड़ा हमेशा जागदे रहने आह्ले भगवान् विष्णु गी प्यारा ऐ—कुलपति शौनक दी अगुवाई च महान ऋषि सारे लोकें दे आध्यात्मिक कल्याण ते उत्थान लेई इक हजार साल तगर चलने आह्ले इक महान यज्ञ करन लेई इकट्ठे होई गे।
         </p>
       </div>
 
@@ -549,7 +633,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त एकदा तु मुनयः प्रातर्हुतहुताग्नयः ।
 सत्कृतं सूतमासीनं पप्रच्छुरिदमादरात् ॥ 5 ॥
       </div>
@@ -561,19 +645,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        ते—ओह् (ऋषि); एकदा—इक सवेरे; तु—फेर; मुनयः—ऋषि; प्रातः—सवेरे; हुत-हुत-अग्नयः—पवित्र यज्ञ दी अग्ग च अपनी भेंट श्रद्धा कन्नै पूरी करदे होई; सत्कृतम्—गर्मजोशी कन्नै ते श्रद्धा कन्नै सम्मानित; सूतम्—श्रीला सूत गोस्वामी; आसीनम्—सम्मान दी इक उची सीट पर आराम कन्नै बैठे होई; पप्रच्छुः—पुच्छेआ; इदम्—एह्; आदरात्—गहरे सम्मान ते विनम्रता कन्नै।
+        <div class="verse-synonyms-body text-stone-700">
+          ते—ओह् (ऋषि); एकदा—इक सवेरे; तु—फेर; मुनयः—ऋषि; प्रातः—सवेरे; हुत-हुत-अग्नयः—पवित्र यज्ञ दी अग्ग च अपनी भेंट श्रद्धा कन्नै पूरी करदे होई; सत्कृतम्—गर्मजोशी कन्नै ते श्रद्धा कन्नै सम्मानित; सूतम्—श्रीला सूत गोस्वामी; आसीनम्—सम्मान दी इक उची सीट पर आराम कन्नै बैठे होई; पप्रच्छुः—पुच्छेआ; इदम्—एह्; आदरात्—गहरे सम्मान ते विनम्रता कन्नै।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           इक सवेरे, पवित्र यज्ञ दी अग्ग च अपनी भेंट श्रद्धा कन्नै पूरी करदे होई, ऋषियें ने विद्वान श्रीला सूत गोस्वामी गी सम्मान दी इक उची सीट अर्पित कीती ते, विनम्रता ते सम्मान कन्नै भरे दिल कन्नै, उने गी गहरे श्रद्धा कन्नै संबोधित कीता।
         </p>
       </div>
@@ -594,7 +680,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ऋषय ऊचुः
 त्वया खलु पुराणानि सेतिहासानि चानघ ।
 आख्यातान्यप्यधीतानि धर्मशास्त्राणि यान्युत ॥ 6 ॥
@@ -607,19 +693,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        ऋषयः ऊचुः—पूजनीय ऋषियें ने आखेआ; त्वया—तुसें द्वारा; खलु—वास्तव च; पुराणानि—सारे प्राचीन पवित्र पुराण; स-इतिहासानि—दिव्य महाकाव्यें ते इतिहासें कन्नै; च—ते; अनघ—ओह पापरहित ते शुद्ध; आख्यातानि—वफादारी कन्नै व्याख्या कीती गेदी; अपि—बी; अधीतानि—अध्ययन कीता ते लगन कन्नै जीया; धर्म-शास्त्राणि—धार्मिक आचरण दे शाश्वत नियम; यानि—जो; उत—होरां बी।
+        <div class="verse-synonyms-body text-stone-700">
+          ऋषयः ऊचुः—पूजनीय ऋषियें ने आखेआ; त्वया—तुसें द्वारा; खलु—वास्तव च; पुराणानि—सारे प्राचीन पवित्र पुराण; स-इतिहासानि—दिव्य महाकाव्यें ते इतिहासें कन्नै; च—ते; अनघ—ओह पापरहित ते शुद्ध; आख्यातानि—वफादारी कन्नै व्याख्या कीती गेदी; अपि—बी; अधीतानि—अध्ययन कीता ते लगन कन्नै जीया; धर्म-शास्त्राणि—धार्मिक आचरण दे शाश्वत नियम; यानि—जो; उत—होरां बी।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ऋषियें ने आखेआ: ओह पापरहित ते पूजनीय सूत, तुसें सारे पवित्र पुराणें, प्राचीन महाकाव्यें ते धर्म दे शाश्वत नियमें दा वफादारी कन्नै अध्ययन कीता ऐ, उने गी जीया ऐ ते उने दी व्याख्या कीती ऐ।
         </p>
       </div>
@@ -640,7 +728,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यानि वेदविदां श्रेष्ठो भगवान् बादरायणः ।
 अन्ये च मुनयः सूत परावरविदो विदुः ॥ 7 ॥
       </div>
@@ -652,19 +740,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        यानि—जो; वेद-विदाम्—पवित्र वैदिक ज्ञान च निपुण उनें दा; श्रेष्ठः—सर्वोच्च; भगवान्—पूजनीय; बादरायणः—महर्षि वेदव्यास; अन्ये—होरे; च—ते; मुनयः—प्रबुद्ध ऋषि; सूत—ओह सूत; परावर-विदः—जो दृश्यमान संसार ते सर्वोच्च आध्यात्मिक वास्तविकता दुन्नें गी समझदे न; विदुः—समझदे न।
+        <div class="verse-synonyms-body text-stone-700">
+          यानि—जो; वेद-विदाम्—पवित्र वैदिक ज्ञान च निपुण उनें दा; श्रेष्ठः—सर्वोच्च; भगवान्—पूजनीय; बादरायणः—महर्षि वेदव्यास; अन्ये—होरे; च—ते; मुनयः—प्रबुद्ध ऋषि; सूत—ओह सूत; परावर-विदः—जो दृश्यमान संसार ते सर्वोच्च आध्यात्मिक वास्तविकता दुन्नें गी समझदे न; विदुः—समझदे न।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           तुस उनें सारे ज्ञान कन्नै पूरी तरह कन्नै परिचित ओ जेह्ड़ा वैदिक द्रष्टां च सर्वोच्च, पूजनीय महर्षि बादरायण व्यास, ते होर प्रबुद्ध ऋषि जानदे न जो दृश्यमान संसार ते सर्वोच्च आध्यात्मिक वास्तविकता दुन्नें गी जानदे न।
         </p>
       </div>
@@ -685,7 +775,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वेत्थ त्वं सौम्य तत् सर्वं तत्त्वतस्तदनुग्रहात् ।
 ब्रूयुः स्निग्धस्य शिष्यस्य गुरवो गुह्यमप्युत ॥ 8 ॥
       </div>
@@ -697,19 +787,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        वेत्थ—तुस जानदे ओ; त्वम्—तुस; सौम्य—ओह सौम्य ते कृपालु ऋषि; तत् सर्वम्—ओह् सारे गहरे सत्य; तत्त्वतः—वास्तव च, अपने अंदरूनी सार च; तदनुग्रहात्—अपने गुरुं दी कृपा ते आशीर्वाद कन्नै; ब्रूयुः—ओह् स्वाभाविक तौर पर प्रदान करदे न; स्निग्धस्य—इक स्नेही, सच्चे ते शुद्ध-हृदय; शिष्यस्य—शिष्य गी; गुरवः—प्रेमी आध्यात्मिक गुरु; गुह्यम्—गोपनीय ते गुप्त अनुभूतियां; अपि—बी; उत—वास्तव च।
+        <div class="verse-synonyms-body text-stone-700">
+          वेत्थ—तुस जानदे ओ; त्वम्—तुस; सौम्य—ओह सौम्य ते कृपालु ऋषि; तत् सर्वम्—ओह् सारे गहरे सत्य; तत्त्वतः—वास्तव च, अपने अंदरूनी सार च; तदनुग्रहात्—अपने गुरुं दी कृपा ते आशीर्वाद कन्नै; ब्रूयुः—ओह् स्वाभाविक तौर पर प्रदान करदे न; स्निग्धस्य—इक स्नेही, सच्चे ते शुद्ध-हृदय; शिष्यस्य—शिष्य गी; गुरवः—प्रेमी आध्यात्मिक गुरु; गुह्यम्—गोपनीय ते गुप्त अनुभूतियां; अपि—बी; उत—वास्तव च।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ओह सौम्य ते कृपालु ऋषि, तुस अपने गुरुं दे आशीर्वाद कन्नै इनें सारे गहरे सत्यें दे अंदरूनी सार गी वास्तव च जानदे ओ। क्यूंकि प्रेमी आध्यात्मिक गुरु स्वाभाविक तौर पर अपने सबतूं गुप्त ते गोपनीय अनुभूतियां गी बी इक समर्पित ते शुद्ध-हृदय शिष्य गी प्रकट करदे न।
         </p>
       </div>
@@ -730,7 +822,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तत्र तत्राञ्जसायुष्मन् भवता यद्विनिश्चितम् ।
 पुंसामेकान्ततः श्रेयस्तन्नः शंसितुमर्हसि ॥ 9 ॥
       </div>
@@ -742,19 +834,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        तत्र तत्र—उनें हर पवित्र शास्त्रें च; अञ्जसा—स्पष्ट ते निर्णायक तौर पर; आयुष्मन्—ओह लंबी उम्र कन्नै धन्य; भवता—तुसें द्वारा; यत्—जो; विनिश्चितम्—निश्चितता कन्नै निर्धारित कीता गेआ; पुंसाम्—सारे मनुक्खता लेई; एकान्ततः—निरपेक्ष, बिना शर्त; श्रेयः—परम आध्यात्मिक भलाई; तत्—ओह्; नः—अस्सां गी; शंसितुम अर्हसि—तुस कृपा कन्नै प्रकट करो।
+        <div class="verse-synonyms-body text-stone-700">
+          तत्र तत्र—उनें हर पवित्र शास्त्रें च; अञ्जसा—स्पष्ट ते निर्णायक तौर पर; आयुष्मन्—ओह लंबी उम्र कन्नै धन्य; भवता—तुसें द्वारा; यत्—जो; विनिश्चितम्—निश्चितता कन्नै निर्धारित कीता गेआ; पुंसाम्—सारे मनुक्खता लेई; एकान्ततः—निरपेक्ष, बिना शर्त; श्रेयः—परम आध्यात्मिक भलाई; तत्—ओह्; नः—अस्सां गी; शंसितुम अर्हसि—तुस कृपा कन्नै प्रकट करो।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           इसलेई, ओह लंबी उम्र कन्नै धन्य पूजनीय, असीं ईमानदारी कन्नै प्रार्थना करदे आं जे तुस अस्सां गी स्पष्ट रूप कन्नै ओह् प्रकट करो जेह्ड़ा तुसें निश्चितता कन्नै मनुक्खता दी आत्मा लेई परम, बिना शर्त भलाई (श्रेयस) निर्धारित कीता ऐ।
         </p>
       </div>
@@ -775,7 +869,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 प्रायेणाल्पायुषः सभ्य कलावस्मिन् युगे जनाः ।
 मन्दाः सुमन्दमतयो मन्दभाग्या ह्युपद्रुताः ॥ 10 ॥
       </div>
@@ -787,19 +881,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        प्रायेण—ज्यादातर; अल्पायुषः—घट्ट उम्र दे; सभ्य—ओह महान ऋषि; कलौ—इस कलयुग च; अस्मिन्—इस; युगे—युग च; जनाः—लोक; मन्दाः—आध्यात्मिक जीवन दे प्रति सुस्त ते निरुत्साहित; सुमन्द-मतयः—बुद्धि च गुमराह ते भ्रमित; मन्द-भाग्याः—आध्यात्मिक तौर पर दुर्भाग्यशाली; हि—निश्चित रूप कन्नै; उपद्रुताः—चिंतां ते परेशानियें कन्नै लगातार पीड़ित।
+        <div class="verse-synonyms-body text-stone-700">
+          प्रायेण—ज्यादातर; अल्पायुषः—घट्ट उम्र दे; सभ्य—ओह महान ऋषि; कलौ—इस कलयुग च; अस्मिन्—इस; युगे—युग च; जनाः—लोक; मन्दाः—आध्यात्मिक जीवन दे प्रति सुस्त ते निरुत्साहित; सुमन्द-मतयः—बुद्धि च गुमराह ते भ्रमित; मन्द-भाग्याः—आध्यात्मिक तौर पर दुर्भाग्यशाली; हि—निश्चित रूप कन्नै; उपद्रुताः—चिंतां ते परेशानियें कन्नै लगातार पीड़ित।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           ओह महान ऋषि, इस वर्तमान कलयुग च, मनुक्खें गी सिर्फ इक घट्ट उम्र मिली ऐ। लोक स्वाभाविक तौर पर बेचैन न, आध्यात्मिक जीवन दे प्रति सुस्त न, आसानी कन्नै गुमराह होई जंदे न, दुर्भाग्यशाली न, ते चिंतां ते परेशानियें कन्नै लगातार पीड़ित न।
         </p>
       </div>
@@ -820,7 +916,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 भूरीणि भूरिकर्माणि श्रोतव्यानि विभागशः ।
 अतः साधोऽत्र यत्सारं समुद्धृत्य मनीषया ।
 ब्रूहि भद्राय भूतानां येनात्मा सम्प्रसीदति ॥ 11 ॥
@@ -833,19 +929,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        भूरीणि—अनगिनत; भूरि-कर्माणि—अनेक कर्तव्यें दा निर्धारण करदे होई; श्रोतव्यानि—अध्ययन कीते जाने ते सुणे जाने आह्ले; विभागशः—व्यवस्थित विभाजन द्वारा; अतः—इसलेई; साधो—ओह गुणी ते संत ऋषि; अत्र—इनें शिक्षां च; यत्—जो; सारम्—शुद्ध सार; समुद्धृत्य—कड्ढदे होई; मनीषया—अपनी प्रबुद्ध बुद्धि कन्नै; ब्रूहि—कृपा कन्नै बोलो; भद्राय—शुभ कल्याण लेई; भूतानाम्—सारे जीवें दा; येन—जिस कन्नै; आत्मा—आत्मा; सम्प्रसीदति—पूरी तरह कन्नै शांत, आनंदित ते संतुष्ट होई जंदी ऐ।
+        <div class="verse-synonyms-body text-stone-700">
+          भूरीणि—अनगिनत; भूरि-कर्माणि—अनेक कर्तव्यें दा निर्धारण करदे होई; श्रोतव्यानि—अध्ययन कीते जाने ते सुणे जाने आह्ले; विभागशः—व्यवस्थित विभाजन द्वारा; अतः—इसलेई; साधो—ओह गुणी ते संत ऋषि; अत्र—इनें शिक्षां च; यत्—जो; सारम्—शुद्ध सार; समुद्धृत्य—कड्ढदे होई; मनीषया—अपनी प्रबुद्ध बुद्धि कन्नै; ब्रूहि—कृपा कन्नै बोलो; भद्राय—शुभ कल्याण लेई; भूतानाम्—सारे जीवें दा; येन—जिस कन्नै; आत्मा—आत्मा; सम्प्रसीदति—पूरी तरह कन्नै शांत, आनंदित ते संतुष्ट होई जंदी ऐ।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           शास्त्र बड्डे न ते अनेक कर्तव्यें दा निर्धारण करदे न जेह्ड़े समझने ते अभ्यास करने च मुश्किल न। इसलेई, ओह गुणी आत्मा, कृपा कन्नै अपनी प्रबुद्ध बुद्धि कन्नै सारे जीवें दे शुभ कल्याण लेई सारे शिक्षां दा सार कड्ढो, तां जे आत्मा गी पूरी शांति ते संतुष्टि मिल सकै।
         </p>
       </div>
@@ -866,7 +964,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 सूत जानासि भद्रं ते भगवान् सात्वतां पतिः ।
 देवक्यां वसुदेवस्य जातो यस्य चिकीर्षया ॥ 12 ॥
       </div>
@@ -878,19 +976,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        सूत—हे सूत; जानासि—तुस जानदे ओ; भद्रं ते—तुसेंगी सारे शुभ आशीर्वाद मिलन; भगवान—परमेश्वर; सात्वतां पतिः—भक्तें दे स्वामी ते रक्षक; देवक्यां—माता देवकी दे गर्भ च; वसुदेवस्य—वासुदेव कोला; जातः—प्रकट होए; यस्य—जिंदे; चिकिर्षया—दिव्य उद्देश्य पूरा करने आस्तै।
+        <div class="verse-synonyms-body text-stone-700">
+          सूत—हे सूत; जानासि—तुस जानदे ओ; भद्रं ते—तुसेंगी सारे शुभ आशीर्वाद मिलन; भगवान—परमेश्वर; सात्वतां पतिः—भक्तें दे स्वामी ते रक्षक; देवक्यां—माता देवकी दे गर्भ च; वसुदेवस्य—वासुदेव कोला; जातः—प्रकट होए; यस्य—जिंदे; चिकिर्षया—दिव्य उद्देश्य पूरा करने आस्तै।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           हे सूत, तुसेंगी सारे शुभ आशीर्वाद मिलन! तुस निश्चित रूप कन्नै उस दिव्य उद्देश्य गी जानदे ओ जिसदे आस्तै भगवान श्री कृष्ण, जेह्ड़े भक्तें दे स्वामी ते रक्षक न, माता देवकी दे गर्भ च वासुदेव कोला प्रकट होए।
         </p>
       </div>
@@ -911,7 +1011,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तन्नः शुश्रूषमाणानामर्हस्यङ्गासुवर्णितुम् ।
 यस्यावतारो भूतानां क्षेमाय च भवाय च ॥ 13 ॥
       </div>
@@ -923,19 +1023,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        तत्—ओह्; नः—अस्सां जो; शुश्रूषमाणानाम्—जेह्ड़े सुन्नने आस्तै बड्डे उत्सुक न; अर्हसि—तुसेंगी करना चाहिदा; अङ्ग—हे प्यारे ऋषि; अनुवर्णितुम्—क्रमबद्ध वर्णन करना; यस्य—जिंदा; अवतारः—दिव्य अवतार ते अवतरण; भूतानाम्—सारे प्राणियें दा; क्षेमाय—आध्यात्मिक सुरक्षा ते समृद्धि आस्तै; च—ते; भवाय—उत्थान ते मुक्ति आस्तै; च—वी।
+        <div class="verse-synonyms-body text-stone-700">
+          तत्—ओह्; नः—अस्सां जो; शुश्रूषमाणानाम्—जेह्ड़े सुन्नने आस्तै बड्डे उत्सुक न; अर्हसि—तुसेंगी करना चाहिदा; अङ्ग—हे प्यारे ऋषि; अनुवर्णितुम्—क्रमबद्ध वर्णन करना; यस्य—जिंदा; अवतारः—दिव्य अवतार ते अवतरण; भूतानाम्—सारे प्राणियें दा; क्षेमाय—आध्यात्मिक सुरक्षा ते समृद्धि आस्तै; च—ते; भवाय—उत्थान ते मुक्ति आस्तै; च—वी।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           अस्सां इसदे बारे च सुन्नने आस्तै बड्डे उत्सुक आं। इस करी, हे प्यारे ऋषि, कृपा करियै असेंगी उंदे दिव्य अवतार दी महिमा दा वर्णन करो, जेह्ड़ा सारे जीवें दी रक्षा, आध्यात्मिक उत्थान ते परम मुक्ति आस्तै ही होंदा ऐ।
         </p>
       </div>
@@ -956,7 +1058,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।
 ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥ 14 ॥
       </div>
@@ -968,19 +1070,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        आपन्नः—फसे दा; संसृतिम्—जन्म ते मृत्यु दे सागर च; घोराम्—भयानक ते डरावना; यत्-नाम—जिंदा पवित्र नाम; विवशः—इवन बेबस जां अनैच्छिक रूप कन्नै; गृणन्—उच्चारण जां जाप करदे होई; ततः—उस कोला; सद्यः—तुरंत; विमुच्येत—मुक्त होई जंदा ऐ; यत्—जिंदे कोला; बिभेति—डर कन्नै कम्ब्दा ऐ; स्वयम्—आप; भयम्—डर ही।
+        <div class="verse-synonyms-body text-stone-700">
+          आपन्नः—फसे दा; संसृतिम्—जन्म ते मृत्यु दे सागर च; घोराम्—भयानक ते डरावना; यत्-नाम—जिंदा पवित्र नाम; विवशः—इवन बेबस जां अनैच्छिक रूप कन्नै; गृणन्—उच्चारण जां जाप करदे होई; ततः—उस कोला; सद्यः—तुरंत; विमुच्येत—मुक्त होई जंदा ऐ; यत्—जिंदे कोला; बिभेति—डर कन्नै कम्ब्दा ऐ; स्वयम्—आप; भयम्—डर ही।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           जन्म ते मृत्यु दे भयानक सागर च फसे दा इक जीव तुरंत मुक्त होई जंदा ऐ जेकर ओह् बेबस होईयै वी भगवान दे पवित्र नाम दा जाप करदा ऐ—की जे डर आपे ही उंदे कोला डरदा ऐ।
         </p>
       </div>
@@ -1001,7 +1105,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 यत्पादसंश्रयाः सूत मुनयः प्रशमायनाः ।
 सद्यः पुनन्त्युपस्पृष्टाः स्वर्धुन्यापोऽनुसेवया ॥ 15 ॥
       </div>
@@ -1013,19 +1117,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        यत्-पाद-संश्रयाः—जेह्ड़े उंदे चरण कमलें च पूरी तरह शरण लेई चुक्के न; सूत—हे सूत; मुनयः—पवित्र भक्त ते ऋषि; प्रशम-अयनाः—उत्कृष्ट आध्यात्मिक शांति च रह्ने आह्ले; सद्यः—तुरंत; पुनन्ति—पवित्र करदे न; उपस्पृष्टाः—सिर्फ उंदे पवित्र स्पर्श जां मौजूदगी कन्नै; स्वर्धुनी-आपः—स्वर्गीय दिव्य नदी (गंगा) दा पवित्र पानी; अनुसेवया—सिर्फ लगातार स्नान ते सेवा दे बाद।
+        <div class="verse-synonyms-body text-stone-700">
+          यत्-पाद-संश्रयाः—जेह्ड़े उंदे चरण कमलें च पूरी तरह शरण लेई चुक्के न; सूत—हे सूत; मुनयः—पवित्र भक्त ते ऋषि; प्रशम-अयनाः—उत्कृष्ट आध्यात्मिक शांति च रह्ने आह्ले; सद्यः—तुरंत; पुनन्ति—पवित्र करदे न; उपस्पृष्टाः—सिर्फ उंदे पवित्र स्पर्श जां मौजूदगी कन्नै; स्वर्धुनी-आपः—स्वर्गीय दिव्य नदी (गंगा) दा पवित्र पानी; अनुसेवया—सिर्फ लगातार स्नान ते सेवा दे बाद।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           हे सूत, पवित्र भक्त जेह्ड़े भगवान दे चरण कमलें च पूरी शरण लेई चुक्के न, ओह् उस पल ही दिल गी पवित्र करी दिंदे न जिस पल कोई उंदे सामने औंदा ऐ, जदुके स्वर्गीय गंगा दा पवित्र पानी सिर्फ लंबे समें तगर स्नान ते सेवा दे बाद ही पवित्र करदा ऐ।
         </p>
       </div>
@@ -1046,7 +1152,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 को वा भगवतस्तस्य पुण्यश्लोकेड्यकर्मणः ।
 शुद्धिकामो न शृणुयाद् यशः कलिमलापहम् ॥ 16 ॥
       </div>
@@ -1058,20 +1164,22 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        कः—कुन; वा—वास्तव च; भगवतः—परमेश्वर दे; तस्य—उंदे; पुण्य-श्लोक-ईड्य-कर्मणः—जिंदे दिव्य कर्में दी पवित्र भजनें च संत भक्तें दुआरा स्तुति कीती जंदी ऐ; शुद्धि-कामः—आध्यात्मिक शुद्धता दी इच्छा रखने आह्ला; न शृणुयात्—कदी सुन्नने थमां थक्कग; यशः—पवित्र करने आह्ली महिमा; कलि-मल-अपहम्—जेह्ड़ी कलि युग दे सारे मल्लें गी मिटा दिंदी ऐ।
+        <div class="verse-synonyms-body text-stone-700">
+          कः—कुन; वा—वास्तव च; भगवतः—परमेश्वर दे; तस्य—उंदे; पुण्य-श्लोक-ईड्य-कर्मणः—जिंदे दिव्य कर्में दी पवित्र भजनें च संत भक्तें दुआरा स्तुति कीती जंदी ऐ; शुद्धि-कामः—आध्यात्मिक शुद्धता दी इच्छा रखने आह्ला; न शृणुयात्—कदी सुन्नने थमां थक्कग; यशः—पवित्र करने आह्ली महिमा; कलि-मल-अपहम्—जेह्ड़ी कलि युग दे सारे मल्लें गी मिटा दिंदी ऐ।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
-          कुन ऐ जेह्ड़ा सचमुच आध्यात्मिक शुद्धता दी इच्छा रखदा ऐ ते परमेश्वर दी पवित्र करने आह्ली महिमा गी सुन्नने थमां कदी थक्कग, जिंदे कर्में दी सबनें थमां पवित्र आत्माएं दुआरा स्तुति कीती जंदी ऐ ते जिंदी पवित्र प्रसिद्धि कलि युग दे सारे मल्लें गी धोई दिंदी ऐ?
+        <p class="translation-body font-normal sm:font-medium">
+          कुन ऐ जेह्ड़ा सचमुच आध्यात्मिक शुद्धता दी इच्छा रखदा ऐ ते परमेश्वर दी पवित्र करने आह्ली महिमा गी सुन्नने थमां कदी थक्कग, जिंदे कर्में दी सबनें थमां पवित्र आत्माएं दुआरा स्तुति कीती जंदी ऐ ते जिंदी पवित्र प्रसिद्धि कलि युग दे सारे अशुद्धियें गी धोई दिंदी ऐ?
         </p>
       </div>
 
@@ -1091,7 +1199,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 तस्य कर्माण्युदाराणि परिगीतानि सूरिभिः ।
 ब्रूहि नः श्रद्दधानानां लीलया दधतः कलाः ॥ 17 ॥
       </div>
@@ -1103,19 +1211,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        तस्य—उंदे; कर्माणि—दिव्य गतिविधियां ते लीलाएं; उदारानि—महान ते नेक; परिगीतानि—प्रेम कन्नै गाए गे; सूरिभिः—प्रबुद्ध द्रष्टाएं दुआरा; ब्रूहि—कृपा करियै वर्णन करो; नः—अस्सां जो; श्रद्दधानानाम्—जेह्ड़े श्रद्धालु ते समर्पित दिल कन्नै सुणदे न; लीलया—अपनी दिव्य लीला इच्छा कन्नै; दधतः—प्रकट करदे होई; कलाः—अपने दिव्य अवतार ते पूर्ण रूप।
+        <div class="verse-synonyms-body text-stone-700">
+          तस्य—उंदे; कर्माणि—दिव्य गतिविधियां ते लीलाएं; उदारानि—महान ते नेक; परिगीतानि—प्रेम कन्नै गाए गे; सूरिभिः—प्रबुद्ध द्रष्टाएं दुआरा; ब्रूहि—कृपा करियै वर्णन करो; नः—अस्सां जो; श्रद्दधानानाम्—जेह्ड़े श्रद्धालु ते समर्पित दिल कन्नै सुणदे न; लीलया—अपनी दिव्य लीला इच्छा कन्नै; दधतः—प्रकट करदे होई; कलाः—अपने दिव्य अवतार ते पूर्ण रूप।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           उंदे नेक ते महान कर्में गी प्रबुद्ध द्रष्टाएं दुआरा हमेशा प्रेम कन्नै गाया जंदा ऐ। कृपा करियै असेंगी उंदा वर्णन करो, जेह्ड़े श्रद्धालु ते ग्रहणशील दिल कन्नै सुणदे न, ते दस्सो कि भगवान अपने दिव्य अवतारें गी किवें प्रकट करदे न।
         </p>
       </div>
@@ -1136,7 +1246,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 अथाख्याहि हरेर्धीमन्नवतारकथाः शुभाः ।
 लीला विदधतः स्वैरमीश्वरस्यात्ममायया ॥ 18 ॥
       </div>
@@ -1148,19 +1258,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        अथ—हुण; आख्याहि—वर्णन करो; हरेः—भगवान श्री हरि दे; धीमन्—हे बुद्धिमान ते विवेकी ऋषि; अवतार-कथाः—अलौकिक अवतारें दी कथाएं; शुभाः—सारे शुभ; लीलाः—दिव्य लीलाएं; विदधतः—करदे होई; स्वैरम्—अपनी परम स्वतंत्र इच्छा कन्नै; ईश्वरस्य—परम संप्रभु दे; आत्म-मायया—अपनी ही आध्यात्मिक ते दिव्य शक्ति कन्नै।
+        <div class="verse-synonyms-body text-stone-700">
+          अथ—हुण; आख्याहि—वर्णन करो; हरेः—भगवान श्री हरि दे; धीमन्—हे बुद्धिमान ते विवेकी ऋषि; अवतार-कथाः—अलौकिक अवतारें दी कथाएं; शुभाः—सारे शुभ; लीलाः—दिव्य लीलाएं; विदधतः—करदे होई; स्वैरम्—अपनी परम स्वतंत्र इच्छा कन्नै; ईश्वरस्य—परम संप्रभु दे; आत्म-मायया—अपनी ही आध्यात्मिक ते दिव्य शक्ति कन्नै।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           इस करी, हे बुद्धिमान ऋषि, असेंगी भगवान श्री हरि दे अलौकिक अवतारें दी सारे शुभ लीलाएं दा वर्णन करो, जिंदे दुआरा परमेश्वर अपनी ही आध्यात्मिक शक्ति कन्नै अपनी दिव्य लीला करदे न।
         </p>
       </div>
@@ -1181,7 +1293,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 वयं तु न वितृप्याम उत्तमश्लोकविक्रमे ।
 यच्छृण्वतां रसज्ञानां स्वादु स्वादु पदे पदे ॥ 19 ॥
       </div>
@@ -1193,19 +1305,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        वयम्—अस्सां; तु—वास्तव च; न वितृप्यामह—कदी संतुष्ट नेईं होई सकदे; उत्तम-श्लोक-विक्रमे—भगवान दी वीर ते अद्भुत लीलाएं गी सुन्नने च, जिंदी प्रशंसा चुने दे दिव्य भजनें कन्नै कीती जंदी ऐ; यत्—जेह्ड़ा; शृण्वताम्—जेह्ड़े लगातार सुणदे न उंदे आस्तै; रस-ज्ञानाम्—जेह्ड़े आध्यात्मिक अमृत दी कदर करदे न; स्वादु स्वादु—हर कदम पर होर मीठा ते होर मीठा लगदा ऐ; पदे पदे—हर अगले कदम पर।
+        <div class="verse-synonyms-body text-stone-700">
+          वयम्—अस्सां; तु—वास्तव च; न वितृप्यामह—कदी संतुष्ट नेईं होई सकदे; उत्तम-श्लोक-विक्रमे—भगवान दी वीर ते अद्भुत लीलाएं गी सुन्नने च, जिंदी प्रशंसा चुने दे दिव्य भजनें कन्नै कीती जंदी ऐ; यत्—जेह्ड़ा; शृण्वताम्—जेह्ड़े लगातार सुणदे न उंदे आस्तै; रस-ज्ञानाम्—जेह्ड़े आध्यात्मिक अमृत दी कदर करदे न; स्वादु स्वादु—हर कदम पर होर मीठा ते होर मीठा लगदा ऐ; पदे पदे—हर अगले कदम पर।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           अस्सां भगवान दी उत्कृष्ट, अद्भुत लीलाएं गी सुन्नने थमां कदी संतुष्ट नेईं होई सकदे, जिंदी महिमा सबनें थमां उच्चे दिव्य भजनें कन्नै कीती जंदी ऐ। जेह्ड़े आध्यात्मिक अमृत दी इच्छा रखदे न उंदे आस्तै, हर शब्द हर कदम पर होर मीठा ते ताजा लगदा ऐ!
         </p>
       </div>
@@ -1226,7 +1340,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कृतवानथ कर्माणि सह रामेण केशवः ।
 अतिमर्त्यानि भगवान् गूढः कपटमानुषः ॥ 20 ॥
       </div>
@@ -1238,19 +1352,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        कृतवान्—कीते; अथ—फेर; कर्माणि—कर्म; सह रामेण—भगवान बलराम दे कन्नै; केशवः—भगवान केशव (श्री कृष्ण); अति-मर्त्यानि—सारे नश्वर क्षमता थमां परे; भगवान—परमेश्वर; गूढः—अपनी दिव्यता गी छुपांदे होई; कपट-मानुषः—मनुक्ख दे रूप च भेस बदले दा।
+        <div class="verse-synonyms-body text-stone-700">
+          कृतवान्—कीते; अथ—फेर; कर्माणि—कर्म; सह रामेण—भगवान बलराम दे कन्नै; केशवः—भगवान केशव (श्री कृष्ण); अति-मर्त्यानि—सारे नश्वर क्षमता थमां परे; भगवान—परमेश्वर; गूढः—अपनी दिव्यता गी छुपांदे होई; कपट-मानुषः—मनुक्ख दे रूप च भेस बदले दा।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           अपनी परम दिव्यता गी छुपांदे होई ते मनुक्ख दे रूप च भेस बदलीयै साडे बिच्च रह्ने होई, भगवान केशव, भगवान बलराम दे कन्नै, चमत्कारी कर्म कीते जेह्ड़े सारे नश्वर शक्तियें थमां बड्डे परे न।
         </p>
       </div>
@@ -1271,7 +1387,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 कलिमागतमाज्ञाय क्षेत्रेऽस्मिन् वैष्णवे वयम् ।
 आसीना दीर्घसत्रेण कथायां सक्षणा हरेः ॥ 21 ॥
       </div>
@@ -1283,19 +1399,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        कलिम्—कलि युग; आगतम्—आया; आज्ञाय—चंगी तरह जानदे होई; क्षेत्रे—इस पवित्र स्थान च; अस्मिन्—इस; वैष्णवे—भगवान विष्णु जो पवित्र; वयम्—अस्सां; आसीनाः—इकट्ठे बैठे होई; दीर्घ-सत्रेण—इस लंबे यज्ञ समारोह च; कथायाम्—दिव्य लीलाएं दी चर्चा च; स-क्षणाः—फुरसत ते सुनहरी मौके कन्नै धन्य; हरेः—भगवान श्री हरि दे।
+        <div class="verse-synonyms-body text-stone-700">
+          कलिम्—कलि युग; आगतम्—आया; आज्ञाय—चंगी तरह जानदे होई; क्षेत्रे—इस पवित्र स्थान च; अस्मिन्—इस; वैष्णवे—भगवान विष्णु जो पवित्र; वयम्—अस्सां; आसीनाः—इकट्ठे बैठे होई; दीर्घ-सत्रेण—इस लंबे यज्ञ समारोह च; कथायाम्—दिव्य लीलाएं दी चर्चा च; स-क्षणाः—फुरसत ते सुनहरी मौके कन्नै धन्य; हरेः—भगवान श्री हरि दे।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           एह् जानदे होई कि कलि दा अंधेरा युग आई गेआ ऐ, अस्सां भगवान विष्णु दे इस पवित्र स्थान च इस लंबे यज्ञ आस्तै इकट्ठे होई गे आं, ते इस कीमती समें कन्नै अपने आप गी धन्य मनदे आं तां जे अपने दिलें गी श्री हरि दी दिव्य महिमा च डुबोई सकिए।
         </p>
       </div>
@@ -1316,7 +1434,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 त्वं नः सन्दर्शितो धात्रा दुस्तरं निस्तितीर्षताम् ।
 कलिं सत्त्वहरं पुंसां कर्णधार इवार्णवम् ॥ 22 ॥
       </div>
@@ -1328,19 +1446,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        त्वम्—तुस; नः—अस्सां जो; सन्दर्शितः—साडी नजर च ले आए; धात्रा—दिव्य विधान दुआरा; दुस्तरम्—पार करना बड्डा मुश्किल; निस्तितीर्षताम्—पार करने दी इच्छा रखने आह्ले; कलिम्—कलि युग; सत्त्व-हरम्—जेह्ड़ा मनुक्खता दी अच्छाई, सद्गुण ते आध्यात्मिक रोशनी गी खोई लैंदा ऐ; पुंसाम्—मनुक्खता दा; कर्ण-धारः—इक माहिर नाविक / कप्तान; इव—जिन्ना; अर्णवम्—विशाल ते खतरनाक सागर।
+        <div class="verse-synonyms-body text-stone-700">
+          त्वम्—तुस; नः—अस्सां जो; सन्दर्शितः—साडी नजर च ले आए; धात्रा—दिव्य विधान दुआरा; दुस्तरम्—पार करना बड्डा मुश्किल; निस्तितीर्षताम्—पार करने दी इच्छा रखने आह्ले; कलिम्—कलि युग; सत्त्व-हरम्—जेह्ड़ा मनुक्खता दी अच्छाई, सद्गुण ते आध्यात्मिक रोशनी गी खोई लैंदा ऐ; पुंसाम्—मनुक्खता दा; कर्ण-धारः—इक माहिर नाविक / कप्तान; इव—जिन्ना; अर्णवम्—विशाल ते खतरनाक सागर।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           अस्सां मनदे आं कि दिव्य विधान तुसेंगी साडे कोल इक माहिर नाविक दे रूप च लेई आया ऐ तां जे तुस उनें लोकें दा मार्गदर्शन करी सको जेह्ड़े कलि दे खतरनाक, अशांत सागर गी पार करने दी इच्छा रखदे न, इक युग जेह्ड़ा मनुक्खता दी अच्छाई, सद्गुण ते आध्यात्मिक रोशनी गी खोई लैंदा ऐ।
         </p>
       </div>
@@ -1361,7 +1481,7 @@
       </div>
 
       <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
-      <div class="verse-sanskrit text-center font-sanskrit text-base sm:text-lg md:text-xl text-stone-900 font-semibold leading-relaxed whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
 ब्रूहि योगेश्वरे कृष्णे ब्रह्मण्ये धर्मवर्मणि ।
 स्वां काष्ठामधुनापेते धर्मः कं शरणं गतः ॥ 23 ॥
       </div>
@@ -1373,19 +1493,21 @@
       
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
-      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <span class="font-bold text-amber-900 block mb-1 uppercase tracking-wide text-2xs">
+      <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
+        <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           शब्दार्थ:
         </span>
-        ब्रूहि—असेंगी दस्सो; योग-ईश्वरे—जदूं सारे योगें दे परम स्वामी; कृष्णे—श्री कृष्ण; ब्रह्मण्ये—दिव्य ज्ञान ते पवित्रता दे रक्षक; धर्म-वर्मणि—धर्म दे दिव्य कवच; स्वां काष्ठाम्—अपने ही शाश्वत धाम जो; अधुना—हुण; अपेते—चले जाने पर; धर्मः—धार्मिकता ते धर्म; कम्—कुसदी; शरणम्—शरण; गतः—लेई गेआ ऐ।
+        <div class="verse-synonyms-body text-stone-700">
+          ब्रूहि—असेंगी दस्सो; योग-ईश्वरे—जदूं सारे योगें दे परम स्वामी; कृष्णे—श्री कृष्ण; ब्रह्मण्ये—दिव्य ज्ञान ते पवित्रता दे रक्षक; धर्म-वर्मणि—धर्म दे दिव्य कवच; स्वां काष्ठाम्—अपने ही शाश्वत धाम जो; अधुना—हुण; अपेते—चले जाने पर; धर्मः—धार्मिकता ते धर्म; कम्—कुसदी; शरणम्—शरण; गतः—लेई गेआ ऐ।
+        </div>
       </div>
 
       <!-- 4. Translation -->
-      <div class="verse-translation text-stone-900 text-base sm:text-lg leading-relaxed pt-1">
-        <span class="translation-label font-bold text-amber-950 block mb-1 uppercase tracking-wide text-xs">
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
           अनुवाद:
         </span>
-        <p class="font-medium text-stone-800">
+        <p class="translation-body font-normal sm:font-medium">
           कृपा करियै असेंगी दस्सो, हे बुद्धिमान: हुण जदूं श्री कृष्ण, जेह्ड़े सारे योगें दे परम स्वामी ते धर्म दे दिव्य कवच न, अपने ही शाश्वत धाम जो वापस चले गे न, तां धर्म दे सिद्धांतें कुसदी शरण लेई ऐ?
         </p>
       </div>
@@ -1411,11 +1533,10 @@
 
       <!-- Next Chapter Button -->
       
-      <a href="sb_1_2_doi.html"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors shadow-xs">
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
         <span>अगला अध्याय</span>
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
       
 
     </div>

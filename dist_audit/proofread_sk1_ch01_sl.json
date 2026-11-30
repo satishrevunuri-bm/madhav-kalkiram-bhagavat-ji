@@ -1,0 +1,27 @@
+{
+  "language": "Slovenian",
+  "lang_code": "sl",
+  "score": 78,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good with reverent language, but contains one critical semantic blunder and a few minor word choices that could be elevated for spiritual precision.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "absolutno ugodnost",
+      "fix": "absolutno povoljnost",
+      "short_note": "Elevate 'auspiciousness' meaning"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "blagoslovljena le s kratko življenjsko dobo",
+      "fix": "obdarjena le s kratko življenjsko dobo",
+      "short_note": "Short lifespan not a blessing"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "ugodnih zabavah",
+      "fix": "vse-ugodnih zabavah",
+      "short_note": "Elevate 'auspicious' meaning"
+    }
+  ]
+}

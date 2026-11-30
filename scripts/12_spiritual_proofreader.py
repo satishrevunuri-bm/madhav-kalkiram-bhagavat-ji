@@ -1,0 +1,298 @@
+# -*- coding: utf-8 -*-
+"""
+12_spiritual_proofreader.py
+Meticulous Human Spiritual Proofreader for Srimad Bhagavata Mahapurana translations.
+Reads word-by-word and sentence-by-sentence against Gold-Standard Sanskrit/English source.
+
+Features:
+- Prefix-Cache-First Prompt Architecture (100% static prompt prefix across all languages).
+- Ultra-lean output schema: captures exact {"verse", "error", "fix"} with zero bloat.
+- Eliminates AI negative-rubric hallucinations and language-specific contamination.
+
+Usage:
+  python scripts/12_spiritual_proofreader.py --skandha 1 --chapter 1 --langs te,ru,es,lv,eu,et,ar,yi,zh,hmn,ga,zu,sat
+  python scripts/12_spiritual_proofreader.py --skandha 1 --chapter 1 --all-langs
+"""
+
+import os
+import sys
+import json
+import time
+import argparse
+import logging
+import concurrent.futures
+from pathlib import Path
+from google import genai
+from google.genai import types
+
+logging.basicConfig(level=logging.INFO, format='%(asctime)s [%(levelname)s] %(message)s')
+logger = logging.getLogger(__name__)
+
+SCRIPT_DIR = Path(__file__).parent.resolve()
+PROJECT_ROOT = SCRIPT_DIR.parent
+CONFIG_DIR = PROJECT_ROOT / "config"
+SRC_DIR = PROJECT_ROOT / "src"
+JSONS_ROOT = SRC_DIR / "jsons"
+DIST_AUDIT_DIR = PROJECT_ROOT / "dist_audit"
+DIST_AUDIT_DIR.mkdir(parents=True, exist_ok=True)
+
+KEY_FILE = SCRIPT_DIR / "gcp_vertexai_key.json"
+os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = str(KEY_FILE)
+
+client = genai.Client(vertexai=True, project="gcv1-505014", location="us-central1")
+MODEL_ID = "gemini-2.5-flash"
+
+# ==============================================================================
+# 100% STATIC CACHED PREFIX PROMPT (Identical for all 130 languages)
+# ==============================================================================
+STATIC_PROOFREADER_PREFIX = """You are a meticulous human spiritual proofreader, reading word-by-word and sentence-by-sentence with deep devotional reverence.
+You are proofreading a translation of Śrīmad Bhāgavata Mahāpurāṇa from the Gold-Standard Sanskrit/English source into the target language specified in the directive at the bottom of this prompt.
+
+Your sole duty is to catch genuine spiritual defects, mistranslations, and disrespectful terms:
+1. SEMANTIC BLUNDERS & FALSE FRIENDS: Mistranslations that distort sacred meaning (such as calling living beings animals, divine nectar ordinary fruit juice, the Lord's divine arrangement a forest, sacred bathing laughing, or calling short lifespan in Kali-yuga a blessing).
+2. THEOLOGICAL DISTORTIONS: Turning the Personal Supreme Lord (Bhagavān / Satyam Param) into a mundane mortal, an administrative title, or an abstract impersonal force; or inserting foreign missionary dogma.
+3. OFFENSIVE OR DEBASED VOCABULARY: Using profane, vulgar, or debased words for sacred transcendental subjects (e.g. municipal sewage for spiritual contamination).
+4. UNTRANSLATED ENGLISH: Plain English prose words mistakenly left untranslated in the translation (e.g. 'chapter', 'receptive', 'exalted').
+
+CALIBRATION & THRESHOLD RULES (AVOID LATERAL NITPICKS):
+- DO NOT FLAG LATERAL SYNONYMS OR STYLE PREFERENCES: Ignore acceptable alternative synonyms (e.g. pure of heart vs sinless, regional verbs, formal vs commentary style, word-order choices, or minor hyphenation). Flag an issue ONLY if it represents a genuine CRITICAL defect (false friend distorting meaning, theological corruption, profanity/vulgarity, or missing text).
+- THRESHOLD & STATUS:
+  * If score >= 85 and there are no CRITICAL defects, mark status: "PASS" and leave the issues list empty [].
+  * Mark status: "MUST_FIX" ONLY if score < 85 or there is a genuine CRITICAL defect.
+
+CRITICAL RULE - DO NOT TOUCH SANSKRIT/IAST NOUNS IN PARENTHESES:
+- Parenthetical Sanskrit/IAST transliterations (e.g., '(Naimiṣāraṇya)', '(Śrī Kṛṣṇa)', '(Gaṅgā)', '(Dharma)', '(Kulapati Śaunaka)', '(Śrīla Sūta Gosvāmī)', '(Maharṣi Bādarāyaṇa Vyāsa)', '(Bhagavān)', '(Vāsudeva)', '(yajna)', '(Vedas)', '(Śrīmad-Bhāgavatam)') are INTENTIONAL, SACRED, AND MANDATORY across all translations.
+- DO NOT flag them as English.
+- DO NOT propose removing, replacing, or deleting them.
+- They MUST remain intact in all languages.
+
+CRITICAL RULES FOR "fix" FIELD:
+- The "fix" field is an exact string drop-in replacement that will be programmatically substituted in place of "error".
+- MUST contain ONLY the pure replacement text in the target language.
+- MUST use elevated, reverential, and spiritually majestic vocabulary appropriate for sacred scripture (e.g. for obeisances/namaḥ, use deeply reverent devotional terms like 'humble prostrations/obeisances', never casual secular 'greetings').
+- NEVER include English explanations, commentary, instructions (e.g. "remove..."), parenthetical translations, or notes inside "fix".
+- If a problematic phrase should simply be deleted without replacement, set "fix": "".
+- Put any brief explanation (max 5 words) in the separate "short_note" field.
+
+Output strictly a valid JSON object with zero markdown commentary:
+{
+  "language": "<target language>",
+  "lang_code": "<lang code>",
+  "score": <integer from 0 to 100>,
+  "status": "<PASS if score >= 85 and issues list is empty, else MUST_FIX>",
+  "summary": "<1 brief sentence on spiritual quality and flow>",
+  "issues": [
+    {
+      "verse": "<verse key e.g. v16_translation>",
+      "error": "<exact problematic word or phrase in target language>",
+      "fix": "<exact elevated drop-in replacement in target language ONLY, or empty string to delete>",
+      "short_note": "<brief 2-5 word reason>"
+    }
+  ]
+}
+
+### GOLD-STANDARD REFERENCE BASE:
+"""
+
+def load_languages_map() -> dict:
+    lang_file = CONFIG_DIR / "languages.json"
+    if not lang_file.exists():
+        raise FileNotFoundError(f"Language configuration file not found at: {lang_file}")
+    with open(lang_file, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+def proofread_single_language(lang_code: str, lang_name: str, skandha: int, chapter: int, en_base_minified: str, en_data: dict, skip_existing: bool = True) -> dict:
+    ch_str = f"ch{chapter:02d}"
+    out_json = DIST_AUDIT_DIR / f"proofread_sk{skandha}_{ch_str}_{lang_code}.json"
+
+    if lang_code == "en":
+        result = {
+            "language": "English",
+            "lang_code": "en",
+            "score": 100,
+            "status": "PASS",
+            "summary": "Gold standard original reference language.",
+            "issues": []
+        }
+        with open(out_json, "w", encoding="utf-8") as f:
+            json.dump(result, f, ensure_ascii=False, indent=2)
+        return result
+
+    if skip_existing and out_json.exists():
+        try:
+            with open(out_json, "r", encoding="utf-8") as f:
+                cached = json.load(f)
+                if "score" in cached and "issues" in cached:
+                    logger.info(f"[{lang_code}] Skipping already proofread (Score: {cached.get('score')})")
+                    return cached
+        except Exception:
+            pass
+
+    chapter_dir = JSONS_ROOT / f"sk{skandha}" / ch_str
+    target_file = chapter_dir / f"{lang_code}_base.json"
+
+    if not target_file.exists():
+        logger.error(f"Target file not found: {target_file}")
+        return {"language": lang_name, "lang_code": lang_code, "status": "FILE_NOT_FOUND"}
+
+    with open(target_file, "r", encoding="utf-8") as f:
+        target_data = json.load(f)
+
+    # Collect all verses of translation + overview + title + colophon
+    tr = target_data.get("translate", {})
+    target_payload = {}
+    if "chapter_title" in tr:
+        target_payload["chapter_title"] = tr["chapter_title"]
+    if "chapter_intro" in tr:
+        target_payload["chapter_intro"] = tr["chapter_intro"]
+    for k, v in tr.items():
+        if k.endswith("_translation") and k != "colophon_translation":
+            target_payload[k] = v
+    if "colophon_translation" in tr:
+        target_payload["colophon_translation"] = tr["colophon_translation"]
+
+    # Assemble prefix-cache prompt layout
+    # 1. 100% Static Prefix + Minified English source
+    static_prompt = STATIC_PROOFREADER_PREFIX + en_base_minified
+
+    # 2. Dynamic Suffix at bottom (The ONLY variable tokens)
+    dynamic_suffix = f"""
+================================================================================
+TARGET LANGUAGE TO PROOFREAD:
+Language: {lang_name} ({lang_code})
+
+Text to proofread:
+{json.dumps(target_payload, ensure_ascii=False, separators=(',', ':'))}
+"""
+
+    config = types.GenerateContentConfig(
+        temperature=0.0,
+        response_mime_type="application/json"
+    )
+
+    try:
+        resp = client.models.generate_content(
+            model=MODEL_ID,
+            contents=[static_prompt, dynamic_suffix],
+            config=config
+        )
+        result = json.loads(resp.text)
+        logger.info(f"[{lang_code}] Proofread complete: Score {result.get('score')} | Status: {result.get('status')} | Issues: {len(result.get('issues', []))}")
+        
+        # Save individual result
+        out_json = DIST_AUDIT_DIR / f"proofread_sk{skandha}_{ch_str}_{lang_code}.json"
+        with open(out_json, "w", encoding="utf-8") as f:
+            json.dump(result, f, ensure_ascii=False, indent=2)
+            
+        return result
+    except Exception as e:
+        logger.error(f"[{lang_code}] Proofreading failed: {e}")
+        return {
+            "language": lang_name,
+            "lang_code": lang_code,
+            "status": "ERROR",
+            "summary": str(e),
+            "issues": []
+        }
+
+def main():
+    parser = argparse.ArgumentParser(description="Run spiritual proofreader on translated chapters.")
+    parser.add_argument("--skandha", type=int, default=1, help="Skandha number (1-12)")
+    parser.add_argument("--chapter", type=int, default=1, help="Chapter number")
+    parser.add_argument("--langs", type=str, default="te,ru,es,lv,eu,et,ar,yi,zh,hmn,ga,zu,sat", help="Comma-separated language codes")
+    parser.add_argument("--all-langs", action="store_true", help="Audit all 130 languages")
+    parser.add_argument("--workers", type=int, default=8, help="Concurrent workers (default: 8)")
+    parser.add_argument("--force", action="store_true", help="Re-audit even if audit scorecard already exists")
+
+    args = parser.parse_args()
+    ch_str = f"ch{args.chapter:02d}"
+    chapter_dir = JSONS_ROOT / f"sk{args.skandha}" / ch_str
+    en_file = chapter_dir / "en_base.json"
+
+    if not en_file.exists():
+        logger.error(f"English reference file not found: {en_file}")
+        sys.exit(1)
+
+    with open(en_file, "r", encoding="utf-8") as f:
+        en_data = json.load(f)
+
+    # Minify English translation payload for the static prefix
+    en_tr = en_data.get("translate", {})
+    en_payload = {}
+    if "chapter_title" in en_tr:
+        en_payload["chapter_title"] = en_tr["chapter_title"]
+    if "chapter_intro" in en_tr:
+        en_payload["chapter_intro"] = en_tr["chapter_intro"]
+    for k, v in en_tr.items():
+        if k.endswith("_translation") and k != "colophon_translation":
+            en_payload[k] = v
+    if "colophon_translation" in en_tr:
+        en_payload["colophon_translation"] = en_tr["colophon_translation"]
+
+    en_base_minified = json.dumps(en_payload, ensure_ascii=False, separators=(',', ':'))
+
+    languages_map = load_languages_map()
+
+    if args.all_langs:
+        langs_to_process = list(languages_map.items())
+    else:
+        req_codes = [c.strip() for c in args.langs.split(",") if c.strip()]
+        langs_to_process = [(code, languages_map.get(code, code.upper())) for code in req_codes]
+
+    logger.info(f"Starting spiritual proofreading for {len(langs_to_process)} languages on Skandha {args.skandha}, Chapter {args.chapter}...")
+
+    results = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as executor:
+        future_map = {
+            executor.submit(proofread_single_language, code, name, args.skandha, args.chapter, en_base_minified, en_data, not args.force): code
+            for code, name in langs_to_process
+        }
+        for future in concurrent.futures.as_completed(future_map):
+            code = future_map[future]
+            try:
+                res = future.result()
+                results.append(res)
+            except Exception as e:
+                logger.error(f"Thread failed for {code}: {e}")
+
+    # Sort results by score descending
+    results.sort(key=lambda x: x.get("score", 0), reverse=True)
+
+    # Print summary table
+    print("\n" + "=" * 90)
+    print(f"{'LANG':<18} | {'CODE':<6} | {'SCORE':<6} | {'STATUS':<9} | {'ISSUES':<7} | {'SUMMARY'}")
+    print("=" * 90)
+    for r in results:
+        lang_str = str(r.get("language", ""))[:18]
+        code_str = str(r.get("lang_code", ""))[:6]
+        score_val = r.get("score", "N/A")
+        status_str = str(r.get("status", ""))[:9]
+        issues_cnt = len(r.get("issues", []))
+        summary_str = str(r.get("summary", ""))[:40]
+        print(f"{lang_str:<18} | {code_str:<6} | {str(score_val):<6} | {status_str:<9} | {str(issues_cnt):<7} | {summary_str}")
+    print("=" * 90)
+
+    # Save consolidated Markdown report
+    md_report = DIST_AUDIT_DIR / f"spiritual_proofread_report_sk{args.skandha}_{ch_str}.md"
+    with open(md_report, "w", encoding="utf-8") as f:
+        f.write(f"# Spiritual Proofreading Report: Skandha {args.skandha}, Chapter {args.chapter}\n\n")
+        f.write("| Language | Code | Score | Status | Issues | Summary |\n")
+        f.write("| :--- | :--- | :--- | :--- | :--- | :--- |\n")
+        for r in results:
+            f.write(f"| {r.get('language')} | `{r.get('lang_code')}` | **{r.get('score')}** | `{r.get('status')}` | {len(r.get('issues', []))} | {r.get('summary')} |\n")
+        
+        f.write("\n\n## Actionable Issues Breakdown\n\n")
+        for r in results:
+            issues = r.get("issues", [])
+            if issues:
+                f.write(f"### {r.get('language')} (`{r.get('lang_code')}`)\n\n")
+                f.write("| Verse | Problematic Text | Recommended Spiritual Replacement |\n")
+                f.write("| :--- | :--- | :--- |\n")
+                for iss in issues:
+                    f.write(f"| `{iss.get('verse')}` | `{iss.get('error')}` | **`{iss.get('fix')}`** |\n")
+                f.write("\n")
+
+    logger.info(f"Consolidated proofreading report saved to: {md_report}")
+
+if __name__ == "__main__":
+    main()
