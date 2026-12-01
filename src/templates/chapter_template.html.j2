@@ -197,6 +197,21 @@
       </div>
       {% endif %}
     </div>
+    {% else %}
+    <!-- Compact Invocational Header for Chapter 2 onwards (No cover image, refined scripture title) -->
+    <div class="mb-4 flex flex-col items-center w-full">
+      <div class="inline-flex items-center gap-2 px-3 py-0.5 rounded-full text-xs font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>{{ native_invocation | default('॥ ॐ नमो भगवते वासुदेवाय ॥') }}</span>
+      </div>
+      <h2 class="text-base sm:text-lg md:text-xl font-bold text-amber-900/90 font-title tracking-wider mb-0.5">
+        {{ native_scripture_title | default('Śrīmad Bhāgavata Mahāpurāṇa') }}
+      </h2>
+      {% if native_scripture_title and native_scripture_title != "Śrīmad Bhāgavata Mahāpurāṇa" %}
+      <div class="text-[11px] sm:text-xs font-semibold text-amber-800/70 tracking-wider font-title mb-1">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </div>
+      {% endif %}
+    </div>
     {% endif %}
 
     <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
@@ -297,14 +312,15 @@
       </div>
       {% endif %}
 
-      <!-- 3. IAST Roman Transliteration (For Western/Global editions) -->
-      {% if transliterate[v_key ~ '_iast'] %}
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      {% if not is_indian_lang and transliterate[v_key ~ '_iast'] %}
       <div class="verse-iast text-center text-stone-800 italic whitespace-pre-line mb-4 font-serif tracking-normal sm:tracking-wide">
 {{ transliterate[v_key ~ '_iast'] }}
       </div>
       {% endif %}
 
       <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      {% if translate[v_key ~ '_synonyms'] %}
       <div class="verse-synonyms bg-amber-50/50 border border-amber-100 rounded-xl p-3.5 sm:p-4 mb-4">
         <span class="font-bold text-amber-900 block mb-1.5 uppercase tracking-wide text-xs">
           {{ translate.synonyms_label | default('Word Meanings') }}:
@@ -313,6 +329,7 @@
           {{ translate[v_key ~ '_synonyms'] }}
         </div>
       </div>
+      {% endif %}
 
       <!-- 4. Translation -->
       <div class="verse-translation pt-1">

@@ -81,6 +81,13 @@ NATIVE_INVOCATIONS = {
 }
 DEFAULT_INVOCATION = "॥ ॐ नमो भगवते वासुदेवाय ॥"
 
+INDIAN_SUBCONTINENTAL_CODES = {
+    "hi", "sa", "ta", "te", "kn", "ml", "bn", "or", "gu", "mr", "pa", "as",
+    "bho", "mai", "awa", "raj", "bgc", "bra", "gbm", "hne", "kfy", "mag",
+    "mwr", "new", "tcy", "doi", "ks-deva", "sd-deva", "kok", "brx", "mni",
+    "si", "ne", "sat", "bo", "ks", "sd", "ur"
+}
+
 def render_chapter(skandha: int, chapter: int, lang_code: str = "en") -> bool:
     ch_str = f"ch{chapter:02d}"
     json_path = JSONS_DIR / f"sk{skandha}" / ch_str / f"{lang_code}_base.json"
@@ -119,7 +126,8 @@ def render_chapter(skandha: int, chapter: int, lang_code: str = "en") -> bool:
         native_scripture_title=native_title,
         native_invocation=native_inv,
         has_next_chapter=has_next_chapter,
-        chapter_topic=chapter_topic
+        chapter_topic=chapter_topic,
+        is_indian_lang=(lang_code in INDIAN_SUBCONTINENTAL_CODES)
     )
 
     out_dir = DIST_DIR / f"sk{skandha}" / ch_str

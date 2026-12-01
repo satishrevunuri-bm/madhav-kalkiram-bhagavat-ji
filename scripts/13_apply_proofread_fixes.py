@@ -78,7 +78,8 @@ def is_protected_iast_term(err: str, fix: str) -> bool:
                 "gosvāmī", "goswami", "vyāsa", "vyasa", "bādarāyaṇa", "badarayana",
                 "kṛṣṇa", "krishna", "hari", "vāsudeva", "vasudeva", "dharma", "gaṅgā",
                 "ganga", "om", "oṁ", "yajna", "yajña", "bhāgavata", "bhagavata",
-                "bhagavān", "bhagavan", "vedas", "veda", "avataras", "avatāra"
+                "bhagavān", "bhagavan", "vedas", "veda", "avataras", "avatāra",
+                "adhokṣaja", "adhoksaja", "viṣṇu", "vishnu", "brahmā", "brahma", "śiva", "shiva"
             }
             if any(w in inner.lower() for w in known_sanskrit):
                 return True
@@ -161,7 +162,7 @@ def apply_fixes_for_language(lang_code: str, skandha: int, chapter: int, dry_run
 def main():
     parser = argparse.ArgumentParser(description="Apply spiritual proofreading fixes to base JSONs.")
     parser.add_argument("--skandha", type=int, default=1, help="Canto/Skandha number (default: 1)")
-    parser.add_argument("--chapter", type=int, default=1, help="Chapter number (default: 1)")
+    parser.add_argument("--chapter", type=int, default=2, help="Chapter number (default: 2)")
     parser.add_argument("--langs", type=str, default="", help="Comma-separated language codes")
     parser.add_argument("--all-audited", action="store_true", help="Apply fixes for all existing audit scorecards")
     parser.add_argument("--dry-run", action="store_true", help="Preview changes without modifying files")
