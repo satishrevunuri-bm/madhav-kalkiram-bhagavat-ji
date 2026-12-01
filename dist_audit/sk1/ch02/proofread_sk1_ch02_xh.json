@@ -1,0 +1,117 @@
+{
+  "language": "Xhosa",
+  "lang_code": "xh",
+  "score": 55,
+  "status": "MUST_FIX",
+  "summary": "The translation conveys the devotional mood but contains several critical semantic errors, particularly regarding philosophical terms like 'Absolute Truth', 'non-dual', 'impersonal', and 'passion', which require immediate correction for spiritual accuracy.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "uhlawula imbeko",
+      "fix": "unika imbeko",
+      "short_note": "Pay homage: 'offer' not 'pay'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "iNyaniso eNgumntu Omnye",
+      "fix": "iNyaniso epheleleyo engenambini",
+      "short_note": "Non-dual Absolute Truth"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "yayigqunywe bubukho basemoyeni bukaŚukadeva obukhoyo kuyo yonke indawo",
+      "fix": "yayingenwe kukuqonda kukaŚukadeva kwasemoyeni okukhoyo kuyo yonke indawo",
+      "short_note": "Permeated by spiritual consciousness"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "isiseko esicocekileyo",
+      "fix": "ingqikithi ecocekileyo",
+      "short_note": "Distilled essence: 'essence' not 'base'"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "Umsebenzi ophezulu wokuziphatha",
+      "fix": "Umsebenzi ophezulu wasemoyeni",
+      "short_note": "Spiritual duty: 'spiritual' not 'moral'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "iNyaniso eNgumntu Omnye",
+      "fix": "iNyaniso epheleleyo",
+      "short_note": "Absolute Truth: semantic error"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "iNyaniso eNgumntu Omnye",
+      "fix": "iNyaniso epheleleyo",
+      "short_note": "Absolute Truth: semantic error"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "engumntu omnye",
+      "fix": "engenambini",
+      "short_note": "Non-dual: semantic error"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "Brahman engumntu",
+      "fix": "Brahman engengomntu",
+      "short_note": "Impersonal Brahman: semantic inversion"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "isisa esingagungqiyo",
+      "fix": "ukholo olungagungqiyo",
+      "short_note": "Unwavering faith: 'faith' not 'kindness'"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "iimpembelelo ezisezantsi zothando nokungazi",
+      "fix": "iimpembelelo ezisezantsi zenkanuko nokungazi",
+      "short_note": "Passion: 'inkanuko' not 'uthando'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "uthando",
+      "fix": "inkanuko",
+      "short_note": "Passion: 'inkanuko' not 'uthando'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ogama lakhe linyulu bubulungisa",
+      "fix": "ofomu yakhe inyulu bubulungisa",
+      "short_note": "Whose form: 'form' not 'name'"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "uthando",
+      "fix": "inkanuko",
+      "short_note": "Passion: 'inkanuko' not 'uthando'"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "iNyaniso eNgumntu Omnye",
+      "fix": "iNyaniso epheleleyo",
+      "short_note": "Absolute Truth: semantic error"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "uthando",
+      "fix": "inkanuko",
+      "short_note": "Passion: 'inkanuko' not 'uthando'"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "izohlwayo",
+      "fix": "iziyekelelo",
+      "short_note": "Penances: 'penances' not 'punishments'"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "ukubuyisela zonke izidalwa eziphilayo kubukumkani bukaThixo obungunaphakade",
+      "fix": "ukubuyisela zonke izidalwa eziphilayo ekhaya, kubukumkani bukaThixo obungunaphakade",
+      "short_note": "Reclaim: 'reclaim' implies 'back home'"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "language": "Korean",
+  "lang_code": "ko",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The translation is highly reverent and accurate, with only minor IAST additions needed for first mentions of Sanskrit terms.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "스릴라 수타 고스와미께서는",
+      "fix": "스릴라 수타 고스와미 (Śrīla Sūta Gosvāmī)께서는",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "스릴라 슈카데바 고스와미께",
+      "fix": "스릴라 슈카데바 고스와미 (Śrīla Śukadeva Gosvāmī)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "스리 크리슈나 주님",
+      "fix": "스리 크리슈나 (Śrī Kṛṣṇa) 주님",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "나라-나라야나 리쉬들",
+      "fix": "나라-나라야나 리쉬들 (Nara-Nārāyaṇa Ṛṣis)",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "사라스와티 데비",
+      "fix": "사라스와티 데비 (Sarasvatī Devī)",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "스릴라 베다비야사께",
+      "fix": "스릴라 베다비야사 (Śrīla Vedavyāsa)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "최고의 다르마는",
+      "fix": "최고의 다르마 (dharma)는",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "바가반 스리 크리슈나께",
+      "fix": "바가반 (Bhagavān) 스리 크리슈나 (Śrī Kṛṣṇa)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "브라흐만, 파라마뜨마, 그리고 바가반으로",
+      "fix": "브라흐만 (Brahman), 파라마뜨마 (Paramātmā), 그리고 바가반 (Bhagavān)으로",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "요가, 그리고 궁극적인 해탈은 오직 바수데바께로",
+      "fix": "요가 (yoga), 그리고 궁극적인 해탈은 오직 바수데바 (Vāsudeva)께로",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "스릴라 비야사데바께서",
+      "fix": "스릴라 비야사데바 (Śrīla Vyāsadeva)께서",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "나이미샤라냐의",
+      "fix": "나이미샤라냐 (Naimiṣāraṇya)의",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "로마하르샤나의 아들",
+      "fix": "로마하르샤나 (Romaharṣaṇa)의 아들",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "스리 슈카데바 고스와미께",
+      "fix": "스리 슈카데바 고스와미 (Śrī Śukadeva Gosvāmī)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "정식 베다 입문",
+      "fix": "정식 베다 (Vedic) 입문",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "아버지 비야사데바께서는",
+      "fix": "아버지 비야사데바 (Vyāsadeva)께서는",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "슈카데바의 편재하는",
+      "fix": "슈카데바 (Śukadeva)의 편재하는",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "비야사의 영광스러운 아들 스리 슈카데바께",
+      "fix": "비야사 (Vyāsa)의 영광스러운 아들 스리 슈카데바 (Śrī Śukadeva)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "스리마드 바가바탐을",
+      "fix": "스리마드 바가바탐 (Śrīmad-Bhāgavatam)을",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "바가반 스리 나라야나께",
+      "fix": "바가반 (Bhagavān) 스리 나라야나 (Śrī Nārāyaṇa)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "인간 중 으뜸이신 나라께",
+      "fix": "인간 중 으뜸이신 나라 (Nara)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "마하리쉬 베다비야사께",
+      "fix": "마하리쉬 베다비야사 (Maharṣi Vedavyāsa)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "아독샤자 주님, 스리 크리슈나께",
+      "fix": "아독샤자 (Adhokṣaja) 주님, 스리 크리슈나 (Śrī Kṛṣṇa)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "바가반 스리 바수데바께",
+      "fix": "바가반 (Bhagavān) 스리 바수데바 (Śrī Vāsudeva)께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "비슈박세나 주님, 스리 크리슈나의",
+      "fix": "비슈박세나 (Viṣvaksena) 주님, 스리 크리슈나 (Śrī Kṛṣṇa)의",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "하리 주님께",
+      "fix": "하리 (Hari) 주님께",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "카르마적 반응의",
+      "fix": "카르마 (karma)적 반응의",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "라자스(열정)와 타마스(무지)의",
+      "fix": "라자스 (rajas, 열정)와 타마스 (tamas, 무지)의",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "선성(사뜨바)에",
+      "fix": "선성 (sattva, 사뜨바)에",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "파라마 푸루샤께서는",
+      "fix": "파라마 푸루샤 (Parama Puruṣa)께서는",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "하리, 비린치, 하라—즉 비슈누, 브라흐마, 시바—라는",
+      "fix": "하리 (Hari), 비린치 (Viriñci), 하라 (Hara)—즉 비슈누 (Viṣṇu), 브라흐마 (Brahmā), 시바 (Śiva)—라는",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "아독샤자를 오직 숭배했습니다.",
+      "fix": "아독샤자 (Adhokṣaja)를 오직 숭배했습니다.",
+      "short_note": "Add IAST for first mention"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "프라자파티들을 숭배합니다.",
+      "fix": "프라자파티 (Prajāpatis)들을 숭배합니다.",
+      "short_note": "Add IAST for first mention"
+    }
+  ]
+}

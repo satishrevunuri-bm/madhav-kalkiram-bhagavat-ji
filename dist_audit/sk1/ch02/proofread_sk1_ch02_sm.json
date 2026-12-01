@@ -1,0 +1,93 @@
+{
+  "language": "Samoan",
+  "lang_code": "sm",
+  "score": 88,
+  "status": "PASS",
+  "summary": "The translation is generally good, but some terms for 'sages' and 'pastimes' could be more precise, and a few grammatical nuances need adjustment for better flow and accuracy.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "au faifilosofia paia o Naimiṣāraṇya",
+      "fix": "tagata poto paia o Naimiṣāraṇya",
+      "short_note": "Better term for sages"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "tala lelei o le Alii o Śrī Kṛṣṇa",
+      "fix": "gaioiga paia a le Alii o Śrī Kṛṣṇa",
+      "short_note": "Better term for pastimes"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "au faifilosofia mamalu o Naimiṣāraṇya",
+      "fix": "tagata poto mamalu o Naimiṣāraṇya",
+      "short_note": "Better term for sages"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "faifilosofia silisili o Śrī Śukadeva Gosvāmī",
+      "fix": "tagata poto silisili o Śrī Śukadeva Gosvāmī",
+      "short_note": "Better term for sage"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "I lena faifilosofia silisili",
+      "fix": "I lena tagata poto silisili",
+      "short_note": "Better term for sage"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "faiaʻoga silisili o faifilosofia uma",
+      "fix": "faiaʻoga silisili o tagata poto uma",
+      "short_note": "Better term for sages"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "Le au faifilosofia mamalu!",
+      "fix": "Le au tagata poto mamalu!",
+      "short_note": "Better term for sages"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "O faifilosofia faamaoni",
+      "fix": "O tagata poto faamaoni",
+      "short_note": "Better term for sages"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "le sili o faifilosofia ua amataina faaleagaga",
+      "fix": "le sili o tagata poto ua amataina faaleagaga",
+      "short_note": "Better term for sages"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "O ai la se tagata atamai, e le fiafia i le faalogoina o tala paia o le Alii Silisili?",
+      "fix": "O ai la se tagata atamai e lē fiafia e faalogo i tala paia a le Alii Silisili?",
+      "short_note": "Grammar for question"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "Le au faifilosofia mamalu",
+      "fix": "Le au tagata poto mamalu",
+      "short_note": "Better term for sages"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "o Paramātmā, e mautinoa lava e faamamāina ai mea leaga uma faaletino mai le loto o le agaga faamaoni o lē e faalogo i Ana tala paia—o le faalogo ma le usuina o ia mea o le amio lelei sili lea.",
+      "fix": "o Paramātmā, e mautinoa lava e faamamāina ai mea leaga uma faaletino mai le loto o le agaga faamaoni o lē e faalogo i Ana gaioiga paia—o le faalogo ma le usuina o ia mea o le amio lelei sili lea.",
+      "short_note": "Consistent term for pastimes"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "o faifilosofia atamamai ma malamalama uma",
+      "fix": "o tagata poto atamamai ma malamalama uma",
+      "short_note": "Better term for sages"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "na tapuaʻi faapitoa ai faifilosofia silisili",
+      "fix": "na tapuaʻi faapitoa ai tagata poto silisili",
+      "short_note": "Better term for sages"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "language": "Chhattisgarhi",
+  "lang_code": "hne",
+  "score": 95,
+  "status": "MUST_FIX",
+  "summary": "The translation is devotionally sound and flows well, with only minor formatting adjustments needed for script purity.",
+  "issues": [
+    {
+      "verse": "v4_translation",
+      "error": "नर ला (जे मनुष्य मन म श्रेष्ठ हरे)",
+      "fix": "नर ला",
+      "short_note": "Remove explanatory parentheses"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "देवी सरस्वती ला (जे पारमार्थिक विद्या के साक्षात स्वरूप हरे)",
+      "fix": "देवी सरस्वती ला",
+      "short_note": "Remove explanatory parentheses"
+    }
+  ]
+}

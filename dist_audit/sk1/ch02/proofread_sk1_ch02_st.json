@@ -1,0 +1,75 @@
+{
+  "language": "Sesotho",
+  "lang_code": "st",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation generally conveys the devotional message well, but several grammatical errors, semantic inaccuracies, and honorific inconsistencies require correction for spiritual precision.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "tlhompho e tlase",
+      "fix": "tlhompho e boikokobetso",
+      "short_note": "Clarify 'humble homage'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "bo-Nara-Nārāyaṇa Ṛṣis",
+      "fix": "Nara-Nārāyaṇa Ṛṣis",
+      "short_note": "Remove redundant plural prefix"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Sarasvatī Devī",
+      "fix": "Sarasvatī Devī",
+      "short_note": "Capitalize sacred title"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "A ke ke ka inamela",
+      "fix": "E re ke inamele",
+      "short_note": "Correct verb for 'Let me bow'"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Devī Sarasvatī",
+      "fix": "Devī Sarasvatī",
+      "short_note": "Capitalize sacred title"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "lerato la 'nete le lerato",
+      "fix": "khahleho ea 'nete le lerato",
+      "short_note": "Distinguish attraction and love"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "bophelo bo botle bo hloekileng ka ho fetisisa",
+      "fix": "bokhabane bo hloekileng ka ho fetisisa",
+      "short_note": "Correct 'virtue' translation"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "li felisoa ka ho feletseng",
+      "fix": "li batla li felisoa",
+      "short_note": "Correct 'nearly eradicated'"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "Mong'a ea lulang ka hare",
+      "fix": "Mong'a ea lulang ka hare ea busang",
+      "short_note": "Add 'sovereign' meaning"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Parama Puruṣa e le 'ngoe ea bomolimo",
+      "fix": "Parama Puruṣa e le 'ngoe ea phahametseng lintho tsohle",
+      "short_note": "Add 'transcendental' meaning"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "lipenalty tsohle",
+      "fix": "litlhokofatso tsohle",
+      "short_note": "Correct 'penances' translation"
+    }
+  ]
+}

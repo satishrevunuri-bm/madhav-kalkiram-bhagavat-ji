@@ -1,0 +1,33 @@
+{
+  "language": "Dogri",
+  "lang_code": "doi",
+  "score": 90,
+  "status": "PASS",
+  "summary": "The translation is largely accurate and reverent, with minor grammatical and lexical refinements needed for perfection.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "देआने लेई",
+      "fix": "देने लेई",
+      "short_note": "मानक क्रिया रूप"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "इवन जे",
+      "fix": "भले ही",
+      "short_note": "अंग्रेजी शब्द हटाओ"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "लेआने",
+      "fix": "लेने",
+      "short_note": "मानक क्रिया रूप"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "मेरे शा बड्डे ज्ञान कन्नै",
+      "fix": "बड्डे ज्ञान कन्नै",
+      "short_note": "अनावश्यक शब्द हटाओ"
+    }
+  ]
+}

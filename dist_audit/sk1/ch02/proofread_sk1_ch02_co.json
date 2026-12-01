@@ -1,0 +1,81 @@
+{
+  "language": "Corsican",
+  "lang_code": "co",
+  "score": 90,
+  "status": "PASS",
+  "summary": "The translation is generally good, maintaining devotional reverence and accuracy, with minor grammatical and consistency improvements needed.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "34 Shloka",
+      "fix": "34 Shlokas",
+      "short_note": "Plural form for 'Shlokas'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "dumande prufonde è spirituali",
+      "fix": "dumande prufonde è propizie",
+      "short_note": "More accurate for 'auspicious'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "i Nara-Nārāyaṇa Ṛṣi",
+      "fix": "i Nara-Nārāyaṇa Ṛṣis",
+      "short_note": "Plural form for 'Ṛṣis'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "u core di tutti l'esseri viventi",
+      "fix": "i cori di tutti l'esseri viventi",
+      "short_note": "Plural for 'hearts'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "stà in u core di tutti l'esseri viventi",
+      "fix": "stà in i cori di tutti l'esseri viventi",
+      "short_note": "Plural for 'hearts'"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "senza causa—liberu da desideri egoisti",
+      "fix": "senza causa—liberu da desideri egoisti",
+      "short_note": "Remove extra space"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "meditari nantu",
+      "fix": "medità nantu",
+      "short_note": "Correct verb form"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "stà in ogni core",
+      "fix": "stà in ogni core",
+      "short_note": "Remove extra space"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "resu à u sacru",
+      "fix": "resu à u sacru",
+      "short_note": "Remove extra space"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "manifestendu si cum'è",
+      "fix": "manifestendu si cum'è",
+      "short_note": "Remove extra space"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "a So putenza di pura buntà",
+      "fix": "a So putenza di pura buntà",
+      "short_note": "Remove extra space"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "a So putenza di pura buntà",
+      "fix": "a So putenza di pura buntà",
+      "short_note": "Remove extra space"
+    }
+  ]
+}

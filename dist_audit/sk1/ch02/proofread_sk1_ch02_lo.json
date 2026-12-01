@@ -1,0 +1,285 @@
+{
+  "language": "Lao",
+  "lang_code": "lo",
+  "score": 90,
+  "status": "MUST_FIX",
+  "summary": "The translation is devotionally rich and flows beautifully, but requires the addition of Roman IAST anchors for key Sanskrit terms as per the script directive.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "ພຣະຄຸນເຈົ້າ ສູຕະ ໂຄສະວາມີ",
+      "fix": "ພຣະຄຸນເຈົ້າ ສູຕະ ໂຄສະວາມີ (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ພຣະຄຸນເຈົ້າ ສຸກເທວະ ໂຄສະວາມີ",
+      "fix": "ພຣະຄຸນເຈົ້າ ສຸກເທວະ ໂຄສະວາມີ (Śukadeva Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ສີກຣິສະນະ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ສີກຣິສະນະ (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ນາຣະ-ນາຣາຍະນະ",
+      "fix": "ນາຣະ-ນາຣາຍະນະ (Nārāyaṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ພຣະຄຸນເຈົ້າ ເວດະວະຢາສະ",
+      "fix": "ພຣະຄຸນເຈົ້າ ເວດະວະຢາສະ (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ພຣະພະຄະວານ ສີກຣິສະນະ",
+      "fix": "ພຣະພະຄະວານ (Bhagavān) ສີກຣິສະນະ (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ພຣົມມັນ, ປຣະມາຕະມາ, ແລະ ພະຄະວານ",
+      "fix": "ພຣົມມັນ (Brahman), ປຣະມາຕະມາ (Paramātmā), ແລະ ພະຄະວານ (Bhagavān)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ພຣະວາສຸເທວະ",
+      "fix": "ພຣະວາສຸເທວະ (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "ພຣະຄຸນເຈົ້າ ວະຢາສະເທວະ",
+      "fix": "ພຣະຄຸນເຈົ້າ ວະຢາສະເທວະ (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "ພຣະຄຸນເຈົ້າ ສູຕະ ໂຄສະວາມີ",
+      "fix": "ພຣະຄຸນເຈົ້າ ສູຕະ ໂຄສະວາມີ (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "ໄນມິສາຣັນຍະ",
+      "fix": "ໄນມິສາຣັນຍະ (Naimiṣāraṇya)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ພຣະຄຸນເຈົ້າ ສູຕະ ໂຄສະວາມີ",
+      "fix": "ພຣະຄຸນເຈົ້າ ສູຕະ ໂຄສະວາມີ (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ພຣະມະຫາຣືສີ ສີສຸກເທວະ ໂຄສະວາມີ",
+      "fix": "ພຣະມະຫາຣືສີ ສີສຸກເທວະ ໂຄສະວາມີ (Śukadeva Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ພຣະວະຢາສະເທວະ",
+      "fix": "ພຣະວະຢາສະເທວະ (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ພຣະສຸກເທວະ",
+      "fix": "ພຣະສຸກເທວະ (Śukadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ພຣະສີສຸກເທວະ",
+      "fix": "ພຣະສີສຸກເທວະ (Śukadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ພຣະວະຢາສະ",
+      "fix": "ພຣະວະຢາສະ (Vyāsa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "ພຣະສີມັດ-ພາຄະວະຕຳ",
+      "fix": "ພຣະສີມັດ-ພາຄະວະຕຳ (Śrīmad-Bhāgavatam)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "ພຣະພະຄະວານ ສີນາຣາຍະນະ",
+      "fix": "ພຣະພະຄະວານ (Bhagavān) ສີນາຣາຍະນະ (Nārāyaṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "ພຣະມະຫາຣືສີ ເວດະວະຢາສະ",
+      "fix": "ພຣະມະຫາຣືສີ ເວດະວະຢາສະ (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "ພຣະພະຄະວານ ສີກຣິສະນະ",
+      "fix": "ພຣະພະຄະວານ (Bhagavān) ສີກຣິສະນະ (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ອະໂທກະສະຊະ, ສີກຣິສະນະ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ອະໂທກະສະຊະ (Adhokṣaja), ສີກຣິສະນະ (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "ພຣະພະຄະວານ ສີວາສຸເທວະ",
+      "fix": "ພຣະພະຄະວານ (Bhagavān) ສີວາສຸເທວະ (Vāsudeva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ວິສະວະກະເສນະ, ສີກຣິສະນະ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ວິສະວະກະເສນະ (Viṣvaksena), ສີກຣິສະນະ (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "ພຣົມມັນ, ປຣະມາຕະມາ, ແລະ ພະຄະວານ",
+      "fix": "ພຣົມມັນ (Brahman), ປຣະມາຕະມາ (Paramātmā), ແລະ ພະຄະວານ (Bhagavān)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "ປຣະມາຕະມາ",
+      "fix": "ປຣະມາຕະມາ (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ຮາຣີ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ຮາຣີ (Hari)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "ພຣະພະຄະວານ",
+      "fix": "ພຣະພະຄະວານ (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ວາສຸເທວະ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ວາສຸເທວະ (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "ພຣະພະຄະວານ ສີກຣິສະນະ",
+      "fix": "ພຣະພະຄະວານ (Bhagavān) ສີກຣິສະນະ (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "ປຣະມາຕະມາ",
+      "fix": "ປຣະມາຕະມາ (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "ພຣະສີມັດ-ພາຄະວະຕຳ",
+      "fix": "ພຣະສີມັດ-ພາຄະວະຕຳ (Śrīmad-Bhāgavatam)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "ພຣະພະຄະວານ",
+      "fix": "ພຣະພະຄະວານ (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "ພຣະພະຄະວານ ສີວາສຸເທວະ",
+      "fix": "ພຣະພະຄະວານ (Bhagavān) ສີວາສຸເທວະ (Vāsudeva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ພຣະປຣະມາ ປຸຣຸສະ",
+      "fix": "ພຣະປຣະມາ ປຸຣຸສະ (Parama Puruṣa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ຮາຣີ, ວິຣິນຈິ, ແລະ ຮາຣະ",
+      "fix": "ຮາຣີ (Hari), ວິຣິນຈິ (Viriñci), ແລະ ຮາຣະ (Hara)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ວິສະນຸ, ພຣົມມາ, ແລະ ສີວະ",
+      "fix": "ວິສະນຸ (Viṣṇu), ພຣົມມາ (Brahmā), ແລະ ສີວະ (Śiva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ຮາຣີ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ຮາຣີ (Hari)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ອະໂທກະສະຊະ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ອະໂທກະສະຊະ (Adhokṣaja)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ນາຣາຍະນະ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ນາຣາຍະນະ (Nārāyaṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "ພຣະປຣະຊາປະຕິ",
+      "fix": "ພຣະປຣະຊາປະຕິ (Prajāpatis)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "ພຣະພະຄະວານ ສີວາສຸເທວະ",
+      "fix": "ພຣະພະຄະວານ (Bhagavān) ສີວາສຸເທວະ (Vāsudeva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ວາສຸເທວະ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ວາສຸເທວະ (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "ພຣະຜູ້ເປັນເຈົ້າ ວາສຸເທວະ ແຕ່ພຽງຜູ້ດຽວ",
+      "fix": "ພຣະຜູ້ເປັນເຈົ້າ ວາສຸເທວະ (Vāsudeva) ແຕ່ພຽງຜູ້ດຽວ",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "ປຣະມາຕະມາ",
+      "fix": "ປຣະມາຕະມາ (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "ພຣະສີມັດ ພາຄະວະຕຳ ມະຫາປຸຣານາ",
+      "fix": "ພຣະສີມັດ ພາຄະວະຕຳ (Śrīmad Bhāgavatam) ມະຫາປຸຣານາ",
+      "short_note": "Add IAST anchor"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "language": "Javanese",
+  "lang_code": "jv",
+  "score": 94,
+  "status": "PASS",
+  "summary": "The Javanese translation is devotional and flows well, accurately conveying the spiritual essence of the chapter with only minor lexical refinements needed.",
+  "issues": [
+    {
+      "verse": "v12_translation",
+      "error": "kawruh sejati lan panolakan",
+      "fix": "kawruh sejati lan pelepasan",
+      "short_note": "Better word for renunciation"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "nindakaken kewajiban profesi",
+      "fix": "nindakaken kewajiban miturut dharma",
+      "short_note": "Better term for occupational duties"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ngagem sebutan kualitatif Hari, Viriñci, lan Hara—ingkang inggih punika Viṣṇu, Brahmā, lan Śiva.",
+      "fix": "ngagem sebutan kualitatif Hari, Viriñci, lan Hara—ingkang inggih punika Viṣṇu, Brahmā, lan Śiva.",
+      "short_note": "Ensure IAST diacritics for Viriñci"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Gusti Hari, ingkang wujudipun minangka kabecikan transendental murni.",
+      "fix": "Gusti Hari, ingkang wujudipun minangka kabecikan transendental murni.",
+      "short_note": "Ensure IAST diacritics for Hari"
+    }
+  ]
+}

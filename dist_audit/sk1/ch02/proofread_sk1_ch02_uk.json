@@ -1,0 +1,135 @@
+{
+  "language": "Ukrainian",
+  "lang_code": "uk",
+  "score": 58,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains a reverent tone and good flow, but requires corrections for specific semantic nuances and the systematic application of IAST anchors.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "Шріла Сута Ґосвамі",
+      "fix": "Шріла Сута Ґосвамі (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "мудреців Наімішараньї",
+      "fix": "мудреців Наімішараньї (Naimiṣāraṇya)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Шрілі Шукадеві Ґосвамі",
+      "fix": "Шрілі Шукадеві Ґосвамі (Śukadeva Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Господу Шрі Крішні",
+      "fix": "Господу Шрі Крішні (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Бгаґавану Шрі Крішні",
+      "fix": "Бгаґавану (Bhagavān) Шрі Крішні",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "як Брахман",
+      "fix": "як Брахман (Brahman)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Парама̄тма̄",
+      "fix": "Парама̄тма̄ (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "до Васудеви",
+      "fix": "до Васудеви (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "Шріла В'ясадева",
+      "fix": "Шріла В'ясадева (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "священний Шрімад-Бгаґаватам",
+      "fix": "священний Шрімад-Бгаґаватам (Śrīmad-Bhāgavatam)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Шрі Нараяні",
+      "fix": "Шрі Нараяні (Nārāyaṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "і неперервним жодними мирськими обставинами",
+      "fix": "і безперешкодним жодними мирськими обставинами",
+      "short_note": "Semantic: 'unobstructed' not 'uninterrupted'"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "Господу Адгокшаджі",
+      "fix": "Господу Адгокшаджі (Adhokṣaja)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "Господа Вішваксени",
+      "fix": "Господа Вішваксени (Viṣvaksena)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "всемогутній Господь",
+      "fix": "всебагатий Господь",
+      "short_note": "Semantic: 'all-opulent' not 'omnipotent'"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "Господу Харі",
+      "fix": "Господу Харі (Hari)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "філософські труднощі",
+      "fix": "філософські заплутаності",
+      "short_note": "Semantic: 'perplexities' not 'difficulties'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Парама Пуруша",
+      "fix": "Парама Пуруша (Parama Puruṣa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Вірінчі та Хари",
+      "fix": "Вірінчі (Viriñci) та Хари (Hara)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Вішну, Брахмою та Шивою",
+      "fix": "Вішну (Viṣṇu), Брахмою (Brahmā) та Шивою (Śiva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "та Праджапаті",
+      "fix": "та Праджапаті (Prajāpatis)",
+      "short_note": "Add IAST anchor"
+    }
+  ]
+}

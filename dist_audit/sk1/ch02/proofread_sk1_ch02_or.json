@@ -1,0 +1,45 @@
+{
+  "language": "Odia",
+  "lang_code": "or",
+  "score": 90,
+  "status": "PASS",
+  "summary": "The translation is generally devotional and flows well, with minor semantic refinements needed for precision.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "ମହତ୍ତ୍ୱପୂର୍ଣ୍ଣ ପ୍ରଶ୍ନରେ",
+      "fix": "ମଙ୍ଗଳମୟ ପ୍ରଶ୍ନରେ",
+      "short_note": "Missing 'auspicious' meaning"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ଦିବ୍ୟ ଜ୍ଞାନରେ ପରିଣତ ହୁଅନ୍ତି",
+      "fix": "ଦିବ୍ୟ ଜ୍ଞାନ ପ୍ରଦାନ କରନ୍ତି",
+      "short_note": "Lord grants knowledge, not becomes it"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ଏହି ସମସ୍ତ ଗୋପନୀୟ ଶାସ୍ତ୍ର",
+      "fix": "ଏହି ସର୍ବଗୋପନୀୟ ଶାସ୍ତ୍ର",
+      "short_note": "Superlative 'most confidential' missing"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "ଦିବ୍ୟ ଜ୍ଞାନର ପ୍ରତୀକ",
+      "fix": "ଦିବ୍ୟ ଜ୍ଞାନର ସ୍ୱରୂପ",
+      "short_note": "'Embodiment' is 'svarūpa', not 'symbol'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ଗୁଣାତ୍ମକ ନାମ ଗ୍ରହଣ କରନ୍ତି",
+      "fix": "ଗୁଣାତ୍ମକ ନାମରେ ପରିଚିତ ହୁଅନ୍ତି",
+      "short_note": "More natural phrasing for 'assuming designations'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ଯାହାଙ୍କ ସ୍ୱରୂପ ଶୁଦ୍ଧ ଦିବ୍ୟ ସତ୍ତ୍ୱ ଅଟେ",
+      "fix": "ଯାହାଙ୍କ ସ୍ୱରୂପ ଶୁଦ୍ଧ ସତ୍ତ୍ୱମୟ",
+      "short_note": "More precise for 'pure transcendental goodness'"
+    }
+  ]
+}

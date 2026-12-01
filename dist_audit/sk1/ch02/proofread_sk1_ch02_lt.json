@@ -1,0 +1,75 @@
+{
+  "language": "Lithuanian",
+  "lang_code": "lt",
+  "score": 72,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but has several grammatical agreement issues, some semantic imprecisions, and pronoun clarity problems that need correction.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "34 Šlokos",
+      "fix": "34 Šlokų",
+      "short_note": "Genitive plural for 'shlokas'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Nara-Nārāyaṇa Riši",
+      "fix": "Nara-Nārāyaṇa Ṛṣiams",
+      "short_note": "Correct dative plural, diacritic"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "veda į transcendentinę žinią",
+      "fix": "kulminuoja transcendentinėje žinioje",
+      "short_note": "More precise translation of 'culminates'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "kylančią iš jo paties dieviškojo suvokimo",
+      "fix": "išgautą iš jo paties dieviškojo suvokimo",
+      "short_note": "More precise translation of 'drawn from'"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "pirmaujančiam tarp žmonių",
+      "fix": "žmonių pirmtakui",
+      "short_note": "More precise translation of 'foremost'"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "Tik tokia tyra atsidavimu siela",
+      "fix": "Tik tokiu tyru atsidavimu siela",
+      "short_note": "Correct instrumental case agreement"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "pirmaujantys dvasiškai inicijuoti išminčiai",
+      "fix": "pirmaujantieji tarp dvasiškai inicijuotų išminčių",
+      "short_note": "More precise translation of 'foremost'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "kas suteikia visą šventų piligrimystės vietų lankymo nuopelną",
+      "fix": "o tai suteikia visą šventų piligrimystės vietų lankymo nuopelną",
+      "short_note": "Better pronoun for 'which bestows'"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "klausymasis ir giedojimas yra pati tyriausia dorybė",
+      "fix": "o jų klausymasis ir giedojimas yra pati tyriausia dorybė",
+      "short_note": "Clarify pronoun reference"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "neatšaukiama atsidavimas",
+      "fix": "neatšaukiamas atsidavimas",
+      "short_note": "Gender agreement for 'atsidavimas'"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "nejaučia jokios pavydo",
+      "fix": "nejaučia jokio pavydo",
+      "short_note": "Gender agreement for 'pavydo'"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "Irish",
+  "lang_code": "ga",
+  "score": 94,
+  "status": "PASS",
+  "summary": "The translation is devotionally sound and grammatically strong, with only minor adjustments needed for precision and consistency.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "sular cuireadh tús foirmiúil leis an Veda",
+      "fix": "sular cuireadh tionscnamh Vedic foirmiúil air",
+      "short_note": "More precise for 'Vedic initiation'"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "a phríomhshaoithe naofa",
+      "fix": "a phríomhshaoithe tionscanta spioradálta",
+      "short_note": "More precise for 'spiritually initiated'"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "saint, dúil, agus éad",
+      "fix": "drúis, dúil, agus saint",
+      "short_note": "Correct terms for 'lust, craving, greed'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Glacann an Parama Puruṣa traschéadfach amháin",
+      "fix": "An Parama Puruṣa traschéadfach amháin, cé go bhfuil sé scoite ó nádúr ábhartha, glacann sé go hindíreach",
+      "short_note": "Rephrase for natural Irish flow"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "Fírinne Absalóidí",
+      "fix": "Fírinne Absalóideach",
+      "short_note": "Correct genitive case"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "neamhchréatúr",
+      "fix": "neamhaí",
+      "short_note": "More natural for 'celestials'"
+    }
+  ]
+}

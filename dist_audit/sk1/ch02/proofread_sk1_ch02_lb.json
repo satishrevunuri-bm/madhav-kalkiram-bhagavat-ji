@@ -1,0 +1,285 @@
+{
+  "language": "Luxembourgish",
+  "lang_code": "lb",
+  "score": 85,
+  "status": "PASS",
+  "summary": "The translation is generally good, maintaining devotional reverence and accuracy, with minor grammatical and IAST diacritic adjustments needed.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "Shlokas",
+      "fix": "Ślokas",
+      "short_note": "IAST diacritic missing"
+    },
+    {
+      "verse": "chapter_title",
+      "error": "Divine Déngscht",
+      "fix": "Göttlechen Déngscht",
+      "short_note": "More accurate translation"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "éierlech Ufroe",
+      "fix": "gënschteg Ufroe",
+      "short_note": "Semantic correction: 'auspicious'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "d'Nara-Nārāyaṇa Ṛṣis",
+      "fix": "den Nara-Nārāyaṇa Ṛṣis",
+      "short_note": "Grammar: masculine plural article"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "d'onduerchsiichteg Absolut Wourecht",
+      "fix": "déi onduerchsiichteg Absolut Wourecht",
+      "short_note": "Grammar: definite article"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "déi tugendhaft Zäitverdreif",
+      "fix": "déi tugendhaft Zäitverdreifer",
+      "short_note": "Grammar: plural noun"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "éierlech Ufroe",
+      "fix": "gënschteg Ufroe",
+      "short_note": "Semantic correction: 'auspicious'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "Liewewiese ka goen",
+      "fix": "Liewewiesen agoen",
+      "short_note": "Grammar: verb conjugation"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "vun Doheem fortgaang ass",
+      "fix": "vun doheem fortgaangen ass",
+      "short_note": "Grammar: 'doheem' lowercase"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "all-duerchdréngend",
+      "fix": "allduerchdréngend",
+      "short_note": "Grammar: compound word"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "héchst vertraulechen vun alle hellegen Texter",
+      "fix": "héchst vertraulechen vun allen hellegen Texter",
+      "short_note": "Grammar: 'allen' for plural"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "den éischte vun de Mënschen",
+      "fix": "den éischten vun de Mënschen",
+      "short_note": "Grammar: ordinal number"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "dem ganze Welt",
+      "fix": "der ganzer Welt",
+      "short_note": "Grammar: dative feminine"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "onënnerbrach vun all weltlecher Ëmstänn",
+      "fix": "onënnerbrach vun all weltlecher Ëmstann",
+      "short_note": "Grammar: singular noun"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "Oflenkung vun all mundane Verlockungen",
+      "fix": "Ofléisung vun all mundane Verlockungen",
+      "short_note": "Semantic correction: 'detachment'"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "senger Positioun ausgefouert",
+      "fix": "senger Positioun ausgefouert ginn",
+      "short_note": "Grammar: passive voice"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "e puer wirtschaftlech Wuelstand",
+      "fix": "e wirtschaftleche Wuelstand",
+      "short_note": "Grammar: 'e puer' implies 'a few'"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "onduerchsiichteg, ondeelbar Realitéit",
+      "fix": "onduerchsiichteg, ondeelbar Realitéit",
+      "short_note": "No change needed, 'onduerchsiichteg' is acceptable"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "Oflenkung, gesinn déi Héichst Séil",
+      "fix": "Ofléisung, gesinn déi Héichst Séil",
+      "short_note": "Semantic correction: 'renunciation'"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "éischte vun de spirituell initiéierte Weise",
+      "fix": "éischten vun de spirituell initiéierte Weise",
+      "short_note": "Grammar: ordinal number"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "iwwer hien meditativ betruechten",
+      "fix": "iwwer Hien meditativ betruechten",
+      "short_note": "Honorific: capitalize pronoun"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "hien léifvoll veréieren",
+      "fix": "Hien léifvoll veréieren",
+      "short_note": "Honorific: capitalize pronoun"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "gleewege Sichere",
+      "fix": "gleewege Sich",
+      "short_note": "Grammar: 'seeker' is singular"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "Seng helleg Zäitverdreif lauschtert",
+      "fix": "Seng helleg Zäitverdreifer lauschtert",
+      "short_note": "Grammar: plural noun"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "geleescht gëtt",
+      "fix": "geleescht ginn",
+      "short_note": "Grammar: plural subject"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "den anwunenden souveränen Meeschter erkannt a realiséiert gëtt",
+      "fix": "den anwunenden souveränen Meeschter erkannt a realiséiert gëtt",
+      "short_note": "No change needed, 'erkannt a realiséiert' is fine"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "vun Zäit un onendlech Freed",
+      "fix": "vun Zäit un mat onendlecher Freed",
+      "short_note": "Grammar: preposition 'mat'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Viriñci",
+      "fix": "Viriñci",
+      "short_note": "IAST diacritic correct"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "dem rauen Holz iwwerleeën",
+      "fix": "dem rauen Holz iwwerleeën",
+      "short_note": "No change needed, 'raw wood' is 'rauen Holz'"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "hiren ultimative spirituellen Virdeel",
+      "fix": "hiren ultimative spirituelle Virdeel",
+      "short_note": "Grammar: adjective agreement"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "iwwerhaapt keen Näid",
+      "fix": "keen Näid",
+      "short_note": "Redundant 'iwwerhaapt'"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "iwwerhaapt keen Näid",
+      "fix": "keen Näid",
+      "short_note": "Redundant 'iwwerhaapt'"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "elementar Wiesen",
+      "fix": "elementar Wiesen",
+      "short_note": "No change needed, 'elemental beings' is 'elementar Wiesen'"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "Hien eleng ze gefalen",
+      "fix": "Him eleng ze gefalen",
+      "short_note": "Honorific: capitalize pronoun"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "mat Him ze verbannen",
+      "fix": "mat Him ze verbannen",
+      "short_note": "Honorific: capitalize pronoun"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "a Sengem Déngscht",
+      "fix": "a Sengem Déngscht",
+      "short_note": "Honorific: capitalize pronoun"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "Hien ze kennen",
+      "fix": "Him ze kennen",
+      "short_note": "Honorific: capitalize pronoun"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "un Him",
+      "fix": "un Him",
+      "short_note": "Honorific: capitalize pronoun"
+    },
+    {
+      "verse": "v30_translation",
+      "error": "Seng eege wonnerbar gëttlech Energie",
+      "fix": "Senger eege wonnerbarer gëttlecher Energie",
+      "short_note": "Grammar: dative feminine"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "Seng Energie a Bewegung gesat goufen",
+      "fix": "Senger Energie a Bewegung gesat goufen",
+      "short_note": "Grammar: dative feminine"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "wéi wann Hien vun der Natur bedéngt wier",
+      "fix": "wéi wann Hien vun der Natur bedéngt wier",
+      "short_note": "No change needed, 'as though He were conditioned' is fine"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "Säin onbefleckten transzendentalen Wëssen",
+      "fix": "Sengem onbefleckten transzendentalen Wëssen",
+      "short_note": "Grammar: dative masculine"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "dat latent an verschiddenen Holzstécker wunnt",
+      "fix": "dat latent a verschiddenen Holzstécker wunnt",
+      "short_note": "Grammar: 'a' instead of 'an'"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "Senger eegener Natur",
+      "fix": "Senger eegener Natur",
+      "short_note": "No change needed, 'by His own nature' is fine"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "Seng Potenz vu reng Guttheet",
+      "fix": "Senger Potenz vu reng Guttheet",
+      "short_note": "Grammar: dative feminine"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "Sengem divine Zäitverdreif",
+      "fix": "Sengen divine Zäitverdreifer",
+      "short_note": "Grammar: plural noun"
+    }
+  ]
+}

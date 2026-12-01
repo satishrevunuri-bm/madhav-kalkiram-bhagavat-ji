@@ -1,0 +1,21 @@
+{
+  "language": "Somali",
+  "lang_code": "so",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The translation is largely accurate and reverent, maintaining spiritual truth and grammatical integrity with only minor lexical adjustments needed.",
+  "issues": [
+    {
+      "verse": "v25_translation",
+      "error": "aragtiyahan sharafta leh",
+      "fix": "xikmadleyda sharafta leh",
+      "short_note": "Correct 'views' to 'sages'"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "wax walba og, oo aan waxba saameynin.",
+      "fix": "wax walba og, oo aan waxba saameynin.",
+      "short_note": "Add comma for clarity"
+    }
+  ]
+}

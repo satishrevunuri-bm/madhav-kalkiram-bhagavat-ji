@@ -1,0 +1,39 @@
+{
+  "language": "Malagasy",
+  "lang_code": "mg",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is devotionally sound and flows well, with only minor lexical refinements needed for precision.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "raiki-tahotra noho ny alahelo",
+      "fix": "feno alahelo",
+      "short_note": "Semantic distortion: grief not fear"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "mampifoha fitiavana sy fitiavana marina",
+      "fix": "mampifoha fanintonana sy fitiavana marina",
+      "short_note": "Redundant word, missing 'attraction'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "mandray ankolaka ny toetra telo, dia ny hatsaram-panahy, ny filan-dratsy, ary ny tsy fahalalana",
+      "fix": "mandray ankolaka ny toetra telo, dia ny hatsaram-panahy, ny fientanam-po, ary ny tsy fahalalana",
+      "short_note": "Clarify 'passion' as mode"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "ny fomba fiasan'ny filan-dratsy dia ambony noho ny haizin'ny tsy fahalalana",
+      "fix": "ny fomba fiasan'ny fientanam-po dia ambony noho ny haizin'ny tsy fahalalana",
+      "short_note": "Clarify 'passion' as mode"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "fehezin'ny fomba fiasan'ny filan-dratsy sy ny tsy fahalalana",
+      "fix": "fehezin'ny fomba fiasan'ny fientanam-po sy ny tsy fahalalana",
+      "short_note": "Clarify 'passion' as mode"
+    }
+  ]
+}

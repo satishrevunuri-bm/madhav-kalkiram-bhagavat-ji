@@ -1,0 +1,1998 @@
+<!DOCTYPE html>
+<html lang="bo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ལེའུ་ 2: ལྷ་ཉིད་དང་ལྷ་ལ་ཞབས་འདེགས། - སྐད་དེབ་དང་པོ།: འཇིག་རྟེན་བཀོད་པ། | Śrīmad Bhāgavata Mahāpurāṇa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', serif;
+      background-color: #fdfbf7;
+      color: #292524;
+      scroll-behavior: smooth;
+    }
+    .font-sanskrit {
+      font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif;
+    }
+    .font-title {
+      font-family: 'Cinzel', serif;
+    }
+    .pancharangi-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        #ffffff 0%, #ffffff 20%,
+        #dc2626 20%, #dc2626 40%,
+        #eab308 40%, #eab308 60%,
+        #16a34a 60%, #16a34a 80%,
+        #0284c7 80%, #0284c7 100%
+      );
+    }
+
+    /* Serene Sacred Typography (Optimized for Mobile & Desktop Readability) */
+    .overview-text {
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .overview-text {
+        font-size: 18px;
+        line-height: 1.88;
+      }
+    }
+
+    .verse-sanskrit {
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .verse-devanagari {
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+
+    .verse-iast {
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #292524;
+    }
+    @media (min-width: 640px) {
+      .verse-synonyms-body {
+        font-size: 15px;
+      }
+    }
+
+    .translation-body {
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) {
+      .translation-body {
+        font-size: 19px;
+        line-height: 1.88;
+      }
+    }
+    /* Hide scrollbar on verse quick-jump pill bar */
+    .sticky-pills::-webkit-scrollbar {
+      display: none !important;
+      height: 0 !important;
+      width: 0 !important;
+    }
+    .sticky-pills {
+      -ms-overflow-style: none !important;
+      scrollbar-width: none !important;
+    }
+
+    /* Reading Mode Segmented Capsule */
+    .mode-pill {
+      border: none !important;
+      background: transparent;
+      color: #57534e; /* stone-600 */
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+    .mode-pill:hover:not(.active) {
+      color: #78350f; /* amber-900 */
+      background: rgba(255, 255, 255, 0.6);
+    }
+    .mode-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(217, 119, 6, 0.35);
+    }
+
+    /* Verse Number Pill Highlighting */
+    .verse-pill {
+      transition: all 0.15s ease;
+    }
+    .verse-pill.active {
+      background-color: #d97706 !important; /* amber-600 */
+      color: #ffffff !important;
+      border-color: #b45309 !important; /* amber-700 */
+      font-weight: 700 !important;
+      transform: scale(1.1);
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Reading Mode Visibility Rules */
+    /* Mode: Shlokas Only (Chanting / Parayana) */
+    body[data-mode="shloka"] .verse-synonyms,
+    body[data-mode="shloka"] .verse-translation {
+      display: none !important;
+    }
+    body[data-mode="shloka"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="shloka"] .verse-iast {
+      margin-bottom: 0.5rem !important;
+    }
+
+    /* Mode: Meaning Only (Continuous Reading) */
+    body[data-mode="meaning"] .verse-sanskrit,
+    body[data-mode="meaning"] .verse-devanagari,
+    body[data-mode="meaning"] .verse-iast,
+    body[data-mode="meaning"] .verse-synonyms {
+      display: none !important;
+    }
+    body[data-mode="meaning"] .verse-card {
+      padding-top: 1.25rem !important;
+      padding-bottom: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+    body[data-mode="meaning"] .translation-label {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-amber-900" data-mode="all">
+
+  <!-- Top Decorative Pancharangi Line -->
+  <div class="pancharangi-bar sticky top-0 z-30"></div>
+
+  <!-- Header Section -->
+  <header class="bg-gradient-to-b from-amber-50/80 to-transparent pt-6 pb-4 px-4 sm:px-6 max-w-4xl mx-auto w-full text-center">
+    
+    <!-- Top Invocational Header & Cover Art (Featured on Chapter 1) -->
+    
+    <!-- Compact Invocational Header for Chapter 2 onwards (No cover image, refined scripture title) -->
+    <div class="mb-4 flex flex-col items-center w-full">
+      <div class="inline-flex items-center gap-2 px-3 py-0.5 rounded-full text-xs font-semibold text-amber-900 bg-amber-100/90 border border-amber-300 shadow-2xs mb-2">
+        <span>॥ ॐ नमो भगवते वासुदेवाय ॥</span>
+      </div>
+      <h2 class="text-base sm:text-lg md:text-xl font-bold text-amber-900/90 font-title tracking-wider mb-0.5">
+        Śrīmad Bhāgavata Mahāpurāṇa
+      </h2>
+      
+    </div>
+    
+
+    <!-- Badges: Canto & Adhyaya Location Row (Prominent, dignified size) -->
+    <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3.5 flex-wrap">
+      <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-amber-100/90 text-amber-950 border border-amber-300/80 shadow-2xs">
+        🕉️ སྐད་དེབ་དང་པོ། · འཇིག་རྟེན་བཀོད་པ།
+      </span>
+      <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-stone-100/90 text-stone-800 border border-stone-300/80 shadow-2xs">
+        ལེའུ་ 2 · ཤློོ་ཀ་ 34
+      </span>
+    </div>
+
+    <!-- Chapter Topic (Bold, refined font size fitting with Canto & Adhyaya badges, accommodates long titles) -->
+    <h1 class="text-[17px] sm:text-lg md:text-xl font-bold text-amber-950 font-title tracking-wide mb-4 leading-snug max-w-2xl mx-auto">
+      ལྷ་ཉིད་དང་ལྷ་ལ་ཞབས་འདེགས།
+    </h1>
+
+    <!-- Chapter Overview Box -->
+    <div class="bg-white/90 border border-amber-200/70 rounded-xl p-4 sm:p-5 shadow-xs text-left max-w-3xl mx-auto">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-800 uppercase tracking-wider mb-2">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+        </svg>
+        <span>ལེའུ་སྤྱི་བཤད།</span>
+      </div>
+      <p class="overview-text">
+        ནཻ་མི་ཥཱ་རཎྱའི་དྲང་སྲོང་རྣམས་ཀྱི་ཟབ་ཅིང་དོན་ལྡན་གྱི་དྲི་བ་ལ་ཤིན་ཏུ་མཉེས་པའི་ཤྲཱི་ལ་སཱུ་ཏ་གོ་སྭཱ་མཱིས་ཐོག་མར་ཁོང་གི་བླ་མ་དམ་པ་ཤྲཱི་ལ་ཤུ་ཀ་དེ་ཝ་གོ་སྭཱ་མཱི་ལ་གུས་པས་ཕྱག་འཚལ་ཞིང་། བཅོམ་ལྡན་འདས་ཤྲཱི་ཀྲྀཥྞ་དང་། ན་ར་-ནཱ་ར་ཡ་ཎ་རྀཥི་རྣམ་གཉིས། ས་ར་སྭ་ཏཱི་ལྷ་མོ། དེ་བཞིན་ཤྲཱི་ལ་ཝེ་དཝྱཱ་ས་རྣམས་ལ་ཡང་གུས་པས་ཕྱག་འཚལ་ལོ། དེ་ནས་ཁོང་གིས་འགྲོ་བ་མི་ཡོངས་ཀྱི་ཆོས་མཆོག་ནི་བཅོམ་ལྡན་འདས་ཤྲཱི་ཀྲྀཥྞ་ལ་དམིགས་པ་མེད་ཅིང་རྒྱུན་མི་ཆད་པའི་དད་པའི་ཞབས་འདེགས་ཡིན་པ་དང་། དེས་གཅིག་པུས་སེམས་ལ་ཞི་བདེ་རྫོགས་པ་སྩོལ་བར་གསུངས། གཙོ་བོ་ལ་དགའ་བ་མེད་པའི་ལས་འགན་ཐམས་ཅད་ནི་དོན་མེད་ཀྱི་ངལ་རྩོལ་ཙམ་མོ། འཚོ་བའི་དོན་དངོས་ནི་གཉིས་སུ་མེད་པའི་བདེན་པ་མཐར་ཐུག་ལ་དཔྱད་པ་བྱ་རྒྱུ་དེ་ཡིན་ཏེ། དེ་ནི་བྲམ་མན་དང་། པ་ར་མཱཏྨཱ། བྷ་ག་ཝཱན་བཅས་ཀྱི་ངོ་བོར་རྟོགས་པར་འགྱུར། བཅོམ་ལྡན་འདས་ཤྲཱི་ཀྲྀཥྞའི་རྣམ་ཐར་དམ་པ་རྒྱུན་དུ་ཉན་པས་ནི། ཐུགས་ཀར་བཞུགས་པའི་གཙོ་བོས་དངོས་པོའི་དྲི་མ་ཐམས་ཅད་དག་པར་མཛད་ཅིང་། འཇིག་རྟེན་གྱི་ཆགས་ཞེན་གྱི་མདུད་པ་གཅོད་པ་དང་། ཐེ་ཚོམ་ཐམས་ཅད་སེལ་བ་དང་། འཇིག་རྟེན་ལས་འདས་པའི་ཡེ་ཤེས་སུ་མཐར་ཕྱིན་པར་འགྱུར་ཏེ། གསུང་རབ་དང་། མཆོད་སྦྱིན། ཡོ་ག མཐར་ཐུག་གི་ཐར་པ་ཐམས་ཅད་ནི་ཝཱ་སུ་དེ་ཝ་ཁོ་ན་ལ་འཁྲིད་པས་སོ།
+      </p>
+    </div>
+  </header>
+
+  <!-- Sticky Controls Bar: Unified Segmented View Modes & Verse Navigation -->
+  <nav class="sticky top-1 z-20 bg-[#fdfbf7]/95 backdrop-blur-md border-y border-amber-200/80 py-2 px-3 sm:px-6 shadow-xs">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4">
+      
+      <!-- 1. Reading Mode Segmented Capsule -->
+      <div class="inline-flex items-center p-0.5 bg-stone-200/60 rounded-full border border-stone-300/70 shadow-2xs shrink-0">
+        <button type="button" id="btn-mode-all" onclick="setReadingMode('all')"
+                class="mode-pill active px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          ཚང་མ།
+        </button>
+        <button type="button" id="btn-mode-shloka" onclick="setReadingMode('shloka')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📿 ཤློ་ཀ།
+        </button>
+        <button type="button" id="btn-mode-meaning" onclick="setReadingMode('meaning')"
+                class="mode-pill px-3.5 py-1 rounded-full text-xs font-semibold transition-all">
+          📖 དོན་དགོངས།
+        </button>
+      </div>
+
+      <!-- Subtle Divider on Tablet/Desktop -->
+      <div class="hidden sm:block h-6 w-px bg-amber-200/80 shrink-0"></div>
+
+      <!-- 2. Sticky Verse Quick-Jump Pills (No scrollbar line, clean centered layout) -->
+      <div class="flex items-center gap-1.5 overflow-hidden w-full sm:w-auto min-w-0 justify-center">
+        <span class="text-2xs font-bold text-stone-500 uppercase tracking-wider shrink-0 pl-1">ཚིགས་བཅད།:</span>
+        <div id="sticky-pills-bar" class="sticky-pills flex items-center gap-1.5 overflow-x-auto py-1 px-1 scroll-smooth">
+          
+          <a href="#verse-1"
+             id="pill-verse-1"
+             onclick="setActivePillManual(1)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            1
+          </a>
+          
+          <a href="#verse-2"
+             id="pill-verse-2"
+             onclick="setActivePillManual(2)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            2
+          </a>
+          
+          <a href="#verse-3"
+             id="pill-verse-3"
+             onclick="setActivePillManual(3)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            3
+          </a>
+          
+          <a href="#verse-4"
+             id="pill-verse-4"
+             onclick="setActivePillManual(4)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            4
+          </a>
+          
+          <a href="#verse-5"
+             id="pill-verse-5"
+             onclick="setActivePillManual(5)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            5
+          </a>
+          
+          <a href="#verse-6"
+             id="pill-verse-6"
+             onclick="setActivePillManual(6)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            6
+          </a>
+          
+          <a href="#verse-7"
+             id="pill-verse-7"
+             onclick="setActivePillManual(7)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            7
+          </a>
+          
+          <a href="#verse-8"
+             id="pill-verse-8"
+             onclick="setActivePillManual(8)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            8
+          </a>
+          
+          <a href="#verse-9"
+             id="pill-verse-9"
+             onclick="setActivePillManual(9)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            9
+          </a>
+          
+          <a href="#verse-10"
+             id="pill-verse-10"
+             onclick="setActivePillManual(10)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            10
+          </a>
+          
+          <a href="#verse-11"
+             id="pill-verse-11"
+             onclick="setActivePillManual(11)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            11
+          </a>
+          
+          <a href="#verse-12"
+             id="pill-verse-12"
+             onclick="setActivePillManual(12)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            12
+          </a>
+          
+          <a href="#verse-13"
+             id="pill-verse-13"
+             onclick="setActivePillManual(13)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            13
+          </a>
+          
+          <a href="#verse-14"
+             id="pill-verse-14"
+             onclick="setActivePillManual(14)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            14
+          </a>
+          
+          <a href="#verse-15"
+             id="pill-verse-15"
+             onclick="setActivePillManual(15)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            15
+          </a>
+          
+          <a href="#verse-16"
+             id="pill-verse-16"
+             onclick="setActivePillManual(16)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            16
+          </a>
+          
+          <a href="#verse-17"
+             id="pill-verse-17"
+             onclick="setActivePillManual(17)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            17
+          </a>
+          
+          <a href="#verse-18"
+             id="pill-verse-18"
+             onclick="setActivePillManual(18)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            18
+          </a>
+          
+          <a href="#verse-19"
+             id="pill-verse-19"
+             onclick="setActivePillManual(19)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            19
+          </a>
+          
+          <a href="#verse-20"
+             id="pill-verse-20"
+             onclick="setActivePillManual(20)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            20
+          </a>
+          
+          <a href="#verse-21"
+             id="pill-verse-21"
+             onclick="setActivePillManual(21)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            21
+          </a>
+          
+          <a href="#verse-22"
+             id="pill-verse-22"
+             onclick="setActivePillManual(22)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            22
+          </a>
+          
+          <a href="#verse-23"
+             id="pill-verse-23"
+             onclick="setActivePillManual(23)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            23
+          </a>
+          
+          <a href="#verse-24"
+             id="pill-verse-24"
+             onclick="setActivePillManual(24)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            24
+          </a>
+          
+          <a href="#verse-25"
+             id="pill-verse-25"
+             onclick="setActivePillManual(25)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            25
+          </a>
+          
+          <a href="#verse-26"
+             id="pill-verse-26"
+             onclick="setActivePillManual(26)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            26
+          </a>
+          
+          <a href="#verse-27"
+             id="pill-verse-27"
+             onclick="setActivePillManual(27)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            27
+          </a>
+          
+          <a href="#verse-28"
+             id="pill-verse-28"
+             onclick="setActivePillManual(28)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            28
+          </a>
+          
+          <a href="#verse-29"
+             id="pill-verse-29"
+             onclick="setActivePillManual(29)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            29
+          </a>
+          
+          <a href="#verse-30"
+             id="pill-verse-30"
+             onclick="setActivePillManual(30)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            30
+          </a>
+          
+          <a href="#verse-31"
+             id="pill-verse-31"
+             onclick="setActivePillManual(31)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            31
+          </a>
+          
+          <a href="#verse-32"
+             id="pill-verse-32"
+             onclick="setActivePillManual(32)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            32
+          </a>
+          
+          <a href="#verse-33"
+             id="pill-verse-33"
+             onclick="setActivePillManual(33)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            33
+          </a>
+          
+          <a href="#verse-34"
+             id="pill-verse-34"
+             onclick="setActivePillManual(34)"
+             class="verse-pill shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:bg-amber-100 hover:text-amber-900 transition-all shadow-2xs">
+            34
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Main Content: Verse Cards -->
+  <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-6 space-y-6">
+    
+    
+    <article id="verse-1" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 1
+        </span>
+        <a href="#verse-1" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 1">
+          #1
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+व्यास उवाच
+इति सम्प्रश्नसंहृष्टो विप्राणां रौमहर्षणिः ।
+प्रतिपूज्य वचस्तेषां प्रवक्तुमुपचक्रमे ॥ 1 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          ཤྲཱི་ལ་ཝྱཱ་ས་དེ་ཝས་གསུངས་པ། ནཻ་མི་ཥཱ་རཎྱའི་དྲང་སྲོང་དམ་པ་རྣམས་ཀྱི་ཟབ་ཅིང་བཀྲ་ཤིས་པའི་དྲི་བ་ལ་ཤིན་ཏུ་དགའ་ཞིང་སྤྲོ་བ་འཕེལ་བའི་རོ་མ་ཧར་ཥ་ཎའི་སྲས་ཤྲཱི་ལ་སཱུ་ཏ་གོ་སྭཱ་མཱིས་ཁོང་རྣམས་ཀྱི་གསུང་ལ་དྲོན་མོར་བཀུར་ཞིང་ལན་འདེབས་པར་གྲ་སྒྲིག་མཛད་དོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-2" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 2
+        </span>
+        <a href="#verse-2" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 2">
+          #2
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+सूत उवाच
+यं प्रव्रजन्तमनुपेतमपेतकृत्यं द्वैपायनो विरहकातर आजुहाव ।
+पुत्रेति तन्मयतया तरवोऽभिनेदुस्तं सर्वभूतहृदयं मुनिमानतोऽस्मि ॥ 2 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          ཤྲཱི་ལ་སཱུ་ཏ་གོ་སྭཱ་མཱིས་གསུངས་པ། སེམས་ཅན་ཐམས་ཅད་ཀྱི་སེམས་སུ་འཇུག་ནུས་པའི་དྲང་སྲོང་མཆོག་ཤྲཱི་ཤུ་ཀ་དེ་ཝ་གོ་སྭཱ་མཱི་ལ་བདག་གིས་གུས་པས་ཕྱག་འཚལ་ལོ། ཁོང་གིས་གཞུང་ལུགས་ཀྱི་དབང་བསྐུར་མ་ཞུས་ཤིང་གསུང་རབ་ཀྱི་ལས་འགན་མ་བསྒྲུབས་པར་ཡང་། ཁྱིམ་ནས་ཐོན་ཏེ་འཁྱམས་པོའི་དགོན་པའི་འཚོ་བ་བསྐྱངས་སྐབས། ཁོང་གི་ཡབ་ཝྱཱ་ས་དེ་ཝ་ནི་ཁ་བྲལ་བའི་མྱ་ངན་གྱིས་མནར་ཏེ་སྐད་ཆེན་པོས་“ཨ་ཙ་མ་བུ་རིང་!”ཞེས་བོས་སོ། ནགས་ཚལ་གྱི་ཤིང་སྡོང་རྣམས་ཤུ་ཀ་དེ་ཝའི་ཁྱབ་བྱེད་ཀྱི་ཐུགས་ཉིད་ཀྱིས་ཁྱབ་པའི་རྐྱེན་གྱིས། ཁོང་ཚོས་ཡབ་ཀྱི་འབོད་སྒྲ་ལ་ལན་དུ་བསྐྱར་ཟློས་བྱས་སོ། སེམས་ཅན་ཐམས་ཅད་ཀྱི་སེམས་སུ་གནས་པའི་དྲང་སྲོང་ཆེན་པོ་དེ་ལ་བདག་ཕྱག་འཚལ་ལོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-3" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 3
+        </span>
+        <a href="#verse-3" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 3">
+          #3
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यः स्वानुभावमखिलश्रुतिसारमेकमध्यात्मदीपमतितितीर्षतां तमोऽन्धम् ।
+संसारिणां करुणयाह पुराणगुह्यं तं व्याससूनुमुपयामि गुरुं मुनीनाम् ॥ 3 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          དངོས་པོའི་སྲིད་པའི་མུན་པ་འཐིབས་པོ་ལས་བརྒལ་བར་འབད་བརྩོན་བྱེད་པའི་འཁོར་བའི་སེམས་ཅན་རྣམས་ལ་ཐུགས་རྗེ་ཚད་མེད་པས་ཁོང་གིས་གསུང་རབ་ཀྱི་གཞུང་ལུགས་ཐམས་ཅད་ལས་གསང་བ་ཆེ་ཤོས་འདི་གསུངས་ཏེ། དེ་ནི་འཇིག་རྟེན་ལས་འདས་པའི་ཡེ་ཤེས་ཀྱི་སྒྲོན་མེ་འོད་ཆེན་དང་། ཁོང་གི་ལྷ་ཡི་རྟོགས་པ་ལས་བྱུང་བའི་གསུང་རབ་ཀྱི་མཁྱེན་རབ་ཐམས་ཅད་ཀྱི་སྙིང་པོ་བསྡུས་པ་ཡིན། དྲང་སྲོང་ཐམས་ཅད་ཀྱི་བླ་མ་མཆོག་དེ་དང་། ཝྱཱ་སའི་སྲས་མཆོག་ཤྲཱི་ཤུ་ཀ་དེ་ཝ་ལ་བདག་གིས་རང་ཉིད་འབུལ་ཞིང་དུས་རྟག་ཏུ་སྐྱབས་སུ་མཆིའོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-4" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 4
+        </span>
+        <a href="#verse-4" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 4">
+          #4
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+नारायणं नमस्कृत्य नरं चैव नरोत्तमम् ।
+देवीं सरस्वतीं व्यासं ततो जयमुदीरयेत् ॥ 4 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          བླ་མའི་རྒྱལ་ཁའི་ལམ་བཟང་ཉིད་ཡིན་པའི་ཤྲཱི་མད་-བྷཱ་ག་ཝ་ཏམ་དམ་པ་འདི་གསུང་བའི་སྔོན་ལ། ཐོག་མར་བཅོམ་ལྡན་འདས་ཤྲཱི་ནཱ་ར་ཡ་ཎ་དང་། མི་རྣམས་ཀྱི་གཙོ་བོ་ན་ར། འཇིག་རྟེན་ལས་འདས་པའི་ཤེས་རབ་ཀྱི་ངོ་བོ་ལྷ་མོ་ས་ར་སྭ་ཏཱི། དེ་བཞིན་རྩོམ་པ་པོ་བཀུར་འོས་པ་མ་ཧར་ཥི་ཝེ་དཝྱཱ་ས་རྣམས་ལ་གུས་པས་ཕྱག་འཚལ་བར་བྱའོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-5" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 5
+        </span>
+        <a href="#verse-5" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 5">
+          #5
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+मुनयः साधु पृष्टोऽहं भवद्भिर्लोकमाङ्गलम् ।
+यत्कृतः कृष्णसम्प्रश्नो येनात्मा सम्प्रसीदति ॥ 5 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          ཨེ་མ་དྲང་སྲོང་བཀུར་འོས་རྣམས་! ཁྱེད་རྣམས་ཀྱིས་བདག་ལ་ཤེས་རབ་ཆེན་པོས་དྲི་བ་བཏོན་པ་ནི་ཤིན་ཏུ་ལེགས་ཏེ། བཅོམ་ལྡན་འདས་ཤྲཱི་ཀྲྀཥྞ་དང་འབྲེལ་བའི་ཁྱེད་ཀྱི་དྲི་བ་རྣམས་ཀྱིས་འཇིག་རྟེན་ཡོངས་ལ་བླ་མའི་བྱིན་རླབས་མཆོག་སྩོལ་ཞིང་། སེམས་ལ་ཞི་བདེ་རྫོགས་པ་དང་ལྷ་ཡི་བདེ་བ་བསྩལ་བར་བྱེད་དོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-6" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 6
+        </span>
+        <a href="#verse-6" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 6">
+          #6
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+स वै पुंसां परो धर्मो यतो भक्तिरधोक्षजे ।
+अहैतुक्यप्रतिहता ययात्मा सम्प्रसीदति ॥ 6 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          འགྲོ་བ་མི་ཡོངས་ཀྱི་བླ་མའི་ལས་འགན་མཆོག་ནི་དེས་འཇིག་རྟེན་ལས་འདས་པའི་གཙོ་བོ་ཨ་དྷོ་ཀྵ་ཇ་ཤྲཱི་ཀྲྀཥྞ་ལ་དགའ་བའི་དད་པའི་ཞབས་འདེགས་འཐོབ་པར་བྱེད་པ་དེ་ཡིན། དད་པའི་ཞབས་འདེགས་དེ་ནི་རྒྱུ་མེད་པ་སྟེ། དངོས་པོའི་བྱ་དགའ་དང་ཐར་པ་འདོད་པའི་རང་གཞན་གྱི་འདོད་པ་ལས་གྲོལ་བ་དང་། འཇིག་རྟེན་གྱི་གནས་སྟངས་གང་གིས་ཀྱང་བར་ཆད་མེད་པ་ཞིག་དགོས། དད་པ་དེ་ལྟ་བུའི་རྣམ་དག་གིས་གཅིག་པུས་སེམས་ནི་ཡོངས་སུ་ཚིམས་ཤིང་ལྷ་ཡི་བདེ་བ་རྟག་པས་ཁེངས་པར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-7" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 7
+        </span>
+        <a href="#verse-7" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 7">
+          #7
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वासुदेवे भगवति भक्तियोगः प्रयोजितः ।
+जनयत्याशु वैराग्यं ज्ञानं च यदहैतुकम् ॥ 7 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          བཅོམ་ལྡན་འདས་ཤྲཱི་ཝཱ་སུ་དེ་ཝ་ལ་དམིགས་བསལ་གྱི་དད་པའི་ཞབས་འདེགས་བསྒྲུབས་པས་ནི། རྒྱུ་མེད་པའི་འཇིག་རྟེན་ལས་འདས་པའི་ཡེ་ཤེས་དང་། འཇིག་རྟེན་པའི་ཡིད་དུ་འོང་བ་ཐམས་ཅད་ལ་ཞེན་པ་མེད་པའི་ངོ་མ་ཞིག་མྱུར་དུ་དང་རང་བཞིན་གྱིས་སད་པར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-8" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 8
+        </span>
+        <a href="#verse-8" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 8">
+          #8
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+धर्मः स्वनुष्ठितः पुंसां विष्वक्सेनकथासु यः ।
+नोत्पादयेद्यदि रतिं श्रम एव हि केवलम् ॥ 8 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          འཚོ་བའི་ལས་འགན་གཏན་འབེབས་བྱས་པ་རྣམས་ནི། རང་གི་གནས་བབ་དང་མཐུན་པར་སྐྱོན་མེད་ཅིང་བརྩོན་འགྲུས་ཆེན་པོས་བསྒྲུབས་ཀྱང་། གལ་ཏེ་དེ་དག་གིས་གཙོ་བོ་ཝིཥྭ་ཀ་སེ་ན་ཤྲཱི་ཀྲྀཥྞའི་གསུང་རབ་ཀྱི་གནས་ལུགས་ལ་དགའ་ཞེན་དང་བྱམས་པ་ངོ་མ་ཞིག་མི་སྐྱེད་ན། དོན་མེད་ཀྱི་ངལ་རྩོལ་ཙམ་ལས་མ་འདས།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-9" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 9
+        </span>
+        <a href="#verse-9" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 9">
+          #9
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+धर्मस्य ह्यापवर्ग्यस्य नार्थोऽर्थायोपकल्पते ।
+नार्थस्य धर्मैकान्तस्य कामो लाभाय हि स्मृतः ॥ 9 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          དགེ་བའི་ལས་འགན་ཐམས་ཅད་ནི་མཐར་ཐུག་གི་བླ་མའི་ཐར་པ་ཁོ་ན་ལ་དམིགས་པ་ཡིན་ཞིང་། དེ་དག་ནི་དཔལ་འབྱོར་གྱི་འབྱོར་པ་ཙམ་གྱི་ཆེད་དུ་ནམ་ཡང་བསྒྲུབ་མི་རུང་། དགེ་བའི་འཚོ་བ་བརྒྱུད་ནས་ཐོབ་པའི་འབྱོར་པ་དེ་ཡང་དབང་པོའི་སྤྱོད་ཡུལ་གྱི་རྗེས་སུ་འབྲང་བར་ནམ་ཡང་འཕྲོ་བརླག་གཏོང་མི་རུང་སྟེ། དེ་ནི་བདེན་པ་མཐོང་བའི་མཁས་པ་རྣམས་ཀྱིས་གསུངས་པ་ལྟར་རོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-10" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 10
+        </span>
+        <a href="#verse-10" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 10">
+          #10
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+कामस्य नेन्द्रियप्रीतिर्लाभो जीवेत यावता ।
+जीवस्य तत्त्वजिज्ञासा नार्थो यश्चेह कर्मभिः ॥ 10 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          འཚོ་བའི་འདོད་པ་རྣམས་ནི་དབང་པོའི་སྤྱོད་ཡུལ་ལ་ནམ་ཡང་དམིགས་མི་རུང་། རང་ཉིད་སྲུང་སྐྱོབ་དང་བདེ་ཐང་གི་འཚོ་བ་ལ་མཁོ་བ་ཙམ་ལས་འདོད་མི་རུང་སྟེ། འགྲོ་བ་མིའི་ཚེ་སྲོག་གི་དོན་དངོས་ནི་བདེན་པ་མཐར་ཐུག་ལ་དཔྱད་པ་བྱ་རྒྱུ་དེ་ཡིན་པས་སོ། འབྲས་བུ་དང་བཅས་པའི་ངལ་རྩོལ་བརྒྱུད་ནས་འཇིག་རྟེན་གྱི་གསོག་འཇོག་བྱེད་པ་ནི་སེམས་ཀྱི་དམིགས་ཡུལ་མཐར་ཐུག་ནམ་ཡང་མ་ཡིན།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-11" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 11
+        </span>
+        <a href="#verse-11" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 11">
+          #11
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वदन्ति तत्तत्त्वविदस्तत्त्वं यज्ज्ञानमद्वयम् ।
+ब्रह्मेति परमात्मेति भगवानिति शब्द्यते ॥ 11 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          བདེན་པ་མཐར་ཐུག་མཁྱེན་པའི་མཁས་པའི་མཐོང་བ་པོ་རྣམས་ཀྱིས་གསུངས་པ་ལྟར་ན། གཉིས་སུ་མེད་ཅིང་དབྱེ་བ་མེད་པའི་དངོས་ཡོད་འདི་ནི་རྣམ་པ་གསུམ་དུ་རྟོགས་ཏེ། དེ་ནི་ཁྱབ་བྱེད་ཀྱི་གང་ཟག་མེད་པའི་བྲམ་མན་དང་། ནང་གནས་ཀྱི་བླ་མ་མཆོག་པ་ར་མཱཏྨཱ། དེ་བཞིན་མཆོག་གི་ཕུན་སུམ་ཚོགས་པ་ཐམས་ཅད་དང་ལྡན་པའི་གཙོ་བོ་བྷ་ག་ཝཱན་བཅས་སོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-12" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 12
+        </span>
+        <a href="#verse-12" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 12">
+          #12
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तच्छ्रद्दधाना मुनयो ज्ञानवैराग्ययुक्तया ।
+पश्यन्त्यात्मनि चात्मानं भक्त्या श्रुतगृहीतया ॥ 12 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          དད་པ་བརྟན་པོ་དང་ལྡན་ཞིང་། ངོ་མ་ཡི་ཤེས་རབ་དང་ཆོག་ཤེས་ཀྱིས་བརྒྱན་པའི་དད་ལྡན་གྱི་དྲང་སྲོང་རྣམས་ཀྱིས་ནི། གསུང་རབ་ཀྱི་གསལ་བཤད་ཉན་པ་ལ་གཞི་བཅོལ་བའི་རྣམ་དག་གི་དད་པའི་ཞབས་འདེགས་བསྒྲུབས་པས་རང་ཉིད་ཀྱི་སེམས་ནང་དུ་བླ་མ་མཆོག་དངོས་སུ་མཐོང་བར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-13" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 13
+        </span>
+        <a href="#verse-13" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 13">
+          #13
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+अतः पुम्भिर्द्विजश्रेष्ठा वर्णाश्रमविभागशः ।
+स्वनुष्ठितस्य धर्मस्य संसिद्धिर्हरितोषणम् ॥ 13 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          དེས་ན་། ཨེ་མ་བླ་མའི་དབང་བསྐུར་ཐོབ་པའི་དྲང་སྲོང་རྣམས་ཀྱི་གཙོ་བོ་! རང་གི་ལས་འགན་གྱི་འགན་འཁུར་བསྒྲུབས་པས་འཐོབ་པའི་མཐར་ཐུག་གི་ཕུན་སུམ་ཚོགས་པ་ནི། འཚོ་བ་དང་སྤྱི་ཚོགས་ཀྱི་རང་བཞིན་གྱི་གོ་རིམ་དང་མཐུན་པར་གཙོ་བོ་ཧ་རི་ལ་དགའ་བ་དང་བློ་ཁ་ཚིམས་པ་བསྐྲུན་རྒྱུ་དེ་ཡིན།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-14" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 14
+        </span>
+        <a href="#verse-14" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 14">
+          #14
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तस्मादेकेन मनसा भगवान् सात्वतां पतिः ।
+श्रोतव्यः कीर्तितव्यश्च ध्येयः पूज्यश्च नित्यदा ॥ 14 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          དེས་ན་། བློ་རྩེ་གཅིག་ཏུ་གཏད་ཅིང་དད་པའི་སེམས་ཀྱིས། དད་ལྡན་པ་ཐམས་ཅད་ཀྱི་སྐྱབས་མགོན་རྟག་པ་དང་། དགའ་བའི་བདག་པོ་ཡིན་པའི་བླ་མ་མཆོག་བྷ་ག་ཝཱན་གྱི་སྐོར་རྒྱུན་དུ་ཉན་པ་དང་། བསྟོད་པ་དང་། བསྒོམ་པ་དང་། བྱམས་པས་མཆོད་པར་བྱའོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-15" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 15
+        </span>
+        <a href="#verse-15" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 15">
+          #15
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यदनुध्यासिना युक्ताः कर्मग्रन्थिनिबन्धनम् ।
+छिन्दन्ति कोविदास्तस्य को न कुर्यात्कथारतिम् ॥ 15 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          གཙོ་བོ་རྒྱུན་དུ་དྲན་པའི་རལ་གྲི་ཡིས་ནི། ཤེས་རབ་དང་ལྡན་པའི་སྐྱེས་བུ་རྣམས་ཀྱིས་སེམས་ཀྱི་ལས་ཀྱི་འབྲས་བུའི་མདུད་པ་དམ་པོ་དེ་ངལ་བ་མེད་པར་གཅོད་པར་བྱེད། དེ་ལྟ་ན་། མཁས་པ་གང་ཞིག་གིས་བླ་མ་མཆོག་གི་རྣམ་ཐར་དམ་པ་ཉན་པར་མི་དགའ་བར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-16" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 16
+        </span>
+        <a href="#verse-16" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 16">
+          #16
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+शुश्रूषोः श्रद्दधानस्य वासुदेवकथारुचिः ।
+स्यान्महत्सेवया विप्राः पुण्यतीर्थनिषेवणात् ॥ 16 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          ཨེ་མ་དྲང་སྲོང་དམ་པ་རྣམས་! དམ་པ་མཆོག་གི་དད་ལྡན་པ་རྣམས་ལ་གུས་པས་ཞབས་འདེགས་བསྒྲུབས་པས་ནི། དམ་པའི་གནས་མཆོག་ལ་བསྐོར་བ་བྱས་པའི་བསོད་ནམས་ཐམས་ཅད་སྩོལ་ཞིང་། དད་པ་དང་ལྡན་པའི་འཚོལ་མཁན་ཞིག་གིས་གཙོ་བོ་ཝཱ་སུ་དེ་ཝའི་ལྷ་ཡི་རྣམ་ཐར་གྱི་བདུད་རྩི་ཉན་པར་རང་བཞིན་གྱིས་དགའ་བ་ཟབ་མོ་ཞིག་འཕེལ་བར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-17" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 17
+        </span>
+        <a href="#verse-17" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 17">
+          #17
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+शृण्वतां स्वकथाः कृष्णः पुण्यश्रवणकीर्तनः ।
+हृद्यन्तःस्थो ह्यभद्राणि विधुनोति सुहृत्सताम् ॥ 17 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          བཅོམ་ལྡན་འདས་ཤྲཱི་ཀྲྀཥྞ་ནི། དགེ་བ་ཅན་རྣམས་ཀྱི་ཉེ་བའི་གྲོགས་པོ་དང་རྟག་ཏུ་བདེ་བ་འདོད་མཁན་ཡིན་ཞིང་། སེམས་ཅན་རེ་རེའི་སེམས་ནང་དུ་བླ་མ་མཆོག་པ་ར་མཱཏྨཱ་ཡི་ངོ་བོར་བཞུགས་པ་ཡིན། ཁོང་གི་རྣམ་ཐར་དམ་པ་ཉན་མཁན་གྱི་སེམས་དག་པའི་སེམས་ནས་མི་ལེགས་པའི་དངོས་པོའི་དྲི་མ་ཐམས་ཅད་ངེས་པར་དག་པར་མཛད་དེ། དེ་ཉན་པ་དང་གླུ་ལེན་པ་དེ་ཉིད་ནི་དགེ་བ་རྣམ་དག་ཡིན།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-18" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 18
+        </span>
+        <a href="#verse-18" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 18">
+          #18
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+नष्टप्रायेष्वभद्रेषु नित्यं भागवतसेवया ।
+भगवत्युत्तमश्लोके भक्तिर्भवति नैष्ठिकी ॥ 18 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          ཉིན་རེ་བཞིན་དང་རྒྱུན་མི་ཆད་པར་ཤྲཱི་མད་-བྷཱ་ག་ཝ་ཏམ་དམ་པ་དང་། གཙོ་བོའི་དད་ལྡན་པ་རྣམ་དག་ལ་ཞབས་འདེགས་བསྒྲུབས་པས་ནི། སེམས་ཀྱི་མི་ལེགས་པའི་དྲི་མ་ཐམས་ཅད་ཕལ་ཆེར་སེལ་བར་འགྱུར། དེ་ནས་། འཇིག་རྟེན་ལས་འདས་པའི་བསྟོད་དབྱངས་མཐོན་པོས་བསྔགས་པའི་བླ་མ་མཆོག་ལ་དད་པའི་ཞབས་འདེགས་བརྟན་ཅིང་མི་གཡོ་བ་ཞིག་འབྱུང་བར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-19" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 19
+        </span>
+        <a href="#verse-19" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 19">
+          #19
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तदा रजस्तमोभावाः कामलोभादयश्च ये ।
+चेत एतैरनाविद्धं स्थितं सत्त्वे प्रसीदति ॥ 19 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          སེམས་སུ་དད་པ་མི་ལྡོག་པ་ཞིག་བརྟན་པོར་གྱུར་མ་ཐག འདོད་ཆགས་དང་། ཞེན་ཆགས། སེར་སྣ་བཅས་སུ་མངོན་པའི་འདོད་ཆགས་དང་མ་རིག་པའི་ཤུགས་རྐྱེན་དམན་པ་རྣམས་ནི་ཤེས་པ་ལས་ཡལ་བར་འགྱུར། རྣམ་དག་གི་དགེ་བའི་ནང་དུ་བརྟན་པོར་གནས་པས་ནི། སེམས་ནི་དྲི་མེད་ཅིང་ཞི་དུལ་ལ་དགའ་བས་འོད་འཕྲོ་བར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-20" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 20
+        </span>
+        <a href="#verse-20" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 20">
+          #20
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+एवं प्रसन्नमनसो भगवद्भक्तियोगतः ।
+भगवत्तत्त्वविज्ञानं मुक्तसङ्गस्य जायते ॥ 20 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          དེ་ལྟར་དད་པའི་ཡོ་གས་སྤྲོ་བ་འཕེལ་ཞིང་དག་པར་གྱུར་པས། སེམས་ནི་དངོས་པོའི་འཆིང་བ་ཐམས་ཅད་ལས་གྲོལ་ཏེ། བྷ་ག་ཝཱན་གྱི་འཇིག་རྟེན་ལས་འདས་པའི་བདེན་པ་མཆོག་དངོས་སུ་ཉམས་མྱོང་གི་སྒོ་ནས་རྟོགས་པར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-21" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 21
+        </span>
+        <a href="#verse-21" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 21">
+          #21
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः ।
+क्षीयन्ते चास्य कर्माणि दृष्ट एवात्मनीश्वरे ॥ 21 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          བླ་མ་མཆོག་ནང་གནས་ཀྱི་བདག་པོ་ཆེན་པོ་རུ་དངོས་སུ་མཐོང་ཞིང་རྟོགས་པའི་ཚེ། སེམས་འཆིང་བའི་ངོ་བོ་རྫུན་མའི་མདུད་པ་གཅོད་པ་དང་། ཐེ་ཚོམ་དང་ལྟ་བའི་རྙོག་འཛིང་ཐམས་ཅད་འཇིག་པ་དང་། ལས་ཀྱི་འབྲས་བུའི་རྒྱུན་མི་ཆད་པའི་འཆིང་ཐག་ནི་དུས་ནམ་ཡང་ཞིག་པར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-22" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 22
+        </span>
+        <a href="#verse-22" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 22">
+          #22
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+अतो वै कवयो नित्यं भक्तिं परमया मुदा ।
+वासुदेवे भगवति कुर्वन्त्यात्मप्रसादनीम् ॥ 22 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          དེས་ན་། དུས་རབས་མང་པོའི་སྔོན་ནས་བཟུང་བའི་མཁས་ཤིང་མངོན་པར་རྟོགས་པའི་དྲང་སྲོང་ཐམས་ཅད་ཀྱིས་བཅོམ་ལྡན་འདས་ཤྲཱི་ཝཱ་སུ་དེ་ཝ་ལ་དགའ་བ་ཚད་མེད་པས་དད་པའི་ཞབས་འདེགས་བསྒྲུབས་ཏེ། དད་པ་དེ་ལྟ་བུས་སེམས་ལ་ཡོངས་སུ་རྫོགས་པའི་བློ་ཁ་ཚིམས་པ་དང་ཞི་བདེ་རྟག་པ་བསྐྲུན་པས་སོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-23" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 23
+        </span>
+        <a href="#verse-23" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 23">
+          #23
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+सत्त्वं रजस्तम इति प्रकृतेर्गुणास्तैर्युक्तः परः पुरुष एक इहास्य धत्ते ।
+स्थित्यादये हरिविरिञ्चिहरेति संज्ञाः श्रेयांसि तत्र खलु सत्त्वतनोर्नृणां स्युः ॥ 23 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          འཇིག་རྟེན་ལས་འདས་པའི་སྐྱེས་བུ་དམ་པ་གཅིག་པུ་དེས། དངོས་པོའི་རང་བཞིན་ལས་ཐ་དད་དུ་གནས་ཀྱང་། འཇིག་རྟེན་འདི་བསྐྲུན་པ་དང་། གནས་པ་དང་། འཇིག་པའི་ཆེད་དུ་དགེ་བ་དང་། འདོད་ཆགས། མ་རིག་པ་བཅས་ཀྱི་ཡོན་ཏན་གསུམ་དེ་ཐད་ཀར་མ་ཡིན་པར་བཞེས་ཏེ། ཧ་རི་དང་། ཝི་རིཉྩི། ཧ་ར་བཅས་ཀྱི་ཡོན་ཏན་གྱི་མཚན་ཉིད་བཞེས་པ་སྟེ། དེ་དག་ནི་ཝིཥྞུ་དང་བྲམ་མཱ་དང་ཤི་ཝ་བཅས་སོ། དེ་གསུམ་གྱི་ནང་ནས། འགྲོ་བ་མི་རྣམས་ཀྱིས་མཐར་ཐུག་གི་བླ་མའི་ཕན་ཡོན་དང་ཐར་པ་ནི་གཙོ་བོ་ཧ་རི་ཁོ་ན་ལས་འཐོབ་ཐུབ་སྟེ། ཁོང་གི་སྐུ་ནི་རྣམ་དག་གི་འཇིག་རྟེན་ལས་འདས་པའི་དགེ་བ་ཡིན།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-24" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 24
+        </span>
+        <a href="#verse-24" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 24">
+          #24
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+पार्थिवाद्दारुणो धूमस्तस्मादग्निस्त्रयीमयः ।
+तमसस्तु रजस्तस्मात्सत्त्वं यद्ब्रह्मदर्शनम् ॥ 24 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          བུད་ཤིང་ནི་ས་ཡི་འགྱུར་བ་ཞིག་ཡིན་ཡང་། དུ་བ་ནི་ཤིང་རློན་ལས་ལྷག་པ་དང་། མེ་འབར་བ་ནི་དེ་ལས་ཀྱང་ལྷག་སྟེ། མེ་བརྒྱུད་ནས་གསུང་རབ་ཀྱི་མཁྱེན་རབ་ཀྱི་དམ་པའི་ཆོ་ག་རྣམས་འགྲུབ་པས་སོ། དེ་བཞིན་དུ། འདོད་ཆགས་ཀྱི་བྱེད་ལས་ནི་མ་རིག་པའི་མུན་པ་ལས་ལྷག་པ་ཡིན་ཡང་། རྣམ་དག་གི་དགེ་བའི་རང་བཞིན་ནི་ཐམས་ཅད་ལས་མཐོ་ཤོས་ཡིན་ཏེ། རྣམ་དག་གི་དགེ་བས་བདེན་པ་མཐར་ཐུག་གི་ལྷ་ཡི་རྟོགས་པ་ལ་ཐད་ཀར་འཁྲིད་པས་སོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-25" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 25
+        </span>
+        <a href="#verse-25" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 25">
+          #25
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+भेजिरे मुनयोऽथाग्रे भगवन्तमधोक्षजम् ।
+सत्त्वं विशुद्धं क्षेमाय कल्पन्ते येऽनु तानिह ॥ 25 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          སྔ་དུས་སུ། དྲང་སྲོང་ཆེན་པོ་རྣམས་ཀྱིས་དངོས་པོའི་རང་བཞིན་ལས་འདས་པའི་རྣམ་དག་ཅིང་དྲི་མེད་ཀྱི་བླ་མའི་གནས་སུ་རྟག་ཏུ་བཞུགས་པའི་བླ་མ་མཆོག་ཨ་དྷོ་ཀྵ་ཇ་ཁོ་ན་ལ་མཆོད་པ་བྱས་ཏེ། དེ་ནི་ཁོང་ཚོའི་མཐར་ཐུག་གི་བླ་མའི་ཕན་ཡོན་གྱི་ཆེད་དུ་ཡིན། དེ་བཞིན་དུ། མཐོང་བ་པོ་མཆོག་དེ་དག་གི་རྗེས་སུ་དད་པས་འབྲང་མཁན་གང་ཞིག་ཡིན་ཡང་། ཐར་པ་མཆོག་འཐོབ་པའི་སྐལ་བ་དང་ལྡན་པར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-26" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 26
+        </span>
+        <a href="#verse-26" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 26">
+          #26
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+मुमुक्षवो घोररूपान् हित्वा भूतपतीनथ ।
+नारायणकलाः शान्ता भजन्ति ह्यनसूयवः ॥ 26 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          བླ་མའི་ཐར་པ་ལ་དངོས་སུ་དད་པ་ཡོད་པ་རྣམས་ཀྱིས་ལྷ་ཕྱེད་པ་གང་ལ་ཡང་ཕྲག་དོག་མི་བྱེད་ཀྱང་། ཁོང་ཚོས་འཇིགས་སུ་རུང་ཞིང་སྐྲག་སློང་བའི་འཇིག་རྟེན་པའི་ལྷ་རྣམས་ཀྱི་མཆོད་པ་བཞག་སྟེ། གཙོ་བོ་ནཱ་ར་ཡ་ཎ་དང་ཁོང་གི་ཡོངས་རྫོགས་ཀྱི་སྤྲུལ་པ་རྣམས་ཀྱི་ཞི་ཞིང་བདེ་བ་ཐམས་ཅད་དང་ལྡན་པའི་སྐུ་རྣམས་ལ་ཁོ་ན་མཆོད་པར་བྱེད།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-27" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 27
+        </span>
+        <a href="#verse-27" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 27">
+          #27
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+रजस्तमःप्रकृतयः समशीला भजन्ति वै ।
+पितृभूतप्रजेशादीन् श्रियैश्वर्यप्रजेप्सवः ॥ 27 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          འདོད་ཆགས་དང་མ་རིག་པའི་རང་བཞིན་གྱིས་དབང་བསྒྱུར་ཞིང་། དངོས་པོའི་འབྱོར་པ་དང་། དུས་སྐབས་ཀྱི་དབང་ཆ། འཇིག་རྟེན་པའི་བུ་རྒྱུད་བཅས་ཀྱི་འདོད་པས་སྐུལ་བ་རྣམས་ཀྱིས་ནི། མེས་པོའི་བླ་དང་། འབྱུང་བའི་སྲོག་ཆགས། དེ་བཞིན་རང་བཞིན་འདྲ་བའི་པྲ་ཇཱ་པ་ཏི་རྣམས་ལ་མཆོད་པར་བྱེད།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-28" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 28
+        </span>
+        <a href="#verse-28" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 28">
+          #28
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वासुदेवपरा वेदा वासुदेवपरा मखाः ।
+वासुदेवपरा योगा वासुदेवपराः क्रियाः ॥ 28 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          གསུང་རབ་དམ་པ་རྣམས་སུ། ཤེས་བྱ་ཐམས་ཅད་ཀྱི་དམིགས་ཡུལ་མཐར་ཐུག་ནི་བྷ་ག་ཝཱན་ཤྲཱི་ཝཱ་སུ་དེ་ཝ་ཡིན། མཆོད་སྦྱིན་ཐམས་ཅད་ཀྱི་དོན་དངོས་ནི་ཁོང་ཁོ་ན་མཉེས་པར་བྱ་རྒྱུ་དེ་ཡིན། ཡོ་ག་ཡི་ལམ་ལུགས་ཐམས་ཅད་ནི་སེམས་ཁོང་དང་མཉམ་དུ་སྦྱོར་བའི་ཆེད་དུ་ཡིན་ཞིང་། དགེ་བའི་བྱ་བ་ཐམས་ཅད་ནི་ཁོང་གི་ཞབས་འདེགས་སུ་ཕུན་སུམ་ཚོགས་པར་འགྱུར།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-29" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 29
+        </span>
+        <a href="#verse-29" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 29">
+          #29
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+वासुदेवपरं ज्ञानं वासुदेवपरं तपः ।
+वासुदेवपरो धर्मो वासुदेवपरा गतिः ॥ 29 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          བླ་མའི་ཡེ་ཤེས་ངོ་མ་ཐམས་ཅད་ཀྱིས་གཙོ་བོ་ཝཱ་སུ་དེ་ཝ་གསལ་བར་བྱེད། དཀའ་ཐུབ་དང་བརྟུལ་ཞུགས་ཐམས་ཅད་ནི་ཁོང་མཁྱེན་པའི་ཆེད་དུ་བསྒྲུབས་པ་ཡིན། ཆོས་རྣམ་དག་ཐམས་ཅད་ནི་ཁོང་ལ་བྱམས་པའི་ཞབས་འདེགས་སུ་གྲུབ་པ་ཡིན་ཞིང་། གཙོ་བོ་ཝཱ་སུ་དེ་ཝ་ཁོ་ན་ནི་སེམས་ཀྱི་དམིགས་ཡུལ་མཆོག་དང་གཏན་གྱི་གནས་ཡིན།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-30" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 30
+        </span>
+        <a href="#verse-30" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 30">
+          #30
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+स एवेदं ससर्जाग्रे भगवानात्ममायया ।
+सदसद्रूपया चासौ गुणमयागुणो विभुः ॥ 30 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          འཇིག་རྟེན་ཆགས་པའི་ཐོག་མར། ཁྱབ་བྱེད་ཀྱི་བླ་མ་མཆོག་དེས། དངོས་པོའི་རང་བཞིན་ཐམས་ཅད་ལས་རྟག་ཏུ་འདས་པར་གནས་བཞིན་དུ། ཁོང་གི་ངོ་མཚར་ཆེ་བའི་ལྷ་ཡི་ནུས་པས་རྒྱུ་དང་འབྲས་བུ་དང་བཅས་པའི་འཇིག་རྟེན་འདི་ཡོངས་སུ་བསྐྲུན་ནོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-31" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 31
+        </span>
+        <a href="#verse-31" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 31">
+          #31
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+तया विलसितेष्वेषु गुणेषु गुणवानिव ।
+अन्तःप्रविष्ट आभाति विज्ञानेन विजृम्भितः ॥ 31 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          ཁོང་གི་ནུས་པས་བསྐྱེད་པའི་དངོས་པོའི་རང་བཞིན་གྱི་ནང་དུ་ཞུགས་པས། གཙོ་བོ་ནི་མ་སྦྱངས་པའི་མིག་ལ་རང་བཞིན་གྱིས་འཁོར་བར་གྱུར་པ་ལྟར་སྣང་ཡང་། ཁོང་གི་དྲི་མེད་ཀྱི་འཇིག་རྟེན་ལས་འདས་པའི་ཡེ་ཤེས་ཀྱི་དབང་གིས། ཁོང་ནི་རྟག་ཏུ་བདག་དབང་ཅན་དང་། ཐམས་ཅད་མཁྱེན་པ། གནོད་པ་མེད་པར་གནས་སོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-32" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 32
+        </span>
+        <a href="#verse-32" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 32">
+          #32
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+यथा ह्यवहितो वह्निर्दारुष्वेकः स्वयोनिषु ।
+नानेव भाति विश्वात्मा भूतेषु च तथा पुमान् ॥ 32 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          མེ་གཅིག་པུ་དེ་བུད་ཤིང་གི་རིགས་སྣ་ཚོགས་ཀྱི་ནང་དུ་གབ་ནས་གནས་ཀྱང་། ཤིང་རེ་རེའི་ཆེ་ཆུང་དང་དབྱིབས་དང་བསྟུན་ནས་ཐ་དད་དུ་མང་པོར་སྣང་བ་བཞིན་དུ། ནང་གནས་ཀྱི་བླ་མ་མཆོག་གཅིག་པུ་དེ་ཡང་བསྐྲུན་པའི་སེམས་ཅན་གྱི་ལུས་སྣ་ཚོགས་ཀྱི་ནང་དུ་མང་པོར་སྣང་ངོ་།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-33" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 33
+        </span>
+        <a href="#verse-33" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 33">
+          #33
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+असौ गुणमयैर्भावैर्भूतसूक्ष्मेन्द्रियात्मभिः ।
+स्वनिर्मितेषु निर्विष्टो भुङ्क्ते भूतेषु तद्गुणान् ॥ 33 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          ནང་གནས་ཀྱི་བླ་མ་མཆོག་དེས། ཁོང་གི་རང་བཞིན་གྱིས་ཕྲ་བའི་ཁམས་དང་། དབང་པོ། སེམས་བཅས་ལས་བསྐྲུན་པའི་ལུས་ཀྱི་ནང་དུ་ཞུགས་ནས། སོ་སོའི་སེམས་ཅན་གྱི་ལས་ཀྱི་འབྲས་བུ་མྱོང་བར་མཐུན་རྐྱེན་སྦྱོར་བཞིན་དུ། དངོས་པོའི་ཡོན་ཏན་གྱིས་མ་གོས་པར་ཉེ་བའི་དཔང་པོ་རུ་སེམས་ཅན་སོ་སོའི་རྗེས་སུ་འགྲོའོ།
+        </p>
+      </div>
+
+    </article>
+    
+    
+    <article id="verse-34" class="verse-card bg-white border border-amber-200/80 rounded-2xl p-5 sm:p-7 shadow-xs scroll-mt-28 transition-all hover:shadow-md">
+      
+      <!-- Verse Header Bar -->
+      <div class="verse-header flex items-center justify-between pb-3 mb-4 border-b border-stone-100">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-900 border border-amber-200/70">
+          ཤློ་ཀ། 34
+        </span>
+        <a href="#verse-34" class="text-xs text-stone-400 hover:text-amber-800 transition-colors" title="Direct link to Verse 34">
+          #34
+        </a>
+      </div>
+
+      <!-- 1. Sanskrit Mula Shloka (Native Script for Indian langs, Devanagari for others) -->
+      <div class="verse-sanskrit text-center font-sanskrit text-stone-900 font-semibold whitespace-pre-line my-3 tracking-normal sm:tracking-wide">
+भावयत्येष सत्त्वेन लोकान् वै लोकभावनः ।
+लीलावतारानुरतो देवतिर्यङ्नरादिषु ॥ 34 ॥
+      </div>
+
+      <!-- 2. Canonical Devanagari Sanskrit (For Indian langs where main shloka is in Native Script) -->
+      
+
+      <!-- 3. IAST Roman Transliteration (For Western/Global editions only) -->
+      
+
+      <!-- 3. Word-by-Word Meanings (Anvaya) -->
+      
+
+      <!-- 4. Translation -->
+      <div class="verse-translation pt-1">
+        <span class="translation-label font-bold text-amber-950 block mb-1.5 uppercase tracking-wide text-xs sm:text-sm">
+          བསྒྱུར་དོན།:
+        </span>
+        <p class="translation-body font-normal sm:font-medium">
+          དེ་ལྟར་བླ་མ་མཆོག་དེས། འཇིག་རྟེན་ཁམས་ཐམས་ཅད་ཀྱི་སྐྱབས་མགོན་དང་ཕན་འདོགས་མཁན་རྟག་པ་དེས། ཁོང་གི་རྣམ་དག་གི་དགེ་བའི་ནུས་པས་འཇིག་རྟེན་ཁམས་ཐམས་ཅད་གནས་པར་བྱེད། ཁོང་གི་ལྷ་ཡི་རྣམ་ཐར་གྱི་རྒྱུན་ནང་དུ། ཁོང་གིས་ལྷ་དང་། དུད་འགྲོ། འགྲོ་བ་མི་བཅས་ཀྱི་ནང་དུ་སྤྲུལ་པ་སྣ་ཚོགས་སུ་བྱོན་ཏེ། སེམས་ཅན་ཐམས་ཅད་ལྷ་ཡི་རྒྱལ་ཁམས་རྟག་པ་ལ་ཕྱིར་འཁྲིད་པར་མཛད་དོ།
+        </p>
+      </div>
+
+    </article>
+    
+  </main>
+
+  <!-- Bottom Navigation / Chapter Links Footer -->
+  <footer class="mt-auto border-t border-amber-200 bg-amber-50/60 py-8 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto flex items-center justify-between gap-4 flex-wrap">
+      
+      <!-- Prev Chapter Button -->
+      
+      <a href="../ch01/sb_1_1_bo.html"
+         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-stone-300 text-stone-700 hover:bg-stone-50 transition-colors shadow-xs">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+        <span>ལེའུ་སྔོན་མ།</span>
+      </a>
+      
+
+      <!-- Back to Top -->
+      <a href="#" class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-900 hover:underline">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+        <span>སྟེང་དུ་ལོག</span>
+      </a>
+
+      <!-- Next Chapter Button -->
+      
+      <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100/90 border border-amber-300 text-amber-950 shadow-2xs select-none">
+        <span>ལེའུ་རྗེས་མ།</span>
+        <span class="text-xs bg-amber-200/90 text-amber-950 px-2 py-0.5 rounded-full font-bold">Coming Soon / शीघ्र उपलब्ध</span>
+      </div>
+      
+
+    </div>
+
+    <!-- Sacred Colophon -->
+    <div class="text-center mt-8 pt-6 border-t border-amber-200/50 text-xs text-stone-500">
+      <p class="font-sanskrit text-sm text-stone-700 font-semibold mb-1">
+        ॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे द्वितीयोऽध्यायः ॥
+      </p>
+      <p class="italic">
+        དེ་ལྟར་ཤྲཱི་མད་-བྷཱ་ག་ཝ་ཏམ་མ་ཧཱ་པུ་ར་ཎ་རླབས་པོ་ཆེའི་སྐྱེས་བུ་དང་པོའི་ལེའུ་གཉིས་པ་“ལྷ་ཉིད་དང་ལྷ་ལ་ཞབས་འདེགས།”ཞེས་བྱ་བ་རྫོགས་སོ།
+      </p>
+    </div>
+  </footer>
+
+  <!-- Client-side Interactive JavaScript -->
+  <script>
+    // 1. Reading Mode Switcher (All / Shlokas Only / Meaning Only)
+    function setReadingMode(mode) {
+      document.body.setAttribute('data-mode', mode);
+      
+      // Update active pill state
+      const buttons = {
+        'all': document.getElementById('btn-mode-all'),
+        'shloka': document.getElementById('btn-mode-shloka'),
+        'meaning': document.getElementById('btn-mode-meaning')
+      };
+      
+      Object.keys(buttons).forEach(key => {
+        if (buttons[key]) {
+          if (key === mode) {
+            buttons[key].classList.add('active');
+          } else {
+            buttons[key].classList.remove('active');
+          }
+        }
+      });
+
+      try {
+        localStorage.setItem('sb_reading_mode', mode);
+      } catch (e) {}
+    }
+
+    // Restore saved reading mode
+    try {
+      const savedMode = localStorage.getItem('sb_reading_mode');
+      if (savedMode && ['all', 'shloka', 'meaning'].includes(savedMode)) {
+        setReadingMode(savedMode);
+      }
+    } catch (e) {}
+
+    // 2. Persistent Verse Pill Active State & Smooth Scroll-Spy
+    let isManualClick = false;
+    let manualClickTimer = null;
+
+    function setActivePill(vNum, scrollIntoBar = true) {
+      document.querySelectorAll('.verse-pill').forEach(pill => {
+        pill.classList.remove('active');
+      });
+      const targetPill = document.getElementById('pill-verse-' + vNum);
+      if (targetPill) {
+        targetPill.classList.add('active');
+        if (scrollIntoBar) {
+          targetPill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      }
+    }
+
+    function setActivePillManual(vNum) {
+      isManualClick = true;
+      setActivePill(vNum, true);
+      clearTimeout(manualClickTimer);
+      manualClickTimer = setTimeout(() => {
+        isManualClick = false;
+      }, 800);
+    }
+
+    // Scroll-Spy: Highlights verse pill as user scrolls through verses on desktop & mobile
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (isManualClick) return;
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            if (id && id.startsWith('verse-')) {
+              const vNum = id.replace('verse-', '');
+              setActivePill(vNum, true);
+            }
+          }
+        });
+      }, {
+        root: null,
+        rootMargin: '-15% 0px -65% 0px',
+        threshold: 0
+      });
+
+      document.querySelectorAll('article[id^="verse-"]').forEach(article => {
+        observer.observe(article);
+      });
+    }
+
+    // Set first verse active by default on initial load
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash;
+      if (hash && hash.startsWith('#verse-')) {
+        const vNum = hash.replace('#verse-', '');
+        setActivePill(vNum, true);
+      } else {
+        setActivePill(1, false);
+      }
+    });
+  </script>
+
+</body>
+</html>

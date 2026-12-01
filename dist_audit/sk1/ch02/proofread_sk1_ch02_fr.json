@@ -1,0 +1,21 @@
+{
+  "language": "French",
+  "lang_code": "fr",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is of high devotional quality and flows very well, with only minor lexical refinements needed.",
+  "issues": [
+    {
+      "verse": "v6_translation",
+      "error": "ininterrompu par toute circonstance mondaine",
+      "fix": "non-obstrué par toute circonstance mondaine",
+      "short_note": "More precise translation of 'unobstructed'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "inébranlable et inébranlable",
+      "fix": "inébranlable",
+      "short_note": "Remove redundant adjective"
+    }
+  ]
+}

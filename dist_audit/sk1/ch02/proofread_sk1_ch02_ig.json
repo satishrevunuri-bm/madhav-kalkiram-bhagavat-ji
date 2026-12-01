@@ -1,0 +1,87 @@
+{
+  "language": "Igbo",
+  "lang_code": "ig",
+  "score": 80,
+  "status": "MUST_FIX",
+  "summary": "The translation generally conveys the devotional message well, but several key philosophical terms and specific adjectives require correction for accuracy and reverence.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "nke dị nsọ",
+      "fix": "nke dị mma",
+      "short_note": "Auspicious means 'dị mma'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "mkpụrụ obi ndị a kọwara",
+      "fix": "mkpụrụ obi ndị ọnọdụ na-achị",
+      "short_note": "Conditioned means 'nke ọnọdụ na-achị'"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "e jiri ya mee ihe n'ụzọ na-ezighị ezi",
+      "fix": "e kwafuo",
+      "short_note": "Squandered means 'kwafuo'"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "ịrụ ọrụ ya",
+      "fix": "ịrụ ọrụ aka ya",
+      "short_note": "Occupational duties is 'ọrụ aka'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "na-enweghị atụ",
+      "fix": "na-abịa n'onwe ya",
+      "short_note": "Spontaneous means 'na-abịa n'onwe ya'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "mmiri ara ehi",
+      "fix": "mmiri anwụ anwụ",
+      "short_note": "Nectar means 'mmiri anwụ anwụ'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "na-eche n'ụzọ na-apụtaghị ìhè",
+      "fix": "na-anabata n'ụzọ na-apụtaghị ìhè",
+      "short_note": "Assumes means 'na-anabata'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "na-eche aha àgwà",
+      "fix": "na-anabata aha àgwà",
+      "short_note": "Assuming designations means 'na-anabata aha'"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "mgbanwe",
+      "fix": "ngbanwe",
+      "short_note": "Transformation is 'ngbanwe'"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "nọ n'ọnọdụ ime mmụọ dị ọcha, na-adịghị emerụ emerụ karịa ụdị ihe onwunwe",
+      "fix": "nọ n'ọnọdụ ime mmụọ dị ọcha, na-adịghị emerụ emerụ n'elu ụdị ihe onwunwe",
+      "short_note": "Above the modes is 'n'elu ụdị'"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "ihe okike kọwara Ya",
+      "fix": "ihe okike kọwara ya",
+      "short_note": "Nature conditioned Him"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "na nzuzo",
+      "fix": "n'ụzọ zoro ezo",
+      "short_note": "Latently means 'n'ụzọ zoro ezo'"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "na-akwado ala eluigwe na ụwa niile",
+      "fix": "na-akwado mpaghara eluigwe na ụwa niile",
+      "short_note": "Cosmic realms is 'mpaghara eluigwe na ụwa'"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "language": "Norwegian",
+  "lang_code": "no",
+  "score": 75,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but several semantic nuances, grammatical agreements, and specific spiritual terms need refinement for greater accuracy and reverence.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "uforbeholden, uavbrutt hengiven tjeneste",
+      "fix": "årsaksløs, uavbrutt hengiven tjeneste",
+      "short_note": "Semantic accuracy for 'unmotivated'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "dydige fortellinger",
+      "fix": "hellige tidsfordriv",
+      "short_note": "More precise for 'pastimes'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "båndene av verdslig tilknytning",
+      "fix": "knutene av verdslig tilknytning",
+      "short_note": "More precise for 'knots'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "lovende spørsmålene",
+      "fix": "gunstige spørsmålene",
+      "short_note": "Semantic accuracy for 'auspicious'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "et avkallt liv",
+      "fix": "et liv i forsakelse",
+      "short_note": "Grammar, natural phrasing"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "verdslige fristelser",
+      "fix": "verdslige tiltrekninger",
+      "short_note": "Semantic accuracy for 'allurements'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "å søke etter den Absolutte Sannhet",
+      "fix": "gransking av den Absolutte Sannhet",
+      "short_note": "More precise for 'inquiry'"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "udelelig Virkeligheten",
+      "fix": "udelelige Virkeligheten",
+      "short_note": "Grammatical agreement error"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "hellige fortellinger",
+      "fix": "hellige tidsfordriv",
+      "short_note": "More precise for 'pastimes'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "guddommelige fortellinger",
+      "fix": "guddommelige tidsfordriv",
+      "short_note": "More precise for 'pastimes'"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "uheldig materiell forurensning",
+      "fix": "ugunstig materiell forurensning",
+      "short_note": "Semantic accuracy for 'inauspicious'"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "Hans hellige fortellinger",
+      "fix": "Hans hellige tidsfordriv",
+      "short_note": "More precise for 'pastimes'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "uheldige urenheter",
+      "fix": "ugunstige urenheter",
+      "short_note": "Semantic accuracy for 'inauspicious'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "urokkelig, urokkelig hengiven tjeneste",
+      "fix": "urokkelig og urokkelig hengiven tjeneste",
+      "short_note": "Improved flow, natural phrasing"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "His tjeneste",
+      "fix": "Hans tjeneste",
+      "short_note": "Typo: 'His' should be 'Hans'"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "guddommelige fortellinger",
+      "fix": "guddommelige tidsfordriv",
+      "short_note": "More precise for 'pastimes'"
+    }
+  ]
+}

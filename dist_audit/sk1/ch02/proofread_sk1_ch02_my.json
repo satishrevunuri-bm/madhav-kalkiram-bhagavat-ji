@@ -1,0 +1,165 @@
+{
+  "language": "Myanmar (Burmese)",
+  "lang_code": "my",
+  "score": 85,
+  "status": "PASS",
+  "summary": "The translation is devotionally sound and grammatically accurate. IAST anchors have been added for first mentions of key Sanskrit terms.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "နိမိသာရဏျမှ ရသေ့ကြီးများ",
+      "fix": "နိမိသာရဏျ (Naimiṣāraṇya) မှ ရသေ့ကြီးများ",
+      "short_note": "Add IAST for Naimiṣāraṇya"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "သီရိလ စူတ ဂေါဆွာမီသည်",
+      "fix": "သီရိလ စူတ ဂေါဆွာမီ (Śrīla Sūta Gosvāmī) သည်",
+      "short_note": "Add IAST for Sūta Gosvāmī"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "သီရိလ သုကဒေဝ ဂေါဆွာမီအား",
+      "fix": "သီရိလ သုကဒေဝ ဂေါဆွာမီ (Śrīla Śukadeva Gosvāmī) အား",
+      "short_note": "Add IAST for Śukadeva Gosvāmī"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "သီရိကရစ်ရှ်ဏ ဘုရားရှင်၊ နရ-နာရာယဏ ရသေ့များ၊ သရသွတီ ဒေဝီနှင့် သီရိလ ဝေဒဗျာသတို့အား",
+      "fix": "သီရိကရစ်ရှ်ဏ ဘုရားရှင် (Śrī Kṛṣṇa)၊ နရ-နာရာယဏ ရသေ့များ (Nara-Nārāyaṇa Ṛṣis)၊ သရသွတီ ဒေဝီနှင့် သီရိလ ဝေဒဗျာသ (Śrīla Vedavyāsa) တို့အား",
+      "short_note": "Add IAST for Kṛṣṇa, Nara-Nārāyaṇa, Vedavyāsa"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ဘဂဝါန် သီရိကရစ်ရှ်ဏ ဘုရားရှင်အား",
+      "fix": "ဘဂဝါန် (Bhagavān) သီရိကရစ်ရှ်ဏ ဘုရားရှင် (Śrī Kṛṣṇa) အား",
+      "short_note": "Add IAST for Bhagavān and Kṛṣṇa"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ဗြဟ္မန်၊ ပရမာတ္မာနှင့် ဘဂဝါန်ဟူ၍",
+      "fix": "ဗြဟ္မန် (Brahman)၊ ပရမာတ္မာ (Paramātmā) နှင့် ဘဂဝါန် (Bhagavān) ဟူ၍",
+      "short_note": "Add IAST for Brahman, Paramātmā, Bhagavān"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "သီရိကရစ်ရှ်ဏ ဘုရားရှင်၏",
+      "fix": "သီရိကရစ်ရှ်ဏ ဘုရားရှင် (Śrī Kṛṣṇa) ၏",
+      "short_note": "Add IAST for Śrī Kṛṣṇa"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ဝါသုဒေဝ ဘုရားရှင်ထံသို့သာ",
+      "fix": "ဝါသုဒေဝ ဘုရားရှင် (Vāsudeva) ထံသို့သာ",
+      "short_note": "Add IAST for Vāsudeva"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "သီရိလ ဝေဒဗျာသက",
+      "fix": "သီရိလ ဝေဒဗျာသ (Śrīla Vyāsadeva) က",
+      "short_note": "Add IAST for Vyāsadeva"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ဗျာသဒေဝသည်",
+      "fix": "ဗျာသဒေဝ (Vyāsadeva) သည်",
+      "short_note": "Add IAST for Vyāsadeva"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "သုကဒေဝ၏",
+      "fix": "သုကဒေဝ (Śukadeva) ၏",
+      "short_note": "Add IAST for Śukadeva"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "သီရိမဒ်-ဘာဂဝတမ်ကို",
+      "fix": "သီရိမဒ်-ဘာဂဝတမ် (Śrīmad-Bhāgavatam) ကို",
+      "short_note": "Add IAST for Śrīmad-Bhāgavatam"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "ဘဂဝါန် သီရိ နာရာယဏအား",
+      "fix": "ဘဂဝါန် (Bhagavān) သီရိ နာရာယဏ (Śrī Nārāyaṇa) အား",
+      "short_note": "Add IAST for Bhagavān and Nārāyaṇa"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "နရအား",
+      "fix": "နရ (Nara) အား",
+      "short_note": "Add IAST for Nara"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "အဓောက္ခဇ ဘုရားရှင်၊ သီရိကရစ်ရှ်ဏ ဘုရားရှင်အား",
+      "fix": "အဓောက္ခဇ ဘုရားရှင် (Adhokṣaja)၊ သီရိကရစ်ရှ်ဏ ဘုရားရှင် (Śrī Kṛṣṇa) အား",
+      "short_note": "Add IAST for Adhokṣaja and Kṛṣṇa"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "ဘဂဝါန် သီရိ ဝါသုဒေဝအား",
+      "fix": "ဘဂဝါန် (Bhagavān) သီရိ ဝါသုဒေဝ (Śrī Vāsudeva) အား",
+      "short_note": "Add IAST for Bhagavān and Vāsudeva"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "ဝိသွက္ခေဏ ဘုရားရှင်၊ သီရိကရစ်ရှ်ဏ ဘုရားရှင်၏",
+      "fix": "ဝိသွက္ခေဏ ဘုရားရှင် (Viṣvaksena)၊ သီရိကရစ်ရှ်ဏ ဘုရားရှင် (Śrī Kṛṣṇa) ၏",
+      "short_note": "Add IAST for Viṣvaksena and Kṛṣṇa"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "ဟရိ ဘုရားရှင်အား",
+      "fix": "ဟရိ ဘုရားရှင် (Hari) အား",
+      "short_note": "Add IAST for Hari"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ပရမပုရုသသည်",
+      "fix": "ပရမပုရုသ (Parama Puruṣa) သည်",
+      "short_note": "Add IAST for Parama Puruṣa"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ဟရိ၊ ဝိရိဉ္စိနှင့် ဟရဟူသော ဂုဏ်ပုဒ်များကို ခံယူတော်မူပါသည်။ ၎င်းတို့မှာ ဗိဿနိုး၊ ဗြဟ္မာနှင့် သိဝတို့ ဖြစ်ပါသည်။",
+      "fix": "ဟရိ (Hari)၊ ဝိရိဉ္စိ (Viriñci) နှင့် ဟရ (Hara) ဟူသော ဂုဏ်ပုဒ်များကို ခံယူတော်မူပါသည်။ ၎င်းတို့မှာ ဗိဿနိုး (Viṣṇu)၊ ဗြဟ္မာ (Brahmā) နှင့် သိဝ (Śiva) တို့ ဖြစ်ပါသည်။",
+      "short_note": "Add IAST for Hari, Viriñci, Hara, Viṣṇu, Brahmā, Śiva"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ဟရိ ဘုရားရှင်ထံမှသာ",
+      "fix": "ဟရိ ဘုရားရှင် (Hari) ထံမှသာ",
+      "short_note": "Add IAST for Hari"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "အဓောက္ခဇ ဘုရားရှင်ကိုသာ",
+      "fix": "အဓောက္ခဇ ဘုရားရှင် (Adhokṣaja) ကိုသာ",
+      "short_note": "Add IAST for Adhokṣaja"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "ပရဇာပတိများကို",
+      "fix": "ပရဇာပတိ (Prajāpatis) များကို",
+      "short_note": "Add IAST for Prajāpatis"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "ဘဂဝါန် သီရိ ဝါသုဒေဝ ဖြစ်ပါသည်။",
+      "fix": "ဘဂဝါန် (Bhagavān) သီရိ ဝါသုဒေဝ (Śrī Vāsudeva) ဖြစ်ပါသည်။",
+      "short_note": "Add IAST for Bhagavān and Vāsudeva"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "ဝါသုဒေဝ ဘုရားရှင်ကို",
+      "fix": "ဝါသုဒေဝ ဘုရားရှင် (Vāsudeva) ကို",
+      "short_note": "Add IAST for Vāsudeva"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "ဝါသုဒေဝ ဘုရားရှင်သည်သာ",
+      "fix": "ဝါသုဒေဝ ဘုရားရှင် (Vāsudeva) သည်သာ",
+      "short_note": "Add IAST for Vāsudeva"
+    }
+  ]
+}

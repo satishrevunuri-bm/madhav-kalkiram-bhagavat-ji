@@ -1,0 +1,33 @@
+{
+  "language": "Slovenian",
+  "lang_code": "sl",
+  "score": 92,
+  "status": "PASS",
+  "summary": "The translation is generally devotional and accurate, with minor grammatical adjustments needed for enhanced flow and precision.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "34 Šlok",
+      "fix": "34 Šlokov",
+      "short_note": "Plural genitive for count"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "poslušati o, poveličevati, meditirati o in ljubeče častiti",
+      "fix": "poslušati, poveličevati, meditirati in ljubeče častiti",
+      "short_note": "Grammar, verb object agreement"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "razumni duše",
+      "fix": "razumne duše",
+      "short_note": "Adjective-noun agreement (plural)"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "neprekinjeno predano služenje",
+      "fix": "nezlomljivo predano služenje",
+      "short_note": "Semantic precision: 'unwavering' not 'uninterrupted'"
+    }
+  ]
+}

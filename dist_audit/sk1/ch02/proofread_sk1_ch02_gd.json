@@ -1,0 +1,27 @@
+{
+  "language": "Scots Gaelic",
+  "lang_code": "gd",
+  "score": 92,
+  "status": "PASS",
+  "summary": "The translation is of high devotional quality and flows very well, with only minor untranslated terms.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "a' tabhann prostrations urramach",
+      "fix": "a' tabhann sleuchdainn urramach",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "mo phrostrations iriosal",
+      "fix": "mo shleuchdainn iriosal",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "prostrations iriosal agus urramach",
+      "fix": "sleuchdainn iriosal agus urramach",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

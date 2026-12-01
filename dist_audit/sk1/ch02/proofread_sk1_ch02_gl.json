@@ -1,0 +1,21 @@
+{
+  "language": "Galician",
+  "lang_code": "gl",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is of high devotional quality and flows very well, with only minor typographical and lexical corrections needed.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "Shlokas",
+      "fix": "Slokas",
+      "short_note": "Translate English term"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "disólvesese",
+      "fix": "disólvese",
+      "short_note": "Typographical error"
+    }
+  ]
+}

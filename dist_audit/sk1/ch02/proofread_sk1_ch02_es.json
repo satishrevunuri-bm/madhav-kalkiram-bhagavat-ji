@@ -1,0 +1,21 @@
+{
+  "language": "Spanish",
+  "lang_code": "es",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is largely accurate and reverent, maintaining a high devotional standard with only minor adjustments needed for precision and natural phrasing.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "someterse a la iniciación",
+      "fix": "recibir la iniciación",
+      "short_note": "Better verb for initiation"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "omnipotente",
+      "fix": "pleno de toda opulencia",
+      "short_note": "\"All-opulent\" not \"omnipotent\""
+    }
+  ]
+}

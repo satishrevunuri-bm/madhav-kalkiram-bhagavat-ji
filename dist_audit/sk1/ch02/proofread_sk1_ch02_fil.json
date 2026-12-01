@@ -1,0 +1,63 @@
+{
+  "language": "Filipino",
+  "lang_code": "fil",
+  "score": 74,
+  "status": "MUST_FIX",
+  "summary": "The translation generally conveys the devotional message, but several instances of imprecise word choice, a semantic inversion, and a grammatical error require correction for accuracy and reverence.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "buong puso nilang pinarangalan ang kanilang mga salita",
+      "fix": "buong puso pinarangalan ang kanilang mga salita",
+      "short_note": "Semantic inversion; subject-verb mismatch"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "pinasok ng malaganap na espirituwal na kamalayan",
+      "fix": "pinuspos ng malaganap na espirituwal na kamalayan",
+      "short_note": "Better word for 'permeated'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "banal na pagkaunawa",
+      "fix": "banal na pagtatanto",
+      "short_note": "More precise for 'realization'"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "dalisay na debosyon ganap na nasisiyahan",
+      "fix": "dalisay na debosyon ay ganap na nasisiyahan",
+      "short_note": "Missing grammatical connector 'ay'"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "paghahangad ng pagnanasa",
+      "fix": "pagpapakasasa sa pagnanasa",
+      "short_note": "More accurate for 'sensual indulgence'"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "tungkulin sa trabaho",
+      "fix": "itinakdang tungkulin",
+      "short_note": "More accurate for 'occupational duties'"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "karanasan na pagkaunawa",
+      "fix": "karanasan na pagtatanto",
+      "short_note": "More precise for 'realization'"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "banal na pagkaunawa",
+      "fix": "banal na pagtatanto",
+      "short_note": "More precise for 'realization'"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "anumang demigod",
+      "fix": "anumang mga diyos",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

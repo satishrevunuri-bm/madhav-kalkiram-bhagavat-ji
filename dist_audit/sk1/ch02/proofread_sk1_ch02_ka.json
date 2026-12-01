@@ -1,0 +1,363 @@
+{
+  "language": "Georgian",
+  "lang_code": "ka",
+  "score": 88,
+  "status": "PASS",
+  "summary": "The translation is devotionally sound and grammatically accurate, with minor semantic refinements and consistent IAST anchors improving precision.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "შრილა სუტა გოსვამი",
+      "fix": "შრილა სუტა გოსვამი (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ნაიმიშარანიას",
+      "fix": "ნაიმიშარანიას (Naimiṣāraṇya)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "შრილა შუკადევა გოსვამის",
+      "fix": "შრილა შუკადევა გოსვამის (Śukadeva Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "უფალ შრი კრიშნას",
+      "fix": "უფალ შრი კრიშნას (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "შრილა ვედავიასას",
+      "fix": "შრილა ვედავიასას (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ბჰაგავან შრი კრიშნასადმი",
+      "fix": "ბჰაგავან (Bhagavān) შრი კრიშნასადმი (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ბრაჰმანი",
+      "fix": "ბრაჰმანი (Brahman)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "პარამატმა",
+      "fix": "პარამატმა (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ბჰაგავანი",
+      "fix": "ბჰაგავანი (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "უფალ შრი კრიშნას",
+      "fix": "უფალ შრი კრიშნას (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ვასუდევასკენ",
+      "fix": "ვასუდევასკენ (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "შრილა ვიასადევამ",
+      "fix": "შრილა ვიასადევამ (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "ნაიმიშარანიას",
+      "fix": "ნაიმიშარანიას (Naimiṣāraṇya)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "შრილა სუტა გოსვამიმ",
+      "fix": "შრილა სუტა გოსვამიმ (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "გულთბილად მიიღო მათი სიტყვები",
+      "fix": "გულთბილად პატივი მიაგო მათ სიტყვებს",
+      "short_note": "“Honor” vs “accept”"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "შრილა სუტა გოსვამიმ",
+      "fix": "შრილა სუტა გოსვამიმ (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "შრი შუკადევა გოსვამის",
+      "fix": "შრი შუკადევა გოსვამის (Śukadeva Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ვიასადევამ",
+      "fix": "ვიასადევამ (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "შუკადევას",
+      "fix": "შუკადევას (Śukadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "მოწადინებული პირობითი სულებისადმი",
+      "fix": "მებრძოლი პირობითი სულებისადმი",
+      "short_note": "“Struggling” vs “eager”"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "შრი შუკადევას",
+      "fix": "შრი შუკადევას (Śukadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ვიასას",
+      "fix": "ვიასას (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "მარადიულ თავშესაფარს ვპოულობ",
+      "fix": "მარადიულ თავშესაფარს ვიღებ",
+      "short_note": "“Take” vs “find” shelter"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "შრიმად-ბჰაგავატამის",
+      "fix": "შრიმად-ბჰაგავატამის (Śrīmad-Bhāgavatam)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "თაყვანისცემა უნდა შევწიროთ",
+      "fix": "მუხლმოყრა უნდა შევწიროთ",
+      "short_note": "“Prostrations” vs “worship”"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "ბჰაგავან შრი ნარაიანას",
+      "fix": "ბჰაგავან (Bhagavān) შრი ნარაიანას (Nārāyaṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "ვედავიასას",
+      "fix": "ვედავიასას (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "ბჰაგავან შრი კრიშნას",
+      "fix": "ბჰაგავან (Bhagavān) შრი კრიშნას (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "ადჰოკშაჯას",
+      "fix": "ადჰოკშაჯას (Adhokṣaja)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "შრი კრიშნასადმი",
+      "fix": "შრი კრიშნასადმი (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "ბჰაგავან შრი ვასუდევასადმი",
+      "fix": "ბჰაგავან (Bhagavān) შრი ვასუდევასადმი (Vāsudeva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "ვიშვაქსენას",
+      "fix": "ვიშვაქსენას (Viṣvaksena)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "შრი კრიშნას",
+      "fix": "შრი კრიშნას (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "ბრაჰმანი",
+      "fix": "ბრაჰმანი (Brahman)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "პარამატმა",
+      "fix": "პარამატმა (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "ბჰაგავანი",
+      "fix": "ბჰაგავანი (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "უფალ ჰარისთვის",
+      "fix": "უფალ ჰარისთვის (Hari)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "ბჰაგავანს",
+      "fix": "ბჰაგავანს (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "უფალ ვასუდევას",
+      "fix": "უფალ ვასუდევას (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "ბჰაგავან შრი კრიშნა",
+      "fix": "ბჰაგავან (Bhagavān) შრი კრიშნა (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "პარამატმა",
+      "fix": "პარამატმა (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "შრიმად-ბჰაგავატამისა",
+      "fix": "შრიმად-ბჰაგავატამისა (Śrīmad-Bhāgavatam)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "ბჰაგავანის",
+      "fix": "ბჰაგავანის (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "ბჰაგავან შრი ვასუდევას",
+      "fix": "ბჰაგავან (Bhagavān) შრი ვასუდევას (Vāsudeva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "პარამა პურუშა",
+      "fix": "პარამა პურუშა (Parama Puruṣa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ჰარის",
+      "fix": "ჰარის (Hari)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ვირინჩის",
+      "fix": "ვირინჩის (Viriñci)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ჰარას",
+      "fix": "ჰარას (Hara)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ვიშნუ",
+      "fix": "ვიშნუ (Viṣṇu)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ბრაჰმა",
+      "fix": "ბრაჰმა (Brahmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "შივა",
+      "fix": "შივა (Śiva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "უფალ ჰარისგან",
+      "fix": "უფალ ჰარისგან (Hari)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "ადჰოკშაჯას",
+      "fix": "ადჰოკშაჯას (Adhokṣaja)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "უფალ ნარაიანას",
+      "fix": "უფალ ნარაიანას (Nārāyaṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "პრაჯაპატებს",
+      "fix": "პრაჯაპატებს (Prajāpatis)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "ბჰაგავან შრი ვასუდევა",
+      "fix": "ბჰაგავან (Bhagavān) შრი ვასუდევა (Vāsudeva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "უფალ ვასუდევას",
+      "fix": "უფალ ვასუდევას (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "უფალი ვასუდევაა",
+      "fix": "უფალი ვასუდევაა (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "შრიმად ბჰაგავატა მაჰაპურანას",
+      "fix": "შრიმად ბჰაგავატა მაჰაპურანას (Śrīmad-Bhāgavatam)",
+      "short_note": "Add IAST anchor"
+    }
+  ]
+}

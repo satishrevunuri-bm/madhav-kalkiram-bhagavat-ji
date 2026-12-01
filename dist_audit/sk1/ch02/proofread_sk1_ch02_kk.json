@@ -1,0 +1,345 @@
+{
+  "language": "Kazakh",
+  "lang_code": "kk",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is generally accurate and reverent, with minor semantic and IAST formatting adjustments needed for full adherence to the gold standard.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "Наймишаранья",
+      "fix": "Наймишаранья (Naimiṣāraṇya)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Шрила Сута Госвами",
+      "fix": "Шрила Сута Госвами (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Шрила Шукадева Госвамиге",
+      "fix": "Шрила Шукадева Госвамиге (Śukadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Лорд Шри Кришнаға",
+      "fix": "Лорд Шри Кришнаға (Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Нара-Нараяна Ришилерге",
+      "fix": "Нара-Нараяна Ришилерге (Nara-Nārāyaṇa Ṛṣis)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Сарасвати Девиге",
+      "fix": "Сарасвати Девиге (Sarasvatī Devī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Шрила Ведавьясаға",
+      "fix": "Шрила Ведавьясаға (Vedavyāsa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Бхагаван Шри Кришнаға",
+      "fix": "Бхагаван Шри Кришнаға (Bhagavān Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Брахман",
+      "fix": "Брахман (Brahman)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Парамаатма",
+      "fix": "Парамаатма (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Бхагаван",
+      "fix": "Бхагаван (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Лорд Шри Кришнаның ізгі ойындарын",
+      "fix": "Лорд Шри Кришнаның ізгі істерін (Śrī Kṛṣṇa)",
+      "short_note": "Correct 'thoughts' to 'pastimes', add IAST"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Васудеваға",
+      "fix": "Васудеваға (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "Шрила Вьясадева",
+      "fix": "Шрила Вьясадева (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "Наймишараньяның",
+      "fix": "Наймишараньяның (Naimiṣāraṇya)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "Шрила Сута Госвами",
+      "fix": "Шрила Сута Госвами (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "Шрила Сута Госвами",
+      "fix": "Шрила Сута Госвами (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "Шукадева Госвамиге",
+      "fix": "Шукадева Госвамиге (Śukadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "Вьясадева",
+      "fix": "Вьясадева (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "Шукадеваның",
+      "fix": "Шукадеваның (Śukadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "Шри Шукадеваға",
+      "fix": "Шри Шукадеваға (Śukadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "Вьясаның",
+      "fix": "Вьясаның (Vyāsa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Шримад-Бхагаватамды",
+      "fix": "Шримад-Бхагаватамды (Śrīmad-Bhāgavatam)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Бхагаван Шри Нараянаға",
+      "fix": "Бхагаван Шри Нараянаға (Bhagavān Śrī Nārāyaṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Нараға",
+      "fix": "Нараға (Nara)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Деви Сарасватиге",
+      "fix": "Деви Сарасватиге (Devī Sarasvatī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Махарши Ведавьясаға",
+      "fix": "Махарши Ведавьясаға (Vedavyāsa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "Бхагаван Шри Кришнаға",
+      "fix": "Бхагаван Шри Кришнаға (Bhagavān Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "Лорд Адхокшаджа",
+      "fix": "Лорд Адхокшаджа (Adhokṣaja)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "Шри Кришнаға",
+      "fix": "Шри Кришнаға (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "Бхагаван Шри Васудеваға",
+      "fix": "Бхагаван Шри Васудеваға (Bhagavān Śrī Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "Лорд Вишваксен",
+      "fix": "Лорд Вишваксен (Viṣvaksena)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "Шри Кришнаның",
+      "fix": "Шри Кришнаның (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "Брахман",
+      "fix": "Брахман (Brahman)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "Парамаатма",
+      "fix": "Парамаатма (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "Бхагаван",
+      "fix": "Бхагаван (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "Лорд Хариді",
+      "fix": "Лорд Хариді (Hari)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "Жоғарғы Лорд Бхагаван",
+      "fix": "Жоғарғы Лорд Бхагаван (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "қасиетті ойындарын",
+      "fix": "қасиетті істерін",
+      "short_note": "Correct 'thoughts' to 'pastimes'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "Лорд Васудеваның құдайлық ойындарының",
+      "fix": "Лорд Васудеваның құдайлық істерінің (Vāsudeva)",
+      "short_note": "Correct 'thoughts' to 'pastimes', add IAST"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "Бхагаван Шри Кришна",
+      "fix": "Бхагаван Шри Кришна (Bhagavān Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "Парамаатма",
+      "fix": "Парамаатма (Paramātmā)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "Оның қасиетті ойындарын",
+      "fix": "Оның қасиетті істерін",
+      "short_note": "Correct 'thoughts' to 'pastimes'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "Қасиетті Шримад-Бхагаватамға",
+      "fix": "Қасиетті Шримад-Бхагаватамға (Śrīmad-Bhāgavatam)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "Бхагаванның",
+      "fix": "Бхагаванның (Bhagavān)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "Бхагаван Шри Васудеваға",
+      "fix": "Бхагаван Шри Васудеваға (Bhagavān Śrī Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Парама Пуруша",
+      "fix": "Парама Пуруша (Parama Puruṣa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Хари, Виринчи және Хара",
+      "fix": "Хари (Hari), Виринчи (Viriñci) және Хара (Hara)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Вишну, Брахма және Шива",
+      "fix": "Вишну (Viṣṇu), Брахма (Brahmā) және Шива (Śiva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Лорд Хариден",
+      "fix": "Лорд Хариден (Hari)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "Лорд Адхокшаджаға",
+      "fix": "Лорд Адхокшаджаға (Adhokṣaja)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "Лорд Нараянаның",
+      "fix": "Лорд Нараянаның (Nārāyaṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "Праджапатилерге",
+      "fix": "Праджапатилерге (Prajāpatis)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "Бхагаван Шри Васудева",
+      "fix": "Бхагаван Шри Васудева (Bhagavān Śrī Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "Лорд Васудеваны",
+      "fix": "Лорд Васудеваны (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "Лорд Васудева",
+      "fix": "Лорд Васудева (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    }
+  ]
+}

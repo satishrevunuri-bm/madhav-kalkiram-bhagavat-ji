@@ -1,0 +1,117 @@
+{
+  "language": "Cebuano",
+  "lang_code": "ceb",
+  "score": 88,
+  "status": "PASS",
+  "summary": "The translation maintains a reverent tone and good flow, with minor corrections needed for IAST consistency, semantic accuracy, and a few grammatical nuances.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "mga rishi",
+      "fix": "mga ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "nagtapos sa transendental nga kahibalo",
+      "fix": "naghatod ngadto sa transendental nga kahibalo",
+      "short_note": "More accurate for 'culminates in'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "mga rishi",
+      "fix": "mga ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "halangdong rishi",
+      "fix": "halangdong ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "dakong rishi",
+      "fix": "dakong ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "tanang rishi",
+      "fix": "tanang ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "mga rishi",
+      "fix": "mga ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "mga rishi",
+      "fix": "mga ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "mga rishi",
+      "fix": "mga ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "mga rishi",
+      "fix": "mga ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "nagapukaw ngadto sa",
+      "fix": "motungha ngadto sa",
+      "short_note": "Better verb for 'arises unto'"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "gugma ug pagkawalay-alam",
+      "fix": "kahinam ug pagkawalay-alam",
+      "short_note": "Correct 'passion' in modes"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "mga rishi",
+      "fix": "mga ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "gugma, ug pagkawalay-alam",
+      "fix": "kahinam, ug pagkawalay-alam",
+      "short_note": "Correct 'passion' in modes"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "paagi sa gugma",
+      "fix": "paagi sa kahinam",
+      "short_note": "Correct 'passion' in modes"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "mga rishi",
+      "fix": "mga ṛṣi",
+      "short_note": "IAST diacritic for 'rishi'"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "bisan unsang demigod",
+      "fix": "bisan unsang diyos-diyos",
+      "short_note": "Translate 'demigod'"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "gugma ug pagkawalay-alam",
+      "fix": "kahinam ug pagkawalay-alam",
+      "short_note": "Correct 'passion' in modes"
+    }
+  ]
+}

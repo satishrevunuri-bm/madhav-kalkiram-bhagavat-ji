@@ -1,0 +1,69 @@
+{
+  "language": "Sindhi with Devanagari Script",
+  "lang_code": "sd-deva",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The Sindhi translation is largely accurate and maintains a reverent tone. A few minor grammatical and lexical adjustments improve precision and flow.",
+  "issues": [
+    {
+      "verse": "v13_translation",
+      "error": "जिका मनुष्य पंहिजे व्यवसायिक कर्तव्यन खे निभाएण सां प्राप्त करी सघे थो",
+      "fix": "जेका मनुष्य पंहिजे व्यवसायिक कर्तव्यन खे निभाएण सां प्राप्त करी सघे",
+      "short_note": "Remove redundant 'थो'"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "केडो ज्ञानी व्यक्ति सर्वोच्च भगवान जे पवित्र लीलाउन खे बुधी प्रसन्न न थिन्दो?",
+      "fix": "केडो ज्ञानी व्यक्ति सर्वोच्च भगवान जे पवित्र लीलाउन खे बुधी प्रसन्न न थिंदो?",
+      "short_note": "Correct verb ending"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "जेकोइ दिल में अटूट भक्ति स्थापित थी थी",
+      "fix": "जडहिं दिल में अटूट भक्ति स्थापित थी थी",
+      "short_note": "Correct conjunction 'जेकोइ' to 'जडहिं'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "हर—जेका विष्णु, ब्रह्मा ऐं शिव आहिनि",
+      "fix": "हर—जेके विष्णु, ब्रह्मा ऐं शिव आहिनि",
+      "short_note": "Correct plural agreement"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "सिर्फ भगवान हरि खां अंतिम आध्यात्मिक लाभ ऐं मुक्ति प्राप्त करी सघनि था",
+      "fix": "सिर्फ भगवान हरि खां अंतिम आध्यात्मिक लाभ ऐं मुक्ति प्राप्त करी सघे था",
+      "short_note": "Correct verb agreement"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "धुंओ कच्चे काठ खां श्रेष्ठ आहे, ऐं धगधग कंदड ब्यार उन खां बि श्रेष्ठ आहे",
+      "fix": "धुंओ कच्चे काठ खां श्रेष्ठ आहे, ऐं धगधग कंदड ब्यार उन खां बि श्रेष्ठ आहे",
+      "short_note": "Correct 'ब्यार' to 'ब्यारु'"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "जेका रजोगुण ऐं तमोगुण सां प्रभावित आहिनि",
+      "fix": "जेके रजोगुण ऐं तमोगुण सां प्रभावित आहिनि",
+      "short_note": "Correct plural agreement"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "अइयां नज़र अचे थो जियां हू प्रकृति सां बद्ध होजे",
+      "fix": "अइयां नज़र अचे थो जियां हू प्रकृति सां बद्ध होजे",
+      "short_note": "Correct 'अइयां' to 'अञां'"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "जियां एक ब्यार, अलग-अलग काठन जे टुकड़न में सुप्त रूप सां रहंदे",
+      "fix": "जियां एक ब्यारु, अलग-अलग काठन जे टुकड़न में सुप्त रूप सां रहंदे",
+      "short_note": "Correct 'ब्यार' to 'ब्यारु'"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "अहिं तरह सर्वोच्च भगवान, सभनी ब्रह्मांडन जो शाश्वत रक्षक ऐं हितकारी",
+      "fix": "अहिं तरह, सर्वोच्च भगवान, सभनी ब्रह्मांडन जो शाश्वत रक्षक ऐं हितकारी",
+      "short_note": "Add comma for flow"
+    }
+  ]
+}

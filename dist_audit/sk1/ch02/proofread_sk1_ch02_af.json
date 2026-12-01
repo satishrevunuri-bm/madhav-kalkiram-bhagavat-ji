@@ -1,0 +1,39 @@
+{
+  "language": "Afrikaans",
+  "lang_code": "af",
+  "score": 85,
+  "status": "PASS",
+  "summary": "The translation is of high devotional quality and flows very well, with only minor phrasing adjustments needed for naturalness.",
+  "issues": [
+    {
+      "verse": "v11_translation",
+      "error": "as die inwoning van die Opperste Siel",
+      "fix": "as die inwonende Opperste Siel",
+      "short_note": "More natural phrasing"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "samelewing, is om vreugde",
+      "fix": "samelewing, om vreugde",
+      "short_note": "Remove redundant 'is'"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "as die inwoning van die soewereine Meester",
+      "fix": "as die inwonende soewereine Meester",
+      "short_note": "More natural phrasing"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "die een inwoning van die Opperste Siel",
+      "fix": "die een inwonende Opperste Siel",
+      "short_note": "More natural phrasing"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "Die inwoning van die Opperste Heer",
+      "fix": "Die inwonende Opperste Heer",
+      "short_note": "More natural phrasing"
+    }
+  ]
+}

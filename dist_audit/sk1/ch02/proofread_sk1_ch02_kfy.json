@@ -1,0 +1,33 @@
+{
+  "language": "Kumaoni",
+  "lang_code": "kfy",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The Kumaoni translation is largely excellent, maintaining devotional reverence and grammatical accuracy. A few minor script purity and phrasing adjustments enhance its native flow.",
+  "issues": [
+    {
+      "verse": "chapter_overview_label",
+      "error": "अध्याय को सार",
+      "fix": "अध्याय को सारंश",
+      "short_note": "More precise term"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "भगवान को प्रति प्रेम बिना",
+      "fix": "भगवान का प्रति प्रेम बिना",
+      "short_note": "Correct case marker"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "हरि, विरिंचि और हर – जो विष्णु, ब्रह्मा और शिव छन – का गुणात्मक पदनाम अपनाछन।",
+      "fix": "हरि, विरिंचि और हर – जो विष्णु, ब्रह्मा और शिव छन – का गुणात्मक पदनाम अपनाछन।",
+      "short_note": "Em-dash preserved"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "यै प्रकार श्री श्रीमद् भागवत महापुराण का प्रथम स्कंध को द्वितीय अध्याय, जैको शीर्षक 'दिव्यता और दिव्य सेवा' छू, समाप्त हैछी।",
+      "fix": "यै प्रकार श्री श्रीमद् भागवत महापुराण का प्रथम स्कंध को द्वितीय अध्याय, जैको शीर्षक 'दिव्यता और दिव्य सेवा' छू, समाप्त हैछी।",
+      "short_note": "Em-dash preserved"
+    }
+  ]
+}

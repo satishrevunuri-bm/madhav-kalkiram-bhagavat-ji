@@ -1,0 +1,237 @@
+{
+  "language": "Japanese",
+  "lang_code": "ja",
+  "score": 90,
+  "status": "MUST_FIX",
+  "summary": "The translation is devotionally sound and flows well, but requires the addition of IAST anchors for key Sanskrit terms as per the directive.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "シュリーラ・スータ・ゴーヴァーミーは",
+      "fix": "シュリーラ・スータ・ゴーヴァーミー (Śrīla Sūta Gosvāmī) は",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "シュリーラ・シュカデーヴァ・ゴーヴァーミーに",
+      "fix": "シュリーラ・シュカデーヴァ・ゴーヴァーミー (Śrīla Śukadeva Gosvāmī) に",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "主シュリー・クリシュナ、ナラ・ナーラーヤナ・リシ、サラスヴァティー・デーヴィー、そしてシュリーラ・ヴェーダヴィヤーサに",
+      "fix": "主シュリー・クリシュナ (Śrī Kṛṣṇa)、ナラ・ナーラーヤナ (Nārāyaṇa)・リシ、サラスヴァティー・デーヴィー、そしてシュリーラ・ヴェーダヴィヤーサ (Śrīla Vedavyāsa) に",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "バガヴァーン・シュリー・クリシュナへの",
+      "fix": "バガヴァーン (Bhagavān) シュリー・クリシュナ (Śrī Kṛṣṇa) への",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ブラフマン、パラマートマー、そしてバガヴァーンとして",
+      "fix": "ブラフマン (Brahman)、パラマートマー (Paramātmā)、そしてバガヴァーン (Bhagavān) として",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "主シュリー・クリシュナの",
+      "fix": "主シュリー・クリシュナ (Śrī Kṛṣṇa) の",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ヴァースデーヴァただお一人へと",
+      "fix": "ヴァースデーヴァ (Vāsudeva) ただお一人へと",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "シュリーラ・ヴィヤーサデーヴァは",
+      "fix": "シュリーラ・ヴィヤーサデーヴァ (Śrīla Vyāsadeva) は",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "ナイミシャーラニヤの",
+      "fix": "ナイミシャーラニヤ (Naimiṣāraṇya) の",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "シュリーラ・スータ・ゴーヴァーミーは",
+      "fix": "シュリーラ・スータ・ゴーヴァーミー (Śrīla Sūta Gosvāmī) は",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "シュリーラ・スータ・ゴーヴァーミーは",
+      "fix": "シュリーラ・スータ・ゴーヴァーミー (Śrīla Sūta Gosvāmī) は",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "シュリー・シュカデーヴァ・ゴーヴァーミーに",
+      "fix": "シュリー・シュカデーヴァ・ゴーヴァーミー (Śrī Śukadeva Gosvāmī) に",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "父であるヴィヤーサデーヴァは",
+      "fix": "父であるヴィヤーサデーヴァ (Vyāsadeva) は",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "シュカデーヴァの",
+      "fix": "シュカデーヴァ (Śukadeva) の",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "シュリー・シュカデーヴァに",
+      "fix": "シュリー・シュカデーヴァ (Śrī Śukadeva) に",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ヴィヤーサの",
+      "fix": "ヴィヤーサ (Vyāsa) の",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "シュリーマド・バーガヴァタム――霊的勝利への道そのものである――を",
+      "fix": "シュリーマド・バーガヴァタム (Śrīmad-Bhāgavatam) ――霊的勝利への道そのものである――を",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "バガヴァーン・シュリー・ナーラーヤナ、人類の最たる者であるナラ、超越的知識の具現者であるデーヴィー・サラスヴァティー、そして尊き著者であるマハリシ・ヴェーダヴィヤーサに",
+      "fix": "バガヴァーン (Bhagavān) シュリー・ナーラーヤナ (Śrī Nārāyaṇa)、人類の最たる者であるナラ、超越的知識の具現者であるデーヴィー・サラスヴァティー、そして尊き著者であるマハリシ・ヴェーダヴィヤーサ (Maharṣi Vedavyāsa) に",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "バガヴァーン・シュリー・クリシュナに関する",
+      "fix": "バガヴァーン (Bhagavān) シュリー・クリシュナ (Śrī Kṛṣṇa) に関する",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "超越主アドホクシャジャ、シュリー・クリシュナへの",
+      "fix": "超越主アドホクシャジャ (Adhokṣaja)、シュリー・クリシュナ (Śrī Kṛṣṇa) への",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "バガヴァーン・シュリー・ヴァースデーヴァに",
+      "fix": "バガヴァーン (Bhagavān) シュリー・ヴァースデーヴァ (Śrī Vāsudeva) に",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "ヴィシュヴァクセーナ主、シュリー・クリシュナの",
+      "fix": "ヴィシュヴァクセーナ (Viṣvaksena) 主、シュリー・クリシュナ (Śrī Kṛṣṇa) の",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "ブラフマン、内在する至高の魂であるパラマートマー、そして至高の、あらゆる豊かさに満ちた主であるバガヴァーンという",
+      "fix": "ブラフマン (Brahman)、内在する至高の魂であるパラマートマー (Paramātmā)、そして至高の、あらゆる豊かさに満ちた主であるバガヴァーン (Bhagavān) という",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "ハリ主を",
+      "fix": "ハリ (Hari) 主を",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "至高主バガヴァーンについて",
+      "fix": "至高主バガヴァーン (Bhagavān) について",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "ヴァースデーヴァ主の",
+      "fix": "ヴァースデーヴァ (Vāsudeva) 主の",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "バガヴァーン・シュリー・クリシュナは、徳高き者たちの親密で常に善意ある友であり、至高の魂であるパラマートマーとして",
+      "fix": "バガヴァーン (Bhagavān) シュリー・クリシュナ (Śrī Kṛṣṇa) は、徳高き者たちの親密で常に善意ある友であり、至高の魂であるパラマートマー (Paramātmā) として",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "聖なるシュリーマド・バーガヴァタムと",
+      "fix": "聖なるシュリーマド・バーガヴァタム (Śrīmad-Bhāgavatam) と",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "バガヴァーンの",
+      "fix": "バガヴァーン (Bhagavān) の",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "バガヴァーン・シュリー・ヴァースデーヴァに",
+      "fix": "バガヴァーン (Bhagavān) シュリー・ヴァースデーヴァ (Śrī Vāsudeva) に",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "唯一の超越的なパラマ・プルシャは、物質的自然から超越しておられますが、この宇宙の創造、維持、破壊のために、間接的にサットヴァ、ラジャス、タマスの三つのグナを帯び、ハリ、ヴィリンチ、ハラ――すなわちヴィシュヌ、ブラフマー、シヴァ――という質的な名称を帯びられます。これら三者の中で、人間は、その御姿が純粋な超越的サットヴァであるハリ主からのみ、究極の霊的恩恵と解脱を得ることができます。",
+      "fix": "唯一の超越的なパラマ・プルシャ (Parama Puruṣa) は、物質的自然から超越しておられますが、この宇宙の創造、維持、破壊のために、間接的にサットヴァ、ラジャス、タマスの三つのグナを帯び、ハリ (Hari)、ヴィリンチ (Viriñci)、ハラ (Hara) ――すなわちヴィシュヌ (Viṣṇu)、ブラフマー (Brahmā)、シヴァ (Śiva) ――という質的な名称を帯びられます。これら三者の中で、人間は、その御姿が純粋な超越的サットヴァであるハリ (Hari) 主からのみ、究極の霊的恩恵と解脱を得ることができます。",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "至高主アドホクシャジャを",
+      "fix": "至高主アドホクシャジャ (Adhokṣaja) を",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "ナーラーヤナ主と",
+      "fix": "ナーラーヤナ (Nārāyaṇa) 主と",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "プラジャーパティたちを",
+      "fix": "プラジャーパティ (Prajāpatis) たちを",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "バガヴァーン・シュリー・ヴァースデーヴァです。",
+      "fix": "バガヴァーン (Bhagavān) シュリー・ヴァースデーヴァ (Śrī Vāsudeva) です。",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "ヴァースデーヴァ主を",
+      "fix": "ヴァースデーヴァ (Vāsudeva) 主を",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "ヴァースデーヴァ主ただお一人こそが",
+      "fix": "ヴァースデーヴァ (Vāsudeva) 主ただお一人こそが",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "シュリーマド・バーガヴァタ・マハープラーナ、第一巻、第二章「神性と神への奉仕」は終わりを告げる。",
+      "fix": "シュリーマド・バーガヴァタ・マハープラーナ (Śrīmad Bhāgavata Mahāpurāṇa)、第一巻、第二章「神性と神への奉仕」は終わりを告げる。",
+      "short_note": "Add IAST anchor"
+    }
+  ]
+}

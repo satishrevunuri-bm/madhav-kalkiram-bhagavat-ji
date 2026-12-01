@@ -1,0 +1,159 @@
+{
+  "language": "Greek",
+  "lang_code": "el",
+  "score": 50,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains good devotional quality and flow, but requires significant corrections for missing IAST anchors, capitalization of a proper noun, and translation of an English loanword.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "Ο Σρίλα Σούτα Γκοσβάμι",
+      "fix": "Ο Σρίλα Σούτα Γκοσβάμι (Sūta Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Ναϊμισαράνια",
+      "fix": "Ναϊμισαράνια (Naimiṣāraṇya)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Σρίλα Σουκαντέβα Γκοσβάμι",
+      "fix": "Σρίλα Σουκαντέβα Γκοσβάμι (Śukadeva Gosvāmī)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Κύριο Σρι Κρίσνα",
+      "fix": "Κύριο Σρι Κρίσνα (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Μπαγκαβάν Σρι Κρίσνα",
+      "fix": "Μπαγκαβάν (Bhagavān) Σρι Κρίσνα (Śrī Kṛṣṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Μπράχμαν, Παραμάτμα και Μπαγκαβάν",
+      "fix": "Μπράχμαν (Brahman), Παραμάτμα (Paramātmā) και Μπαγκαβάν (Bhagavān)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ενάρετων παστίμ των Κυρίου Σρι Κρίσνα",
+      "fix": "ενάρετων θεϊκών ψυχαγωγιών του Κυρίου Σρι Κρίσνα",
+      "short_note": "Translate English loanword"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "στον Βασουντέβα",
+      "fix": "στον Βασουντέβα (Vāsudeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "Ο Σρίλα Βιασαντέβα",
+      "fix": "Ο Σρίλα Βιασαντέβα (Vyāsadeva)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "υιό του Βιάσα",
+      "fix": "υιό του Βιάσα (Vyāsa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "ιερό Σρίμαντ-Μπάγκαβαταμ",
+      "fix": "ιερό Σρίμαντ-Μπάγκαβαταμ (Śrīmad-Bhāgavatam)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Μπαγκαβάν Σρι Ναραγιάνα",
+      "fix": "Μπαγκαβάν (Bhagavān) Σρι Ναραγιάνα (Nārāyaṇa)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Μαχάρσι Βενταβιάσα",
+      "fix": "Μαχάρσι Βενταβιάσα (Vedavyāsa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "Κύριο Αντοκσάτζα",
+      "fix": "Κύριο Αντοκσάτζα (Adhokṣaja)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "Κυρίου Βισβάκσενα",
+      "fix": "Κυρίου Βισβάκσενα (Viṣvaksena)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "Κύριο Χάρι",
+      "fix": "Κύριο Χάρι (Hari)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "ιερά παστίμ του Υπέρτατου Κυρίου",
+      "fix": "ιερές θεϊκές ψυχαγωγίες του Υπέρτατου Κυρίου",
+      "short_note": "Translate English loanword"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "νέκταρ των θεϊκών παστίμ του Κυρίου Βασουντέβα",
+      "fix": "νέκταρ των θεϊκών ψυχαγωγιών του Κυρίου Βασουντέβα",
+      "short_note": "Translate English loanword"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "ιερά Του παστίμ",
+      "fix": "ιερές Του θεϊκές ψυχαγωγίες",
+      "short_note": "Translate English loanword"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "υπερβατικός Παράμα Πουρούσα",
+      "fix": "υπερβατικός Παράμα Πουρούσα (Parama Puruṣa)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Χάρι, Βιρίντσι και Χάρα",
+      "fix": "Χάρι (Hari), Βιρίντσι (Viriñci) και Χάρα (Hara)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Βισνού, ο Μπράχμα και ο Σίβα",
+      "fix": "Βισνού (Viṣṇu), ο Μπράχμα (Brahmā) και ο Σίβα (Śiva)",
+      "short_note": "Add IAST anchors"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "Πρατζαπάτι",
+      "fix": "Πρατζαπάτι (Prajāpatis)",
+      "short_note": "Add IAST anchor"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "θεϊκών Του παστίμ",
+      "fix": "θεϊκών Του ψυχαγωγιών",
+      "short_note": "Translate English loanword"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "Σρίμαντ Μπάγκαβατα Μαχαπουράνα",
+      "fix": "Σρίμαντ Μπάγκαβατα Μαχαπουράνα (Śrīmad Bhāgavata Mahāpurāṇa)",
+      "short_note": "Add IAST anchor"
+    }
+  ]
+}

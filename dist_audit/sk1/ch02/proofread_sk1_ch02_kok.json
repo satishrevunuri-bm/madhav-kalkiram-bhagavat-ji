@@ -1,0 +1,21 @@
+{
+  "language": "Konkani",
+  "lang_code": "kok",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The Konkani translation is devotional, accurate, and flows well, with only minor adjustments needed for script purity and precision.",
+  "issues": [
+    {
+      "verse": "v26_translation",
+      "error": "खंयच्याय देवतेकडेन मत्सर बाळगिना, तरी ते क्रूर आनी भिरांकूळ संवसारीक देवतांची पुजा सोडून फकत भगवान नारायणाच्या आनी ताच्या पूर्ण विस्तारांच्या शांत, सर्व-आनंदमय रूपांची पुजा करतात.",
+      "fix": "खंयच्याय देवतेकडेन मत्सर बाळगिना, तरी ते क्रूर आनी भिरांकूळ संवसारीक देवतांची पुजा सोडून फकत भगवान नारायणाच्या आनी ताच्या पूर्ण विस्तारांच्या शांत, सर्व-आनंदमय रूपांची पुजा करतात.",
+      "short_note": "Missing space after 'कडेन'"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "भूत-प्रेतांची",
+      "fix": "भूतगणांची",
+      "short_note": "More precise term for elemental beings"
+    }
+  ]
+}

@@ -380,13 +380,19 @@ def build_cached_system_and_user_prompts(system_prompt: str, batch_payload: dict
             f"{json.dumps(extra_ui_payload, ensure_ascii=False, separators=(',', ':'))}\n"
         )
 
+    script_clarifications = {
+        "ks": "Kashmiri (STRICTLY in Perso-Arabic / Nasta'līq Kashmiri script — DO NOT use Devanagari; Devanagari is handled separately by 'ks-deva')",
+        "sd": "Sindhi (STRICTLY in Perso-Arabic Sindhi script — DO NOT use Devanagari; Devanagari is handled separately by 'sd-deva')",
+    }
+    display_target = script_clarifications.get(lang_code, target_language)
+
     user_prompt = (
         f"Translate every key from SOURCE CHAPTER JSON TO TRANSLATE in the system instructions"
         f"{' along with the additional UI keys below' if extra_ui_payload else ''} "
         f"into the requested target language, returning a single valid JSON object with the exact same keys."
         f"{extra_block}\n"
         f"### TARGET LANGUAGE DIRECTIVE:\n"
-        f"- Target Language: {target_language} (Language Code: '{lang_code}')\n"
+        f"- Target Language: {display_target} (Language Code: '{lang_code}')\n"
         f"- Render all requested translation keys with complete devotional majesty, natural grammatical flow, and zero literal translation artifacts.\n"
     )
     return full_system_prompt, user_prompt

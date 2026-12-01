@@ -1,0 +1,57 @@
+{
+  "language": "Sanskrit",
+  "lang_code": "sa",
+  "score": 79,
+  "status": "MUST_FIX",
+  "summary": "The translation is devotionally sound and largely accurate, with minor grammatical and punctuation adjustments needed for script purity and elegance.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "2 · 34",
+      "fix": "2 34",
+      "short_note": "Non-native punctuation"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "हृदयेषु निवसाय तस्मै",
+      "fix": "हृदयेषु निवसते तस्मै",
+      "short_note": "Grammatical case error"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "स्यात्—भौतिकफलस्य",
+      "fix": "स्यात्, भौतिकफलस्य",
+      "short_note": "Non-native punctuation"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "व्यर्थं श्रमं विना नान्यत् किञ्चित्",
+      "fix": "केवलं व्यर्थं श्रमम् एव",
+      "short_note": "Improve phrasing clarity"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "शोधयति—यासां",
+      "fix": "शोधयति, यासां",
+      "short_note": "Non-native punctuation"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "प्रभावाः—कामः,",
+      "fix": "प्रभावाः, कामः,",
+      "short_note": "Non-native punctuation"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "प्रकटाः—चेतनायाः",
+      "fix": "प्रकटाः, चेतनायाः",
+      "short_note": "Non-native punctuation"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "धारयति—ये",
+      "fix": "धारयति, ये",
+      "short_note": "Non-native punctuation"
+    }
+  ]
+}

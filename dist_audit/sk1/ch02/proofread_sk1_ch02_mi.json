@@ -1,0 +1,39 @@
+{
+  "language": "Maori",
+  "lang_code": "mi",
+  "score": 88,
+  "status": "MUST_FIX",
+  "summary": "The translation generally conveys the devotional message well, but several key terms related to 'devotee' and 'spontaneous' require correction for accuracy and reverence.",
+  "issues": [
+    {
+      "verse": "v6_translation",
+      "error": "hiahia kōhuru",
+      "fix": "hiahia whaiaro",
+      "short_note": "kōhuru means murder, not selfish"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "ngā karakia katoa",
+      "fix": "ngā kaimahi tapu katoa",
+      "short_note": "karakia means worship, not devotee"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "ngā karakia tapu, whakahirahira",
+      "fix": "ngā kaimahi tapu whakahirahira",
+      "short_note": "karakia means worship, not devotee"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "harikoa hohonu, tūturu hoki",
+      "fix": "harikoa hohonu, oho noa hoki",
+      "short_note": "tūturu means genuine, not spontaneous"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "ngā karakia parakore o te Ariki",
+      "fix": "ngā kaimahi tapu parakore o te Ariki",
+      "short_note": "karakia means worship, not devotee"
+    }
+  ]
+}

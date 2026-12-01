@@ -1,0 +1,51 @@
+{
+  "language": "Danish",
+  "lang_code": "da",
+  "score": 82,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but a few semantic inaccuracies and grammatical errors need correction for full spiritual precision and linguistic correctness.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "uforbeholden, uafbrudt",
+      "fix": "årsagsløs, uafbrudt",
+      "short_note": "Unmotivated means causeless"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "løsner de verdslige tilknytningers knuder",
+      "fix": "skærer de verdslige tilknytningers knuder over",
+      "short_note": "Cuts, not loosens"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "lovende spørgsmål",
+      "fix": "gunstige spørgsmål",
+      "short_note": "Auspicious means favorable"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "gentog de faderens kald som svar",
+      "fix": "ekkoede de faderens kald som svar",
+      "short_note": "Echoed is more precise"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "ikke-duale, udelelig Virkelighed",
+      "fix": "ikke-duale, udelelige Virkelighed",
+      "short_note": "Adjective agreement"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "Hans fulde udvidelser'",
+      "fix": "Hans fulde udvidelsers",
+      "short_note": "Correct Danish possessive"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "i His tjeneste",
+      "fix": "i Hans tjeneste",
+      "short_note": "Untranslated English pronoun"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "language": "Hungarian",
+  "lang_code": "hu",
+  "score": 79,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains a reverent tone and good flow, but requires minor adjustments for precise philosophical terminology, grammatical accuracy, and to eliminate untranslated English.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "melegen üdvözölte szavaikat",
+      "fix": "melegen méltányolta szavaikat",
+      "short_note": "Honored their words"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "meghajlok",
+      "fix": "hódolok",
+      "short_note": "Surrender, pay homage"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "önzetlennek",
+      "fix": "motiválatlannak",
+      "short_note": "Causeless, unmotivated"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "önzetlen transzcendentális tudást",
+      "fix": "ok nélküli transzcendentális tudást",
+      "short_note": "Causeless transcendental knowledge"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "virtuous életmóddal",
+      "fix": "erényes életmóddal",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "mintha a természet feltételezné",
+      "fix": "mintha a természet feltételekhez kötött lenne",
+      "short_note": "Grammar: 'were conditioned'"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "bennünk lakozó",
+      "fix": "bennlakozó",
+      "short_note": "General 'indwelling'"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "bennünk lakozó",
+      "fix": "bennlakozó",
+      "short_note": "General 'indwelling'"
+    }
+  ]
+}

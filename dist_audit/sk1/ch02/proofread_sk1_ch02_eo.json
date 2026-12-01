@@ -1,0 +1,39 @@
+{
+  "language": "Esperanto",
+  "lang_code": "eo",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The Esperanto translation is generally accurate and reverent, with minor improvements needed for consistency and precision in sacred terminology.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "virtecaj pasintaj amuzoj",
+      "fix": "diaj agoj",
+      "short_note": "Better term for 'pastimes'"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "sanktajn pasintajn amuzojn",
+      "fix": "sanktajn diajn agojn",
+      "short_note": "Better term for 'pastimes'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "diaj pasintaj amuzoj",
+      "fix": "diajn agojn",
+      "short_note": "Better term for 'pastimes'"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "Liajn sanktajn pasintajn amuzojn",
+      "fix": "Liajn sanktajn diajn agojn",
+      "short_note": "Better term for 'pastimes'"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "Dum Siaj diaj pasintaj amuzoj",
+      "fix": "Dum Siaj diaj agoj",
+      "short_note": "Better term for 'pastimes'"
+    }
+  ]
+}

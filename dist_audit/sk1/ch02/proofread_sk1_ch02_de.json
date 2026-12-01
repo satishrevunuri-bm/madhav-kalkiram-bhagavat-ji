@@ -1,0 +1,57 @@
+{
+  "language": "German",
+  "lang_code": "de",
+  "score": 92,
+  "status": "PASS",
+  "summary": "The German translation is largely accurate and reverent, with minor grammatical and stylistic improvements needed for flow and precision.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "und darbringt ehrfürchtige Verneigungen",
+      "fix": "und bringt ehrfürchtige Verneigungen dar",
+      "short_note": "Grammar: verb placement"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "die höchste Dharma",
+      "fix": "das höchste Dharma",
+      "short_note": "Gender agreement for Dharma"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "Lasst mich meine demütigen Verneigungen darbringen",
+      "fix": "Ich möchte meine demütigen Verneigungen darbringen",
+      "short_note": "Grammar: singular speaker"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "Solcher hingebungsvoller Dienst muss grundlos sein",
+      "fix": "Solch hingebungsvoller Dienst muss grundlos sein",
+      "short_note": "Grammar: adjective declension"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "denn Er ist der ewige Beschützer",
+      "fix": "da Er der ewige Beschützer",
+      "short_note": "Conjunction for reason"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "unerschütterlicher, unerschütterlicher hingebungsvoller",
+      "fix": "unerschütterlicher hingebungsvoller",
+      "short_note": "Redundant word removed"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "für die höchste Befreiung qualifiziert.",
+      "fix": "für die höchste Befreiung qualifiziert ist.",
+      "short_note": "Grammar: verb completion"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "erleichtert die Erfahrung der Lebewesen von den Früchten ihres Karmas",
+      "fix": "erleichtert den Lebewesen die Erfahrung der Früchte ihres Karmas",
+      "short_note": "Word order for clarity"
+    }
+  ]
+}

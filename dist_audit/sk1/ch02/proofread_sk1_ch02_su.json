@@ -1,0 +1,39 @@
+{
+  "language": "Sundanese",
+  "lang_code": "su",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The Sundanese translation is largely accurate and maintains a reverent tone, with only minor grammatical and stylistic improvements needed.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "kahirupan renounced",
+      "fix": "kahirupan tapa",
+      "short_note": "Replace English loanword"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "nalungtik Kana Kaleresan Absolut. Akumulasi dunya ngaliwatan pagawéan anu ngahasilkeun buah sanés tujuan pamungkas jiwa.",
+      "fix": "nalungtik Kana Kaleresan Absolut. Akumulasi dunya ngaliwatan pagawéan anu ngahasilkeun buah sanés tujuan pamungkas jiwa.",
+      "short_note": "Punctuation: Add period"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "Jalma wijaksana mana anu moal resep ngadangukeun carita-carita suci Gusti Agung?",
+      "fix": "Jalma wijaksana mana anu moal resep ngadangukeun carita-carita suci Gusti Agung?",
+      "short_note": "Punctuation: Add question mark"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Di antara tilu ieu, manusa tiasa ngahontal mangpaat spiritual pamungkas sareng kabébasan sacara éksklusif ti Gusti Hari, anu wujudna mangrupikeun kahadéan transendental anu murni.",
+      "fix": "Di antara tilu ieu, manusa tiasa ngahontal mangpaat spiritual pamungkas sareng kabébasan sacara éksklusif ti Gusti Hari, anu wujud-Na mangrupikeun kahadéan transendental anu murni.",
+      "short_note": "Honorific: Use 'wujud-Na' for Lord"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "Dina cara anu sami, modeu nafsu anu aktip langkung unggul tibatan poékna kabodoan, tapi modeu kahadéan murni mangrupikeun anu pangluhurna, sabab kahadéan murni langsung nuju kana realisasi ilahi tina Kaleresan Absolut.",
+      "fix": "Dina cara anu sami, modeu nafsu anu aktip langkung unggul tibatan poékna kabodoan, tapi modeu kahadéan murni mangrupikeun anu pangluhurna, sabab kahadéan murni langsung nuju kana realisasi ilahi tina Kaleresan Absolut.",
+      "short_note": "Punctuation: Add period"
+    }
+  ]
+}

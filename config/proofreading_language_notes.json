@@ -1,0 +1,43 @@
+{
+  "_description": "Language-specific proofreading watchlists injected ONLY at the bottom of the user prompt for that exact language (keeping the static system_instruction 100% cacheable and free of cross-language noise).",
+  "ar": [
+    "Watch for semantic inversions: translate 'elemental beings' (bhūta) as 'أرواح العناصر' or 'كائنات العناصر', NEVER 'الكائنات العنصرية' (which means racist beings).",
+    "Watch for 'fruitive labor': NEVER translate as 'العمل المثمر' (productive/successful work); render as 'العمل المبتغي للثمار الدنيوية' or 'العمل بدافع المنفعة الدنيوية'.",
+    "Replace raw English loanword transliterations like 'اللورد' / 'للورد' with dignified classical Arabic sacred titles such as 'الرب' / 'المولى' / 'بهاغافان'.",
+    "Fix detached Arabic preposition spacing such as 'كـ ' followed by a space (attach properly as 'كـ...' or 'بوصفه' / 'مثل'), fix misplaced commas separating prepositions from their objects (e.g. 'إلى، و...'), and verify passive gender agreement (e.g. 'يُقضى على' rather than 'تُقضى على')."
+  ],
+  "hi": [
+    "Verify ergative 'ने' is never dropped after subjects before transitive past-tense verbs (e.g. 'परम भगवान ने ... रचना की').",
+    "Ensure zero leaked English words in Devanagari prose and maintain elevated Śuddha-Hindī register."
+  ],
+  "kn": [
+    "Verify active/passive voice polarity carefully (e.g., devotion must be unobstructed by worldly circumstances, not obstructing circumstances).",
+    "Avoid literal physical-item calques such as 'ಅಂತಿಮ ವಸ್ತು' for 'ultimate object'; use 'ಪರಮ ಗುರಿ' or 'ಪರಮ ಲಕ್ಷ್ಯ'.",
+    "Maintain consistent respectful plural honorific pronouns ('ಅವರು / ಅವರ / ಅವರಿಗೆ') for the Supreme Lord throughout all verses—never drop to casual singular ('ಅವನು / ಅವನ')."
+  ],
+  "te": [
+    "Preserve sacred divine epithets like 'అధోక్షజుడు' directly in Telugu rather than replacing them with descriptive parenthetical glosses like '(ఇంద్రియములకు గోచరము కాని)'.",
+    "Maintain consistent classical granthika register across badges and verses (e.g., 'శ్లోకములు' rather than mixing colloquial 'శ్లోకాలు') and verify clean appositional case agreement."
+  ],
+  "es": [
+    "Smooth out awkward anglicisms (e.g., 'someterse' for undergoing Vedic initiation) and ensure 'all-opulent' is rendered accurately ('pleno de toda opulencia' / 'todo opulento') rather than merely 'omnipotente'."
+  ],
+  "tr": [
+    "Replace raw English loanword 'Lord' with dignified Turkish sacred equivalents ('Yüce Rab', 'Rab', or 'Bhagavān')."
+  ],
+  "gd": [
+    "Replace any untranslated English prose words such as 'prostrations' with authentic Scottish Gaelic devotional expressions."
+  ],
+  "bra": [
+    "Ensure zero leaked English words (such as 'noble') remain in Devanagari prose and preserve authentic Braj Bhāṣā cadence."
+  ],
+  "ml": [
+    "Ensure zero leaked English words (such as 'venerable') remain in Malayalam prose and preserve consistent honorific register for the Supreme Lord and sages."
+  ],
+  "ne": [
+    "Ensure zero leaked English words (such as 'noble', 'sages') remain in Devanagari prose and preserve consistent Nepali honorific register."
+  ],
+  "hne": [
+    "Remove unnecessary inline explanatory parentheses in Devanagari prose and preserve natural Chhattisgarhi devotional flow."
+  ]
+}

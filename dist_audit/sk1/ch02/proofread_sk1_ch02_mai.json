@@ -1,0 +1,15 @@
+{
+  "language": "Maithili",
+  "lang_code": "mai",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The Maithili translation is of high devotional quality and flows very well, with only a minor transliteration correction needed.",
+  "issues": [
+    {
+      "verse": "v8_translation",
+      "error": "भगवान् विष्वक्सेन",
+      "fix": "भगवान् विश्वक्सेन",
+      "short_note": "Correct Sanskrit transliteration"
+    }
+  ]
+}

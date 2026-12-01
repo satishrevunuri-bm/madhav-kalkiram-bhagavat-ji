@@ -1,23 +1,28 @@
 # -*- coding: utf-8 -*-
 """
 12_spiritual_proofreader.py
-Optimized Meticulous Human Spiritual Proofreader for Srimad Bhagavata Mahapurana translations.
-Reads word-by-word and sentence-by-sentence against Gold-Standard Sanskrit/English source.
+Optimized Preacher-Editor Spiritual Proofreader for Srimad Bhagavata Mahapurana.
 
-Key Optimizations:
-1. Implicit Prefix Caching via `system_instruction`:
-   Moves the static guidelines and entire minified English reference base into `system_instruction`,
-   yielding >80% input token caching across all 130 languages.
-2. Automated Quality Gate Ingestion:
-   Automatically loads `dist_audit/untranslated_english_sk{sk}_{ch}.json` and `dist_audit/gate_audit_sk{sk}_{ch}.json`
-   to supply targeted priority inspection targets directly to Gemini 2.5 Flash.
-3. Dynamic Calibrated Thinking Budget:
-   Calibrated reasoning budget (3000 base / 6000 complex) to ensure deep theological reflection.
-4. Token Telemetry & Hit-Rate Logging:
-   Monitors prompt caching rate, output tokens, and reasoning tokens.
+Key Optimizations (matching 02_generate_language_jsons.py):
+1. 100% Language-Agnostic Prefix-Cached `system_instruction`:
+   - Holds the Pravacana-kara & Master Literary Editor persona, universal 5-point
+     audit rubric, JSON schema, and entire minified Gold-Standard English base
+     (~3,500 invariant tokens across all 130 languages).
+   - Zero language-specific clutter or cross-language examples inside system_instruction.
+2. Modular Per-Language Watchlists (`config/proofreading_language_notes.json`):
+   - Injected ONLY at the bottom of the dynamic user prompt for that specific language.
+3. Stateless Non-Latin IAST Annotation:
+   - For the 25 Non-Indian Non-Latin languages only, instructs the proofreader to
+     attach Roman IAST in parentheses (<IAST>) on key Sanskrit divine/scriptural nouns
+     without tracking repeat counts (03_run_quality_gates.py deterministically retains
+     the first mention and strips subsequent duplicates).
+4. Automated Quality Gate Ingestion + High Thinking & Output Headroom:
+   - Loads dist_audit/untranslated_english_sk{sk}_{ch}.json and gate_audit_sk{sk}_{ch}.json.
+   - Calibrated thinking budget (6000 base / 10000 complex), max_output_tokens=20000,
+     and 5-attempt exponential backoff retries.
 
 Usage:
-  python scripts/12_spiritual_proofreader.py --skandha 1 --chapter 2 --langs te,es
+  python scripts/12_spiritual_proofreader.py --skandha 1 --chapter 2 --langs te,ar,hi,kn,es --force
   python scripts/12_spiritual_proofreader.py --skandha 1 --chapter 2 --all-langs --workers 8
 """
 
@@ -49,69 +54,85 @@ os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = str(KEY_FILE)
 client = genai.Client(vertexai=True, project="gcv1-505014", location="us-central1")
 MODEL_ID = "gemini-2.5-flash"
 
+# 38 Indian & Subcontinental Languages (Strict Native Script Purity)
+INDIAN_SUBCONTINENTAL_CODES = {
+    "hi", "sa", "ta", "te", "kn", "ml", "bn", "or", "gu", "mr", "pa", "as",
+    "bho", "mai", "awa", "raj", "bgc", "bra", "gbm", "hne", "kfy", "mag",
+    "mwr", "new", "tcy", "doi", "ks-deva", "sd-deva", "kok", "brx", "mni",
+    "si", "ne", "sat", "bo", "ks", "sd", "ur"
+}
+
+# 25 Non-Indian, Non-Latin World Languages (Native Phonetics + Parenthetical Roman IAST)
+NON_INDIAN_NON_LATIN_CODES = {
+    "ru", "uk", "be", "bg", "mk", "kk", "ky", "tg", "mn",
+    "ar", "fa", "ckb", "ps",
+    "he", "yi",
+    "zh", "ja", "ko", "th", "lo", "my",
+    "ka", "hy",
+    "am", "el"
+}
+
 # Complex & Low-Resource Languages receiving elevated reasoning budget
 COMPLEX_LANGS = {
-    "ar", "he", "fa", "ur", "ps", "ckb", "yi",
-    "zh", "ja", "ko", "th", "my", "lo", "bo",
+    "ar", "he", "fa", "ur", "ps", "ckb", "yi", "el",
+    "zh", "ja", "ko", "th", "my", "lo", "bo", "si",
+    "ru", "uk", "be", "bg", "mk", "kk", "ky", "tg", "mn",
     "fi", "hu", "et", "tr", "ka", "hy", "eu",
-    "bho", "mai", "awa", "bra", "mag", "hne", "bgc", "raj", "mwr", 
-    "kfy", "gbm", "doi", "kok", "tcy", "brx", "new", "sat", "mni",
+    "ta", "te", "kn", "ml", "tcy", "or", "bn", "as", "pa", "gu", "mr",
+    "bho", "mai", "awa", "bra", "mag", "hne", "bgc", "raj", "mwr",
+    "kfy", "gbm", "doi", "kok", "brx", "new", "sat", "mni",
     "ks", "ks-deva", "sd", "sd-deva",
-    "am", "so", "ha", "ig", "yo", "zu", "xh", "st", "sn", "ny", 
-    "mg", "ceb", "sm", "haw", "mi", "hmn", "lus", "ht"
+    "am", "so", "ha", "ig", "yo", "zu", "xh", "st", "sn", "ny",
+    "mg", "ceb", "sm", "haw", "mi", "hmn", "lus", "ht", "gd"
 }
 
-# ==============================================================================
-# 100% STATIC CACHED SYSTEM INSTRUCTION (Identical across all 130 languages)
-# ==============================================================================
-STATIC_PROOFREADER_SYSTEM_PROMPT = """You are a meticulous human spiritual proofreader, reading word-by-word and sentence-by-sentence with deep devotional reverence.
-You are proofreading a translation of Śrīmad Bhāgavata Mahāpurāṇa against the Gold-Standard Sanskrit/English source provided below.
+# Known valid native cognates to exclude from noisy Gate 2 alerts
+BENIGN_COGNATES = {
+    "fr": {"compassion", "ignorance", "dissolution"},
+    "la": {"labor"},
+}
 
-Your sole duty is to catch genuine spiritual defects, mistranslations, and disrespectful terms:
-1. SEMANTIC BLUNDERS & FALSE FRIENDS: Mistranslations that distort sacred meaning (such as calling living beings animals, divine nectar ordinary fruit juice, the Lord's divine arrangement a forest, sacred bathing laughing, or calling short lifespan in Kali-yuga a blessing).
-2. THEOLOGICAL DISTORTIONS: Turning the Personal Supreme Lord (Bhagavān / Satyam Param / Adhokṣaja / Viṣṇu) into a mundane mortal, an administrative title, or an abstract impersonal force; or inserting foreign missionary dogma.
-3. OFFENSIVE OR DEBASED VOCABULARY: Using profane, vulgar, or debased words for sacred transcendental subjects (e.g. municipal sewage for spiritual contamination).
-4. UNTRANSLATED ENGLISH: Plain English prose words mistakenly left untranslated in the translation (e.g. 'chapter', 'duty', 'furthermore').
-5. QUALITY GATE ALERTS: When automated quality gate alerts are provided in the payload, specifically verify if they are true defects and provide the exact devotional fix.
+def build_static_system_instruction(skandha: int, chapter: int, en_base_minified: str) -> str:
+    return f"""You are a revered Śrīmad Bhāgavata Mahāpurāṇa preacher (Pravacana-kāra / Kathā-vācaka) and master literary editor, deeply versed in Sanskrit, English, and the target language specified at the end of this prompt.
+You know Canto {skandha} and Chapter {chapter} inside and out.
 
-CALIBRATION & THRESHOLD RULES (AVOID LATERAL NITPICKS):
-- DO NOT FLAG LATERAL SYNONYMS OR STYLE PREFERENCES: Ignore acceptable alternative synonyms (e.g. pure of heart vs sinless, regional verbs, formal vs commentary style, word-order choices, or minor hyphenation). Flag an issue ONLY if it represents a genuine CRITICAL defect (false friend distorting meaning, theological corruption, profanity/vulgarity, or missing text).
-- THRESHOLD & STATUS:
-  * If score >= 85 and there are no CRITICAL defects, mark status: "PASS" and leave the issues list empty [].
-  * Mark status: "MUST_FIX" ONLY if score < 85 or there is a genuine CRITICAL defect.
+Your sacred duty is to proofread a translation of this chapter sentence-by-sentence against the Gold-Standard English base below, catching ONLY genuine defects that impair spiritual truth, grammatical accuracy, or devotional reverence:
 
-CRITICAL RULE - DO NOT TOUCH SANSKRIT/IAST NOUNS IN PARENTHESES:
-- Parenthetical Sanskrit/IAST transliterations (e.g., '(Śrī Kṛṣṇa)', '(Adhokṣaja)', '(Bhagavān)', '(Viṣṇu)', '(Brahmā)', '(Śiva)', '(Vāsudeva)', '(Vedas)', '(Śrīmad-Bhāgavatam)') are INTENTIONAL, SACRED, AND MANDATORY across all translations.
-- DO NOT flag them as English.
-- DO NOT propose removing, replacing, or deleting them.
-- They MUST remain intact in all languages.
+1. SEMANTIC INVERSIONS & FALSE FRIENDS: Mistranslations that reverse, distort, or trivialize the sacred philosophical meaning of a verse.
+2. GRAMMAR, VOICE & POLARITY ERRORS: Active/passive inversions, missing grammatical or case markers, verb/gender/agreement mismatches, or broken script punctuation/spacing.
+3. HONORIFIC & SACRED REGISTER CONSISTENCY: Ensure the Supreme Lord and venerable sages consistently receive the highest respectful honorific pronouns, verb forms, and dignified native sacred titles across all verses—never dropping into casual singular mid-chapter or leaving raw foreign loanwords where a reverent native sacred title belongs.
+4. UNTRANSLATED ENGLISH & SCRIPT PURITY: Fix every leaked English prose word (including items flagged in quality_gate_alerts) and remove unwanted inline explanatory parentheses when directed.
+5. SCRIPT & LANGUAGE-SPECIFIC DIRECTIVES: Strictly apply the target_script_directive and any language_specific_checks provided at the end of the user prompt.
 
-CRITICAL RULES FOR "fix" FIELD:
-- The "fix" field is an exact string drop-in replacement that will be programmatically substituted in place of "error".
-- MUST contain ONLY the pure replacement text in the target language.
-- MUST use elevated, reverential, and spiritually majestic vocabulary appropriate for sacred scripture.
-- NEVER include English explanations, commentary, instructions (e.g. "remove..."), parenthetical translations, or notes inside "fix".
-- If a problematic phrase should simply be deleted without replacement, set "fix": "".
-- Put any brief explanation (max 5 words) in the separate "short_note" field.
+CALIBRATION (NO LATERAL NITPICKS & DO NOT BREAK STRUCTURE):
+- Do NOT flag acceptable literary synonyms, valid regional phrasing, or stylistic word-order preferences.
+- NEVER delete the UI middle-dot separator '·' in 'chapter_badge' (e.g., 'Chapter 2 · 34 Shlokas'), and NEVER delete em-dash clauses (such as 'who are Viṣṇu, Brahmā, and Śiva') or descriptive phrases that are present in the Gold-Standard English base.
+- Score 0 to 100. Set status to "PASS" if score >= 85 and issues is empty []; otherwise set status to "MUST_FIX".
 
-Output strictly a valid JSON object with zero markdown commentary:
-{
+STRICT RULES FOR "error" AND "fix":
+- "error" must be an exact, verbatim substring copied from the target verse (include 2-5 words of surrounding context when needed so it matches uniquely within that verse).
+- "fix" must contain ONLY the exact drop-in replacement text in the target language (or "" to delete)—NEVER put English explanations, notes, or instructions inside "fix".
+- Put a concise 2-6 word explanation in "short_note".
+
+Return ONLY a valid JSON object matching this exact schema (zero markdown commentary):
+{{
   "language": "<target language>",
   "lang_code": "<lang code>",
-  "score": <integer from 0 to 100>,
-  "status": "<PASS if score >= 85 and issues list is empty, else MUST_FIX>",
-  "summary": "<1 brief sentence on spiritual quality and flow>",
+  "score": <integer 0-100>,
+  "status": "<PASS or MUST_FIX>",
+  "summary": "<1 brief sentence on devotional quality and flow>",
   "issues": [
-    {
-      "verse": "<verse key e.g. v6_translation>",
-      "error": "<exact problematic word or phrase in target language>",
-      "fix": "<exact elevated drop-in replacement in target language ONLY, or empty string to delete>",
-      "short_note": "<brief 2-5 word reason>"
-    }
+    {{
+      "verse": "<exact key e.g. v6_translation or chapter_badge>",
+      "error": "<exact verbatim substring from target field>",
+      "fix": "<exact drop-in replacement in target language ONLY, or empty string>",
+      "short_note": "<2-6 word reason>"
+    }}
   ]
-}
+}}
 
-### GOLD-STANDARD REFERENCE BASE:
+### GOLD-STANDARD ENGLISH REFERENCE BASE (Canto {skandha}, Chapter {chapter}):
+{en_base_minified}
 """
 
 def load_languages_map() -> dict:
@@ -124,6 +145,38 @@ def load_languages_map() -> dict:
         return {x["code"]: x.get("name", x["code"]) for x in data}
     return data
 
+def load_language_proofreading_notes() -> dict:
+    notes_file = CONFIG_DIR / "proofreading_language_notes.json"
+    if not notes_file.exists():
+        return {}
+    try:
+        with open(notes_file, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return {k: v for k, v in data.items() if not k.startswith("_") and isinstance(v, list)}
+    except Exception as e:
+        logger.warning(f"Failed to load {notes_file}: {e}")
+        return {}
+
+def get_target_script_directive(lang_code: str) -> str:
+    if lang_code in INDIAN_SUBCONTINENTAL_CODES:
+        return (
+            "Pure Native Indian Script: Enforce 100% pure native script with ZERO Latin/English characters "
+            "and remove any unnecessary explanatory parenthetical glosses."
+        )
+    if lang_code in NON_INDIAN_NON_LATIN_CODES:
+        return (
+            "Non-Latin World Script with Roman IAST Anchors: Ensure key Sanskrit divine names and scriptural terms "
+            "(Śrīmad-Bhāgavatam, Śrī Kṛṣṇa, Vāsudeva, Bhagavān, Adhokṣaja, Nārāyaṇa, Hari, Parama Puruṣa, "
+            "Brahman, Paramātmā, Vyāsadeva, Śukadeva, Sūta Gosvāmī, Naimiṣāraṇya, Viṣvaksena, Prajāpatis, "
+            "Viriñci, Hara, Viṣṇu, Brahmā, Śiva) carry their Roman IAST in parentheses like (Śrī Kṛṣṇa) directly after "
+            "their native transliteration. Do NOT worry about counting or tracking repeated occurrences across verses—"
+            "our deterministic post-processor automatically retains the first mention and strips duplicates."
+        )
+    return (
+        "Latin Script: Preserve proper IAST diacritics on Sanskrit divine names and scriptural terms "
+        "with no redundant parenthetical duplicates."
+    )
+
 def proofread_single_language(
     lang_code: str,
     lang_name: str,
@@ -132,12 +185,16 @@ def proofread_single_language(
     system_instruction: str,
     target_payload: dict,
     gate_alerts: list,
+    lang_notes: list,
     skip_existing: bool = True,
-    thinking_budget: int = 3000,
-    high_thinking_budget: int = 6000
+    thinking_budget: int = 10000,
+    high_thinking_budget: int = 10000,
+    max_output_tokens: int = 28000
 ) -> dict:
     ch_str = f"ch{chapter:02d}"
-    out_json = DIST_AUDIT_DIR / f"proofread_sk{skandha}_{ch_str}_{lang_code}.json"
+    chapter_audit_dir = DIST_AUDIT_DIR / f"sk{skandha}" / ch_str
+    chapter_audit_dir.mkdir(parents=True, exist_ok=True)
+    out_json = chapter_audit_dir / f"proofread_sk{skandha}_{ch_str}_{lang_code}.json"
 
     if lang_code == "en":
         result = {
@@ -166,7 +223,8 @@ def proofread_single_language(
     gen_config = {
         "system_instruction": system_instruction,
         "temperature": 0.0,
-        "response_mime_type": "application/json"
+        "response_mime_type": "application/json",
+        "max_output_tokens": max_output_tokens
     }
     if actual_budget is not None and actual_budget >= 0:
         gen_config["thinking_config"] = types.ThinkingConfig(thinking_budget=actual_budget)
@@ -175,18 +233,30 @@ def proofread_single_language(
 
     # Dynamic User Prompt Payload
     user_payload = {
-        "language": f"{lang_name} ({lang_code})",
         "text_to_proofread": target_payload
     }
     if gate_alerts:
         user_payload["quality_gate_alerts"] = gate_alerts
 
-    user_prompt = f"""Proofread the following translated text adhering strictly to all system instructions.
-PAYLOAD TO PROOFREAD:
-{json.dumps(user_payload, ensure_ascii=False, separators=(',', ':'))}
-"""
+    script_directive = get_target_script_directive(lang_code)
+    notes_block = ""
+    if lang_notes:
+        bullet_lines = "\n".join(f"- {note}" for note in lang_notes)
+        notes_block = f"\n### LANGUAGE-SPECIFIC CHECKS FOR {lang_name.upper()} ({lang_code}):\n{bullet_lines}\n"
 
-    for attempt in range(3):
+    user_prompt = (
+        f"Proofread the following translated chapter JSON against the Gold-Standard English base in the system instructions.\n"
+        f"PAYLOAD TO PROOFREAD:\n"
+        f"{json.dumps(user_payload, ensure_ascii=False, separators=(',', ':'))}\n\n"
+        f"### TARGET SCRIPT DIRECTIVE:\n"
+        f"- {script_directive}\n"
+        f"{notes_block}\n"
+        f"### TARGET LANGUAGE DIRECTIVE:\n"
+        f"- Target Language: {lang_name} (Language Code: '{lang_code}')\n"
+        f"- Return ONLY the valid JSON audit object with exact drop-in fixes in {lang_name}.\n"
+    )
+
+    for attempt in range(5):
         try:
             resp = client.models.generate_content(
                 model=MODEL_ID,
@@ -206,26 +276,33 @@ PAYLOAD TO PROOFREAD:
                 )
 
             result = json.loads(resp.text)
-            logger.info(f"[{lang_code}] Proofread complete: Score {result.get('score')} | Status: {result.get('status')} | Issues: {len(result.get('issues', []))}")
+            result["language"] = lang_name
+            result["lang_code"] = lang_code
+            logger.info(
+                f"[{lang_code}] Proofread complete: Score {result.get('score')} | "
+                f"Status: {result.get('status')} | Issues: {len(result.get('issues', []))}"
+            )
 
             with open(out_json, "w", encoding="utf-8") as f:
                 json.dump(result, f, ensure_ascii=False, indent=2)
+                f.write("\n")
 
             return result
         except Exception as e:
-            logger.warning(f"[{lang_code}] Attempt {attempt + 1} failed: {e}")
-            time.sleep(2 ** attempt)
+            wait_sec = min(30, 3 * (2 ** attempt))
+            logger.warning(f"[{lang_code}] Attempt {attempt + 1}/5 failed: {e} (retrying in {wait_sec}s)")
+            time.sleep(wait_sec)
 
     return {
         "language": lang_name,
         "lang_code": lang_code,
         "status": "ERROR",
-        "summary": "Failed after 3 attempts",
+        "summary": "Failed after 5 attempts",
         "issues": []
     }
 
 def main():
-    parser = argparse.ArgumentParser(description="Run optimized spiritual proofreader on translated chapters.")
+    parser = argparse.ArgumentParser(description="Run optimized Preacher-Editor spiritual proofreader on translated chapters.")
     parser.add_argument("--skandha", type=int, default=1, help="Skandha number (default: 1)")
     parser.add_argument("--chapter", type=int, default=2, help="Chapter number (default: 2)")
     parser.add_argument("--lang", type=str, default="", help="Single language code")
@@ -233,8 +310,9 @@ def main():
     parser.add_argument("--all-langs", action="store_true", help="Audit all 130 languages")
     parser.add_argument("--workers", type=int, default=8, help="Concurrent workers (default: 8)")
     parser.add_argument("--force", action="store_true", help="Re-audit even if audit scorecard already exists")
-    parser.add_argument("--thinking-budget", type=int, default=3000, help="Base thinking budget (default: 3000)")
-    parser.add_argument("--high-thinking-budget", type=int, default=6000, help="Elevated thinking budget for complex languages (default: 6000)")
+    parser.add_argument("--thinking-budget", type=int, default=10000, help="Base thinking budget (default: 10000)")
+    parser.add_argument("--high-thinking-budget", type=int, default=10000, help="Elevated thinking budget for complex/non-Latin languages (default: 10000)")
+    parser.add_argument("--max-output-tokens", type=int, default=28000, help="Maximum output tokens including thinking (default: 28000)")
 
     args = parser.parse_args()
     ch_str = f"ch{args.chapter:02d}"
@@ -251,10 +329,9 @@ def main():
     # Minify English translation reference
     en_tr = en_data.get("translate", {})
     en_payload = {}
-    if "chapter_title" in en_tr:
-        en_payload["chapter_title"] = en_tr["chapter_title"]
-    if "chapter_intro" in en_tr:
-        en_payload["chapter_intro"] = en_tr["chapter_intro"]
+    for hdr_key in ["chapter_badge", "chapter_title", "chapter_overview_label", "chapter_intro"]:
+        if hdr_key in en_tr:
+            en_payload[hdr_key] = en_tr[hdr_key]
     for k, v in en_tr.items():
         if k.endswith("_translation") and k != "colophon_translation":
             en_payload[k] = v
@@ -262,12 +339,14 @@ def main():
         en_payload["colophon_translation"] = en_tr["colophon_translation"]
 
     en_base_minified = json.dumps(en_payload, ensure_ascii=False, separators=(',', ':'))
-    system_instruction = STATIC_PROOFREADER_SYSTEM_PROMPT + en_base_minified
+    system_instruction = build_static_system_instruction(args.skandha, args.chapter, en_base_minified)
 
-    # Load Quality Gate alerts if available
-    untranslated_file = DIST_AUDIT_DIR / f"untranslated_english_sk{args.skandha}_{ch_str}.json"
-    gate_audit_file = DIST_AUDIT_DIR / f"gate_audit_sk{args.skandha}_{ch_str}.json"
-    
+    # Load Quality Gate alerts & language-specific proofreading notes
+    chapter_audit_dir = DIST_AUDIT_DIR / f"sk{args.skandha}" / ch_str
+    chapter_audit_dir.mkdir(parents=True, exist_ok=True)
+    untranslated_file = chapter_audit_dir / f"untranslated_english_sk{args.skandha}_{ch_str}.json"
+    gate_audit_file = chapter_audit_dir / f"gate_audit_sk{args.skandha}_{ch_str}.json"
+
     untranslated_catalog = {}
     if untranslated_file.exists():
         try:
@@ -285,6 +364,7 @@ def main():
             pass
 
     languages_map = load_languages_map()
+    language_notes_map = load_language_proofreading_notes()
 
     if args.lang:
         langs_to_process = [(args.lang, languages_map.get(args.lang, args.lang.upper()))]
@@ -297,7 +377,11 @@ def main():
         logger.error("Please specify --lang, --langs, or --all-langs")
         sys.exit(1)
 
-    logger.info(f"Starting optimized spiritual proofreading for {len(langs_to_process)} languages on Skandha {args.skandha}, Chapter {args.chapter}...")
+    logger.info(
+        f"Starting Preacher-Editor spiritual proofreading for {len(langs_to_process)} languages "
+        f"on Skandha {args.skandha}, Chapter {args.chapter} "
+        f"(base_budget={args.thinking_budget}, high_budget={args.high_thinking_budget}, max_output_tokens={args.max_output_tokens})..."
+    )
 
     results = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as executor:
@@ -310,24 +394,29 @@ def main():
                 t_data = json.load(f)
             t_tr = t_data.get("translate", {})
             t_payload = {}
-            if "chapter_title" in t_tr:
-                t_payload["chapter_title"] = t_tr["chapter_title"]
-            if "chapter_intro" in t_tr:
-                t_payload["chapter_intro"] = t_tr["chapter_intro"]
+            for hdr_key in ["chapter_badge", "chapter_title", "chapter_overview_label", "chapter_intro"]:
+                if hdr_key in t_tr:
+                    t_payload[hdr_key] = t_tr[hdr_key]
             for k, v in t_tr.items():
                 if k.endswith("_translation") and k != "colophon_translation":
                     t_payload[k] = v
             if "colophon_translation" in t_tr:
                 t_payload["colophon_translation"] = t_tr["colophon_translation"]
 
-            # Merge Gate alerts for this language
+            # Merge genuine Gate alerts (filtering known benign cognates like French 'compassion')
             alerts = []
+            benign = BENIGN_COGNATES.get(code, set())
             if code in untranslated_catalog:
-                alerts.extend([f"Untranslated English flagged in {it.get('key')}: {it.get('words')}" for it in untranslated_catalog[code]])
+                for it in untranslated_catalog[code]:
+                    real_words = [w for w in it.get("words", []) if w.lower() not in benign]
+                    if real_words:
+                        alerts.append(f"Untranslated English flagged in {it.get('key')}: {real_words}")
             if code in gate_audit_catalog:
                 for f_item in gate_audit_catalog[code].get("findings", []):
                     if f_item.get("gate") != "Gate 2 (Untranslated English)":
                         alerts.append(f"{f_item.get('gate')}: {f_item.get('details')}")
+
+            lang_notes = language_notes_map.get(code, [])
 
             future = executor.submit(
                 proofread_single_language,
@@ -338,9 +427,11 @@ def main():
                 system_instruction,
                 t_payload,
                 alerts,
+                lang_notes,
                 not args.force,
                 args.thinking_budget,
-                args.high_thinking_budget
+                args.high_thinking_budget,
+                args.max_output_tokens
             )
             future_map[future] = code
 
@@ -355,37 +446,37 @@ def main():
     results.sort(key=lambda x: x.get("score", 0), reverse=True)
 
     # Print summary table
-    print("\n" + "=" * 90)
-    print(f"{'LANG':<18} | {'CODE':<6} | {'SCORE':<6} | {'STATUS':<9} | {'ISSUES':<7} | {'SUMMARY'}")
-    print("=" * 90)
+    print("\n" + "=" * 95)
+    print(f"{'LANG':<18} | {'CODE':<8} | {'SCORE':<6} | {'STATUS':<9} | {'ISSUES':<7} | {'SUMMARY'}")
+    print("=" * 95)
     for r in results:
         lang_str = str(r.get("language", ""))[:18]
-        code_str = str(r.get("lang_code", ""))[:6]
+        code_str = str(r.get("lang_code", ""))[:8]
         score_val = r.get("score", "N/A")
         status_str = str(r.get("status", ""))[:9]
         issues_cnt = len(r.get("issues", []))
         summary_str = str(r.get("summary", ""))[:40]
-        print(f"{lang_str:<18} | {code_str:<6} | {str(score_val):<6} | {status_str:<9} | {str(issues_cnt):<7} | {summary_str}")
-    print("=" * 90)
+        print(f"{lang_str:<18} | {code_str:<8} | {str(score_val):<6} | {status_str:<9} | {str(issues_cnt):<7} | {summary_str}")
+    print("=" * 95)
 
     # Save Markdown report
-    md_report = DIST_AUDIT_DIR / f"spiritual_proofread_report_sk{args.skandha}_{ch_str}.md"
+    md_report = chapter_audit_dir / f"spiritual_proofread_report_sk{args.skandha}_{ch_str}.md"
     with open(md_report, "w", encoding="utf-8") as f:
         f.write(f"# Spiritual Proofreading Report: Skandha {args.skandha}, Chapter {args.chapter}\n\n")
         f.write("| Language | Code | Score | Status | Issues | Summary |\n")
         f.write("| :--- | :--- | :--- | :--- | :--- | :--- |\n")
         for r in results:
             f.write(f"| {r.get('language')} | `{r.get('lang_code')}` | **{r.get('score')}** | `{r.get('status')}` | {len(r.get('issues', []))} | {r.get('summary')} |\n")
-        
+
         f.write("\n\n## Actionable Issues Breakdown\n\n")
         for r in results:
             issues = r.get("issues", [])
             if issues:
                 f.write(f"### {r.get('language')} (`{r.get('lang_code')}`)\n\n")
-                f.write("| Verse | Problematic Text | Recommended Spiritual Replacement |\n")
-                f.write("| :--- | :--- | :--- |\n")
+                f.write("| Verse | Problematic Text | Recommended Spiritual Replacement | Note |\n")
+                f.write("| :--- | :--- | :--- | :--- |\n")
                 for iss in issues:
-                    f.write(f"| `{iss.get('verse')}` | `{iss.get('error')}` | **`{iss.get('fix')}`** |\n")
+                    f.write(f"| `{iss.get('verse')}` | `{iss.get('error')}` | **`{iss.get('fix')}`** | {iss.get('short_note', '')} |\n")
                 f.write("\n")
 
     logger.info(f"Consolidated proofreading report saved to: {md_report}")

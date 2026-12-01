@@ -1,0 +1,63 @@
+{
+  "language": "Tagalog",
+  "lang_code": "tl",
+  "score": 92,
+  "status": "PASS",
+  "summary": "The translation is generally good, maintaining devotional reverence and accuracy, with minor improvements needed for specific terms and grammatical flow.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "mga banal na laro ng Panginoong Śrī Kṛṣṇa",
+      "fix": "mga banal na gawain ng Panginoong Śrī Kṛṣṇa",
+      "short_note": "More accurate for 'pastimes'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "pinipigtas ang mga buhol ng makamundong pagkakabit",
+      "fix": "pinuputol ang mga buhol ng makamundong pagkakabit",
+      "short_note": "More accurate for 'cuts the knots'"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "mga banal na laro ng Kataas-taasang Panginoon",
+      "fix": "mga banal na gawain ng Kataas-taasang Panginoon",
+      "short_note": "More accurate for 'sacred pastimes'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "nektar ng mga banal na laro ng Panginoong Vāsudeva",
+      "fix": "nektar ng mga banal na gawain ng Panginoong Vāsudeva",
+      "short_note": "More accurate for 'divine pastimes'"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "Kanyang mga banal na laro—ang pakikinig at pag-awit nito ay mismo ang pinakadalisay na kabutihan.",
+      "fix": "Kanyang mga banal na gawain—ang pakikinig at pag-awit nito ay mismo ang pinakadalisay na kabutihan.",
+      "short_note": "More accurate for 'sacred pastimes'"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "demigod",
+      "fix": "demigod",
+      "short_note": "Keep IAST diacritics"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "mababangis at nakakatakot na makamundong diyos",
+      "fix": "mababangis at nakakatakot na makamundong mga diyos",
+      "short_note": "Grammar: plural 'diyos'"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "Kanyang mga buong pagpapalawak",
+      "fix": "Kanyang mga buong pagpapalawig",
+      "short_note": "More accurate for 'plenary expansions'"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "Kanyang mga banal na laro",
+      "fix": "Kanyang mga banal na gawain",
+      "short_note": "More accurate for 'divine pastimes'"
+    }
+  ]
+}

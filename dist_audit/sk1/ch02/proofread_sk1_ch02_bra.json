@@ -1,0 +1,69 @@
+{
+  "language": "Braj Bhasha",
+  "lang_code": "bra",
+  "score": 92,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains excellent devotional reverence and authentic Braj Bhāṣā cadence, requiring only minor grammatical refinements and correction of one untranslated English word.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "ऋषिगनन",
+      "fix": "ऋषिगन",
+      "short_note": "Redundant plural suffix"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "और दिव्य ज्ञान में परिणत होत है",
+      "fix": "और दिव्य ज्ञान में परिणत कर देत हैं",
+      "short_note": "Clarify Lord's agency"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "ऋषिगनन",
+      "fix": "ऋषिगन",
+      "short_note": "Redundant plural suffix"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ऋषिगनन",
+      "fix": "ऋषिगन",
+      "short_note": "Redundant plural suffix"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "द्रष्टागनन",
+      "fix": "द्रष्टागन",
+      "short_note": "Redundant plural suffix"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "ऋषिगनन",
+      "fix": "ऋषिगन",
+      "short_note": "Redundant plural suffix"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "कसैले, बंधनकारी",
+      "fix": "कसैले, बंधनकारी",
+      "short_note": "Typo correction"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "हे noble ऋषिगन",
+      "fix": "हे श्रेष्ठ ऋषिगन",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "उनकें सेवा में",
+      "fix": "उनकी सेवा में",
+      "short_note": "Smoother pronoun usage"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "उनकें प्रति",
+      "fix": "उनके प्रति",
+      "short_note": "Smoother pronoun usage"
+    }
+  ]
+}

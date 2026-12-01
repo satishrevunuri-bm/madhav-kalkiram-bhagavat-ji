@@ -1,0 +1,27 @@
+{
+  "language": "Finnish",
+  "lang_code": "fi",
+  "score": 95,
+  "status": "MUST_FIX",
+  "summary": "The translation is of high devotional quality and flows well, with only minor grammatical and stylistic adjustments needed for perfection.",
+  "issues": [
+    {
+      "verse": "v16_translation",
+      "error": "mikä suokin kaiken pyhien pyhiinvaelluspaikkojen vierailun ansion",
+      "fix": "mikä suo kaiken pyhien pyhiinvaelluspaikkojen vierailun ansion",
+      "short_note": "Remove 'kin' for direct meaning"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "kaikki viisaat ja valaistuneet viisaat",
+      "fix": "kaikki viisaat ja valaistuneet",
+      "short_note": "Remove redundant 'viisaat'"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "kaikkialle autuutta tuovia muotoja",
+      "fix": "kaikki autuutta tuovia muotoja",
+      "short_note": "Correct 'kaikkialle' to 'kaikki'"
+    }
+  ]
+}

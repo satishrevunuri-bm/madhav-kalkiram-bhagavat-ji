@@ -1,0 +1,51 @@
+{
+  "language": "Welsh",
+  "lang_code": "cy",
+  "score": 79,
+  "status": "MUST_FIX",
+  "summary": "The translation generally flows well and maintains a reverent tone, but several key semantic inaccuracies and grammatical inconsistencies require correction.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "Shloka",
+      "fix": "Shlokas",
+      "short_note": "Plural form needed"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Gwirionedd Absoliwt annwyl",
+      "fix": "Gwirionedd Absoliwt di-ddau",
+      "short_note": "Non-dual, not beloved"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "Realiti annwyl, anwahanadwy",
+      "fix": "Realiti di-ddau, anwahanadwy",
+      "short_note": "Non-dual, not beloved"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "meistr annwyl pob defosiwn",
+      "fix": "meistr annwyl pob defosiynwr",
+      "short_note": "Devotees, not devotion"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "cyfaill agos a dymunol",
+      "fix": "cyfaill agos a da-ddymunol",
+      "short_note": "Well-wishing, not pleasant"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "testunau trawsfannol goruchel",
+      "fix": "emynau trawsfannol goruchel",
+      "short_note": "Hymns, not texts"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "pob doethwr a doethion goleuedig",
+      "fix": "pob doethion doeth a goleuedig",
+      "short_note": "Consistent plural for sages"
+    }
+  ]
+}

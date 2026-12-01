@@ -1,0 +1,21 @@
+{
+  "language": "Punjabi",
+  "lang_code": "pa",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The Punjabi translation is of high devotional quality and flows well, with only minor punctuation and script purity adjustments needed.",
+  "issues": [
+    {
+      "verse": "v23_translation",
+      "error": "ਹਰ—ਜੋ ਵਿਸ਼ਨੂੰ, ਬ੍ਰਹਮਾ ਅਤੇ ਸ਼ਿਵ ਹਨ—ਦੇ ਗੁਣਾਤਮਕ ਨਾਮ ਧਾਰਨ ਕਰਦੇ ਹਨ।",
+      "fix": "ਹਰ ਦੇ ਗੁਣਾਤਮਕ ਨਾਮ ਧਾਰਨ ਕਰਦੇ ਹਨ।",
+      "short_note": "Remove parenthetical gloss"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "ਦੇਵਤਿਆਂ, ਜਾਨਵਰਾਂ ਅਤੇ ਮਨੁੱਖਾਂ ਵਿੱਚ ਅਨੇਕਾਂ ਅਵਤਾਰਾਂ ਵਿੱਚ ਪ੍ਰੇਮ ਨਾਲ ਉਤਰਦੇ ਹਨ।",
+      "fix": "ਦੇਵਤਿਆਂ, ਜਾਨਵਰਾਂ ਅਤੇ ਮਨੁੱਖਾਂ ਵਿੱਚ ਅਨੇਕਾਂ ਅਵਤਾਰਾਂ ਵਿੱਚ ਪ੍ਰੇਮ ਨਾਲ ਉਤਰਦੇ ਹਨ।",
+      "short_note": "Remove unnecessary comma"
+    }
+  ]
+}

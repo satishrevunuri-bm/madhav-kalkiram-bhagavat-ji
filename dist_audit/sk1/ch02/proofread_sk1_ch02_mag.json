@@ -1,0 +1,303 @@
+{
+  "language": "Magahi",
+  "lang_code": "mag",
+  "score": 45,
+  "status": "MUST_FIX",
+  "summary": "The translation captures the essence but requires significant refinement in honorific consistency, grammatical accuracy, and native Magahi phrasing for a truly reverent and fluent reading experience.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "उहो बतावै छथिन",
+      "fix": "उ बतावै छथिन",
+      "short_note": "Redundant honorific pronoun"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "जेकरा ब्रह्म",
+      "fix": "जे ब्रह्म",
+      "short_note": "Unnecessary pronoun suffix"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "धोय दे छथिन",
+      "fix": "धोय दे छथि",
+      "short_note": "Lord's singular honorific verb"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "काट दे छथिन",
+      "fix": "काट दे छथि",
+      "short_note": "Lord's singular honorific verb"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "दूर कर दे छथिन",
+      "fix": "दूर कर दे छथि",
+      "short_note": "Lord's singular honorific verb"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "प्रश्नन से",
+      "fix": "प्रश्न से",
+      "short_note": "Standard plural form"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "स्वीकार करलथिन",
+      "fix": "स्वीकार कयलथिन",
+      "short_note": "More common Magahi verb"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "उहो घर छोड़ि के",
+      "fix": "उ घर छोड़ि के",
+      "short_note": "Redundant honorific pronoun"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "प्रतिध्वनित करलथिन",
+      "fix": "प्रतिध्वनित कयलथिन",
+      "short_note": "More common Magahi verb"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "उहो सब पवित्र",
+      "fix": "उ सब पवित्र",
+      "short_note": "Redundant honorific pronoun"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "अपन के समर्पित",
+      "fix": "अपन आप के समर्पित",
+      "short_note": "Complete reflexive pronoun"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "मनुष्यन में",
+      "fix": "मनुष्य में",
+      "short_note": "Standard plural form"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "जेकरा से",
+      "fix": "जेकरा द्वारा",
+      "short_note": "More precise preposition"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "भरि जाय छय",
+      "fix": "भरल जाय छय",
+      "short_note": "Natural passive voice"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "कुछुओ नइ हय",
+      "fix": "कुछुओ नइ छय",
+      "short_note": "Standard Magahi 'is not'"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "जैसा कि",
+      "fix": "जेना कि",
+      "short_note": "Native Magahi conjunction"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "द्रष्टा लोगन द्वारा",
+      "fix": "द्रष्टा लोग द्वारा",
+      "short_note": "Redundant plural marker"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "द्रष्टा लोगन घोषणा",
+      "fix": "द्रष्टा लोग घोषणा",
+      "short_note": "Redundant plural marker"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "प्रदान करना हय",
+      "fix": "प्रदान करना छय",
+      "short_note": "Standard Magahi 'is'"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "सब भक्तन के",
+      "fix": "सब भक्त के",
+      "short_note": "Standard plural form"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "स्वामी हय",
+      "fix": "स्वामी छथि",
+      "short_note": "Lord's honorific verb"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "आत्मा लोगन हृदय",
+      "fix": "आत्मा लोग हृदय",
+      "short_note": "Redundant plural marker"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "संत भक्तन के",
+      "fix": "संत भक्त के",
+      "short_note": "Standard plural form"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "धर्मात्मा लोगन के",
+      "fix": "धर्मात्मा लोग के",
+      "short_note": "Redundant plural marker"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "धोय दे छथिन",
+      "fix": "धोय दे छथि",
+      "short_note": "Lord's singular honorific verb"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "शुद्ध भक्तन के",
+      "fix": "शुद्ध भक्त के",
+      "short_note": "Standard plural form"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "भजनन से",
+      "fix": "भजन से",
+      "short_note": "Standard plural form"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "शिव हय",
+      "fix": "शिव छथिन",
+      "short_note": "Deities' honorific verb"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "सत्वगुण हय",
+      "fix": "सत्वगुण छथि",
+      "short_note": "Lord's honorific verb"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "स्थित हय",
+      "fix": "स्थित छथि",
+      "short_note": "Lord's honorific verb"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "द्रष्टा लोगन के",
+      "fix": "द्रष्टा लोग के",
+      "short_note": "Redundant plural marker"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "उहो कोनो भी",
+      "fix": "उ कोनो भी",
+      "short_note": "Redundant honorific pronoun"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "उहो भयंकर आ",
+      "fix": "उ भयंकर आ",
+      "short_note": "Redundant honorific pronoun"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "उहो पितर, भूत-प्रेत",
+      "fix": "उ पितर, भूत-प्रेत",
+      "short_note": "Redundant honorific pronoun"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "शास्त्रन में",
+      "fix": "शास्त्र में",
+      "short_note": "Standard plural form"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "वासुदेव हय",
+      "fix": "वासुदेव छथि",
+      "short_note": "Lord's honorific verb"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "करना हय",
+      "fix": "करना छय",
+      "short_note": "Standard Magahi 'is'"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "लेल हय",
+      "fix": "लेल छय",
+      "short_note": "Standard Magahi 'is'"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "निहित हय",
+      "fix": "निहित छय",
+      "short_note": "Standard Magahi 'is'"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "गंतव्य हय",
+      "fix": "गंतव्य छथि",
+      "short_note": "Lord's honorific verb"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "बद्ध हय",
+      "fix": "बद्ध छथि",
+      "short_note": "Lord's honorific verb"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "प्रकट होय छथिन",
+      "fix": "प्रकट होय छथि",
+      "short_note": "Paramatma's singular honorific verb"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "रहै छथिन",
+      "fix": "रहै छथि",
+      "short_note": "Lord's singular honorific verb"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "सुविधा प्रदान करै छथिन",
+      "fix": "सुविधा प्रदान करै छथि",
+      "short_note": "Lord's singular honorific verb"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "अछूता रहै छथिन",
+      "fix": "अछूता रहै छथि",
+      "short_note": "Lord's singular honorific verb"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "धारण करै छथिन",
+      "fix": "धारण करै छथि",
+      "short_note": "Lord's singular honorific verb"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "उहो देवता, पशु",
+      "fix": "उ देवता, पशु",
+      "short_note": "Redundant honorific pronoun"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "अवतरित होय छथिन",
+      "fix": "अवतरित होय छथि",
+      "short_note": "Lord's singular honorific verb"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "सेवा' हय, समाप्त",
+      "fix": "सेवा' छय, समाप्त",
+      "short_note": "Standard Magahi 'is'"
+    }
+  ]
+}

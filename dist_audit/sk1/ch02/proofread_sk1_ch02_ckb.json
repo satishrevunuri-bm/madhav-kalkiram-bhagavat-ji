@@ -1,0 +1,117 @@
+{
+  "language": "Kurdish (Sorani - Arabic Script)",
+  "lang_code": "ckb",
+  "score": 10,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains a devotional tone, but requires significant corrections for IAST anchor consistency and precise philosophical terminology.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "شریلا سووتا گۆسڤامی",
+      "fix": "شریلا سووتا گۆسڤامی (Śrīla Sūta Gosvāmī)",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "نایمیشارانییا",
+      "fix": "نایمیشارانییا (Naimiṣāraṇya)",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "باگاڤان شری کریشنا",
+      "fix": "باگاڤان (Bhagavān) شری کریشنا (Śrī Kṛṣṇa)",
+      "short_note": "Missing IAST anchors"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "وەک براهما، پاراماتما",
+      "fix": "وەک براهمن (Brahman)، پاراماتما (Paramātmā)",
+      "short_note": "Semantic error, missing IAST"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "بەرەو ڤاسودێڤا دەبەن",
+      "fix": "بەرەو ڤاسودێڤا (Vāsudeva) دەبەن",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "شریلا ڤیاسادێڤا فەرمووی",
+      "fix": "شریلا ڤیاسادێڤا (Śrīla Vyāsadeva) فەرمووی",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "شوکادێڤا گۆسڤامی بکەم",
+      "fix": "شوکادێڤا گۆسڤامی (Śukadeva Gosvāmī) بکەم",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "شریماد-باگاڤاتامە پیرۆزە",
+      "fix": "شریماد-باگاڤاتامە (Śrīmad-Bhāgavatam) پیرۆزە",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "شری نارایانا، بۆ نارا",
+      "fix": "شری نارایانا (Śrī Nārāyaṇa)، بۆ نارا",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "مەهەرشی ڤێداڤیاسا، پێشکەش بکرێت.",
+      "fix": "مەهەرشی ڤێداڤیاسا (Maharṣi Vedavyāsa)، پێشکەش بکرێت.",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "سەروو سروشتی ئەدهۆکشاجا، شری کریشنا",
+      "fix": "سەروو سروشتی ئەدهۆکشاجا (Adhokṣaja)، شری کریشنا",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "لۆرد ڤیشڤاکسێنا، شری کریشنا",
+      "fix": "لۆرد ڤیشڤاکسێنا (Viṣvaksena)، شری کریشنا",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "وەک براهما بێ کەسایەتی",
+      "fix": "وەک براهمن (Brahman) بێ کەسایەتی",
+      "short_note": "Semantic error (Brahman/Brahmā)"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "بۆ لۆرد هەری بهێنێت.",
+      "fix": "بۆ لۆرد هەری (Hari) بهێنێت.",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "پاراما پوروشای سەروو سروشتی",
+      "fix": "پاراما پوروشای (Parama Puruṣa) سەروو سروشتی",
+      "short_note": "Missing IAST anchor"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "هەری، ڤیرینچی، و هارا",
+      "fix": "هەری، ڤیرینچی (Viriñci)، و هارا (Hara)",
+      "short_note": "Missing IAST anchors"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "کە ڤیشنو، براهما، و شیڤان",
+      "fix": "کە ڤیشنو (Viṣṇu)، براهما (Brahmā)، و شیڤا (Śiva)",
+      "short_note": "Missing IAST anchors, plural suffix"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "و پراجاپاتییەکان دەکەن",
+      "fix": "و پراجاپاتییەکان (Prajāpatis) دەکەن",
+      "short_note": "Missing IAST anchor"
+    }
+  ]
+}

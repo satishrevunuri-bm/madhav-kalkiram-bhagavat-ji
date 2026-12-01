@@ -1,0 +1,87 @@
+{
+  "language": "Latvian",
+  "lang_code": "lv",
+  "score": 65,
+  "status": "MUST_FIX",
+  "summary": "The translation conveys the general meaning but requires significant corrections for grammatical accuracy, consistent devotional register, and precise semantic choices, especially regarding 'pastimes'.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "gudro rīcību un viņu dziļajiem jautājumiem",
+      "fix": "gudro dziļajiem jautājumiem",
+      "short_note": "Semantic error, 'rīcību' wrong"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Kungs Šrī Krišnas, Nara-Nārājaņas Riši, Sarasvatī Dēvī un Šrīlas Vēdāvjāsas priekšā",
+      "fix": "Kungam Šrī Krišnam, Nara-Nārājaņa Rišiem, Sarasvatī Dēvei un Šrīlam Vēdāvjāsam priekšā",
+      "short_note": "Incorrect dative case"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "cildenos laika kavēkļos",
+      "fix": "cildenos notikumos",
+      "short_note": "'Laika kavēkļos' misleading"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "Ļaujiet man pazemīgi noliecies",
+      "fix": "Es pazemīgi noliecos",
+      "short_note": "Grammatical tense/form error"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Dēvī Sarasvatī, transcendentālās mācības iemiesojumam",
+      "fix": "Dēvei Sarasvatī, transcendentālās mācības iemiesojumam",
+      "short_note": "Incorrect dative case"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "no visām pasaulīgajām vilinājumiem",
+      "fix": "no visiem pasaulīgajiem vilinājumiem",
+      "short_note": "Incorrect case after 'no'"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "svētos laika kavēkļus?",
+      "fix": "svētos notikumus?",
+      "short_note": "'Laika kavēkļus' misleading"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "dievišķo laika kavēkļu nektāru.",
+      "fix": "dievišķo notikumu nektāru.",
+      "short_note": "'Laika kavēkļus' misleading"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "svētajos laika kavēkļos",
+      "fix": "svētajos notikumos",
+      "short_note": "'Laika kavēkļos' misleading"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Virinči",
+      "fix": "Viriñci",
+      "short_note": "Missing IAST diacritic"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Brahma",
+      "fix": "Brahmā",
+      "short_note": "Missing IAST diacritic"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "elementāras būtnes un Prajāpati",
+      "fix": "elementārās būtnes un Prajāpatiem",
+      "short_note": "Incorrect case, agreement"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "dievišķo laika kavēkļu gaitā",
+      "fix": "dievišķo notikumu gaitā",
+      "short_note": "'Laika kavēkļus' misleading"
+    }
+  ]
+}

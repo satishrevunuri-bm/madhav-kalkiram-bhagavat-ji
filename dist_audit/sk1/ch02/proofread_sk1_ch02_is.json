@@ -1,0 +1,63 @@
+{
+  "language": "Icelandic",
+  "lang_code": "is",
+  "score": 82,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains a reverent tone and good flow, but contains several grammatical inaccuracies, a few typos, and minor semantic imprecisions that require correction.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "Vyásadeva",
+      "fix": "Vyāsadeva",
+      "short_note": "Correct IAST diacritic"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "blinda myrkur",
+      "fix": "hið blinda myrkur",
+      "short_note": "Grammar: definite article missing"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "leyndarmálfyllsta",
+      "fix": "leyndardómsfyllsta",
+      "short_note": "Better word choice"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "андlegrar",
+      "fix": "andlegrar",
+      "short_note": "Typo: script error"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "sannrar lausnar frá öllum veraldlegum freistingum",
+      "fix": "sannrar óháðleika frá öllum veraldlegum freistingum",
+      "short_note": "Semantic: 'detachment' not 'liberation'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "heilögum trúaðra",
+      "fix": "heilögum trúuðum",
+      "short_note": "Grammar: dative plural case"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "hreina trúaða",
+      "fix": "hreina trúuðu",
+      "short_note": "Grammar: dative plural case"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "efnislegan flækju",
+      "fix": "efnislegum flækjum",
+      "short_note": "Grammar: dative plural case"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "hans fullkomnu útfærslur",
+      "fix": "Hans fullkomnu útfærslur",
+      "short_note": "Honorific: capitalize pronoun"
+    }
+  ]
+}

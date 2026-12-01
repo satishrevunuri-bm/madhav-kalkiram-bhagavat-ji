@@ -1,0 +1,141 @@
+{
+  "language": "Kashmiri",
+  "lang_code": "ks",
+  "score": 88,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but requires fixes for non-native script characters, honorific consistency, and minor grammatical refinements to enhance devotional reverence and script purity.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "·",
+      "fix": " ",
+      "short_note": "Remove non-native character"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "نَر-نارائن رِشیَن",
+      "fix": "نَر نارائن رِشیَن",
+      "short_note": "Remove non-native hyphen"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "کِہَن زِ",
+      "fix": "کیٛازِ",
+      "short_note": "More natural conjunction"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "روماہرشنُک نیچُو",
+      "fix": "روماہرشن سُنٛد نیچُو",
+      "short_note": "Correct possessive form"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "یاتری ہٕنٛز تیاگ کٔرمٕژ زندگی اَپناونہٕ خٲطرٕ",
+      "fix": "یاتری ہٕنٛز تیاگ کٔرمٕژ زندگی اَپناونہٕ خٲطرٕ",
+      "short_note": "Corrected spacing"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "تٔمؠ سُنٛد مٲلِس، ویاسدیوَس،",
+      "fix": "تٔمؠ سُنٛد مٲلِس ویاسدیوَس،",
+      "short_note": "Remove unnecessary comma"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "باپُکؠ آوازُک جواب دِتھ گونج",
+      "fix": "باپُکؠ آوازُک جواب دِتھ گونج کٔرِ",
+      "short_note": "Add verb for clarity"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "سارِوٕے رِشیَن ہٕنٛدِس اَتھ اَعلیٰ اُستادَس، شری شُکدیوَس، ویاس سٕنٛدِس شاندار نیچوِس، بہٕ چھُس پنُن پاٹ دِوان تہٕ ابدی پناہ چھُس نِوان۔",
+      "fix": "سارِوٕے رِشیَن ہٕنٛدِس اَتھ اَعلیٰ اُستادَس، شری شُکدیوَس، ویاس سٕنٛدِس شاندار نیچوِس، بہٕ چھُس پنُن پاٹ دِوان تہٕ ابدی پناہ چھُس نِوان۔",
+      "short_note": "Corrected spacing"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "نَرَس، یُس اِنسانَن مَنٛز سارِوٕے کھۄتہٕ اَہَم چھُ،",
+      "fix": "نَرَس (یُس اِنسانَن مَنٛز سارِوٕے کھۄتہٕ اَہَم چھُ)،",
+      "short_note": "Add parentheses for clarity"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "کِہَن زِ",
+      "fix": "کیٛازِ",
+      "short_note": "More natural conjunction"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "بھگوان وِشوَکسینَس، شری کرشنَس ہٕنٛدؠن",
+      "fix": "بھگوان وِشوَکسینَس شری کرشنَس ہٕنٛدؠن",
+      "short_note": "Remove unnecessary comma"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "کَنہِ تہِ وقتہٕ حِسی لذتَن ہٕنٛز تلاشَس مَنٛز ضایع کَرنہٕ، یَتھ پٲٹھؠ سچائی ہٕنٛدؠن دانا درویشَن چھُ اعلان کٔرمُت۔",
+      "fix": "کَنہِ تہِ وقتہٕ حِسی لذتَن ہٕنٛز تلاشَس مَنٛز ضایع کَرنہٕ، یَتھ پٲٹھؠ سچائی ہٕنٛدؠن دانا درویشَن چھُ اعلان کٔرمُت۔",
+      "short_note": "Corrected spacing"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "کَنہِ تہِ وقتہٕ روحُک حتمی مقصد نَہ۔",
+      "fix": "کَنہِ تہِ وقتہٕ روحُک حتمی مقصد نَہ۔",
+      "short_note": "Corrected spacing"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "اَنٛگُٹ حقیقت",
+      "fix": "اَنٛگُٹ حقیقت",
+      "short_note": "Corrected spacing"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "کُہُن دانا شخص، تہٕ پتہٕ،",
+      "fix": "کُہُن دانا شخص، پتہٕ،",
+      "short_note": "Remove unnecessary 'تہٕ'"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "کِہَن زِ",
+      "fix": "کیٛازِ",
+      "short_note": "More natural conjunction"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "جیٚوَن دِلَس مَنٛز اٹل عقیدت قایم چھِ گژھان، تیٚوَن چھِ جذبہٕ تہٕ جہالتٕکؠ نِچَل اثرات — یِم شہوت، لالچ، تہٕ ہوس سٕنٛدِس طورس پؠٹھ ظاہر چھِ گژھان — شعوٗرَس نِش غائب گژھان۔",
+      "fix": "جیٚوَن دِلَس مَنٛز اٹل عقیدت قایم چھِ گژھان، تیٚوَن چھِ جذبہٕ تہٕ جہالتٕکؠ نِچَل اثرات (یِم شہوت، لالچ، تہٕ ہوس سٕنٛدِس طورس پؠٹھ ظاہر چھِ گژھان) شعوٗرَس نِش غائب گژھان۔",
+      "short_note": "Replace dash with parentheses"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "کِہَن زِ",
+      "fix": "کیٛازِ",
+      "short_note": "More natural conjunction"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ہری، وِرِنچی، تہٕ ہَرَس ہٕنٛدؠن گُناہی عہدَن اَپناوان — یِم وِشنُو، برہما، تہٕ شیو چھِ۔",
+      "fix": "ہری، وِرِنچی، تہٕ ہَرَس ہٕنٛدؠن گُناہی عہدَن اَپناوان (یِم وِشنُو، برہما، تہٕ شیو چھِ)۔",
+      "short_note": "Replace dash with parentheses"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "کِہَن زِ",
+      "fix": "کیٛازِ",
+      "short_note": "More natural conjunction"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "کِہَن زِ",
+      "fix": "کیٛازِ",
+      "short_note": "More natural conjunction"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "حِصَن، تہٕ ذہنَس نِش بَنٲوِمٕتؠن جسمَن مَنٛز دٲخِل گژھِتھ، چھُ انفرادی روحَس سٟتؠ گہَر گواہ سٕنٛدِس طورس پؠٹھ سٲتھ دِوان، جاندارَن ہٕنٛدؠن کرمک پھلَن ہُنٛد تجربہٕ آسان بَناوان ییٚلہِ زِ سُہ مادی گُنَن سٟتؠ بے داغ چھُ روزان۔",
+      "fix": "حِصَن تہٕ ذہنَس نِش بَنٲوِمٕتؠن جسمَن مَنٛز دٲخِل گژھِتھ، چھُ انفرادی روحَس سٟتؠ گہَر گواہ سٕنٛدِس طورس پؠٹھ سٲتھ دِوان، جاندارَن ہٕنٛدؠن کرمک پھلَن ہُنٛد تجربہٕ آسان بَناوان ییٚلہِ زِ سُہ مادی گُنَن سٟتؠ بے داغ چھُ روزان۔",
+      "short_note": "Remove unnecessary comma"
+    }
+  ]
+}

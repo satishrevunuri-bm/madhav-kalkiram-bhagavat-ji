@@ -1,0 +1,39 @@
+{
+  "language": "Zulu",
+  "lang_code": "zu",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is generally devotional and flows well, with minor areas for refinement in specific terminology and grammatical precision.",
+  "issues": [
+    {
+      "verse": "v7_translation",
+      "error": "ukungathandi kweqiniso",
+      "fix": "ukungabambeleli kweqiniso",
+      "short_note": "Better term for detachment"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "uthando lweqiniso nothando",
+      "fix": "ukukhangwa kweqiniso nothando",
+      "short_note": "Avoid redundancy, use 'attraction'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "azigcine elula",
+      "fix": "aziphilise kalula",
+      "short_note": "Better term for self-preservation"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "iziqu zobunjalo bukaHari",
+      "fix": "iziqu zobunjalo zikaHari",
+      "short_note": "Correct possessive marker"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "izindawo zonke",
+      "fix": "izindawo zonke",
+      "short_note": "Correct plural for 'universes'"
+    }
+  ]
+}

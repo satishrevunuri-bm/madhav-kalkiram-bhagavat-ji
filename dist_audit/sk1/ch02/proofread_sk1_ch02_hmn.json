@@ -1,0 +1,327 @@
+{
+  "language": "Hmong",
+  "lang_code": "hmn",
+  "score": 84,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but requires several fixes for honorific consistency, precise semantic meaning, and grammatical accuracy to fully convey the devotional reverence and philosophical depth of the original text.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "muaj nuj nqis",
+      "fix": "muaj koob hmoov",
+      "short_note": "Auspicious, not just valuable"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "cov kev ua zoo",
+      "fix": "cov kev ua si dawb huv",
+      "short_note": "Pastimes, not just good deeds"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "cov lus nug tob thiab zoo",
+      "fix": "cov lus nug tob thiab muaj koob hmoov",
+      "short_note": "Auspicious inquiries"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "cov neeg ntse hauv Naimiṣāraṇya",
+      "fix": "cov neeg ntse siab zoo hauv Naimiṣāraṇya",
+      "short_note": "Add 'noble' for sages"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "tau hwm lawv cov lus zoo siab thiab npaj los teb.",
+      "fix": "tau hwm lawv cov lus zoo siab thiab npaj los teb.",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "tus neeg ntse siab",
+      "fix": "tus neeg ntse siab tshaj plaws",
+      "short_note": "Exalted sage"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ua ntej yuav tau txais kev pib Vedic raws cai thiab tsis tau ua cov haujlwm Vedic uas tau teev tseg",
+      "fix": "ua ntej yuav tau txais kev pib Vedic raws cai thiab tsis tau ua cov haujlwm Vedic uas tau teev tseg",
+      "short_note": "Rephrase for clarity"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "tus txiv lub suab hu",
+      "fix": "nws txiv lub suab hu",
+      "short_note": "Clarify 'father's call'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "phau ntawv dawb huv no uas zais cia tshaj plaws",
+      "fix": "phau ntawv dawb huv no uas zais cia tshaj plaws",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "qhov tseem ceeb ntawm txhua yam kev txawj ntse Vedic",
+      "fix": "qhov tseem ceeb ntawm txhua yam kev txawj ntse Vedic",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "tus thawj ntawm tib neeg",
+      "fix": "tus thawj ntawm tib neeg",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "Auj cov neeg ntse uas muaj koob meej!",
+      "fix": "Auj cov neeg ntse siab zoo!",
+      "short_note": "Venerable sages"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "kev hlub thiab kev pabcuam Vajtswv",
+      "fix": "kev hlub mob siab rau Vajtswv",
+      "short_note": "Loving devotional service"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "kev xav tau tus kheej rau khoom plig hauv ntiaj teb lossis kev dim",
+      "fix": "kev xav tau tus kheej rau khoom plig hauv ntiaj teb lossis kev dim",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "kev tsis txuas nrog txhua yam kev ntxias hauv ntiaj teb",
+      "fix": "kev tsis txuas nrog txhua yam kev ntxias hauv ntiaj teb",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "tus Tswv Viṣvaksena, Śrī Kṛṣṇa",
+      "fix": "tus Tswv Viṣvaksena, Śrī Kṛṣṇa",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "kev nplua nuj hauv kev lag luam xwb",
+      "fix": "kev nplua nuj hauv ntiaj teb xwb",
+      "short_note": "Economic prosperity"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "kev nplua nuj uas tau los ntawm kev ua neej zoo yuav tsum tsis txhob siv pov tseg rau kev nrhiav kev txaus siab rau lub cev",
+      "fix": "kev nplua nuj uas tau los ntawm kev ua neej zoo yuav tsum tsis txhob siv pov tseg rau kev nrhiav kev txaus siab rau lub cev",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "qhov Tseeb Tsis Muaj Kev Sib Txawv",
+      "fix": "qhov Tseeb Tsis Muaj Ob",
+      "short_note": "Non-dual Absolute Truth"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "Kev khaws khoom hauv ntiaj teb los ntawm kev ua haujlwm uas xav tau txiaj ntsig tsis yog tus ntsuj plig lub hom phiaj kawg nkaus.",
+      "fix": "Kev khaws khoom hauv ntiaj teb los ntawm kev ua haujlwm uas xav tau txiaj ntsig tsis yog tus ntsuj plig lub hom phiaj kawg nkaus.",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "Cov neeg ntse uas paub qhov Tseeb Tsis Muaj Kev Sib Txawv",
+      "fix": "Cov neeg ntse uas paub qhov Tseeb Tsis Muaj Ob",
+      "short_note": "Non-dual Absolute Truth"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "qhov Tseeb Tsis Muaj Ob, Tsis Muaj Kev Sib Faib no",
+      "fix": "qhov Tseeb Tsis Muaj Ob, Tsis Muaj Kev Sib Faib no",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "kev ua haujlwm dawb huv rau Vajtswv uas yog raws li kev mloog cov lus qhia Vedic",
+      "fix": "kev ua haujlwm dawb huv rau Vajtswv uas yog raws li kev mloog cov lus qhia Vedic",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "au tus thawj ntawm cov neeg ntse uas tau pib sab ntsuj plig",
+      "fix": "au tus thawj ntawm cov neeg ntse uas tau pib sab ntsuj plig",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "kev xav tsis sib faib",
+      "fix": "kev xav tsis sib faib",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "cov ntsuj plig uas paub qhov tseeb",
+      "fix": "cov ntsuj plig uas paub qhov tseeb",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "tus Tswv Siab Tshaj Plaws cov kev ua dawb huv",
+      "fix": "tus Tswv Siab Tshaj Plaws cov kev ua si dawb huv",
+      "short_note": "Sacred pastimes"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "Auj cov neeg ntse zoo",
+      "fix": "Auj cov neeg ntse siab zoo",
+      "short_note": "Noble sages"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "tus Tswv Vāsudeva cov kev ua dawb huv",
+      "fix": "tus Tswv Vāsudeva cov kev ua si dawb huv",
+      "short_note": "Divine pastimes"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "Nws cov kev ua dawb huv",
+      "fix": "Nws cov kev ua si dawb huv",
+      "short_note": "Sacred pastimes"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "kev mob siab rau Vajtswv uas tsis tuaj yeem tshem tawm, tsis muaj kev cuam tshuam",
+      "fix": "kev mob siab rau Vajtswv uas tsis tuaj yeem tshem tawm, tsis muaj kev cuam tshuam",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "cov kev cuam tshuam qis ntawm kev ntshaw thiab kev tsis paub—uas tshwm sim los ntawm kev ntshaw, kev xav tau, thiab kev ntshaw",
+      "fix": "cov kev cuam tshuam qis ntawm kev ntshaw thiab kev tsis paub—uas tshwm sim los ntawm kev ntshaw, kev xav tau, thiab kev ntshaw",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "qhov tseeb sab ntsuj plig siab tshaj plaws ntawm Bhagavān",
+      "fix": "qhov tseeb sab ntsuj plig siab tshaj plaws ntawm Bhagavān",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "tus hlua khi ntawm kev txheeb xyuas cuav uas khi lub siab raug txiav tawm",
+      "fix": "tus hlua khi ntawm kev txheeb xyuas cuav uas khi lub siab raug txiav tawm",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "cov saw hlau tsis kawg ntawm kev ua txhaum raug yaj mus ib txhis",
+      "fix": "cov saw hlau tsis kawg ntawm kev ua txhaum raug yaj mus ib txhis",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "kev mob siab rau Vajtswv zoo li no coj kev ua tiav tag nrho thiab kev thaj yeeb nyab xeeb mus ib txhis rau tus ntsuj plig",
+      "fix": "kev mob siab rau Vajtswv zoo li no coj kev ua tiav tag nrho thiab kev thaj yeeb nyab xeeb mus ib txhis rau tus ntsuj plig",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "tus Parama Puruṣa sab ntsuj plig ib leeg",
+      "fix": "tus Parama Puruṣa sab ntsuj plig ib leeg",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "peb yam zoo ntawm kev zoo, kev ntshaw, thiab kev tsis paub",
+      "fix": "peb yam zoo ntawm kev zoo, kev ntshaw, thiab kev tsis paub",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "cov npe zoo ntawm Hari, Viriñci, thiab Hara—uas yog Viṣṇu, Brahmā, thiab Śiva",
+      "fix": "cov npe zoo ntawm Hari, Viriñci, thiab Hara—uas yog Viṣṇu, Brahmā, thiab Śiva",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "qhov Tseeb Tsis Muaj Kev Sib Txawv",
+      "fix": "qhov Tseeb Tsis Muaj Ob",
+      "short_note": "Absolute Truth"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "cov neeg ntse loj",
+      "fix": "cov neeg ntse siab zoo",
+      "short_note": "Great sages"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "kev ua neej sab ntsuj plig dawb huv, tsis muaj qhov phem saum cov qauv hauv ntiaj teb",
+      "fix": "kev ua neej sab ntsuj plig dawb huv, tsis muaj qhov phem saum cov qauv hauv ntiaj teb",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "cov vajtswv hauv ntiaj teb uas phem thiab txaus ntshai",
+      "fix": "cov vajtswv hauv ntiaj teb uas phem thiab txaus ntshai",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "cov ntsuj plig poj koob yawm txwv, cov tsiaj txhu hauv ntiaj teb, thiab cov Prajāpatis",
+      "fix": "cov ntsuj plig poj koob yawm txwv, cov tsiaj txhu hauv ntiaj teb, thiab cov Prajāpatis",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "qhov kawg ntawm txhua yam kev paub",
+      "fix": "qhov kawg ntawm txhua yam kev paub",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "Txhua yam kev paub sab ntsuj plig tiag tiag qhia txog tus Tswv Vāsudeva",
+      "fix": "Txhua yam kev paub sab ntsuj plig tiag tiag qhia txog tus Tswv Vāsudeva",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v30_translation",
+      "error": "lub ntiaj teb tsim",
+      "fix": "lub ntiaj teb tsim",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v30_translation",
+      "error": "lub ntiaj teb no ntawm qhov ua rau thiab qhov tshwm sim",
+      "fix": "lub ntiaj teb no ntawm qhov ua rau thiab qhov tshwm sim",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "lub qhov muag tsis tau kawm zoo li Nws raug tswj los ntawm xwm",
+      "fix": "lub qhov muag tsis tau kawm zoo li Nws raug tswj los ntawm xwm",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "tus Ntsuj Plig Siab Tshaj Plaws uas nyob sab hauv ib leeg kuj tshwm sim sib txawv hauv ntau lub cev ntawm cov tsiaj uas tau tsim",
+      "fix": "tus Ntsuj Plig Siab Tshaj Plaws uas nyob sab hauv ib leeg kuj tshwm sim sib txawv hauv ntau lub cev ntawm cov tsiaj uas tau tsim",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "lub cev uas tau tsim los ntawm Nws tus kheej xwm los ntawm cov khoom me me, kev nkag siab, thiab lub siab",
+      "fix": "lub cev uas tau tsim los ntawm Nws tus kheej xwm los ntawm cov khoom me me, kev nkag siab, thiab lub siab",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "pab cov tsiaj txhu kom tau txais txiaj ntsig ntawm lawv cov karma thaum tseem tsis muaj kev phem los ntawm cov yam ntxwv hauv ntiaj teb",
+      "fix": "pab cov tsiaj txhu kom tau txais txiaj ntsig ntawm lawv cov karma thaum tseem tsis muaj kev phem los ntawm cov yam ntxwv hauv ntiaj teb",
+      "short_note": "Rephrase for flow"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "cov vajtswv, tsiaj txhu, thiab tib neeg",
+      "fix": "cov vajtswv, tsiaj txhu, thiab tib neeg",
+      "short_note": "Rephrase for flow"
+    }
+  ]
+}

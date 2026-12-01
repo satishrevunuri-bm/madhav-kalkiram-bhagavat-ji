@@ -1,0 +1,51 @@
+{
+  "language": "Frisian",
+  "lang_code": "fy",
+  "score": 82,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains a reverent tone and good flow, but requires minor grammatical and phrasing adjustments for enhanced accuracy and natural expression.",
+  "issues": [
+    {
+      "verse": "v1_translation",
+      "error": "eare Śrīla Sūta Gosvāmī, de soan fan Romaharṣaṇa, harren wurden waarm",
+      "fix": "eare Śrīla Sūta Gosvāmī, de soan fan Romaharṣaṇa, harren wurden mei waarmte",
+      "short_note": "More natural phrasing"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "wekket men fluch en spontaan sûnder oarsaak transzendintale kennis",
+      "fix": "wekket men fluch en spontaan oarsaakleaze transzendintale kennis",
+      "short_note": "Better word order"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "sa't de wize sjenner fan de wierheid ferkundigje.",
+      "fix": "sa't de wize sjennerS fan de wierheid ferkundigje.",
+      "short_note": "Plural noun needed"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "Learare sjenner dy't de Absolute Wierheid kenne",
+      "fix": "Learare sjennerS dy't de Absolute Wierheid kenne",
+      "short_note": "Plural noun needed"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "is de heechste perfeksje dy't men berikke kin troch it útfieren fan jins beropsplichten, neffens de natuerlike oarders fan it libben en de maatskippij, is it bringen",
+      "fix": "is de heechste perfeksje dy't men berikke kin troch it útfieren fan jins beropsplichten, neffens de natuerlike oarders fan it libben en de maatskippij, it bringen",
+      "short_note": "Remove redundant verb"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "fan dy ferheven sjenner folget",
+      "fix": "fan dy ferheven sjennerS folget",
+      "short_note": "Plural noun needed"
+    },
+    {
+      "verse": "v30_translation",
+      "error": "ivich transzendintaal bliuwend oan alle materiële modi, skep dit hiele universum",
+      "fix": "ivich transzendintaal bliuwend oan alle materiële modi, skepT dit hiele universum",
+      "short_note": "Verb tense error"
+    }
+  ]
+}

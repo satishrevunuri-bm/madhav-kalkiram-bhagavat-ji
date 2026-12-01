@@ -1,0 +1,57 @@
+{
+  "language": "Slovak",
+  "lang_code": "sk",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is generally excellent, maintaining devotional reverence and accuracy, with only minor grammatical and IAST consistency adjustments needed.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "rišim Nara-Nārāyaṇovi",
+      "fix": "Ṛṣim Nara-Nārāyaṇovi",
+      "short_note": "Preserve IAST diacritics"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "Romaharṣaṇu",
+      "fix": "Romaharṣaṇovi",
+      "short_note": "Correct dative case"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Nara, najvznešenejšiemu z ľudských bytostí",
+      "fix": "Nara, najvznešenejšiemu z ľudských bytostí,",
+      "short_note": "Add missing comma"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "Śrī Kṛṣṇu",
+      "fix": "Śrī Kṛṣṇovi",
+      "short_note": "Correct dative case"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "Śrī Kṛṣṇu",
+      "fix": "Śrī Kṛṣṇovi",
+      "short_note": "Correct dative case"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "o Ňom a láskyplne Ho uctievať, lebo On je",
+      "fix": "o Ňom a láskyplne Ho uctievať, lebo On je",
+      "short_note": "Remove unnecessary comma"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Viriñci",
+      "fix": "Viriñci,",
+      "short_note": "Add missing comma"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "Prajāpatisov",
+      "fix": "Prajāpatisov,",
+      "short_note": "Add missing comma"
+    }
+  ]
+}

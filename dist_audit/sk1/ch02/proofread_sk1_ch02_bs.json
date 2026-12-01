@@ -1,0 +1,45 @@
+{
+  "language": "Bosnian",
+  "lang_code": "bs",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is generally accurate and reverent, with minor improvements needed for precision and flow.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "uzvišenim upitima",
+      "fix": "dubokim upitima",
+      "short_note": "More precise for 'profound'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "kreposnih zabava",
+      "fix": "kreposnih djelovanja",
+      "short_note": "Better for 'virtuous pastimes'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "dubokim i povoljnim upitima",
+      "fix": "dubokim i povoljnim upitima",
+      "short_note": "No change needed"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "toplo je uvažio njihove riječi",
+      "fix": "toplo je uvažio njihove riječi",
+      "short_note": "No change needed"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "Njegove svete zabave – čije je slušanje i pjevanje samo po sebi najčistija vrlina.",
+      "fix": "Njegova sveta djelovanja – čije je slušanje i pjevanje samo po sebi najčistija vrlina.",
+      "short_note": "Better for 'sacred pastimes'"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "Tokom Svojih božanskih zabava",
+      "fix": "Tokom Svojih božanskih djelovanja",
+      "short_note": "Better for 'divine pastimes'"
+    }
+  ]
+}

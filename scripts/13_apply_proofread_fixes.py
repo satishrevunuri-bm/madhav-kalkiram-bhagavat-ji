@@ -64,8 +64,19 @@ def clean_spacing(text: str) -> str:
         cleaned_lines.append(l)
     return "\n".join(cleaned_lines)
 
-def is_protected_iast_term(err: str, fix: str) -> bool:
-    # If the proposed fix is deleting ("") a parenthetical Sanskrit/IAST term, block it!
+NON_INDIAN_NON_LATIN_CODES = {
+    "ru", "uk", "be", "bg", "mk", "kk", "ky", "tg", "mn",
+    "ar", "fa", "ckb", "ps",
+    "he", "yi",
+    "zh", "ja", "ko", "th", "lo", "my",
+    "ka", "hy",
+    "am", "el"
+}
+
+def is_protected_iast_term(lang_code: str, err: str, fix: str) -> bool:
+    # Only protect parenthetical Sanskrit/IAST terms on Non-Indian Non-Latin languages
+    if lang_code not in NON_INDIAN_NON_LATIN_CODES:
+        return False
     if fix.strip() == "":
         s = err.strip()
         if (s.startswith("(") and s.endswith(")")) or (s.startswith("（") and s.endswith("）")):
@@ -87,7 +98,8 @@ def is_protected_iast_term(err: str, fix: str) -> bool:
 
 def apply_fixes_for_language(lang_code: str, skandha: int, chapter: int, dry_run: bool = False) -> dict:
     ch_str = f"ch{chapter:02d}"
-    audit_file = DIST_AUDIT_DIR / f"proofread_sk{skandha}_{ch_str}_{lang_code}.json"
+    chapter_audit_dir = DIST_AUDIT_DIR / f"sk{skandha}" / ch_str
+    audit_file = chapter_audit_dir / f"proofread_sk{skandha}_{ch_str}_{lang_code}.json"
     base_file = JSONS_ROOT / f"sk{skandha}" / ch_str / f"{lang_code}_base.json"
 
     if not audit_file.exists():
@@ -130,14 +142,18 @@ def apply_fixes_for_language(lang_code: str, skandha: int, chapter: int, dry_run
         else:
             target_dict = tr
 
-        if is_protected_iast_term(err, fix):
+        if is_protected_iast_term(lang_code, err, fix):
             logger.warning(f"[{lang_code}][{v}] BLOCKED attempt to delete protected Sanskrit/IAST term: '{err}'")
             skipped_count += 1
             continue
 
         matched_err = normalize_text_match(err, orig_val)
         if matched_err:
-            new_val = orig_val.replace(matched_err, fix)
+            # Skip if fix is already present verbatim (idempotency guard for IAST insertions)
+            if fix and fix in orig_val and matched_err in fix:
+                logger.info(f"[{lang_code}][{v}] Already applied, skipping: '{fix}'")
+                continue
+            new_val = orig_val.replace(matched_err, fix, 1)
             new_val = clean_spacing(new_val)
             target_dict[v] = new_val
             applied_count += 1
@@ -169,10 +185,11 @@ def main():
     args = parser.parse_args()
 
     ch_str = f"ch{args.chapter:02d}"
+    chapter_audit_dir = DIST_AUDIT_DIR / f"sk{args.skandha}" / ch_str
     if args.langs:
         lang_codes = [c.strip() for c in args.langs.split(",") if c.strip()]
     elif args.all_audited:
-        audit_files = sorted(DIST_AUDIT_DIR.glob(f"proofread_sk{args.skandha}_{ch_str}_*.json"))
+        audit_files = sorted(chapter_audit_dir.glob(f"proofread_sk{args.skandha}_{ch_str}_*.json"))
         lang_codes = [f.stem.replace(f"proofread_sk{args.skandha}_{ch_str}_", "") for f in audit_files]
     else:
         logger.error("Please specify --langs or --all-audited")

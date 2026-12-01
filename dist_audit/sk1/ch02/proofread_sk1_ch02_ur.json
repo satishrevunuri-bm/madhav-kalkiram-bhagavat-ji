@@ -1,0 +1,27 @@
+{
+  "language": "Urdu",
+  "lang_code": "ur",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The Urdu translation is of high devotional quality and flows well, with only minor script and redundancy corrections needed.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "باب 2 · 34 اشلوک",
+      "fix": "باب 2 34 اشلوک",
+      "short_note": "Remove Latin character"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "اعلیٰ بھگوان بھگوان",
+      "fix": "اعلیٰ بھگوان",
+      "short_note": "Remove redundant word"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ہری، ورنچی، اور ہرا— جو وشنو، برہما، اور شیو ہیں— کے معیاری ناموں کو اختیار کرتے ہیں۔",
+      "fix": "ہری، ورنچی، اور ہرا کے معیاری ناموں کو اختیار کرتے ہیں، جو وشنو، برہما، اور شیو ہیں۔",
+      "short_note": "Remove inline parenthetical gloss"
+    }
+  ]
+}

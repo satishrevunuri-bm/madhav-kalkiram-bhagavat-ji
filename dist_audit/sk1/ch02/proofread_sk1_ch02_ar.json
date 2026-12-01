@@ -1,0 +1,267 @@
+{
+  "language": "Arabic",
+  "lang_code": "ar",
+  "score": 84,
+  "status": "MUST_FIX",
+  "summary": "The translation is devotionally sound but requires significant corrections for IAST consistency, loanword replacement, and Arabic grammatical hygiene.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "للورد بهاغافان سري كريشنا",
+      "fix": "للرب بهاغافان سري كريشنا (Śrī Kṛṣṇa)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "كـ براهمان",
+      "fix": "كبراهمان (Brahman)",
+      "short_note": "Attach preposition 'كـ'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "باراماتما، وبهاغافان",
+      "fix": "باراماتما (Paramātmā)، وبهاغافان (Bhagavān)",
+      "short_note": "Add IAST for Paramātmā, Bhagavān"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "فاسوديفا وحده",
+      "fix": "فاسوديفا (Vāsudeva) وحده",
+      "short_note": "Add IAST for Vāsudeva"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "سريلا فياساديفا قال",
+      "fix": "سريلا فياساديفا (Vyāsadeva) قال",
+      "short_note": "Add IAST for Vyāsadeva"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "حكماء نيميشارانيا النبلاء",
+      "fix": "حكماء نيميشارانيا (Naimiṣāraṇya) النبلاء",
+      "short_note": "Add IAST for Naimiṣāraṇya"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "سريلا سوتا غوسوامي",
+      "fix": "سريلا سوتا غوسوامي (Sūta Gosvāmī)",
+      "short_note": "Add IAST for Sūta Gosvāmī"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "سريلا سوتا غوسوامي قال",
+      "fix": "سريلا سوتا غوسوامي (Sūta Gosvāmī) قال",
+      "short_note": "Add IAST for Sūta Gosvāmī"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "سري شوكاديفا غوسوامي",
+      "fix": "سري شوكاديفا غوسوامي (Śukadeva Gosvāmī)",
+      "short_note": "Add IAST for Śukadeva Gosvāmī"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "فاساديفا",
+      "fix": "فياساديفا (Vyāsadeva)",
+      "short_note": "Correct spelling and add IAST"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "وعي شوكاديفا الروحي",
+      "fix": "وعي شوكاديفا (Śukadeva) الروحي",
+      "short_note": "Add IAST for Śukadeva"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "سري شوكاديفا",
+      "fix": "سري شوكاديفا (Śukadeva)",
+      "short_note": "Add IAST for Śukadeva"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "لفياسا",
+      "fix": "لفياسا (Vyāsa)",
+      "short_note": "Add IAST for Vyāsa"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "السريماد-بهاغافاتام المقدس",
+      "fix": "السريماد-بهاغافاتام (Śrīmad-Bhāgavatam) المقدس",
+      "short_note": "Add IAST for Śrīmad-Bhāgavatam"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "للورد بهاغافان سري نارايانا",
+      "fix": "للرب بهاغافان سري نارايانا (Nārāyaṇa)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "المهاريشي فيديفياسا",
+      "fix": "المهاريشي فيديفياسا (Vedavyāsa)",
+      "short_note": "Add IAST for Vedavyāsa"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "الورد بهاغافان سري كريشنا",
+      "fix": "الرب بهاغافان سري كريشنا (Śrī Kṛṣṇa)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "للورد المتعالي أدهوكشاجا، سري كريشنا",
+      "fix": "للرب المتعالي أدهوكشاجا (Adhokṣaja)، سري كريشنا (Śrī Kṛṣṇa)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "للورد بهاغافان سري فاسوديفا",
+      "fix": "للرب بهاغافان سري فاسوديفا (Vāsudeva)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "اللورد فيشفاكسينا المقدسة، سري كريشنا",
+      "fix": "الرب فيشفاكسينا (Viṣvaksena) المقدسة، سري كريشنا (Śrī Kṛṣṇa)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "العمل المثمر",
+      "fix": "العمل المبتغي للثمار الدنيوية",
+      "short_note": "Correct 'fruitive labor' translation"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "كـ براهمان غير الشخصي الشامل، وكـ الروح العليا الساكنة، باراماتما، وكـ الرب الأسمى، الغني بكل الثروات، بهاغافان.",
+      "fix": "كبراهمان (Brahman) غير الشخصي الشامل، وكالروح العليا الساكنة، باراماتما (Paramātmā)، وكالرب الأسمى، الغني بكل الثروات، بهاغافان (Bhagavān).",
+      "short_note": "Attach prepositions 'كـ' and add IAST"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "للورد هاري",
+      "fix": "للرب هاري (Hari)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "الرب الأعلى بهاغافان",
+      "fix": "الرب الأعلى بهاغافان (Bhagavān)",
+      "short_note": "Add IAST for Bhagavān"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "للرب الأعلى",
+      "fix": "للرب الأعلى",
+      "short_note": "No IAST needed for 'الرب الأعلى'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "اللورد فاسوديفا الإلهية",
+      "fix": "الرب فاسوديفا (Vāsudeva) الإلهية",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "الورد بهاغافان سري كريشنا، الصديق الحميم ودائم التمني للخير للأبرار، الذي يسكن في كل قلب كـ الروح العليا، باراماتما",
+      "fix": "الرب بهاغافان سري كريشنا (Śrī Kṛṣṇa)، الصديق الحميم ودائم التمني للخير للأبرار، الذي يسكن في كل قلب كالروح العليا، باراماتما (Paramātmā)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب', attach preposition 'كـ', and add IAST"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "السريماد-بهاغافاتام المقدس",
+      "fix": "السريماد-بهاغافاتام (Śrīmad-Bhāgavatam) المقدس",
+      "short_note": "Add IAST for Śrīmad-Bhāgavatam"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "تُقضى تقريبًا على جميع الشوائب المشؤومة للقلب",
+      "fix": "يُقضى تقريبًا على جميع الشوائب المشؤومة للقلب",
+      "short_note": "Correct passive gender agreement"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "للورد بهاغافان",
+      "fix": "للرب بهاغافان (Bhagavān)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "كـ السيد الساكن",
+      "fix": "كالسيد الساكن",
+      "short_note": "Attach preposition 'كـ'"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "للورد بهاغافان سري فاسوديفا",
+      "fix": "للرب بهاغافان سري فاسوديفا (Vāsudeva)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "الباراما بوروشا المتعالي الواحد",
+      "fix": "الباراما بوروشا (Parama Puruṣa) المتعالي الواحد",
+      "short_note": "Add IAST for Parama Puruṣa"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "لهاري، وفيرينشي، وهارا—وهم فيشنو، وبراهما، وشيفا",
+      "fix": "لهاري (Hari)، وفيرينشي (Viriñci)، وهارا (Hara)—وهم فيشنو (Viṣṇu)، وبراهما (Brahmā)، وشيفا (Śiva)",
+      "short_note": "Add IAST for Hari, Viriñci, Hara, Viṣṇu, Brahmā, Śiva"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "اللورد هاري",
+      "fix": "الرب هاري (Hari)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "الرب الأعلى أدهوكشاجا",
+      "fix": "الرب الأعلى أدهوكشاجا (Adhokṣaja)",
+      "short_note": "Add IAST for Adhokṣaja"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "للورد نارايانا",
+      "fix": "للرب نارايانا (Nārāyaṇa)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "الكائنات العنصرية",
+      "fix": "كائنات العناصر",
+      "short_note": "Correct 'elemental beings' translation"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "البراجاباتي",
+      "fix": "البراجاباتي (Prajāpatis)",
+      "short_note": "Add IAST for Prajāpatis"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "الورد بهاغافان سري فاسوديفا",
+      "fix": "الرب بهاغافان سري فاسوديفا (Vāsudeva)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "اللورد فاسوديفا",
+      "fix": "الرب فاسوديفا (Vāsudeva)",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "اللورد فاسوديفا وحده",
+      "fix": "الرب فاسوديفا (Vāsudeva) وحده",
+      "short_note": "Replace loanword 'اللورد' with 'الرب' and add IAST"
+    },
+    {
+      "verse": "colophon_translation",
+      "error": "السريماد بهاغافاتا ماهابورانا المجيد",
+      "fix": "السريماد بهاغافاتا ماهابورانا (Śrīmad-Bhāgavatam Mahāpurāṇa) المجيد",
+      "short_note": "Add IAST for Śrīmad-Bhāgavatam Mahāpurāṇa"
+    }
+  ]
+}

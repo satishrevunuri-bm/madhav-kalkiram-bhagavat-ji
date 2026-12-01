@@ -1,0 +1,57 @@
+{
+  "language": "Santali",
+  "lang_code": "sat",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is devotionally sound and largely accurate, with minor grammatical adjustments needed for verb tenses and honorific consistency.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "ᱤᱧ ᱱᱤᱢᱟᱹᱱ ᱮᱱᱟ",
+      "fix": "ᱤᱧ ᱱᱤᱢᱟᱹᱱ ᱮᱫᱟ",
+      "short_note": "Verb tense mismatch"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ᱤᱧ ᱥᱚᱨᱚᱱ ᱮᱱᱟ ᱟᱨ ᱥᱟᱱᱟᱢ ᱫᱤᱱ ᱞᱟᱹᱜᱤᱫ ᱥᱚᱨᱚᱱ ᱤᱧ ᱦᱟᱛᱟᱣ ᱠᱮᱫᱟ",
+      "fix": "ᱤᱧ ᱥᱚᱨᱚᱱᱚᱜ ᱠᱟᱱᱟ ᱟᱨ ᱥᱟᱱᱟᱢ ᱫᱤᱱ ᱞᱟᱹᱜᱤᱫ ᱥᱚᱨᱚᱱ ᱤᱧ ᱦᱟᱛᱟᱣ ᱮᱫᱟ",
+      "short_note": "Verb tense mismatch"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "ᱢᱟᱱᱣᱟ ᱫᱚ ᱱᱤᱡᱮᱨᱟᱜ ᱠᱟᱹᱢᱤ ᱠᱚ ᱠᱟᱹᱢᱤ ᱛᱮ",
+      "fix": "ᱢᱟᱱᱣᱟ ᱠᱚ ᱫᱚ ᱱᱤᱡᱮᱨᱟᱜ ᱠᱟᱹᱢᱤ ᱠᱚ ᱠᱟᱹᱢᱤ ᱛᱮ",
+      "short_note": "Subject-verb agreement"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "ᱥᱚᱵᱷᱚ ᱯᱩᱱᱭᱚ ᱠᱟᱱᱟ",
+      "fix": "ᱥᱩᱫᱷᱚ ᱯᱩᱱᱭᱚ ᱠᱟᱱᱟ",
+      "short_note": "Semantic precision for 'purest'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "ᱟᱥᱤᱫᱷᱟᱹ ᱨᱩᱯ ᱛᱮ ᱟᱯᱱᱟᱨᱟ",
+      "fix": "ᱟᱥᱤᱫᱷᱟᱹ ᱨᱩᱯ ᱛᱮ ᱟᱯᱱᱟᱨᱟᱭ",
+      "short_note": "Honorific verb ending"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "ᱩᱱᱠᱩᱣᱟᱜ ᱥᱤᱫᱷᱤ ᱠᱚ ᱧᱟᱢᱟ",
+      "fix": "ᱩᱱᱠᱩᱣᱟᱜ ᱥᱤᱫᱷᱤ ᱧᱟᱢᱚᱜᱼᱟ",
+      "short_note": "Passive voice correction"
+    },
+    {
+      "verse": "v30_translation",
+      "error": "ᱮ ᱥᱤᱨᱡᱚᱱ ᱠᱮᱫᱟ",
+      "fix": "ᱮ ᱥᱤᱨᱡᱚᱱ ᱠᱮᱫᱟᱭ",
+      "short_note": "Honorific verb ending"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "ᱮ ᱯᱟᱞᱚᱱᱟ",
+      "fix": "ᱮ ᱯᱟᱞᱚᱱᱟᱭ",
+      "short_note": "Honorific verb ending"
+    }
+  ]
+}

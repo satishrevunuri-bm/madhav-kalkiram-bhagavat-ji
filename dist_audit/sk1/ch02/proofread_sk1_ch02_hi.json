@@ -1,0 +1,27 @@
+{
+  "language": "Hindi",
+  "lang_code": "hi",
+  "score": 90,
+  "status": "MUST_FIX",
+  "summary": "The translation is largely devotional and accurate, but requires minor corrections for untranslated English words and a subtle semantic refinement in the introduction.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "पारमार्थिक ज्ञान में परिणत होते हैं",
+      "fix": "पारमार्थिक ज्ञान की ओर ले जाते हैं",
+      "short_note": "Clarify Lord's action"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "एक sincere और श्रद्धालु साधक",
+      "fix": "एक सच्चा और श्रद्धालु साधक",
+      "short_note": "Untranslated English word"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "उस sincere आत्मा के हृदय से",
+      "fix": "उस सच्ची आत्मा के हृदय से",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "language": "Sinhala",
+  "lang_code": "si",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The Sinhala translation is of high devotional quality and flows very well, with only minor semantic refinements needed.",
+  "issues": [
+    {
+      "verse": "v16_translation",
+      "error": "දිව්‍යමය ලීලා නාදය",
+      "fix": "දිව්‍යමය ලීලා අමෘතය",
+      "short_note": "Nectar is 'අමෘතය', not 'නාදය'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "සත්ත්ව, රජස් සහ තමස් යන ත්‍රිවිධ ගුණ",
+      "fix": "සත්ත්ව, රජස් සහ තමස් යන ත්‍රිවිධ ගුණ",
+      "short_note": "Corrected 'සත්ත්ව' to 'සත්ත්ව'"
+    }
+  ]
+}

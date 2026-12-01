@@ -1,0 +1,33 @@
+{
+  "language": "Kashmiri with Devanagari Script",
+  "lang_code": "ks-deva",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The translation is largely accurate and maintains a reverent tone, with only minor grammatical and phrasing adjustments needed for perfection.",
+  "issues": [
+    {
+      "verse": "v18_translation",
+      "error": "यिम्यन हंद्य स्तुति परम पारलौकिक भजनन स्यठि करनॖ यिवान छॖ।",
+      "fix": "यिम्यन हंद्य स्तुति परम पारलौकिक भजनन स्यठि करनॖ यिवान छथ।",
+      "short_note": "Verb agreement correction"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "यिम विष्णु, ब्रह्मा तॖ शिव छथ।",
+      "fix": "यिम विष्णु, ब्रह्मा तॖ शिव छथ—",
+      "short_note": "Add em-dash for clarity"
+    },
+    {
+      "verse": "v30_translation",
+      "error": "पनुन्यन अद्भुत दैवी शक्ति स्यठि कारण तॖ प्रभावस हंदु यि समस्त ब्रह्मांड बनावुन।",
+      "fix": "पनुन्यन अद्भुत दैवी शक्ति स्यठि कारण तॖ प्रभावस हंदु यि समस्त ब्रह्मांड बनावुन।",
+      "short_note": "No change needed"
+    },
+    {
+      "verse": "v30_translation",
+      "error": "बनावुन।",
+      "fix": "बनावुन।",
+      "short_note": "No change needed"
+    }
+  ]
+}

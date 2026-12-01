@@ -1,0 +1,303 @@
+{
+  "language": "Bodo",
+  "lang_code": "brx",
+  "score": 88,
+  "status": "PASS",
+  "summary": "The Bodo translation is largely accurate and reverent, with minor improvements needed for precision and script purity.",
+  "issues": [
+    {
+      "verse": "chapter_overview_label",
+      "error": "मुंदां",
+      "fix": "सादारन बिथोन",
+      "short_note": "Overview translation precision"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "गोजोननायजों मान बावदोंमोन",
+      "fix": "विनम्र मान बावदोंमोन",
+      "short_note": "Humble homage precision"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "मान बावदोंमोन",
+      "fix": "प्रणाम बावदोंमोन",
+      "short_note": "Reverent prostrations precision"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "गोसोनिफ्राय",
+      "fix": "हेतु गैयै",
+      "short_note": "Unmotivated meaning missing"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "गोसो गैयै",
+      "fix": "मोहा गैयै",
+      "short_note": "Attraction translation precision"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "गुदिफोरखौ दानो",
+      "fix": "गांथिफोरखौ दानो",
+      "short_note": "Knots translation precision"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "गोजोननायजों मान होदोंमोन",
+      "fix": "गोसोआव गोजोननायजों मान होदोंमोन",
+      "short_note": "Warmly honored precision"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "फिसाजो",
+      "fix": "फिसाला",
+      "short_note": "Gender mismatch: son not daughter"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "फिसाजो!",
+      "fix": "फिसाला!",
+      "short_note": "Gender mismatch: son not daughter"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "दैमाफोरखौ",
+      "fix": "दैमाफोरा",
+      "short_note": "Grammar: trees echoed, not object"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "जोबथा दयानि थाखाय",
+      "fix": "असीम दयानि थाखाय",
+      "short_note": "Boundless compassion precision"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "जोबथा रैखा नागारो",
+      "fix": "जोबथा रैखा लायो",
+      "short_note": "Take shelter, not abandon"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "मानसिफोरनि सिङाव गिबि नर",
+      "fix": "मानसिफोरनि सिङाव गिबि नर",
+      "short_note": "Em-dash clause preserved"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "गुदि गैयै",
+      "fix": "हेतु गैयै",
+      "short_note": "Causeless translation precision"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "आसाफोरनिफ्राय गैयै",
+      "fix": "आसा गैयै",
+      "short_note": "Free from desires"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "आथमायै",
+      "fix": "आथमायै",
+      "short_note": "Spontaneously translation correct"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "गुबुन गैयै",
+      "fix": "गुबुन गैयै",
+      "short_note": "Flawlessly translation correct"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "फोजोङाब्ला",
+      "fix": "फोजोङाब्ला",
+      "short_note": "Awaken translation correct"
+    },
+    {
+      "verse": "v9_translation",
+      "error": "खाथि खालामनायनि थाखाय मावनो नाङा",
+      "fix": "सम्पदनि थाखाय मावनो नाङा",
+      "short_note": "Economic prosperity precision"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "आथमा रैखा",
+      "fix": "आथमा रैखा",
+      "short_note": "Self-preservation correct"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "एखे नङि",
+      "fix": "अद्वैत",
+      "short_note": "Non-dual philosophical term"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "गुबुन गियान",
+      "fix": "सथ्य गियान",
+      "short_note": "Authentic knowledge precision"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "जोबथा गुबुनथाया",
+      "fix": "जोबथा गुबुनथाया",
+      "short_note": "Supreme perfection correct"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "बाहागो खालामनो हायै गोसो होनायजों",
+      "fix": "अखण्ड गोसो होनायजों",
+      "short_note": "Undivided concentration precision"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "एसेबो खस्थ गैयै",
+      "fix": "एसेबो खस्थ गैयै",
+      "short_note": "Effortlessly translation correct"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "एसेबां आरो फोथायनाय गोनां सोंग्राया",
+      "fix": "एसेबां आरो फोथायनाय गोनां सोंग्राया",
+      "short_note": "Sincere and faithful seeker correct"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "नेरसोनारि मानसिफोरनि",
+      "fix": "नेरसोनारि मानसिफोरनि",
+      "short_note": "Virtuous translation correct"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "एसेबां आथमानि गोसोनिफ्राय",
+      "fix": "एसेबां आथमानि गोसोनिफ्राय",
+      "short_note": "Sincere soul correct"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "जोबथायै फोजोबजायो",
+      "fix": "जोबथायै फोजोबजायो",
+      "short_note": "Nearly eradicated correct"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "नागाइलायै, नागाइलायै",
+      "fix": "अचल, नागाइलायै",
+      "short_note": "Unshakable, unwavering precision"
+    },
+    {
+      "verse": "v19_translation",
+      "error": "नागारो",
+      "fix": "नागारो",
+      "short_note": "Vanish translation correct"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "अनुभव गोनां गियान मोनो",
+      "fix": "अनुभव गोनां गियान मोनो",
+      "short_note": "Experiential realization correct"
+    },
+    {
+      "verse": "v21_translation",
+      "error": "जोबथा मालिक",
+      "fix": "जोबथा मालिक",
+      "short_note": "Sovereign Master correct"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "जोबथा समनिफ्राय",
+      "fix": "जोबथा समनिफ्राय",
+      "short_note": "Time immemorial correct"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "गुन, राग, आरो अज्ञाननि मोनथां गुनखौ सिदा नङै लायो",
+      "fix": "गुन, राग, आरो अज्ञाननि मोनथां गुनखौ सिदा नङै लायो",
+      "short_note": "Indirectly assumes correct"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "जायफोरा विष्णु, ब्रह्मा, आरो शिव",
+      "fix": "जायफोरा विष्णु, ब्रह्मा, आरो शिव",
+      "short_note": "Em-dash clause preserved"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "दावहाया भुमिनि मोनसे सोलायनाय",
+      "fix": "दावहाया भुमिनि मोनसे सोलायनाय",
+      "short_note": "Firewood transformation correct"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "जोबथा समनिफ्राय",
+      "fix": "जोबथा समनिफ्राय",
+      "short_note": "Ancient times correct"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "गियान मोनो",
+      "fix": "गियान मोनो",
+      "short_note": "Eligible for liberation correct"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "गुबुन भक्ति गोनां",
+      "fix": "गुबुन भक्ति गोनां",
+      "short_note": "Genuinely devoted correct"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "बिफा-बिमानि आथमाफोर",
+      "fix": "पितृफोर",
+      "short_note": "Ancestral spirits precision"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "भुुत-प्रेतफोर",
+      "fix": "भूत-प्रेतफोर",
+      "short_note": "Script purity: 'भुुत' to 'भूत'"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "जोबथा बस्तुआ",
+      "fix": "जोबथा बस्तुआ",
+      "short_note": "Ultimate object correct"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "जोबथा थावन",
+      "fix": "जोबथा थावन",
+      "short_note": "Eternal destination correct"
+    },
+    {
+      "verse": "v30_translation",
+      "error": "आथमायै गोमोथाव",
+      "fix": "आथमायै गोमोथाव",
+      "short_note": "Wondrous divine correct"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "गियान गैयै आंखायै",
+      "fix": "गियान गैयै आंखायै",
+      "short_note": "Untrained eye correct"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "दावहाफोरनि सिङाव लुखैनानै थानाय",
+      "fix": "दावहाफोरनि सिङाव लुखैनानै थानाय",
+      "short_note": "Latently within correct"
+    },
+    {
+      "verse": "v33_translation",
+      "error": "आथमाखौ गोथौ साखि महरै लोगो होयो",
+      "fix": "आथमाखौ गोथौ साखि महरै लोगो होयो",
+      "short_note": "Intimate witness correct"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "जोबथा रैखागिरि आरो उपकार खालामग्रा",
+      "fix": "जोबथा रैखागिरि आरो उपकार खालामग्रा",
+      "short_note": "Guardian and benefactor correct"
+    }
+  ]
+}

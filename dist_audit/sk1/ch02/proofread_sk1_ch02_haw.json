@@ -1,0 +1,27 @@
+{
+  "language": "Hawaiian",
+  "lang_code": "haw",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The Hawaiian translation is of high devotional quality, flows well, and largely maintains accuracy and reverence, with only minor diacritical adjustments needed.",
+  "issues": [
+    {
+      "verse": "v23_translation",
+      "error": "Parama Puruṣa",
+      "fix": "Parama-Puruṣa",
+      "short_note": "Add hyphen for compound"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Viriñci",
+      "fix": "Viriñci",
+      "short_note": "Correct diacritic on 'n'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Hara",
+      "fix": "Hara",
+      "short_note": "Correct diacritic on 'a'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "language": "Sindhi",
+  "lang_code": "sd",
+  "score": 96,
+  "status": "PASS",
+  "summary": "The Sindhi translation is devotionally rich and largely accurate, with minor semantic refinements needed for precision.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "سرواگيا روحاني چيتنا",
+      "fix": "سرواوياپي روحاني چيتنا",
+      "short_note": "Omniscient vs. all-pervading"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "سرواگيا نرگن برهمڻ",
+      "fix": "سرواوياپي نرگن برهمڻ",
+      "short_note": "Omniscient vs. all-pervading"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "سرواگيا آنندمئي روپن",
+      "fix": "سرواوياپي آنندمئي روپن",
+      "short_note": "Omniscient vs. all-pervading"
+    }
+  ]
+}

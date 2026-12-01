@@ -1,0 +1,33 @@
+{
+  "language": "Basque",
+  "lang_code": "eu",
+  "score": 92,
+  "status": "PASS",
+  "summary": "The translation maintains a reverent tone and good flow, with minor semantic adjustments and IAST corrections needed.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "34 Shloka",
+      "fix": "34 Ślokas",
+      "short_note": "IAST diacritic, plural form"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "kontzientzia espiritual orojakileaz",
+      "fix": "kontzientzia espiritual orojartzaileaz",
+      "short_note": "All-pervading vs. omniscient"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "Brahman inpertsonal orojakile gisa",
+      "fix": "Brahman inpertsonal orojartzaile gisa",
+      "short_note": "All-pervading vs. omniscient"
+    },
+    {
+      "verse": "v30_translation",
+      "error": "Jaun Goren orojakileak",
+      "fix": "Jaun Goren orojartzaileak",
+      "short_note": "All-pervading vs. omniscient"
+    }
+  ]
+}

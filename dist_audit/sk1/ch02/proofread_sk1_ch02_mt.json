@@ -1,0 +1,27 @@
+{
+  "language": "Maltese",
+  "lang_code": "mt",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is largely accurate and reverent, with good preservation of Sanskrit terms. Minor adjustments for pluralization and IAST consistency are needed.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "Shloka",
+      "fix": "Ślokas",
+      "short_note": "Pluralize and add diacritic"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "viżjonarji mgħallma",
+      "fix": "għorrief mgħallma",
+      "short_note": "Use 'seers' equivalent"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "viżjonarji eżaltati",
+      "fix": "għorrief eżaltati",
+      "short_note": "Use 'seers' equivalent"
+    }
+  ]
+}

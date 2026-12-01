@@ -1,0 +1,99 @@
+{
+  "language": "Italian",
+  "lang_code": "it",
+  "score": 70,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally devotional and flows well, but requires corrections for diacritics, grammatical agreement, semantic precision, and missing honorifics.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "Shloka",
+      "fix": "Śloka",
+      "short_note": "Add IAST diacritic"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "profonde e significative domande",
+      "fix": "profonde domande",
+      "short_note": "Remove extra word"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "a Śrī Kṛṣṇa",
+      "fix": "al Signore Śrī Kṛṣṇa",
+      "short_note": "Add honorific 'Lord'"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "di Śrī Kṛṣṇa",
+      "fix": "del Signore Śrī Kṛṣṇa",
+      "short_note": "Add honorific 'Lord'"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "si dovrebbero dapprima offrire",
+      "fix": "si dovrebbe dapprima offrire",
+      "short_note": "Correct verb agreement (singular)"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "Maharṣi Vedavyāsa",
+      "fix": "Maharṣi Vedavyāsa",
+      "short_note": "Add IAST diacritic"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "ininterrotto da qualsiasi circostanza mondana",
+      "fix": "non ostacolato da qualsiasi circostanza mondana",
+      "short_note": "Semantic correction: 'unobstructed'"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "si risvegliano rapidamente",
+      "fix": "si risveglia rapidamente",
+      "short_note": "Correct verb agreement (singular)"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "Signore Viṣvaksena",
+      "fix": "Signore Viṣvaksena",
+      "short_note": "Add IAST diacritic"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "meditare e adorare",
+      "fix": "meditare su e adorare",
+      "short_note": "Add preposition 'su'"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "sempre beneaugurante amico",
+      "fix": "sempre benevolo amico",
+      "short_note": "Semantic correction: 'well-wishing'"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "dei quali è di per sé",
+      "fix": "dei quali sono di per sé",
+      "short_note": "Correct verb agreement (plural)"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "fin dall'eternità",
+      "fix": "da tempo immemorabile",
+      "short_note": "More accurate translation"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Viriñci e Hara",
+      "fix": "Viriñci e Hara",
+      "short_note": "Add IAST diacritic"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "Prajāpati che condividono",
+      "fix": "Prajāpati che condividono",
+      "short_note": "Add IAST diacritic"
+    }
+  ]
+}

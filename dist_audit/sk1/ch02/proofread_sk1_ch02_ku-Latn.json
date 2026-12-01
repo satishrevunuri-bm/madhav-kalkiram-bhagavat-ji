@@ -1,0 +1,57 @@
+{
+  "language": "Kurdish (Kurmanji - Latin Script)",
+  "lang_code": "ku-Latn",
+  "score": 90,
+  "status": "PASS",
+  "summary": "The translation is devotionally sound and largely accurate, with minor lexical refinements needed for enhanced precision.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "34 Şlok",
+      "fix": "34 Şlokan",
+      "short_note": "Plural form needed"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "Nara-Nārāyaṇa Ṛṣî",
+      "fix": "Nara-Nārāyaṇa Ṛṣîyan",
+      "short_note": "Plural form needed for Ṛṣis"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "bi germî gotinên wan qebûl kir",
+      "fix": "bi germî rêz li gotinên wan girt",
+      "short_note": "Better translation for 'honored'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "destpêka fermî ya Vedî",
+      "fix": "destpêkirina Vedî ya fermî",
+      "short_note": "Better term for 'initiation'"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "baweriyek bêdawî",
+      "fix": "baweriyek bêlerzîn",
+      "short_note": "Better term for 'unwavering'"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "hemî qenciya serdana cihên pîroz",
+      "fix": "hemî xêra serdana cihên pîroz",
+      "short_note": "Better term for 'merit'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "rojane û bêdawî",
+      "fix": "rojane û bêrawestan",
+      "short_note": "Better term for 'unceasing'"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "xizmeta dilsozî ya bêhempa û bêdawî",
+      "fix": "xizmeta dilsozî ya bêlerzîn",
+      "short_note": "Better term for 'unshakable, unwavering'"
+    }
+  ]
+}

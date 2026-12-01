@@ -1,0 +1,69 @@
+{
+  "language": "Latin",
+  "lang_code": "la",
+  "score": 75,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains devotional reverence but contains several grammatical agreement errors that need correction for accuracy.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "virtutes et lilae Domini",
+      "fix": "lilas pias Domini",
+      "short_note": "Adjective-noun agreement, case"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "caecam tenebras",
+      "fix": "caecas tenebras",
+      "short_note": "Adjective-noun agreement"
+    },
+    {
+      "verse": "v7_translation",
+      "error": "veram aversio",
+      "fix": "veram aversionem",
+      "short_note": "Case agreement"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "sacras lilae",
+      "fix": "sacras lilas",
+      "short_note": "Case agreement"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "divinarum lilae",
+      "fix": "divinarum lilarum",
+      "short_note": "Case agreement"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "sacras lilae audit",
+      "fix": "sacras lilas audit",
+      "short_note": "Case agreement"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "sacrae Śrīmad-Bhāgavatam",
+      "fix": "sacro Śrīmad-Bhāgavatam",
+      "short_note": "Gender agreement"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "per yoga devotionis",
+      "fix": "per yogam devotionis",
+      "short_note": "Case agreement"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "sacra ritus",
+      "fix": "sacri ritus",
+      "short_note": "Gender agreement"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "divinarum lilae suarum",
+      "fix": "divinarum lilarum suarum",
+      "short_note": "Case agreement"
+    }
+  ]
+}

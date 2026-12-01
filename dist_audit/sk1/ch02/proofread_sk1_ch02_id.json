@@ -1,0 +1,57 @@
+{
+  "language": "Indonesian",
+  "lang_code": "id",
+  "score": 98,
+  "status": "PASS",
+  "summary": "The translation is of high devotional quality and flows very well, with only minor adjustments needed for precision and consistency.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "pertanyaan-pertanyaan mendalam para resi Naimiṣāraṇya yang penuh berkah",
+      "fix": "pertanyaan-pertanyaan mendalam dan penuh berkah dari para resi Naimiṣāraṇya",
+      "short_note": "Closer to source meaning"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "pertanyaan-pertanyaan mendalam yang penuh berkah dari para resi mulia Naimiṣāraṇya",
+      "fix": "pertanyaan-pertanyaan mendalam dan penuh berkah dari para resi mulia Naimiṣāraṇya",
+      "short_note": "Closer to source meaning"
+    },
+    {
+      "verse": "v15_translation",
+      "error": "ikatan karma yang erat dan mengikat",
+      "fix": "ikatan karmik yang erat dan mengikat",
+      "short_note": "Use 'karmik' for consistency"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "nektar līlā ilahi Tuhan Vāsudeva",
+      "fix": "nektar līlā ilahi Śrī Vāsudeva",
+      "short_note": "Add 'Śrī' for reverence"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Parama Puruṣa yang transendental",
+      "fix": "Parama Puruṣa transendental",
+      "short_note": "Remove redundant 'yang'"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "Hari, Viriñci, dan Hara—yaitu Viṣṇu, Brahmā, dan Śiva",
+      "fix": "Hari, Viriñci, dan Hara—yang adalah Viṣṇu, Brahmā, dan Śiva",
+      "short_note": "Correct 'yaitu' to 'yang adalah'"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "Tujuan sejati dari semua yajña",
+      "fix": "Tujuan sejati dari semua yajña",
+      "short_note": "Keep 'yajña' as is"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "potensi kebaikan murni-Nya",
+      "fix": "potensi kebaikan murni-Nya",
+      "short_note": "Keep 'potensi' as is"
+    }
+  ]
+}

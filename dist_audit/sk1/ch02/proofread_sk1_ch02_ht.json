@@ -1,0 +1,33 @@
+{
+  "language": "Haitian Creole",
+  "lang_code": "ht",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is devotionally sound and flows well, with minor grammatical and lexical adjustments needed for precision.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "pyebwa forè a",
+      "fix": "pyebwa forè yo",
+      "short_note": "Plural agreement for trees"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "pi bon vèti a",
+      "fix": "pi pur vèti a",
+      "short_note": "Purest virtue, not best"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "rit sakre sajès Veda yo akonpli",
+      "fix": "rit sakre Veda yo akonpli",
+      "short_note": "Remove redundant 'sajès'"
+    },
+    {
+      "verse": "v34_translation",
+      "error": "potans li nan bonte pi",
+      "fix": "potans li ki se bonte pi",
+      "short_note": "Clarify 'potency of pure goodness'"
+    }
+  ]
+}

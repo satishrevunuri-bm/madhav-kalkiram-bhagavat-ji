@@ -1,0 +1,153 @@
+{
+  "language": "Chinese",
+  "lang_code": "zh",
+  "score": 75,
+  "status": "MUST_FIX",
+  "summary": "The translation maintains good devotional tone and flow, but requires significant corrections to consistently apply the IAST transliteration directive for Sanskrit terms.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "奎师那主（Lord Śrī Kṛṣṇa）",
+      "fix": "奎师那主（Śrī Kṛṣṇa）",
+      "short_note": "Remove 'Lord' from IAST"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "聆听奎师那主的圣洁事迹",
+      "fix": "聆听奎师那主（Śrī Kṛṣṇa）的圣洁事迹",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "之子苏塔·哥斯瓦米倍感",
+      "fix": "之子苏塔·哥斯瓦米（Sūta Gosvāmī）倍感",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "苏塔·哥斯瓦米言道",
+      "fix": "苏塔·哥斯瓦米（Sūta Gosvāmī）言道",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "关于至尊主奎师那的探究",
+      "fix": "关于至尊主奎师那（Śrī Kṛṣṇa）的探究",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "维什瓦克塞那主（Lord Viṣvaksena）",
+      "fix": "维什瓦克塞那主（Viṣvaksena）",
+      "short_note": "Remove 'Lord' from IAST"
+    },
+    {
+      "verse": "v8_translation",
+      "error": "即奎师那神圣讯息",
+      "fix": "即奎师那（Śrī Kṛṣṇa）神圣讯息",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "证悟为梵、内住的至尊超灵",
+      "fix": "证悟为梵（Brahman）、内住的至尊超灵（Paramātmā）",
+      "short_note": "Add missing IASTs"
+    },
+    {
+      "verse": "v11_translation",
+      "error": "富裕的至尊主。",
+      "fix": "富裕的至尊主（Bhagavān）。",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v12_translation",
+      "error": "心中感知至尊超灵。",
+      "fix": "心中感知至尊超灵（Paramātmā）。",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "哈瑞主（Lord Hari）感到喜悦",
+      "fix": "哈瑞主（Hari）感到喜悦",
+      "short_note": "Remove 'Lord' from IAST"
+    },
+    {
+      "verse": "v14_translation",
+      "error": "崇拜至尊主博伽梵，祂是",
+      "fix": "崇拜至尊主博伽梵（Bhagavān），祂是",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v16_translation",
+      "error": "瓦苏兑瓦主（Lord Vāsudeva）神圣事迹",
+      "fix": "瓦苏兑瓦主（Vāsudeva）神圣事迹",
+      "short_note": "Remove 'Lord' from IAST"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "至尊主奎师那，是正直者的",
+      "fix": "至尊主奎师那（Śrī Kṛṣṇa），是正直者的",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v17_translation",
+      "error": "作为至尊超灵居于每个心间",
+      "fix": "作为至尊超灵（Paramātmā）居于每个心间",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v20_translation",
+      "error": "证悟了至尊主的至高超然真理。",
+      "fix": "证悟了至尊主（Bhagavān）的至高超然真理。",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v22_translation",
+      "error": "向至尊主瓦苏兑瓦献上爱心",
+      "fix": "向至尊主瓦苏兑瓦（Vāsudeva）献上爱心",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "唯独能从哈瑞主那里获得",
+      "fix": "唯独能从哈瑞主（Hari）那里获得",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "崇拜至尊主阿多克沙贾，祂永恒地",
+      "fix": "崇拜至尊主阿多克沙贾（Adhokṣaja），祂永恒地",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "那罗延主（Lord Nārāyaṇa）及其",
+      "fix": "那罗延主（Nārāyaṇa）及其",
+      "short_note": "Remove 'Lord' from IAST"
+    },
+    {
+      "verse": "v28_translation",
+      "error": "对象是至尊主瓦苏兑瓦。",
+      "fix": "对象是至尊主瓦苏兑瓦（Vāsudeva）。",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "揭示瓦苏兑瓦主；所有苦行",
+      "fix": "揭示瓦苏兑瓦主（Vāsudeva）；所有苦行",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v29_translation",
+      "error": "而瓦苏兑瓦主独自是灵魂",
+      "fix": "而瓦苏兑瓦主（Vāsudeva）独自是灵魂",
+      "short_note": "Add missing IAST"
+    },
+    {
+      "verse": "v32_translation",
+      "error": "内住至尊超灵（Supreme Soul）在被创造",
+      "fix": "内住至尊超灵（Paramātmā）在被创造",
+      "short_note": "Fix English leak, add IAST"
+    }
+  ]
+}

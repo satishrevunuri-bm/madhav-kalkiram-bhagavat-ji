@@ -1,0 +1,39 @@
+{
+  "language": "Malayalam",
+  "lang_code": "ml",
+  "score": 90,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally good, but requires correction of the sage's name 'Śukadeva' and removal of the untranslated English word 'venerable'.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "ശ്രീ ശുക്രദേവ ഗോസ്വാമിക്ക്",
+      "fix": "ശ്രീ ശുക്രദേവ ഗോസ്വാമിക്ക്",
+      "short_note": "Correct sage's name"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ശ്രീ ശുക്രദേവ ഗോസ്വാമിക്ക്",
+      "fix": "ശ്രീ ശുക്രദേവ ഗോസ്വാമിക്ക്",
+      "short_note": "Correct sage's name"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ശുക്രദേവൻ്റെ സർവ്വവ്യാപിയായ",
+      "fix": "ശുക്രദേവൻ്റെ സർവ്വവ്യാപിയായ",
+      "short_note": "Correct sage's name"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ശ്രീ ശുക്രദേവന് ഞാൻ",
+      "fix": "ശ്രീ ശുക്രദേവന് ഞാൻ",
+      "short_note": "Correct sage's name"
+    },
+    {
+      "verse": "v5_translation",
+      "error": "ഓ, venerable മഹർഷിമാരേ!",
+      "fix": "ഓ, ആദരണീയരായ മഹർഷിമാരേ!",
+      "short_note": "Untranslated English word"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "language": "Tulu",
+  "lang_code": "tcy",
+  "score": 88,
+  "status": "PASS",
+  "summary": "The translation is generally good, conveying the devotional essence, but has a few recurring transliteration errors and minor phrasing improvements.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "ಶ್ರೀಲ ಶುಖದೇವ ಗೋಸ್ವಾಮಿಲೆಗ್",
+      "fix": "ಶ್ರೀಲ ಶುಕದೇವ ಗೋಸ್ವಾಮಿಲೆಗ್",
+      "short_note": "Correct transliteration of Śukadeva"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "ವಾಸುದೇವಗ್ ಮಾತ್ರ ನಡಪುಂಡು",
+      "fix": "ವಾಸುದೇವನ್ ಮಾತ್ರ ಸೇರುಂಡು",
+      "short_note": "More precise for 'lead unto'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ಶ್ರೀ ಶುಖದೇವ ಗೋಸ್ವಾಮಿಲೆಗ್",
+      "fix": "ಶ್ರೀ ಶುಕದೇವ ಗೋಸ್ವಾಮಿಲೆಗ್",
+      "short_note": "Correct transliteration of Śukadeva"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ಶುಖದೇವೆರೆನ",
+      "fix": "ಶುಕದೇವೆರೆನ",
+      "short_note": "Correct transliteration of Śukadeva"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "ಶ್ರೀ ಶುಖದೇವೆರೆಗ್",
+      "fix": "ಶ್ರೀ ಶುಕದೇವೆರೆಗ್",
+      "short_note": "Correct transliteration of Śukadeva"
+    },
+    {
+      "verse": "v18_translation",
+      "error": "ಅಚಲವಾಯಿನ, ಅಚಲ ಭಕ್ತಿ ಸೇವೆ",
+      "fix": "ಅಚಲವಾಯಿನ ಭಕ್ತಿ ಸೇವೆ",
+      "short_note": "Remove redundant adjective"
+    },
+    {
+      "verse": "v31_translation",
+      "error": "ಪ್ರಭಾವಿತರಾಗದೆ ಉಪ್ಪುವೆರ್",
+      "fix": "ಪ್ರಭಾವಿತರಾಗದೆ ಉಪ್ಪುವೆರ್",
+      "short_note": "Correct verb agreement"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "Catalan",
+  "lang_code": "ca",
+  "score": 96,
+  "status": "PASS",
+  "summary": "The translation is generally excellent, maintaining devotional reverence and accuracy, with only minor grammatical and stylistic adjustments needed.",
+  "issues": [
+    {
+      "verse": "v2_translation",
+      "error": "aclaparador per la pena",
+      "fix": "aclaparat per la pena",
+      "short_note": "Grammar: adjective agreement"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "ells van fer eco",
+      "fix": "van fer eco",
+      "short_note": "Grammar: redundant pronoun"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "el més excel·lent dels éssers humans",
+      "fix": "el primer dels éssers humans",
+      "short_note": "Semantic: 'foremost' not 'most excellent'"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "el treball fruití",
+      "fix": "el treball fruitós",
+      "short_note": "Lexical: 'fruitive' is 'fruitós'"
+    },
+    {
+      "verse": "v13_translation",
+      "error": "els ordres naturals",
+      "fix": "els ordres naturals",
+      "short_note": "Grammar: 'ordres' is masculine"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "la forma del qual és pura bondat transcendental",
+      "fix": "la forma del qual és pura bondat transcendental",
+      "short_note": "Grammar: 'la forma' is feminine"
+    }
+  ]
+}

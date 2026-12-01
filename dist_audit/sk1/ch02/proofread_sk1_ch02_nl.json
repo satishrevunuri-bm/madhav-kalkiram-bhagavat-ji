@@ -1,0 +1,39 @@
+{
+  "language": "Dutch",
+  "lang_code": "nl",
+  "score": 95,
+  "status": "MUST_FIX",
+  "summary": "The translation is generally devotional and accurate, with only a few minor grammatical adjustments needed for perfection.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "Nara-Nārāyaṇa Ṛi's",
+      "fix": "Nara-Nārāyaṇa Ṛṣi's",
+      "short_note": "Missing diacritic, incorrect plural"
+    },
+    {
+      "verse": "v10_translation",
+      "error": "eenvoudige zelfbehoud",
+      "fix": "eenvoudig zelfbehoud",
+      "short_note": "Adjective agreement error"
+    },
+    {
+      "verse": "v23_translation",
+      "error": "het uiteindelijke spirituele voordeel en bevrijding",
+      "fix": "het uiteindelijke spirituele voordeel en de bevrijding",
+      "short_note": "Gender agreement error"
+    },
+    {
+      "verse": "v24_translation",
+      "error": "nog superieurder",
+      "fix": "nog superieur",
+      "short_note": "Incorrect comparative form"
+    },
+    {
+      "verse": "v25_translation",
+      "error": "in aanmerking komend voor de allerhoogste bevrijding",
+      "fix": "in aanmerking komt voor de allerhoogste bevrijding",
+      "short_note": "Verb agreement error"
+    }
+  ]
+}

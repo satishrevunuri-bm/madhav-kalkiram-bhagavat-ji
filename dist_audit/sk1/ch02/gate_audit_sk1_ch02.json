@@ -1,0 +1,590 @@
+{
+  "af": {
+    "is_clean": true,
+    "findings": []
+  },
+  "am": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ar": {
+    "is_clean": true,
+    "findings": []
+  },
+  "as": {
+    "is_clean": true,
+    "findings": []
+  },
+  "awa": {
+    "is_clean": true,
+    "findings": []
+  },
+  "az": {
+    "is_clean": true,
+    "findings": []
+  },
+  "be": {
+    "is_clean": true,
+    "findings": []
+  },
+  "bg": {
+    "is_clean": true,
+    "findings": []
+  },
+  "bgc": {
+    "is_clean": true,
+    "findings": []
+  },
+  "bho": {
+    "is_clean": true,
+    "findings": []
+  },
+  "bn": {
+    "is_clean": true,
+    "findings": []
+  },
+  "bo": {
+    "is_clean": true,
+    "findings": []
+  },
+  "bra": {
+    "is_clean": true,
+    "findings": []
+  },
+  "brx": {
+    "is_clean": true,
+    "findings": []
+  },
+  "bs": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ca": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ceb": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ckb": {
+    "is_clean": true,
+    "findings": []
+  },
+  "co": {
+    "is_clean": true,
+    "findings": []
+  },
+  "cs": {
+    "is_clean": true,
+    "findings": []
+  },
+  "cy": {
+    "is_clean": true,
+    "findings": []
+  },
+  "da": {
+    "is_clean": true,
+    "findings": []
+  },
+  "de": {
+    "is_clean": true,
+    "findings": []
+  },
+  "doi": {
+    "is_clean": true,
+    "findings": []
+  },
+  "el": {
+    "is_clean": true,
+    "findings": []
+  },
+  "en": {
+    "is_clean": true,
+    "findings": []
+  },
+  "eo": {
+    "is_clean": true,
+    "findings": []
+  },
+  "es": {
+    "is_clean": true,
+    "findings": []
+  },
+  "et": {
+    "is_clean": true,
+    "findings": []
+  },
+  "eu": {
+    "is_clean": true,
+    "findings": []
+  },
+  "fa": {
+    "is_clean": true,
+    "findings": []
+  },
+  "fi": {
+    "is_clean": true,
+    "findings": []
+  },
+  "fil": {
+    "is_clean": true,
+    "findings": []
+  },
+  "fr": {
+    "is_clean": false,
+    "findings": [
+      {
+        "gate": "Gate 2 (Untranslated English)",
+        "severity": "MEDIUM",
+        "count": 5,
+        "details": "Flagged in 5 fields: [('v3_translation', ['compassion']), ('v19_translation', ['ignorance']), ('v23_translation', ['ignorance', 'dissolution'])]",
+        "items": [
+          {
+            "key": "v3_translation",
+            "words": [
+              "compassion"
+            ],
+            "snippet": "Par une compassion illimitée pour les âmes conditionnées luttant pour traverser l'obscurité aveuglante de l'existence matérielle, il prononç"
+          },
+          {
+            "key": "v19_translation",
+            "words": [
+              "ignorance"
+            ],
+            "snippet": "Dès qu'une dévotion irrévocable est établie dans le cœur, les influences inférieures de la passion et de l'ignorance – se manifestant comme "
+          },
+          {
+            "key": "v23_translation",
+            "words": [
+              "ignorance",
+              "dissolution"
+            ],
+            "snippet": "Le seul Parama Puruṣa transcendantal, bien que détaché de la nature matérielle, assume indirectement les trois qualités de la bonté, de la p"
+          },
+          {
+            "key": "v24_translation",
+            "words": [
+              "ignorance"
+            ],
+            "snippet": "Le bois de chauffage est une transformation de la terre, pourtant la fumée est supérieure au bois brut, et le feu ardent est encore supérieu"
+          },
+          {
+            "key": "v27_translation",
+            "words": [
+              "ignorance"
+            ],
+            "snippet": "Ceux qui sont dominés par les modes de la passion et de l'ignorance, étant poussés par des désirs d'opulence matérielle, de pouvoir temporel"
+          }
+        ]
+      }
+    ]
+  },
+  "fy": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ga": {
+    "is_clean": true,
+    "findings": []
+  },
+  "gbm": {
+    "is_clean": true,
+    "findings": []
+  },
+  "gd": {
+    "is_clean": true,
+    "findings": []
+  },
+  "gl": {
+    "is_clean": true,
+    "findings": []
+  },
+  "gu": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ha": {
+    "is_clean": true,
+    "findings": []
+  },
+  "haw": {
+    "is_clean": true,
+    "findings": []
+  },
+  "he": {
+    "is_clean": true,
+    "findings": []
+  },
+  "hi": {
+    "is_clean": true,
+    "findings": []
+  },
+  "hmn": {
+    "is_clean": true,
+    "findings": []
+  },
+  "hne": {
+    "is_clean": true,
+    "findings": []
+  },
+  "hr": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ht": {
+    "is_clean": true,
+    "findings": []
+  },
+  "hu": {
+    "is_clean": true,
+    "findings": []
+  },
+  "hy": {
+    "is_clean": true,
+    "findings": []
+  },
+  "id": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ig": {
+    "is_clean": true,
+    "findings": []
+  },
+  "is": {
+    "is_clean": true,
+    "findings": []
+  },
+  "it": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ja": {
+    "is_clean": true,
+    "findings": []
+  },
+  "jv": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ka": {
+    "is_clean": true,
+    "findings": []
+  },
+  "kfy": {
+    "is_clean": true,
+    "findings": []
+  },
+  "kk": {
+    "is_clean": true,
+    "findings": []
+  },
+  "kn": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ko": {
+    "is_clean": true,
+    "findings": []
+  },
+  "kok": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ks-deva": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ks": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ku-Latn": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ky": {
+    "is_clean": true,
+    "findings": []
+  },
+  "la": {
+    "is_clean": false,
+    "findings": [
+      {
+        "gate": "Gate 2 (Untranslated English)",
+        "severity": "MEDIUM",
+        "count": 2,
+        "details": "Flagged in 2 fields: [('chapter_intro', ['labor']), ('v8_translation', ['labor'])]",
+        "items": [
+          {
+            "key": "chapter_intro",
+            "words": [
+              "labor"
+            ],
+            "snippet": "Śrīla Sūta Gosvāmī, magnopere delectatus et gratificatus profundis et faustis quaestionibus sapientium Naimiṣāraṇyae, primum humilem reveren"
+          },
+          {
+            "key": "v8_translation",
+            "words": [
+              "labor"
+            ],
+            "snippet": "Officia vitae praescripta, quamvis impeccabiliter et diligenter secundum statum suum peracta, nihil aliud sunt quam labor inutilis, si non e"
+          }
+        ]
+      }
+    ]
+  },
+  "lb": {
+    "is_clean": true,
+    "findings": []
+  },
+  "lo": {
+    "is_clean": true,
+    "findings": []
+  },
+  "lt": {
+    "is_clean": true,
+    "findings": []
+  },
+  "lus": {
+    "is_clean": true,
+    "findings": []
+  },
+  "lv": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mag": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mai": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mg": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mi": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mk": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ml": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mn": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mni": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mr": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ms": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mt": {
+    "is_clean": true,
+    "findings": []
+  },
+  "mwr": {
+    "is_clean": true,
+    "findings": []
+  },
+  "my": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ne": {
+    "is_clean": true,
+    "findings": []
+  },
+  "new": {
+    "is_clean": true,
+    "findings": []
+  },
+  "nl": {
+    "is_clean": true,
+    "findings": []
+  },
+  "no": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ny": {
+    "is_clean": true,
+    "findings": []
+  },
+  "or": {
+    "is_clean": true,
+    "findings": []
+  },
+  "pa": {
+    "is_clean": true,
+    "findings": []
+  },
+  "pl": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ps": {
+    "is_clean": true,
+    "findings": []
+  },
+  "pt": {
+    "is_clean": true,
+    "findings": []
+  },
+  "raj": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ro": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ru": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sa": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sat": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sd-deva": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sd": {
+    "is_clean": true,
+    "findings": []
+  },
+  "si": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sk": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sl": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sm": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sn": {
+    "is_clean": true,
+    "findings": []
+  },
+  "so": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sq": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sr": {
+    "is_clean": true,
+    "findings": []
+  },
+  "st": {
+    "is_clean": true,
+    "findings": []
+  },
+  "su": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sv": {
+    "is_clean": true,
+    "findings": []
+  },
+  "sw": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ta": {
+    "is_clean": true,
+    "findings": []
+  },
+  "tcy": {
+    "is_clean": true,
+    "findings": []
+  },
+  "te": {
+    "is_clean": true,
+    "findings": []
+  },
+  "tg": {
+    "is_clean": true,
+    "findings": []
+  },
+  "th": {
+    "is_clean": true,
+    "findings": []
+  },
+  "tl": {
+    "is_clean": true,
+    "findings": []
+  },
+  "tr": {
+    "is_clean": true,
+    "findings": []
+  },
+  "uk": {
+    "is_clean": true,
+    "findings": []
+  },
+  "ur": {
+    "is_clean": true,
+    "findings": []
+  },
+  "uz": {
+    "is_clean": true,
+    "findings": []
+  },
+  "vi": {
+    "is_clean": true,
+    "findings": []
+  },
+  "xh": {
+    "is_clean": true,
+    "findings": []
+  },
+  "yi": {
+    "is_clean": true,
+    "findings": []
+  },
+  "yo": {
+    "is_clean": true,
+    "findings": []
+  },
+  "zh": {
+    "is_clean": true,
+    "findings": []
+  },
+  "zu": {
+    "is_clean": true,
+    "findings": []
+  }
+}

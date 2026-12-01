@@ -1,0 +1,21 @@
+{
+  "language": "Telugu",
+  "lang_code": "te",
+  "score": 95,
+  "status": "PASS",
+  "summary": "The translation is devotionally rich and flows well, requiring only minor adjustments for strict adherence to script and language directives.",
+  "issues": [
+    {
+      "verse": "chapter_badge",
+      "error": "34 శ్లోకాలు",
+      "fix": "34 శ్లోకములు",
+      "short_note": "Classical register for 'shlokas'"
+    },
+    {
+      "verse": "v6_translation",
+      "error": "అదృశ్యుడైన (ఇంద్రియములకు గోచరము కాని) శ్రీకృష్ణ భగవానుని",
+      "fix": "అధోక్షజుడైన శ్రీకృష్ణ భగవానుని",
+      "short_note": "Preserve epithet, remove gloss"
+    }
+  ]
+}

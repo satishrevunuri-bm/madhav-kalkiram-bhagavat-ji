@@ -1,0 +1,81 @@
+{
+  "language": "Haryanvi",
+  "lang_code": "bgc",
+  "score": 90,
+  "status": "PASS",
+  "summary": "The translation is devotionally sound and largely accurate, with minor grammatical and register adjustments needed for enhanced reverence and precision.",
+  "issues": [
+    {
+      "verse": "chapter_intro",
+      "error": "खुश होकै",
+      "fix": "प्रसन्न होकै",
+      "short_note": "More reverent term"
+    },
+    {
+      "verse": "chapter_intro",
+      "error": "अर दिव्य ज्ञान में बदल देवैं सैं",
+      "fix": "अर दिव्य ज्ञान में परिणत कर देवैं सैं",
+      "short_note": "Better word for 'culminates'"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "श्रील व्यासदेव बोल्या",
+      "fix": "श्रील व्यासदेव बोले",
+      "short_note": "Honorific verb for sage"
+    },
+    {
+      "verse": "v1_translation",
+      "error": "खुश होकै",
+      "fix": "प्रसन्न होकै",
+      "short_note": "More reverent term"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "श्रील सूत गोस्वामी बोल्या",
+      "fix": "श्रील सूत गोस्वामी बोले",
+      "short_note": "Honorific verb for sage"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "जीव-जंतुवां",
+      "fix": "जीवात्मावां",
+      "short_note": "More precise for 'living beings'"
+    },
+    {
+      "verse": "v2_translation",
+      "error": "जीव-जंतुवां",
+      "fix": "जीवात्मावां",
+      "short_note": "More precise for 'living beings'"
+    },
+    {
+      "verse": "v3_translation",
+      "error": "बोल्या",
+      "fix": "बोले",
+      "short_note": "Honorific verb for sage"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "सुणाण तैं पैहले",
+      "fix": "पाठ करण तैं पैहले",
+      "short_note": "More accurate for 'reciting'"
+    },
+    {
+      "verse": "v4_translation",
+      "error": "दिव्य ज्ञान की देवी सरस्वती नैं",
+      "fix": "दिव्य ज्ञान की साक्षात् मूर्ति देवी सरस्वती नैं",
+      "short_note": "More precise for 'embodiment'"
+    },
+    {
+      "verse": "v26_translation",
+      "error": "देवतावां",
+      "fix": "देवतां",
+      "short_note": "More common Haryanvi plural"
+    },
+    {
+      "verse": "v27_translation",
+      "error": "पितरां, भूत-प्रेतां, अर प्रजापतियां",
+      "fix": "पितरां, भूत-प्रेतां, अर प्रजापतियां",
+      "short_note": "Corrected spacing for clarity"
+    }
+  ]
+}
