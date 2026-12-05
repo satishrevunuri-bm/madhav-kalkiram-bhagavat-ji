@@ -1,0 +1,44 @@
+{
+  "lang_code": "kok",
+  "language": "Konkani",
+  "script_group": "indian_pure_native",
+  "register_and_grammar_rules": [
+    "Use an elevated, classical register ('केले', 'आसा'); avoid common colloquialisms ('केल्लें', 'हा').",
+    "Always use honorific pronouns and verbs for venerable persons ('तुम्कां', 'ते'); avoid familiar forms ('तुका', 'तो').",
+    "Preserve authentic Konkani case endings on Sanskrit names, like genitive 'कृष्णाचें', not the bare name 'कृष्ण'.",
+    "Maintain the original active/passive voice and narrative tense from the source text without alteration.",
+    "Use pure Konkani vocabulary; avoid unnecessary Marathi or Kannada loanwords where a native equivalent exists.",
+    "Never insert hyphens inside native-script Sanskrit compounds (write compounds cleanly without '-' hyphens)."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "भगवान / परमेश्वर / देव",
+    "Bhagavān": "भगवान",
+    "Puruṣa": "पुरुष",
+    "Sākṣāt Parabrahma": "साक्षात परब्रह्म",
+    "Celestials / Devas": "देव",
+    "Demons / Asura": "असुर / दैत्य",
+    "Divine opulence / Aiśvarya": "ऐश्वर्य",
+    "Incarnation / Avatāra": "अवतार",
+    "Plenary portion / Aṁśa": "अंश",
+    "Transcendental": "अप्राकृत",
+    "Superimposed / Adhyāropa": "अध्यारोप",
+    "Canto / Skandha": "स्कंध",
+    "Shloka": "श्लोक",
+    "Colophon closing formula": "अशें तरेन श्रीमद्भागवत महापुराणाच्या [N]व्या स्कंधांतलो [N]वो अध्याय सोंपलो।"
+  },
+  "global_hard_bans": [
+    "पाद्री",
+    "बिशप",
+    "इमाम",
+    "इगर्ज",
+    "चर्च",
+    "मशीद",
+    "बायबल",
+    "कुराण",
+    "अल्ला",
+    "लॉर्ड",
+    "कॅप्टन",
+    "मास्टर्स",
+    "चॅन्ट"
+  ]
+}

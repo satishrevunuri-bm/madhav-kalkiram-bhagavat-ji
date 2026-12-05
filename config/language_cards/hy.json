@@ -1,0 +1,47 @@
+{
+  "lang_code": "hy",
+  "language": "Armenian",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use a high literary register ('գրեմ', 'ասեմ'); avoid modern colloquialisms ('գրում եմ', 'ասում եմ') for all sacred narrative and discourse.",
+    "Always use highest honorifics for venerable figures, such as the formal pronoun 'Դուք' and respectful titles, never the familiar 'դու'.",
+    "Render Sanskrit names like 'Կրիշնա' (Kṛṣṇa) in Armenian script, adding native case endings ('Կրիշնայի') and attaching '(IAST)' on first mention only.",
+    "Preserve the exact narrative tense (past vs. habitual present), grammatical person, and active/passive voice from the English source text.",
+    "Strictly maintain Armenian linguistic integrity; do not assimilate vocabulary or grammar from neighboring languages like Russian or Turkish.",
+    "Consistently use reverent, classical vocabulary for spiritual concepts; avoid modern secular or overly simplistic terms for profound philosophical ideas."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Գերագույն Տեր / Տեր",
+    "Bhagavān": "Բհագավան",
+    "Puruṣa": "Տիեզերական Անձ / Պուրուշա",
+    "Sākṣāt Parabrahma": "Գերագույն Բացարձակ Ճշմարտություն",
+    "Celestials / Devas": "Երկնային էակներ / Դևաներ",
+    "Demons / Asura": "Ասուրներ / Դայտյաներ",
+    "Divine opulence / Aiśvarya": "Աստվածային վեհություն",
+    "Incarnation / Avatāra": "Մարմնավորում / Ավատար",
+    "Plenary portion / Aṁśa": "Աստվածային մասնիկ",
+    "Transcendental": "Անդրաշխարհային",
+    "Superimposed / Adhyāropa": "Վերադրում",
+    "Canto / Skandha": "Սկանդհա",
+    "Shloka": "Շլոկա",
+    "Colophon closing formula": "Այսպիսով ավարտվում է փառապանծ Շրիմադ Բհագավատա Մահապուրանայի [N]-րդ Երգի [N]-րդ Գլուխը:"
+  },
+  "global_hard_bans": [
+    "մարգարե",
+    "առաքյալ",
+    "եպիսկոպոս",
+    "իմամ",
+    "եկեղեցի",
+    "մզկիթ",
+    "սինագոգ",
+    "Աստվածաշունչ",
+    "Ղուրան",
+    "ավետարան",
+    "մկրտություն",
+    "Ալլահ",
+    "Լորդ",
+    "կապիտան",
+    "չանթ",
+    "անդրաշխարհային"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "lang_code": "ru",
+  "language": "Russian",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use an elevated, literary register ('грядёт', 'дабы'); avoid modern colloquialisms ('идёт', 'чтобы') to maintain a sacred tone suitable for a Mahāpurāṇa.",
+    "Always use the capitalized formal pronoun 'Вы' and corresponding plural verb forms when addressing venerable sages and the Supreme Lord.",
+    "Decline Sanskrit names like 'Кришна' (Kṛṣṇa) according to Russian grammatical cases ('Кришны', 'Кришне', 'Кришну'), never leaving them in the nominative case.",
+    "Render Sanskrit names like 'Вьясадева' in Cyrillic, adding Roman '(Vyāsadeva)' in parentheses only on their first appearance in a chapter.",
+    "Preserve the original narrative tense (past vs. habitual present), grammatical person, and active/passive voice exactly as in the source text.",
+    "Strictly maintain authentic case endings on all nouns and pronouns as required by Russian grammar, ensuring correct syntactical relationships within each sentence."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Верховный Господь / Господь",
+    "Bhagavān": "Бхагаван",
+    "Puruṣa": "Первозданная Личность / Пуруша",
+    "Sākṣāt Parabrahma": "Верховная Абсолютная Истина",
+    "Celestials / Devas": "Небесные существа / Девы",
+    "Demons / Asura": "Демонические существа / Асуры",
+    "Divine opulence / Aiśvarya": "Божественное достояние",
+    "Incarnation / Avatāra": "Воплощение / Аватара",
+    "Plenary portion / Aṁśa": "Божественная частица",
+    "Transcendental": "Трансцендентный",
+    "Superimposed / Adhyāropa": "Наложение",
+    "Canto / Skandha": "Скандха",
+    "Shloka": "Шлока",
+    "Colophon closing formula": "Так заканчивается [N]-я глава [N]-й Песни великого «Шримад-Бхагаватам»."
+  },
+  "global_hard_bans": [
+    "пророк",
+    "апостол",
+    "пастор",
+    "епископ",
+    "имам",
+    "церковь",
+    "мечеть",
+    "синагога",
+    "Библия",
+    "Коран",
+    "Евангелие",
+    "аят",
+    "крещение",
+    "Аллах",
+    "Лорд"
+  ]
+}

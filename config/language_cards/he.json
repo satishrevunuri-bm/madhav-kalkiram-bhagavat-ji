@@ -1,0 +1,45 @@
+{
+  "lang_code": "he",
+  "language": "Hebrew",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use elevated, classical Hebrew (לשון הקודש); avoid modern slang. For example, use 'היו' for 'they were', not the colloquial 'הם היו'.",
+    "Render Sanskrit names like 'קְרִישְׁנָה' (Kṛṣṇa) in Hebrew script, adding Roman (IAST) on first mention only.",
+    "Address venerable figures with formal titles like 'כבודו' or the plural 'you' ('אתם'), never the informal singular 'אתה'.",
+    "Preserve the original narrative tense, grammatical person, and active/passive voice. Do not shift past tense to historical present.",
+    "Correctly apply Hebrew prepositions to Sanskrit names, like 'לְוְיָאסָדֶוָה' (to Vyāsadeva), without altering the name's core."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "הָאֵל הָעֶלְיוֹן / אָדוֹן",
+    "Bhagavān": "בְּהַגַוָאן",
+    "Puruṣa": "הַיְּקוּם הָעֶלְיוֹן / פּוּרוּשָׁה",
+    "Sākṣāt Parabrahma": "הָאֱמֶת הַמֻּחְלֶטֶת",
+    "Celestials / Devas": "יְצוּרִים שְׁמֵימִיִּים / דֶּוָוה",
+    "Demons / Asura": "יְצוּרִים דֶּמוֹנִיִּים / אָסוּרָה",
+    "Divine opulence / Aiśvarya": "הוֹד אֱלֹהִי",
+    "Incarnation / Avatāra": "הִתְגַּלּוּת / אֲוָטָארָה",
+    "Plenary portion / Aṁśa": "חֵלֶק אֱלֹהִי",
+    "Transcendental": "נִשְׂגָּב",
+    "Superimposed / Adhyāropa": "הַטָּלָה מְדֻמָּה",
+    "Canto / Skandha": "סְקַנְדְהָה",
+    "Shloka": "שְׁלוֹקָה",
+    "Colophon closing formula": "בְּזֹאת תַּם הַפֶּרֶק הַ-[N] מֵהַקַּנְטוֹ הַ-[N] שֶׁל הַשְּׂרִימַד בְּהָאגַוַטָה מַהָאפּוּרָאנָה הַמְּפֹאֶרֶת."
+  },
+  "global_hard_bans": [
+    "נביא",
+    "כומר",
+    "בישוף",
+    "אימאם",
+    "רב",
+    "כנסייה",
+    "מסגד",
+    "בית כנסת",
+    "קוראן",
+    "בשורה",
+    "טבילה",
+    "אללה",
+    "לורד",
+    "קפטן",
+    "מאסטרים"
+  ]
+}

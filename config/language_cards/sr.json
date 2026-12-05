@@ -1,0 +1,48 @@
+{
+  "lang_code": "sr",
+  "language": "Serbian",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Maintain an elevated, classical register; avoid modern slang, colloquialisms, and foreign words where native equivalents exist.",
+    "Use classical verb forms like aorist ('reče', 'behu'); avoid colloquial perfect tense ('rekli su', 'su bili') for narrative.",
+    "Always use the honorific pronoun 'Vi' and plural verb forms when addressing venerable sages and the Supreme Lord.",
+    "Sanskrit names must be declined by Serbian grammar (e.g., 'Kṛṣṇe', 'od Kṛṣṇe', 'sa Kṛṣṇom'), not left in the nominative case.",
+    "Exactly preserve narrative tense (past vs. habitual present), grammatical person, and active/passive voice from the source text.",
+    "Preserve authentic case inflections on Sanskrit names, e.g., use vocative 'O Kṛṣṇa' as 'O Kṛṣṇo', not 'O Kṛṣṇa'."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Gospod / Svevišnji Gospod",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Puruṣa / Kosmičko Biće",
+    "Sākṣāt Parabrahma": "Vrhovna Apsolutna Istina",
+    "Celestials / Devas": "Devas / Nebeska bića",
+    "Demons / Asura": "Asura / Daitya",
+    "Divine opulence / Aiśvarya": "Božansko obilje",
+    "Incarnation / Avatāra": "Avatāra / Manifestacija",
+    "Plenary portion / Aṁśa": "Božanski deo",
+    "Transcendental": "Transcendentalan",
+    "Superimposed / Adhyāropa": "Superimpozicija",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Śloka",
+    "Colophon closing formula": "Tako se završava [N]. poglavlje [N]. pevanja slavne Śrīmad Bhāgavata Mahāpurāṇe."
+  },
+  "global_hard_bans": [
+    "prorok",
+    "apostol",
+    "pastor",
+    "biskup",
+    "imam",
+    "crkva",
+    "džamija",
+    "sinagoga",
+    "Biblija",
+    "Kuran",
+    "jevanđelje",
+    "krštenje",
+    "Alah",
+    "Lord",
+    "kapetan",
+    "nedvojbena",
+    "nedvojbenu"
+  ]
+}

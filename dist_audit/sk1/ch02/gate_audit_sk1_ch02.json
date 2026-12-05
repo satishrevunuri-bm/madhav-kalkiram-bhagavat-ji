@@ -132,53 +132,8 @@
     "findings": []
   },
   "fr": {
-    "is_clean": false,
-    "findings": [
-      {
-        "gate": "Gate 2 (Untranslated English)",
-        "severity": "MEDIUM",
-        "count": 5,
-        "details": "Flagged in 5 fields: [('v3_translation', ['compassion']), ('v19_translation', ['ignorance']), ('v23_translation', ['ignorance', 'dissolution'])]",
-        "items": [
-          {
-            "key": "v3_translation",
-            "words": [
-              "compassion"
-            ],
-            "snippet": "Par une compassion illimitée pour les âmes conditionnées luttant pour traverser l'obscurité aveuglante de l'existence matérielle, il prononç"
-          },
-          {
-            "key": "v19_translation",
-            "words": [
-              "ignorance"
-            ],
-            "snippet": "Dès qu'une dévotion irrévocable est établie dans le cœur, les influences inférieures de la passion et de l'ignorance – se manifestant comme "
-          },
-          {
-            "key": "v23_translation",
-            "words": [
-              "ignorance",
-              "dissolution"
-            ],
-            "snippet": "Le seul Parama Puruṣa transcendantal, bien que détaché de la nature matérielle, assume indirectement les trois qualités de la bonté, de la p"
-          },
-          {
-            "key": "v24_translation",
-            "words": [
-              "ignorance"
-            ],
-            "snippet": "Le bois de chauffage est une transformation de la terre, pourtant la fumée est supérieure au bois brut, et le feu ardent est encore supérieu"
-          },
-          {
-            "key": "v27_translation",
-            "words": [
-              "ignorance"
-            ],
-            "snippet": "Ceux qui sont dominés par les modes de la passion et de l'ignorance, étant poussés par des désirs d'opulence matérielle, de pouvoir temporel"
-          }
-        ]
-      }
-    ]
+    "is_clean": true,
+    "findings": []
   },
   "fy": {
     "is_clean": true,
@@ -309,31 +264,8 @@
     "findings": []
   },
   "la": {
-    "is_clean": false,
-    "findings": [
-      {
-        "gate": "Gate 2 (Untranslated English)",
-        "severity": "MEDIUM",
-        "count": 2,
-        "details": "Flagged in 2 fields: [('chapter_intro', ['labor']), ('v8_translation', ['labor'])]",
-        "items": [
-          {
-            "key": "chapter_intro",
-            "words": [
-              "labor"
-            ],
-            "snippet": "Śrīla Sūta Gosvāmī, magnopere delectatus et gratificatus profundis et faustis quaestionibus sapientium Naimiṣāraṇyae, primum humilem reveren"
-          },
-          {
-            "key": "v8_translation",
-            "words": [
-              "labor"
-            ],
-            "snippet": "Officia vitae praescripta, quamvis impeccabiliter et diligenter secundum statum suum peracta, nihil aliud sunt quam labor inutilis, si non e"
-          }
-        ]
-      }
-    ]
+    "is_clean": true,
+    "findings": []
   },
   "lb": {
     "is_clean": true,

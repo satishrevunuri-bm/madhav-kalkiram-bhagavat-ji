@@ -1,0 +1,44 @@
+{
+  "lang_code": "ka",
+  "language": "Georgian",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use elevated literary forms ('ჰყავდა', 'ბრძანა'); avoid modern colloquialisms ('ყავდა', 'თქვა'). Preserve the sacred Pravacana-śailī register suitable for a Mahāpurāṇa.",
+    "Always use highest honorifics for deities and sages, employing 'თქვენ' for singular address and corresponding plural verb forms to show utmost reverence.",
+    "Render Sanskrit names like 'კრიშნა' (Kṛṣṇa) in Georgian script, adding '(IAST)' on first use. Always apply correct Georgian case endings (e.g., 'კრიშნამ', 'ვიშნუს').",
+    "Strictly preserve the original narrative tense (past vs. habitual present), grammatical person, and active/passive voice polarity from the source text.",
+    "Avoid unnecessary modern loanwords, especially Russianisms, where a pure Georgian or established classical equivalent exists, ensuring linguistic purity and reverence."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "უფალი",
+    "Bhagavān": "ბჰაგავანი",
+    "Puruṣa": "პურუშა / კოსმიური პიროვნება",
+    "Sākṣāt Parabrahma": "უზენაესი აბსოლუტური ჭეშმარიტება",
+    "Celestials / Devas": "დევები / ზეციური არსებები",
+    "Demons / Asura": "ასურები / დემონური არსებები",
+    "Divine opulence / Aiśvarya": "ღვთაებრივი დიდება",
+    "Incarnation / Avatāra": "ავატარა / გარდამოსვლა",
+    "Plenary portion / Aṁśa": "ღვთაებრივი ნაწილი",
+    "Transcendental": "ტრანსცენდენტული",
+    "Superimposed / Adhyāropa": "ზედდება",
+    "Canto / Skandha": "სკანდჰა",
+    "Shloka": "შლოკა",
+    "Colophon closing formula": "ამით სრულდება დიდებული შრიმად ბჰაგავატა მაჰაპურანას [N] კანტოს [N] თავი."
+  },
+  "global_hard_bans": [
+    "წინასწარმეტყველი",
+    "მოციქული",
+    "პასტორი",
+    "იმამი",
+    "ეკლესია",
+    "მეჩეთი",
+    "სინაგოგა",
+    "ბიბლია",
+    "ყურანი",
+    "სახარება",
+    "ნათლობა",
+    "ალაჰი",
+    "ლორდი",
+    "კაპიტანი"
+  ]
+}

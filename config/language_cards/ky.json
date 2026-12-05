@@ -1,0 +1,46 @@
+{
+  "lang_code": "ky",
+  "language": "Kyrgyz",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use an elevated literary Kyrgyz register for sacred texts; strictly avoid casual spoken phrasing and colloquialisms.",
+    "Always use the highest honorific pronoun 'Сиз' and corresponding verb forms when addressing venerable sages and the Supreme Lord.",
+    "Attach authentic Kyrgyz case suffixes to Sanskrit proper names ('Кришнанын', 'Вьясадевага'); never leave them uninflected.",
+    "Strictly preserve the original grammatical person, narrative tense (past vs. habitual present), and active/passive voice from the English source.",
+    "Render Sanskrit names in Cyrillic with Roman '(IAST)' on first mention only ('Шукадева (Śukadeva)'), then Cyrillic alone.",
+    "Use classical narrative past verbs ('айтты', 'келди') rather than conversational progressive forms ('айтып жатат')."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Теңир / Эге",
+    "Bhagavān": "Бхагаван",
+    "Puruṣa": "Пуруша",
+    "Sākṣāt Parabrahma": "Түздөн-түз Жогорку Чындык",
+    "Celestials / Devas": "Девалар / Кудайлык жандыктар",
+    "Demons / Asura": "Асуралар / Дайтьялар",
+    "Divine opulence / Aiśvarya": "Кудайлык улуулук",
+    "Incarnation / Avatāra": "Аватар / Келүү",
+    "Plenary portion / Aṁśa": "Кудайлык бөлүк",
+    "Transcendental": "Материалдык эмес",
+    "Superimposed / Adhyāropa": "Үстүнө таңууланган",
+    "Canto / Skandha": "Скандха",
+    "Shloka": "Шлока",
+    "Colophon closing formula": "Ушуну менен даңктуу Шримад-Бхагаватамдын [N]-кантосунун [N]-бөлүмү аяктайт."
+  },
+  "global_hard_bans": [
+    "пайгамбар",
+    "апостол",
+    "епископ",
+    "имам",
+    "чиркөө",
+    "мечит",
+    "синагога",
+    "Библия",
+    "Куран",
+    "Инжил",
+    "аят",
+    "Аллах",
+    "Лорд",
+    "капитан",
+    "мастерлер"
+  ]
+}

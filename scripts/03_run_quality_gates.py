@@ -47,9 +47,21 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).parent.resolve()
 PROJECT_ROOT = SCRIPT_DIR.parent
+CARDS_DIR = PROJECT_ROOT / "config" / "language_cards"
 JSONS_ROOT = PROJECT_ROOT / "src" / "jsons"
 DIST_AUDIT_DIR = PROJECT_ROOT / "dist_audit"
 DIST_AUDIT_DIR.mkdir(parents=True, exist_ok=True)
+
+UNSPACED_SCRIPTS_LANGS = {"zh", "ja", "th", "lo", "my", "bo"}
+COMPACT_RATIO_FLOORS = {
+    "zh": 0.22,
+    "ja": 0.25,
+    "ko": 0.35,
+    "th": 0.38,
+    "lo": 0.38,
+    "my": 0.38,
+    "bo": 0.38,
+}
 
 # 1. 38 Indian & Subcontinental Languages (Strict Native Script Purity)
 INDIAN_SUBCONTINENTAL_CODES = {
@@ -362,7 +374,7 @@ def process_file_auto_fixes(data: dict, lang_code: str) -> dict:
     data["transliterate"] = tl
     return fix_stats
 
-def audit_file_quality_gates(data: dict, lang_code: str) -> tuple[list, list]:
+def audit_file_quality_gates(data: dict, lang_code: str, en_tr: dict | None = None) -> tuple[list, list]:
     """
     Audits the data dict across all 8 Quality Gates.
     Returns (findings, untranslated_english_items).
@@ -436,7 +448,8 @@ def audit_file_quality_gates(data: dict, lang_code: str) -> tuple[list, list]:
                 clean_text = re.sub(r'\([^)]*\)', '', text)
                 clean_text = re.sub(r'<[^>]+>', '', clean_text)
                 tokens = [w.lower() for w in re.findall(r'\b[A-Za-z]{3,}\b', clean_text)]
-                leaked = [w for w in tokens if w in SUSPICIOUS_ENGLISH_WORDS]
+                fr_cognates = {"compassion", "ignorance", "dissolution"} if lang_code == "fr" else set()
+                leaked = [w for w in tokens if w in SUSPICIOUS_ENGLISH_WORDS and w not in fr_cognates]
                 if leaked:
                     untranslated_english_items.append({
                         "key": k,
@@ -525,8 +538,14 @@ def audit_file_quality_gates(data: dict, lang_code: str) -> tuple[list, list]:
     # --- Gate 6: Non-Latin First-Mention IAST Presence Audit (Option B) ---
     if is_non_indian_non_latin:
         combined_text = " ".join([v for k, v in tr.items() if isinstance(v, str) and (k.endswith("_translation") or k == "chapter_intro")])
+        if en_tr:
+            en_combined = " ".join([v for k, v in en_tr.items() if isinstance(v, str) and (k.endswith("_translation") or k == "chapter_intro")])
+            norm_en = remove_diacritics(en_combined).lower()
+            candidate_anchors = ["Kṛṣṇa", "Vāsudeva", "Bhagavān", "Viṣṇu", "Adhokṣaja", "Vyāsa", "Sūta", "Śukadeva", "Hari", "Nārāyaṇa"]
+            key_divine_anchors = [a for a in candidate_anchors if remove_diacritics(a).lower() in norm_en]
+        else:
+            key_divine_anchors = ["Kṛṣṇa", "Vyāsa", "Sūta"]
         missing_anchors = []
-        key_divine_anchors = ["Kṛṣṇa", "Adhokṣaja", "Vyāsa", "Sūta"]
         norm_combined = remove_diacritics(combined_text).lower()
         for anchor in key_divine_anchors:
             if remove_diacritics(anchor).lower() not in norm_combined:
@@ -580,14 +599,95 @@ def audit_file_quality_gates(data: dict, lang_code: str) -> tuple[list, list]:
                     "count": 1,
                     "details": f"Expected {sorted(expected_scripts)} >=85%, got {dominance_pct:.1f}% (Actual: {top_scripts})"
                 })
+            stray_non_latin = {
+                s: cnt for s, cnt in script_counts.items()
+                if s not in expected_scripts and s not in {"LATIN", "OTHER"}
+            }
+            if stray_non_latin:
+                findings.append({
+                    "gate": "Gate 8 (Stray Foreign Script Leak)",
+                    "severity": "CRITICAL",
+                    "count": sum(stray_non_latin.values()),
+                    "details": f"Unexpected non-Latin script characters alongside {sorted(expected_scripts)}: {stray_non_latin}"
+                })
+
+    # --- Gate 9: Global Hard Bans from Permanent Language Card ---
+    card_path = CARDS_DIR / f"{lang_code}.json"
+    if lang_code != "en" and card_path.exists():
+        try:
+            hard_bans = json.loads(card_path.read_text(encoding="utf-8")).get("global_hard_bans", [])
+        except Exception:
+            hard_bans = []
+        ban_hits = []
+        ban_audit_keys = [
+            k for k in tr.keys()
+            if isinstance(tr.get(k), str) and (
+                k.endswith("_translation")
+                or k in ["chapter_badge", "chapter_title", "chapter_overview_label",
+                         "chapter_intro", "colophon_translation", "shloka_prefix", "verses_label"]
+            )
+        ]
+        is_unspaced = lang_code in UNSPACED_SCRIPTS_LANGS
+        for k in ban_audit_keys:
+            txt = tr[k]
+            txt_low = txt.lower()
+            for term in hard_bans:
+                t = term.strip()
+                if not t:
+                    continue
+                tl_term = t.lower()
+                matched = False
+                if is_unspaced:
+                    matched = tl_term in txt_low
+                else:
+                    matched = any(
+                        (m.start() == 0 or not (txt_low[m.start() - 1].isalnum() or unicodedata.category(txt_low[m.start() - 1]).startswith("M")))
+                        and (m.end() == len(txt_low) or not (txt_low[m.end()].isalnum() or unicodedata.category(txt_low[m.end()]).startswith("M")))
+                        for m in re.finditer(re.escape(tl_term), txt_low)
+                    )
+                if matched:
+                    ban_hits.append((k, t))
+        if ban_hits:
+            findings.append({
+                "gate": "Gate 9 (Global Hard Bans)",
+                "severity": "HIGH",
+                "count": len(ban_hits),
+                "details": f"Forbidden term(s) detected ({len(ban_hits)}): {ban_hits[:5]}",
+                "items": [{"key": k, "term": t} for k, t in ban_hits]
+            })
+
+    # --- Gate 10: Zero-Omission Verse Length-Ratio Check ---
+    if lang_code != "en" and en_tr:
+        min_ratio = COMPACT_RATIO_FLOORS.get(lang_code, 0.55)
+        short_verses = []
+        for k, en_val in en_tr.items():
+            if not (k.endswith("_translation") and k.startswith("v") and isinstance(en_val, str)):
+                continue
+            en_len = len(en_val.strip())
+            if en_len < 80:
+                continue
+            tgt_val = tr.get(k, "")
+            tgt_len = len(tgt_val.strip()) if isinstance(tgt_val, str) else 0
+            ratio = tgt_len / en_len if en_len > 0 else 1.0
+            if ratio < min_ratio:
+                short_verses.append((k, tgt_len, en_len, round(ratio, 2)))
+        if short_verses:
+            findings.append({
+                "gate": "Gate 10 (Zero-Omission Length Ratio)",
+                "severity": "HIGH",
+                "count": len(short_verses),
+                "details": f"Possible omission/compression (<{min_ratio:.2f}x EN) in {len(short_verses)} verses: {short_verses[:4]}",
+                "items": [{"key": k, "tgt_len": tl_, "en_len": el_, "ratio": r_} for k, tl_, el_, r_ in short_verses]
+            })
 
     return findings, untranslated_english_items
 
 def main():
-    parser = argparse.ArgumentParser(description="Unified Quality Gates Engine (Gates 1-8): Auto-repairs and audits all 130 chapter JSONs.")
+    parser = argparse.ArgumentParser(description="Unified Quality Gates Engine (Gates 1-10): Auto-repairs and audits chapter JSONs.")
     parser.add_argument("--skandha", type=int, default=1, help="Skandha number (default: 1)")
-    parser.add_argument("--chapter", type=int, default=2, help="Chapter number (default: 2)")
+    parser.add_argument("--chapter", type=int, default=1, help="Chapter number (default: 1)")
     parser.add_argument("--lang", type=str, default="", help="Single language code")
+    parser.add_argument("--langs", type=str, default="", help="Comma-separated language codes")
     parser.add_argument("--all-langs", action="store_true", help="Process all language JSONs in chapter")
     parser.add_argument("--check-only", action="store_true", help="Perform read-only audit without writing auto-fixes")
     args = parser.parse_args()
@@ -600,16 +700,22 @@ def main():
         print(f"[ERROR] English reference file not found at: {en_file}")
         sys.exit(1)
 
-    if args.lang:
+    with open(en_file, "r", encoding="utf-8") as f:
+        en_tr = json.load(f).get("translate", {})
+
+    if args.langs:
+        codes = [x.strip() for x in args.langs.split(",") if x.strip()]
+        files = [chapter_dir / f"{c}_base.json" for c in codes]
+    elif args.lang:
         files = [chapter_dir / f"{args.lang}_base.json"]
     elif args.all_langs:
         files = sorted(list(chapter_dir.glob("*_base.json")))
     else:
-        print("Please specify --lang <code> or --all-langs")
+        print("Please specify --lang <code>, --langs <c1,c2>, or --all-langs")
         sys.exit(1)
 
     mode_label = "[CHECK-ONLY AUDIT]" if args.check_only else "[AUTO-REPAIR & AUDIT]"
-    print(f"{mode_label} Running Quality Gates Engine (Gates 1-8) across {len(files)} files (Skandha {args.skandha}, Chapter {args.chapter})...\n")
+    print(f"{mode_label} Running Quality Gates Engine (Gates 1-10) across {len(files)} files (Skandha {args.skandha}, Chapter {args.chapter})...\n")
 
     total_clean = 0
     total_flagged = 0
@@ -640,7 +746,7 @@ def main():
                     f.write("\n")
 
         # 2. Quality Gates Audit (Gates 1-8)
-        findings, untranslated_items = audit_file_quality_gates(data, lang_code)
+        findings, untranslated_items = audit_file_quality_gates(data, lang_code, en_tr=en_tr)
 
         full_audit_scorecard[lang_code] = {
             "is_clean": len(findings) == 0,
@@ -655,7 +761,7 @@ def main():
             fix_summary = ""
             if not args.check_only and any(fix_stats.values()):
                 fix_summary = f" (Auto-repaired: {fix_stats['numerals']} nums, {fix_stats['duplicates']} dupes, {fix_stats['indian_latin']} latin)"
-            print(f"  [PASS] {fpath.name:18} - 100% Clean across all 8 Quality Gates{fix_summary}")
+            print(f"  [PASS] {fpath.name:18} - 100% Clean across all 10 Quality Gates{fix_summary}")
         else:
             total_flagged += 1
             print(f"  [FLAG] {fpath.name:18} - {len(findings)} gate issues remaining:")
@@ -676,7 +782,7 @@ def main():
         json.dump(untranslated_english_catalog, f, ensure_ascii=False, indent=2)
 
     print("\n" + "=" * 70)
-    print(f"QUALITY GATES SUMMARY (Gates 1-8): Skandha {args.skandha}, Chapter {args.chapter}")
+    print(f"QUALITY GATES SUMMARY (Gates 1-10): Skandha {args.skandha}, Chapter {args.chapter}")
     print("=" * 70)
     print(f"Total files audited:     {len(files)}")
     print(f"Clean files (100% PASS): {total_clean}")

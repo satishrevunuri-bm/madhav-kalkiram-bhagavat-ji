@@ -1,0 +1,45 @@
+{
+  "lang_code": "ks-deva",
+  "language": "Kashmiri with Devanagari Script",
+  "script_group": "indian_pure_native",
+  "register_and_grammar_rules": [
+    "Use classical literary forms ('करान आसव'); avoid modern colloquialisms ('करान छो'). Maintain a reverent, elevated tone throughout the translation.",
+    "Always use highest honorific pronouns ('तोहि') and corresponding verb forms ('छुव') for venerable sages, deities, and the Supreme Lord.",
+    "Apply authentic Kashmiri case endings to Sanskrit names. For example, use dative 'कृष्णस' or 'रामस', not the bare nominative 'कृष्ण' or 'राम'.",
+    "Preserve the original narrative tense, grammatical person, and active/passive voice. Do not change past tense to present or active voice to passive.",
+    "Translate into authentic Kashmiri (कॉशुर), not a heavily Sanskritized or Hindi-ized variant. Use natural Kashmiri syntax and idioms where reverent and appropriate.",
+    "Never insert hyphens inside native-script Sanskrit compounds (write compounds cleanly without '-' hyphens)."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "भगवान / परमेश्वर / प्रभु",
+    "Bhagavān": "भगवान",
+    "Puruṣa": "पुरुष",
+    "Sākṣāt Parabrahma": "साक्षात परब्रह्म",
+    "Celestials / Devas": "देव / देवता",
+    "Demons / Asura": "असुर / दैत्य",
+    "Divine opulence / Aiśvarya": "ऐश्वर्य",
+    "Incarnation / Avatāra": "अवतार",
+    "Plenary portion / Aṁśa": "अंश",
+    "Transcendental": "अप्राकृत",
+    "Superimposed / Adhyāropa": "अध्यारोप",
+    "Canto / Skandha": "स्कन्ध",
+    "Shloka": "श्लोक",
+    "Colophon closing formula": "अथ श्रीमद्भागवत महापुराणुक [N] स्कन्दुक [N] अध्याय समाप्त।"
+  },
+  "global_hard_bans": [
+    "प्यग़म्बर",
+    "पादरी",
+    "बिशप",
+    "इमाम",
+    "चर्च",
+    "मस्जिद",
+    "बाइबिल",
+    "क़ुरान",
+    "अल्लाह",
+    "लार्ड",
+    "कैप्टन",
+    "मास्टर",
+    "पालिशड",
+    "अछूत"
+  ]
+}

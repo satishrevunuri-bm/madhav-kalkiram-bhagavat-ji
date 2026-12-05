@@ -1,0 +1,46 @@
+{
+  "lang_code": "ht",
+  "language": "Haitian Creole",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use a formal, literary register ('rejis soutni'); avoid casual slang, contractions ('m' instead of 'mwen'), and overly simplistic spoken sentence structures.",
+    "Always use respectful titles like 'Mèt' or 'Saj' for venerable figures. Use the formal pronoun 'ou' consistently, avoiding overly familiar tones.",
+    "Preserve exact IAST diacritics on all Sanskrit names ('Kṛṣṇa', 'Vyāsadeva'). Do not alter them, as Haitian Creole does not use grammatical case endings.",
+    "Strictly maintain the original narrative tense using markers like 'te' (past) or 'ap' (progressive). Preserve the exact person and active/passive voice of the source.",
+    "Maintain the linguistic integrity of Haitian Creole; do not anglicize syntax or vocabulary, or overuse French cognates where a pure Creole term exists.",
+    "Properly apply post-posed articles ('-la', '-a', '-nan') to nouns as grammatically required, including after Sanskrit names (e.g., 'Kṛṣṇa a', 'Veda yo')."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Gran Mèt / Senyè",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Puruṣa",
+    "Sākṣāt Parabrahma": "Verite Absoli Siprèm nan",
+    "Celestials / Devas": "Èt selès / Deva",
+    "Demons / Asura": "Èt demoniak / Asura",
+    "Divine opulence / Aiśvarya": "Majeste divin",
+    "Incarnation / Avatāra": "Enkanasyon / Avatāra",
+    "Plenary portion / Aṁśa": "Pòsyon divin",
+    "Transcendental": "Transandantal",
+    "Superimposed / Adhyāropa": "Sipèpoze",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Vèsè / Śloka",
+    "Colophon closing formula": "Se konsa [N]yèm Chapit [N]yèm Chant Śrīmad Bhāgavata Mahāpurāṇa gloriye a fini."
+  },
+  "global_hard_bans": [
+    "pwofèt",
+    "apot",
+    "pastè",
+    "evèk",
+    "imam",
+    "legliz",
+    "moske",
+    "sinagòg",
+    "Bib",
+    "Koran",
+    "levanjil",
+    "batèm",
+    "Allah",
+    "Lòd",
+    "kapitèn"
+  ]
+}

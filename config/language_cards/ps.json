@@ -1,0 +1,42 @@
+{
+  "lang_code": "ps",
+  "language": "Pashto",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use classical literary forms ('کړل'), not modern colloquialisms ('وکړل'). Maintain a formal, sacred tone throughout the text.",
+    "Always use highest honorifics like 'تاسو' and plural verbs for sages, the Lord, and all revered persons.",
+    "Apply authentic Pashto postpositions to Sanskrit names, like 'د کرشنا' for 'of Kṛṣṇa', preserving native grammar.",
+    "Preserve the original narrative tense (past vs. present), grammatical person, and active or passive voice from the source.",
+    "Write Sanskrit names like 'ویاسدیو' (Vyāsadeva) in Pashto script, adding Roman '(IAST)' only on their first appearance."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "ستر رب / پروردګار",
+    "Bhagavān": "بګوان",
+    "Puruṣa": "پوروش",
+    "Sākṣāt Parabrahma": "پخپله مطلق حقیقت",
+    "Celestials / Devas": "دیوګان",
+    "Demons / Asura": "اسوران",
+    "Divine opulence / Aiśvarya": "رباني عظمت",
+    "Incarnation / Avatāra": "اوتار",
+    "Plenary portion / Aṁśa": "الهي برخه",
+    "Transcendental": "ماوراء",
+    "Superimposed / Adhyāropa": "وهمي تپنه",
+    "Canto / Skandha": "سکند",
+    "Shloka": "شلوک",
+    "Colophon closing formula": "دلته د ستر شریمد بهاګوت مهاپوران د [N] سکند [N] څپرکی پای ته ورسېد."
+  },
+  "global_hard_bans": [
+    "پيغمبر",
+    "امام",
+    "کليسا",
+    "جومات",
+    "بايبل",
+    "قرآن",
+    "الله",
+    "لارډ",
+    "پالش",
+    "کپتان",
+    "ماسټران",
+    "چانت"
+  ]
+}

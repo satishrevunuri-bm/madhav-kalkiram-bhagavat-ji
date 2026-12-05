@@ -1,0 +1,45 @@
+{
+  "lang_code": "brx",
+  "language": "Bodo",
+  "script_group": "indian_pure_native",
+  "register_and_grammar_rules": [
+    "Use classical literary verb forms ('-बाय', '-दोंमोन'); avoid colloquial spoken forms ('-दों', '-नाय') to maintain a sacred register.",
+    "Always use highest honorifics ('बिथां', '-मोन') for the Supreme Lord and sages; avoid familiar pronouns ('बि', 'नंग').",
+    "Preserve Bodo case endings on Sanskrit names ('कृष्णनि', 'व्यासदेवखौ'); do not use them as uninflected base forms.",
+    "Maintain the original narrative tense and active/passive voice polarity from the source text without alteration.",
+    "Use formal, elevated vocabulary ('ईश्वर', 'प्रभु') instead of common, everyday words ('आय', 'मालिक') for sacred contexts.",
+    "Never insert hyphens inside native-script Sanskrit compounds (write compounds cleanly without '-' hyphens).",
+    "Do not confuse 'हाग्रा' (forest) with 'हाजो' (hill), 'रोदाजों बोख्लायो' (uproots) with 'जिरि' (calm), 'दुगैनाय' (bathing) with 'नुजानाय' (appearing), 'लैथोमा' (ocean) with 'दैसा' (river), or 'पवित्र मुंखौ लानाय' (chanting) with 'लिरनाय' (writing)."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "भगवान / परमेश्वर / प्रभु",
+    "Bhagavān": "भगवान",
+    "Puruṣa": "पुरुष",
+    "Sākṣāt Parabrahma": "साक्षात परब्रह्म",
+    "Celestials / Devas": "देवता",
+    "Demons / Asura": "असुर / दैत्य",
+    "Divine opulence / Aiśvarya": "ऐश्वर्य",
+    "Incarnation / Avatāra": "अवतार",
+    "Plenary portion / Aṁśa": "अंश",
+    "Transcendental": "अलौकिक",
+    "Superimposed / Adhyāropa": "अध्यारोप",
+    "Canto / Skandha": "स्कन्ध",
+    "Shloka": "श्लोक",
+    "Colophon closing formula": "श्रीमद्भागवत महापुराणनि [N] थि स्कन्धनि [N] थि अध्यायआ बेयावनो जोबथाय जायो।"
+  },
+  "global_hard_bans": [
+    "नबी",
+    "पैगम्बर",
+    "पास्टर",
+    "गिर्जा",
+    "मस्जिद",
+    "बाइबेल",
+    "कुरान",
+    "अल्लाह",
+    "लर्ड",
+    "पलिस",
+    "केप्टेन",
+    "मास्टार",
+    "सेन्ट"
+  ]
+}

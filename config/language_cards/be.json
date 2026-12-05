@@ -1,0 +1,45 @@
+{
+  "lang_code": "be",
+  "language": "Belarusian",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use a high literary style ('высокі стыль'); avoid colloquialisms like 'зрабілі' in favor of classical forms such as 'учынілі' for sacred contexts.",
+    "Always use the formal plural pronoun 'Вы' and corresponding verb forms when addressing or referring to venerable figures like 'Вьясадэва (Vyāsadeva)' or the Supreme Lord.",
+    "Apply correct Belarusian case endings to Sanskrit names, e.g., genitive 'Крышны', dative 'Крышне', instrumental 'Крышнам', preserving the language's inflectional integrity.",
+    "Preserve the original narrative tense (past vs. habitual present), grammatical person, and active/passive voice from the English source text without alteration.",
+    "Render Sanskrit names in Cyrillic, providing the Roman (IAST) spelling in parentheses only on their first appearance, e.g., 'Шукадэва (Śukadeva)'."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Гасподзь",
+    "Bhagavān": "Бхагаван",
+    "Puruṣa": "Першародная Асоба / Пуруша",
+    "Sākṣāt Parabrahma": "Найвышэйшая Абсалютная Ісціна",
+    "Celestials / Devas": "Нябесныя істоты / Дэвы",
+    "Demons / Asura": "Дэманічныя істоты / Асуры",
+    "Divine opulence / Aiśvarya": "Боская веліч",
+    "Incarnation / Avatāra": "Увасабленне / Аватара",
+    "Plenary portion / Aṁśa": "Боская частка",
+    "Transcendental": "Трансцэндэнтны",
+    "Superimposed / Adhyāropa": "Напластаванне",
+    "Canto / Skandha": "Скандха",
+    "Shloka": "Шлока",
+    "Colophon closing formula": "Так завяршаецца [N]-ы раздзел [N]-й песні велічнага «Шрымад-Бхагаватам»."
+  },
+  "global_hard_bans": [
+    "прарок",
+    "апостал",
+    "пастар",
+    "біскуп",
+    "імам",
+    "царква",
+    "мячэць",
+    "сінагога",
+    "Біблія",
+    "Каран",
+    "Евангелле",
+    "аят",
+    "хрышчэнне",
+    "Алах",
+    "Лорд"
+  ]
+}

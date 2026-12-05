@@ -1,0 +1,44 @@
+{
+  "lang_code": "sa",
+  "language": "Sanskrit",
+  "script_group": "indian_pure_native",
+  "register_and_grammar_rules": [
+    "Use classical verb forms like 'ऊचुः' and 'बभूव'; avoid simplified or modern constructs not found in the original epic literature.",
+    "Employ highest honorifics for venerable persons. Use 'भवान्' for sages and the Lord, not the familiar 'त्वम्' unless contextually required.",
+    "Strictly preserve authentic Sanskrit case endings on all nouns and names, such as 'कृष्णस्य' or 'व्यासेन', never using the uninflected stem form.",
+    "Maintain precise voice (कर्तरि/कर्मणि) and tense (लट्/लङ्/लिट्) from the source, ensuring 'तेन कृतम्' is distinct from 'सः अकरोत्'.",
+    "Apply standard Sandhi rules for euphonic flow, like 'इति उवाच' becoming 'इत्युवाच', to maintain the text's classical poetic and prosodic integrity.",
+    "Never insert hyphens inside native-script Sanskrit compounds (write compounds cleanly without '-' hyphens)."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "भगवान् / परमेश्वरः / प्रभुः",
+    "Bhagavān": "भगवान्",
+    "Puruṣa": "पुरुषः",
+    "Sākṣāt Parabrahma": "साक्षात् परब्रह्म",
+    "Celestials / Devas": "देवाः",
+    "Demons / Asura": "असुराः / दैत्याः",
+    "Divine opulence / Aiśvarya": "ऐश्वर्यम् / भगः",
+    "Incarnation / Avatāra": "अवतारः",
+    "Plenary portion / Aṁśa": "अंशः",
+    "Transcendental": "अप्राकृतम्",
+    "Superimposed / Adhyāropa": "अध्यारोपः",
+    "Canto / Skandha": "स्कन्धः",
+    "Shloka": "श्लोकः",
+    "Colophon closing formula": "इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां [N] स्कन्धे [N] नामाध्यायः ॥"
+  },
+  "global_hard_bans": [
+    "पैगम्बर",
+    "चर्च",
+    "मस्जिद",
+    "बाइबिल",
+    "कुरान",
+    "इंजील",
+    "अल्लाह",
+    "बपतिस्मा",
+    "लॉर्ड",
+    "कैप्टन",
+    "पादरी",
+    "इमाम",
+    "सिनेगॉग"
+  ]
+}

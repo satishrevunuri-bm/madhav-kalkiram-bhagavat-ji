@@ -1,0 +1,45 @@
+{
+  "lang_code": "it",
+  "language": "Italian",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use an elevated literary register such as the passato remoto ('dissero', 'fu'); avoid conversational passato prossimo ('hanno detto', 'è stato') in narrative.",
+    "Always use highest honorific pronouns and verbs ('Lei', third-person respectful forms) when addressing venerable sages and the Supreme Lord.",
+    "Apply proper Italian prepositions to Sanskrit proper names to show case ('di Kṛṣṇa', 'a Vyāsadeva'), never leaving them isolated.",
+    "Strictly preserve the original narrative tense (past vs. habitual present), grammatical person, and active/passive voice from the source text.",
+    "Maintain full fidelity to Sanskrit terms with IAST diacritics ('Bhagavān', 'Dharma'), integrating them naturally into Italian syntax.",
+    "Avoid neologisms, anglicisms, and journalistic prose; prefer classical, sacred, poetic vocabulary of the Italian literary tradition."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Signore Supremo / Signore",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Essere Supremo Primordiale / Puruṣa",
+    "Sākṣāt Parabrahma": "La Suprema Verità Assoluta",
+    "Celestials / Devas": "Esseri celesti / Deva",
+    "Demons / Asura": "Esseri demoniaci / Asura / Daitya",
+    "Divine opulence / Aiśvarya": "Opulenza divina",
+    "Incarnation / Avatāra": "Incarnazione / Avatāra",
+    "Plenary portion / Aṁśa": "Porzione plenaria",
+    "Transcendental": "Trascendentale",
+    "Superimposed / Adhyāropa": "Sovrapposizione",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Śloka",
+    "Colophon closing formula": "Così termina il capitolo [N] del Canto [N] del glorioso Śrīmad Bhāgavata Mahāpurāṇa."
+  },
+  "global_hard_bans": [
+    "profeta",
+    "apostolo",
+    "pastore",
+    "vescovo",
+    "imam",
+    "chiesa",
+    "moschea",
+    "sinagoga",
+    "Bibbia",
+    "Corano",
+    "vangelo",
+    "battesimo",
+    "Allah",
+    "Lord"
+  ]
+}

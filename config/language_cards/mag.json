@@ -1,0 +1,43 @@
+{
+  "lang_code": "mag",
+  "language": "Magahi",
+  "script_group": "indian_pure_native",
+  "register_and_grammar_rules": [
+    "Use classical verb forms ('कहलथिन', 'गेलनि'); avoid colloquialisms ('कहले', 'गेले').",
+    "Always use highest honorifics like 'रउआ' and 'अपने' with verbs like 'हथिन' for venerable persons.",
+    "Apply Magahi case endings to Sanskrit names, like 'कृष्ण के' or 'व्यासदेव सँ', not bare 'कृष्ण'.",
+    "Preserve the original narrative tense, such as past ('देखलनि') versus habitual present ('देखै हथिन').",
+    "Exactly maintain the grammatical person and active or passive voice from the source text.",
+    "Never insert hyphens inside native-script Sanskrit compounds (write compounds cleanly without '-' hyphens)."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "भगवान / परमेश्वर / प्रभु",
+    "Bhagavān": "भगवान",
+    "Puruṣa": "पुरुष",
+    "Sākṣāt Parabrahma": "साक्षात परब्रह्म",
+    "Celestials / Devas": "देवता / देवगण",
+    "Demons / Asura": "असुर / दैत्य",
+    "Divine opulence / Aiśvarya": "ऐश्वर्य",
+    "Incarnation / Avatāra": "अवतार",
+    "Plenary portion / Aṁśa": "अंश",
+    "Transcendental": "अप्राकृत",
+    "Superimposed / Adhyāropa": "अध्यारोप",
+    "Canto / Skandha": "स्कन्ध",
+    "Shloka": "श्लोक",
+    "Colophon closing formula": "एहि तरह सँ श्रीमद्भागवत महापुराण के [N] स्कन्ध के [N] अध्याय समाप्त भेलइ।"
+  },
+  "global_hard_bans": [
+    "अल्लाह",
+    "इमाम",
+    "चर्च",
+    "बाइबिल",
+    "कुरान",
+    "मस्जिद",
+    "पैगंबर",
+    "लॉर्ड",
+    "कैप्टन",
+    "मास्टर",
+    "पॉलिश",
+    "चैंट"
+  ]
+}

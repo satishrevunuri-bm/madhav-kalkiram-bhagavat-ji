@@ -1,0 +1,47 @@
+{
+  "lang_code": "bg",
+  "language": "Bulgarian",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use an elevated, classical register ('рече', '-аха'); avoid modern colloquialisms ('каза', '-ха'). This maintains the sacred tone suitable for a Mahāpurāṇa.",
+    "Render Sanskrit names in Cyrillic, with Roman (IAST) in parentheses on first mention only, e.g., 'Шукадева (Śukadeva)', then just 'Шукадева'.",
+    "Always use the highest honorific pronoun 'Вие' and corresponding verb forms when addressing or referring to venerable sages, deities, and the Supreme Lord.",
+    "Correctly apply Bulgarian prepositions ('на', 'с', 'в') to Sanskrit names like 'на Кришна' or 'с Вйасадева', preserving their grammatical function in sentences.",
+    "Exactly preserve the narrative tense (past vs. habitual present), grammatical person, and active/passive voice from the source text without any alteration."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Върховен Господ / Господ",
+    "Bhagavān": "Бхагаван",
+    "Puruṣa": "Първичен Върховен Аз / Космическа личност",
+    "Sākṣāt Parabrahma": "Върховната Абсолютна Истина",
+    "Celestials / Devas": "Небесни същества / Деви",
+    "Demons / Asura": "Демонични същества / Асури",
+    "Divine opulence / Aiśvarya": "Божествено величие",
+    "Incarnation / Avatāra": "Въплъщение / Аватара",
+    "Plenary portion / Aṁśa": "Божествена част",
+    "Transcendental": "Трансцендентален",
+    "Superimposed / Adhyāropa": "Свръхналагане",
+    "Canto / Skandha": "Скандха",
+    "Shloka": "Шлока",
+    "Colophon closing formula": "Така завършва [N]-та глава от [N]-та песен на славната Шримад Бхагавата Махапурана."
+  },
+  "global_hard_bans": [
+    "пророк",
+    "апостол",
+    "пастор",
+    "епископ",
+    "имам",
+    "равин",
+    "църква",
+    "джамия",
+    "синагога",
+    "Библия",
+    "Коран",
+    "евангелие",
+    "кръщение",
+    "Аллах",
+    "Лорд",
+    "инкарнации",
+    "чант"
+  ]
+}

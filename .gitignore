@@ -41,3 +41,8 @@ __pycache__/
 **/onetime_pdfs/**
 **/output_htmls/**
 **/output_pdfs/**
+
+# Generated Bhagavatam build outputs, audit logs, and backups
+backups/
+dist_html/
+dist_audit/

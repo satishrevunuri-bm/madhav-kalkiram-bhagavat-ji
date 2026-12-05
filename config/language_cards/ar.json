@@ -1,0 +1,46 @@
+{
+  "lang_code": "ar",
+  "language": "Arabic",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Employ classical literary Arabic (Fuṣḥā), avoiding colloquial dialects. Use forms like 'قَالُوا' and 'ذَهَبُوا', not spoken variants like 'حكوا' or 'راحوا'.",
+    "Consistently use honorific titles like 'حضرة' or 'فضيلة' for sages and the Lord, and employ respectful plural forms of address where grammatically appropriate.",
+    "Strictly preserve the original grammatical person, voice (active/passive), and tense from the source text. Do not oversimplify complex sentence structures.",
+    "Correctly integrate Sanskrit names into Arabic grammar, applying appropriate case markers (إعراب) based on their role in the sentence, not leaving them as isolated blocks.",
+    "Use parentheses for IAST transliteration on FIRST mention only of key Sanskrit names like 'بهاغافان (Bhagavān)' or 'دارما (Dharma)', never on subsequent mentions or native Arabic words.",
+    "Never use tatweel (ـ) inside names, never use 'اللورد' (always use 'المولى'), never translate 'account/narrative' as 'الحساب' (use 'السرد'), always translate 'sthūla/subtle' as 'الكثيف/الدقيق' (never 'الغليظ'), never calque 'untouched' physically ('تلمس/ملموس'; use 'منزّه عن/غير متأثر'), avoid 'الـ' before Sanskrit proper nouns ('شريماد بهاغافاتام', 'براهمان', 'مهارشي', 'غانغا'), and use written ordinal words in colophons."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "الرب الأعلى / المولى",
+    "Bhagavān": "بهاغافان",
+    "Puruṣa": "الكائن الكوني / بوروشا",
+    "Sākṣāt Parabrahma": "الحقيقة المطلقة المتجلية",
+    "Celestials / Devas": "كائنات سماوية / ديفا",
+    "Demons / Asura": "أسورا / دايتيا",
+    "Divine opulence / Aiśvarya": "جلال إلهي",
+    "Incarnation / Avatāra": "تجل / أفاتارا",
+    "Plenary portion / Aṁśa": "تجل جزئي",
+    "Transcendental": "متعال",
+    "Superimposed / Adhyāropa": "تراكب وهمي",
+    "Canto / Skandha": "سكاندا",
+    "Shloka": "بيت شعري",
+    "Colophon closing formula": "وبهذا ينتهي الفصل [الترتيبي] من الأنشودة [الترتيبية] من ملحمة شريماد بهاغافاتام ماهابورانا المجيدة."
+  },
+  "global_hard_bans": [
+    "نبي",
+    "قسيس",
+    "أسقف",
+    "إمام",
+    "كنيسة",
+    "مسجد",
+    "إنجيل",
+    "قرآن",
+    "آية",
+    "الله",
+    "لورد",
+    "اللورد",
+    "الحساب",
+    "كابتن",
+    "تشانت"
+  ]
+}

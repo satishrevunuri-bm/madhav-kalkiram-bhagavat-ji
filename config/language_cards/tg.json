@@ -1,0 +1,43 @@
+{
+  "lang_code": "tg",
+  "language": "Tajik",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use an elevated literary Tajik register; avoid casual spoken forms, using 'фармуданд' instead of 'гуфтанд' for venerable sages.",
+    "Always use the highest honorific plural pronoun 'Шумо' and matching verbs for the Supreme Lord and sages, never familiar 'ту'.",
+    "Apply authentic Tajik case markers and prepositions to Sanskrit names ('-ро' for object, 'ба Кришна' for dative), never leaving them bare.",
+    "Strictly preserve the original narrative tense (past vs. habitual present), grammatical person, and active/passive voice from the source text.",
+    "Render Sanskrit names in Cyrillic ('Вясадева') with Roman '(IAST)' on first mention only, using Cyrillic alone thereafter."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Худованд / Парвардигор",
+    "Bhagavān": "Бҳагаван",
+    "Puruṣa": "Пуруша",
+    "Sākṣāt Parabrahma": "Ҳақиқати Мутлақ",
+    "Celestials / Devas": "Деваҳо / Мавҷудоти осмонӣ",
+    "Demons / Asura": "Асураҳо / Дайтяҳо",
+    "Divine opulence / Aiśvarya": "Ҷалоли илоҳӣ",
+    "Incarnation / Avatāra": "Аватара / Зуҳур",
+    "Plenary portion / Aṁśa": "Қисмати илоҳӣ",
+    "Transcendental": "Фавқуттабиӣ",
+    "Superimposed / Adhyāropa": "Татбиқи ваҳмӣ",
+    "Canto / Skandha": "Скандҳа",
+    "Shloka": "Шлока",
+    "Colophon closing formula": "Бо ҳамин боби [N]-уми қисми [N]-уми «Шримад Бҳагаватам»-и бошукӯҳ ба анҷом мерасад."
+  },
+  "global_hard_bans": [
+    "пайғамбар",
+    "усқуф",
+    "имом",
+    "пастор",
+    "калисо",
+    "масҷид",
+    "синагога",
+    "Инҷил",
+    "Қуръон",
+    "оят",
+    "таъмид",
+    "Аллоҳ",
+    "Лорд"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "lang_code": "pt",
+  "language": "Portuguese",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use a formal, literary register ('em verdade'); avoid colloquialisms ('tá', 'pra') and slang, ensuring elevated discourse suitable for a Mahāpurāṇa.",
+    "Employ highest honorifics for deities and sages, using titles like 'o Senhor' or 'Vossa Santidade', never casual pronouns like 'tu' or 'você'.",
+    "Preserve Sanskrit names with IAST diacritics, using prepositions for case ('de Vyāsadeva', 'a Kṛṣṇa'), not by altering the name or adding definite articles.",
+    "Exactly preserve the original narrative tense, grammatical person, and active versus passive voice from the source text to maintain narrative integrity.",
+    "Maintain a reverent tone with elevated vocabulary ('súplica', 'celeste') instead of common words ('pedido', 'do céu') to reflect the text's sacredness."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "O Senhor Supremo / O Senhor",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Ser Supremo primordial / Puruṣa",
+    "Sākṣāt Parabrahma": "a Suprema Verdade Absoluta",
+    "Celestials / Devas": "Seres celestiais / Devas",
+    "Demons / Asura": "Seres demoníacos / Asuras / Daityas",
+    "Divine opulence / Aiśvarya": "Opulência divina",
+    "Incarnation / Avatāra": "Encarnação / Avatāra",
+    "Plenary portion / Aṁśa": "Porção plenária",
+    "Transcendental": "Transcendental",
+    "Superimposed / Adhyāropa": "Sobreposição",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Śloka",
+    "Colophon closing formula": "Assim termina o Capítulo [N] do Canto [N] do glorioso Śrīmad Bhāgavata Mahāpurāṇa."
+  },
+  "global_hard_bans": [
+    "profeta",
+    "apóstolo",
+    "pastor",
+    "bispo",
+    "imã",
+    "igreja",
+    "mesquita",
+    "sinagoga",
+    "Bíblia",
+    "Alcorão",
+    "evangelho",
+    "batismo",
+    "Alá",
+    "Lorde",
+    "capitão"
+  ]
+}

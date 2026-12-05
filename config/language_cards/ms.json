@@ -1,0 +1,44 @@
+{
+  "lang_code": "ms",
+  "language": "Malay",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use elevated classical literary Malay ('bersemayam', 'santapan'); avoid casual colloquialisms or modern slang ('duduk', 'makanan').",
+    "Use highest honorific pronouns and royal titles ('Baginda', 'Tuanku') for the Supreme Lord and venerable sages.",
+    "Preserve Sanskrit names with IAST diacritics and apply authentic Malay prepositions ('kepada Kṛṣṇa', 'oleh Vyāsadeva').",
+    "Strictly preserve narrative tense (past vs. habitual present), grammatical person, and active/passive voice ('bertanya' vs. 'ditanya').",
+    "Prefer established sacred Sanskrit spiritual terms ('bhakti', 'dharma'); avoid awkward secular calques or raw English loanwords."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Tuhan Yang Maha Esa / Bhagavān",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Puruṣa / Roh Kosmik",
+    "Sākṣāt Parabrahma": "Kebenaran Mutlak Yang Maha Tinggi",
+    "Celestials / Devas": "Deva / Dewata",
+    "Demons / Asura": "Asura / Daitya",
+    "Divine opulence / Aiśvarya": "Keagungan Ilahi",
+    "Incarnation / Avatāra": "Avatāra / Penjelmaan",
+    "Plenary portion / Aṁśa": "Bahagian penuh Ilahi",
+    "Transcendental": "Transendental",
+    "Superimposed / Adhyāropa": "Penanggapan",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Śloka",
+    "Colophon closing formula": "Maka berakhirlah Bab ke-[N] Skandha ke-[N] dalam Śrīmad Bhāgavata Mahāpurāṇa yang agung."
+  },
+  "global_hard_bans": [
+    "nabi",
+    "paderi",
+    "uskup",
+    "imam",
+    "gereja",
+    "masjid",
+    "Alkitab",
+    "Al-Quran",
+    "Injil",
+    "ayat",
+    "pembaptisan",
+    "lod",
+    "kapten",
+    "inkarnasi"
+  ]
+}

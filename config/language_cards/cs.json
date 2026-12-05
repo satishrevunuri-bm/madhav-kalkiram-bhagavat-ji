@@ -1,0 +1,45 @@
+{
+  "lang_code": "cs",
+  "language": "Czech",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use a formal, literary register ('knižní čeština'); avoid common spoken forms like 'řekl' or '-ej' imperatives, preferring elevated forms like 'pravil' or '-ete'.",
+    "Always use the capitalized formal pronoun 'Vy' and corresponding plural verb forms when addressing venerable sages like Śukadeva Gosvāmī or referring to the Supreme Lord.",
+    "Apply standard Czech declension to all Sanskrit names. For example, use 'Kṛṣṇy' (genitive), 'Kṛṣṇovi' (dative), and 'Kṛṣṇo!' (vocative) for the name 'Kṛṣṇa'.",
+    "Preserve the exact narrative tense (past vs. habitual present), grammatical person, and active or passive voice from the source text without alteration.",
+    "Employ elevated, sacred vocabulary ('posvátný', 'božský') suitable for a Mahāpurāṇa, consistently avoiding modern, secular, or overly simplistic terminology."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Nejvyšší Pán / Pán",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Puruṣa / Kosmická bytost",
+    "Sākṣāt Parabrahma": "Nejvyšší Absolutní Pravda",
+    "Celestials / Devas": "Devové / Nebeské bytosti",
+    "Demons / Asura": "Asurové / Daityové",
+    "Divine opulence / Aiśvarya": "Božská vznešenost",
+    "Incarnation / Avatāra": "Sestup / Avatāra",
+    "Plenary portion / Aṁśa": "Božská část",
+    "Transcendental": "Transcendentální",
+    "Superimposed / Adhyāropa": "Superimpozice",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Šloka",
+    "Colophon closing formula": "Tak končí [N]. kapitola [N]. zpěvu slavného Śrīmad Bhāgavata Mahāpurāṇy."
+  },
+  "global_hard_bans": [
+    "prorok",
+    "apoštol",
+    "pastor",
+    "biskup",
+    "imám",
+    "kostel",
+    "mešita",
+    "synagoga",
+    "Bible",
+    "Korán",
+    "evangelium",
+    "křest",
+    "Alláh",
+    "Lord",
+    "kapitán"
+  ]
+}

@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="{{ html_lang | default(lang_code) | default('en') }}"{% if is_rtl %} dir="rtl"{% endif %}>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ translate.canto_title | default('Canto ' ~ skandha_num) }} | {{ native_scripture_title | default('Śrīmad Bhāgavata Mahāpurāṇa') }}</title>
+  <meta name="description" content="{{ seo_description | e }}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ canonical_url }}">
+  <link rel="alternate" hreflang="x-default" href="https://kalkiram.com/bhagavatam/sk{{ skandha_num }}/sb_sk{{ skandha_num }}_en.html">
+  {% for alt in hreflang_links %}
+  <link rel="alternate" hreflang="{{ alt.hreflang }}" href="{{ alt.url }}">
+  {% endfor %}
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="book">
+  <meta property="og:title" content="{{ translate.canto_title | default('Canto ' ~ skandha_num) }} | {{ native_scripture_title | default('Śrīmad Bhāgavata Mahāpurāṇa') }}">
+  <meta property="og:description" content="{{ seo_description | e }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:image" content="https://kalkiram.com/bhagavatam/sk1/srimad_bhagavatam_cover_page.jpg">
+
+  <!-- Structured Data (Book + Chapters) -->
+  <script type="application/ld+json">{{ json_ld_str }}</script>
+
+  <!-- Fonts (gracefully falls back to OS Noto/serif fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gurmukhi:wght@400;500;600;700&family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      font-family: 'Noto Serif Telugu', 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Noto Serif Tamil', 'Noto Serif Bengali', 'Noto Serif Malayalam', 'Noto Serif Gujarati', 'Noto Serif Gurmukhi', 'Noto Serif Oriya', 'Noto Serif', Georgia, serif;
+      background-color: #fdfbf7;
+      color: #292524;
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: #fde68a; color: #78350f; }
+
+    .font-sanskrit { font-family: 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Kannada', 'Noto Serif', serif; }
+    .font-title { font-family: 'Cinzel', 'Noto Serif', Georgia, serif; }
+
+    .pancharangi-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        #ffffff 0%, #ffffff 20%,
+        #dc2626 20%, #dc2626 40%,
+        #eab308 40%, #eab308 60%,
+        #16a34a 60%, #16a34a 80%,
+        #0284c7 80%, #0284c7 100%
+      );
+    }
+    .pancharangi-top {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    /* Sticky Controls Bar */
+    .sb-sticky-nav {
+      position: sticky;
+      top: 4px;
+      z-index: 25;
+      background: rgba(253, 251, 247, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-top: 1px solid rgba(253, 230, 138, 0.85);
+      border-bottom: 1px solid rgba(253, 230, 138, 0.85);
+      padding: 0.5rem 0.75rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+    @media (min-width: 640px) { .sb-sticky-nav { padding: 0.5rem 1.5rem; } }
+
+    .sb-nav-inner {
+      max-width: 56rem;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.55rem;
+    }
+    @media (min-width: 640px) {
+      .sb-nav-inner { flex-direction: row; gap: 1rem; }
+    }
+
+    .sb-controls-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+      max-width: 100%;
+    }
+    .sb-nav-index-btn {
+      width: 2rem;
+      height: 2rem;
+      padding: 0;
+      border-radius: 9999px;
+      border: 1.5px solid #b45309;
+      background: linear-gradient(135deg, #d97706, #b45309);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(180, 83, 9, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .sb-nav-index-btn:hover { transform: translateY(-1px); box-shadow: 0 3px 8px rgba(180, 83, 9, 0.36); }
+    .sb-nav-index-btn:active { transform: scale(0.95); }
+
+    .sb-mode-capsule {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px;
+      background: rgba(231, 229, 228, 0.7);
+      border-radius: 9999px;
+      border: 1px solid rgba(214, 211, 209, 0.75);
+      flex-shrink: 0;
+    }
+    .mode-pill {
+      border: none;
+      background: transparent;
+      color: #57534e;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+      font-size: 0.75rem;
+      line-height: 1rem;
+      font-family: inherit;
+    }
+    .mode-pill:hover:not(.active) {
+      color: #78350f;
+      background: rgba(255, 255, 255, 0.65);
+    }
+    .mode-pill.active {
+      background-color: #d97706;
+      color: #ffffff;
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(217, 119, 6, 0.35);
+    }
+
+    .sb-nav-divider { display: none; height: 1.5rem; width: 1px; background: rgba(253, 230, 138, 0.9); flex-shrink: 0; }
+    @media (min-width: 640px) { .sb-nav-divider { display: block; } }
+
+    .sb-pills-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      overflow: hidden;
+      width: 100%;
+      min-width: 0;
+      justify-content: center;
+    }
+    @media (min-width: 640px) { .sb-pills-wrap { width: auto; } }
+
+    .sb-verses-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: #78716c;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      flex-shrink: 0;
+      padding-inline-start: 0.25rem;
+    }
+    .sticky-pills {
+      display: flex;
+      align-items: center;
+      gap: 0.375rem;
+      overflow-x: auto;
+      padding: 0.25rem;
+      scroll-behavior: smooth;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .sticky-pills::-webkit-scrollbar { display: none; width: 0; height: 0; }
+
+    .verse-pill {
+      flex-shrink: 0;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: #ffffff;
+      border: 1px solid #e7e5e4;
+      color: #44403c;
+      text-decoration: none;
+      transition: all 0.15s ease;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+    .verse-pill:hover { background: #fef3c7; color: #78350f; }
+    .verse-pill.active {
+      background-color: #d97706;
+      color: #ffffff;
+      border-color: #b45309;
+      font-weight: 700;
+      transform: scale(1.08);
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Main Reader Container */
+    .sb-main { flex: 1 0 auto; width: 100%; }
+
+    /* Inactive chapters use hidden="until-found"; inner wrapper holds spacing */
+    .sb-chapter[hidden] { display: none; }
+    .sb-chapter-inner {
+      display: flex;
+      flex-direction: column;
+      min-height: calc(100vh - 60px);
+    }
+
+    /* Chapter Hero (Cover & Scripture Title above sticky bar) */
+    .sb-hero-section {
+      background: linear-gradient(to bottom, rgba(255, 251, 235, 0.85), transparent);
+      padding: 1.5rem 1rem 0.85rem;
+      max-width: 56rem;
+      margin: 0 auto;
+      width: 100%;
+      text-align: center;
+    }
+    @media (min-width: 640px) { .sb-hero-section { padding: 1.75rem 1.5rem 1rem; } }
+
+    /* Chapter Header (Canto/Ch badges, Chapter Title & Overview below sticky bar) */
+    .sb-ch-header {
+      padding: 1.15rem 1rem 0.85rem;
+      max-width: 56rem;
+      margin: 0 auto;
+      width: 100%;
+      text-align: center;
+    }
+    @media (min-width: 640px) { .sb-ch-header { padding: 1.25rem 1.5rem 1rem; } }
+
+    .sb-hero-wrap {
+      margin: 0 auto 1.25rem;
+      max-width: 48rem;
+      width: 100%;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 20px 35px -12px rgba(69, 26, 3, 0.25);
+      border: 2px solid rgba(252, 211, 77, 0.85);
+      background: #0c0a09;
+    }
+    .sb-hero-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .sb-invoc-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.9rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #78350f;
+      background: rgba(254, 243, 199, 0.92);
+      border: 1px solid #fcd34d;
+      margin-bottom: 0.5rem;
+    }
+    .sb-scripture-title {
+      margin: 0 0 0.2rem;
+      font-weight: 800;
+      color: #451a03;
+      letter-spacing: 0.025em;
+    }
+    .sb-scripture-title.hero { font-size: 1.5rem; }
+    .sb-scripture-title.compact { font-size: 1.05rem; color: rgba(120, 53, 15, 0.92); }
+    @media (min-width: 640px) {
+      .sb-scripture-title.hero { font-size: 2rem; }
+      .sb-scripture-title.compact { font-size: 1.2rem; }
+    }
+    .sb-scripture-sub {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: rgba(146, 64, 14, 0.8);
+      letter-spacing: 0.05em;
+      margin-bottom: 0.6rem;
+    }
+
+    .sb-badges-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      margin: 0.5rem 0 0.85rem;
+      flex-wrap: wrap;
+    }
+    .sb-badge-canto, .sb-badge-chapter {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.95rem;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+    .sb-badge-canto {
+      background: rgba(254, 243, 199, 0.9);
+      color: #451a03;
+      border: 1px solid rgba(252, 211, 77, 0.85);
+    }
+    .sb-badge-chapter {
+      background: rgba(245, 245, 244, 0.95);
+      color: #292524;
+      border: 1px solid rgba(214, 211, 209, 0.85);
+    }
+
+    /* Inline Kalkiram Flag Button in Header */
+    .sb-header-flag-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      font-family: inherit;
+      background: #ffffff;
+      color: #78350f;
+      border: 1px solid #d6d3d1;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sb-header-flag-btn:hover { background: #fffbeb; border-color: #f59e0b; }
+    .sb-header-flag-btn.is-flagged {
+      background: #fef3c7;
+      border-color: #d97706;
+      color: #78350f;
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.25);
+    }
+
+    .sb-ch-topic {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: #451a03;
+      margin: 0 auto 1rem;
+      line-height: 1.38;
+      max-width: 42rem;
+    }
+    @media (min-width: 640px) { .sb-ch-topic { font-size: 1.25rem; } }
+
+    .sb-overview-box {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(253, 230, 138, 0.8);
+      border-radius: 0.75rem;
+      padding: 1rem 1.25rem;
+      text-align: start;
+      max-width: 48rem;
+      margin: 0 auto;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+    .sb-overview-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #92400e;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+    }
+    .overview-text {
+      margin: 0;
+      font-size: 17.5px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) { .overview-text { font-size: 18px; line-height: 1.88; } }
+
+    /* Verse Cards List */
+    .sb-verses-list {
+      max-width: 56rem;
+      margin: 0 auto;
+      width: 100%;
+      padding: 1.25rem 1rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+    }
+    @media (min-width: 640px) { .sb-verses-list { padding: 1.5rem 1.5rem 2.5rem; gap: 1.5rem; } }
+
+    .verse-card {
+      background: #ffffff;
+      border: 1px solid rgba(253, 230, 138, 0.85);
+      border-radius: 1rem;
+      padding: 1.25rem;
+      scroll-margin-top: 7.25rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      transition: box-shadow 0.2s ease;
+    }
+    @media (min-width: 640px) { .verse-card { padding: 1.75rem; } }
+    .verse-card:hover { box-shadow: 0 6px 16px rgba(120, 53, 15, 0.08); }
+
+    .verse-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 0.75rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #f5f5f4;
+    }
+    .shloka-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: #fffbeb;
+      color: #78350f;
+      border: 1px solid rgba(253, 230, 138, 0.85);
+    }
+    .verse-anchor {
+      font-size: 0.75rem;
+      color: #a8a29e;
+      text-decoration: none;
+    }
+    .verse-anchor:hover { color: #92400e; }
+
+    .verse-sanskrit {
+      text-align: center;
+      color: #1c1917;
+      font-weight: 600;
+      white-space: pre-line;
+      margin: 0.75rem 0;
+      font-size: 18px;
+      line-height: 1.85;
+    }
+    .verse-devanagari {
+      text-align: center;
+      color: rgba(120, 53, 15, 0.92);
+      font-weight: 500;
+      white-space: pre-line;
+      margin-bottom: 0.75rem;
+      font-size: 16.5px;
+      line-height: 1.8;
+    }
+    .verse-iast {
+      text-align: center;
+      color: #292524;
+      font-style: italic;
+      white-space: pre-line;
+      margin-bottom: 1rem;
+      font-size: 17.5px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+    .verse-synonyms {
+      background: rgba(255, 251, 235, 0.6);
+      border: 1px solid #fef3c7;
+      border-radius: 0.75rem;
+      padding: 0.875rem 1rem;
+      margin-bottom: 1rem;
+    }
+    .synonyms-label {
+      display: block;
+      font-weight: 700;
+      color: #78350f;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-size: 0.75rem;
+      margin-bottom: 0.35rem;
+    }
+    .verse-synonyms-body {
+      font-size: 14.5px;
+      line-height: 1.76;
+      color: #44403c;
+    }
+    @media (min-width: 640px) { .verse-synonyms-body { font-size: 15px; } }
+
+    .verse-translation { padding-top: 0.25rem; }
+    .translation-label {
+      display: block;
+      font-weight: 700;
+      color: #451a03;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-size: 0.78rem;
+      margin-bottom: 0.35rem;
+    }
+    .translation-body {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.85;
+      color: #1c1917;
+    }
+    @media (min-width: 640px) { .translation-body { font-size: 19px; line-height: 1.88; font-weight: 500; } }
+
+    /* Reading Mode Visibility */
+    body[data-mode="shloka"] .verse-synonyms,
+    body[data-mode="shloka"] .verse-translation { display: none; }
+    body[data-mode="shloka"] .verse-card { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+    body[data-mode="meaning"] .verse-sanskrit,
+    body[data-mode="meaning"] .verse-devanagari,
+    body[data-mode="meaning"] .verse-iast,
+    body[data-mode="meaning"] .verse-synonyms,
+    body[data-mode="meaning"] .translation-label { display: none; }
+    body[data-mode="meaning"] .verse-card { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+
+    /* Chapter Footer */
+    .sb-ch-footer {
+      margin-top: auto;
+      border-top: 1px solid #fde68a;
+      background: rgba(255, 251, 235, 0.7);
+      padding: 2rem 1rem 2.5rem;
+    }
+    @media (min-width: 640px) { .sb-ch-footer { padding: 2rem 1.5rem 2.5rem; } }
+
+    .sb-colophon {
+      max-width: 56rem;
+      margin: 0 auto 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid rgba(253, 230, 138, 0.65);
+      text-align: center;
+    }
+    .sb-colophon-sa { font-size: 0.95rem; color: #292524; font-weight: 600; margin: 0 0 0.4rem; }
+    .sb-colophon-tr { font-size: 0.85rem; color: #57534e; font-style: italic; margin: 0; }
+
+    .sb-footer-nav {
+      max-width: 56rem;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      align-items: center;
+    }
+    @media (min-width: 640px) {
+      .sb-footer-nav { grid-template-columns: 1fr auto 1fr; }
+    }
+    .sb-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.65rem 1rem;
+      border-radius: 0.75rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      font-family: inherit;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .sb-btn-prev {
+      background: #ffffff;
+      border: 1px solid #d6d3d1;
+      color: #44403c;
+      justify-self: stretch;
+    }
+    .sb-btn-prev:hover { background: #fafaf9; }
+    @media (min-width: 640px) { .sb-btn-prev { justify-self: start; } }
+
+    .sb-btn-top {
+      background: transparent;
+      border: none;
+      color: #78350f;
+      font-size: 0.8rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      padding: 0.45rem 0.9rem;
+      border-radius: 9999px;
+      justify-self: center;
+    }
+    .sb-btn-top:hover { background: rgba(254, 243, 199, 0.75); text-decoration: underline; }
+
+    .sb-btn-next {
+      background: #d97706;
+      border: 1px solid #b45309;
+      color: #ffffff;
+      justify-self: stretch;
+    }
+    .sb-btn-next:hover { background: #b45309; }
+    @media (min-width: 640px) { .sb-btn-next { justify-self: end; } }
+
+    .sb-btn-soon {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.6rem 0.9rem;
+      border-radius: 0.75rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: rgba(254, 243, 199, 0.9);
+      border: 1px solid #fcd34d;
+      color: #451a03;
+      justify-self: stretch;
+    }
+    @media (min-width: 640px) { .sb-btn-soon { justify-self: end; } }
+    .sb-soon-tag {
+      font-size: 0.72rem;
+      background: #fde68a;
+      padding: 0.15rem 0.55rem;
+      border-radius: 9999px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Native Modal Dialog: Collapsible Canto & Chapter Index */
+    dialog.sb-index-dialog {
+      border: none;
+      padding: 0;
+      margin: auto;
+      width: min(94vw, 38rem);
+      max-height: 86dvh;
+      border-radius: 1rem;
+      background: #fdfbf7;
+      color: #292524;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32);
+      overflow: hidden;
+    }
+    dialog.sb-index-dialog[open] {
+      display: flex;
+      flex-direction: column;
+    }
+    dialog.sb-index-dialog:modal {
+      overscroll-behavior: contain;
+    }
+    dialog.sb-index-dialog::backdrop {
+      background: rgba(28, 25, 23, 0.55);
+      backdrop-filter: blur(2px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    @media (max-width: 640px) {
+      dialog.sb-index-dialog {
+        width: 100vw;
+        max-width: 100vw;
+        max-height: 88dvh;
+        margin-top: auto;
+        margin-bottom: 0;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+      }
+    }
+
+    .sb-dialog-header {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1.1rem;
+      background: #fcfaf5;
+      border-bottom: 1px solid #fde68a;
+      gap: 0.75rem;
+    }
+    .sb-dialog-title-wrap h1 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #78350f;
+    }
+    .sb-dialog-sub {
+      font-size: 0.76rem;
+      color: #78716c;
+      margin-top: 0.1rem;
+    }
+    .sb-dialog-close {
+      width: 2.15rem;
+      height: 2.15rem;
+      border-radius: 9999px;
+      border: 1px solid #e7e5e4;
+      background: #ffffff;
+      color: #57534e;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sb-dialog-close:hover { background: #fef3c7; color: #78350f; }
+
+    /* Kalkiram Flag Resume Banner inside Index */
+    .sb-bookmark-banner {
+      flex-shrink: 0;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      padding: 0.65rem 1.1rem;
+      background: linear-gradient(90deg, #fffbeb, #fef3c7);
+      border-bottom: 1px solid #fcd34d;
+    }
+    .sb-bookmark-banner.has-bookmark { display: flex; }
+    .sb-bm-info {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      min-width: 0;
+      flex: 1;
+    }
+    .sb-bm-text { min-width: 0; }
+    .sb-bm-kicker {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #b45309;
+    }
+    .sb-bm-target {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #451a03;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .sb-bm-actions { display: flex; align-items: center; gap: 0.35rem; flex-shrink: 0; }
+    .sb-bm-go {
+      border: none;
+      background: #d97706;
+      color: #ffffff;
+      border-radius: 9999px;
+      padding: 0.32rem 0.75rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .sb-bm-clear {
+      border: 1px solid #d6d3d1;
+      background: #ffffff;
+      color: #57534e;
+      border-radius: 9999px;
+      padding: 0.28rem 0.55rem;
+      font-size: 0.72rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    /* Accordion Index Body (block flow prevents flexbox vertical crushing) */
+    .sb-dialog-body {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+      display: block;
+      padding: 0.85rem 1rem 1.25rem;
+    }
+    .sb-canto-details {
+      border: 1px solid #e7e5e4;
+      border-radius: 0.75rem;
+      background: #ffffff;
+      margin-bottom: 0.6rem;
+    }
+    .sb-canto-details:last-child { margin-bottom: 0; }
+    .sb-canto-expanded-sub {
+      padding: 0.45rem 0.9rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #92400e;
+      background: #fffbeb;
+      border-top: 1px solid #fef3c7;
+    }
+    .sb-canto-details[open] {
+      border-color: #fcd34d;
+      box-shadow: 0 2px 10px rgba(217, 119, 6, 0.08);
+    }
+    .sb-canto-summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 0.9rem;
+      cursor: pointer;
+      user-select: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: #451a03;
+      background: #fcfaf5;
+    }
+    .sb-canto-summary::-webkit-details-marker { display: none; }
+    .sb-canto-summary::before {
+      content: "▸";
+      display: inline-block;
+      font-size: 0.85rem;
+      color: #b45309;
+      transition: transform 0.2s ease;
+    }
+    .sb-canto-details[open] > .sb-canto-summary::before { transform: rotate(90deg); }
+    .sb-canto-title-text { flex: 1; min-width: 0; }
+    .sb-canto-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.15rem 0.55rem;
+      border-radius: 9999px;
+      flex-shrink: 0;
+    }
+    .sb-canto-pill.live { background: #dcfce7; color: #166534; }
+    .sb-canto-pill.soon { background: #f5f5f4; color: #78716c; }
+
+    .sb-chapter-list {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid #f5f5f4;
+    }
+    .sb-chapter-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #fafaf9;
+      transition: background 0.15s ease;
+    }
+    .sb-chapter-row:last-child { border-bottom: none; }
+    .sb-chapter-row:hover { background: #fffbeb; }
+    .sb-chapter-row.is-current { background: #fef3c7; }
+
+    .sb-chapter-link {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      text-align: start;
+      border: none;
+      background: transparent;
+      padding: 0.2rem 0;
+      cursor: pointer;
+      color: #292524;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 0.85rem;
+    }
+    .sb-ch-num {
+      font-weight: 800;
+      color: #b45309;
+      flex-shrink: 0;
+      min-width: 2.3rem;
+    }
+    .sb-ch-name {
+      font-weight: 600;
+      color: #1c1917;
+      flex: 1;
+    }
+    .sb-ch-verses {
+      font-size: 0.72rem;
+      color: #78716c;
+      flex-shrink: 0;
+    }
+
+    .sb-row-flag-btn {
+      flex-shrink: 0;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 9999px;
+      border: 1px solid #e7e5e4;
+      background: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0.55;
+      transition: all 0.15s ease;
+    }
+    .sb-row-flag-btn:hover { opacity: 1; border-color: #f59e0b; background: #fffbeb; }
+    .sb-row-flag-btn.is-flagged {
+      opacity: 1;
+      border-color: #d97706;
+      background: #fef3c7;
+      box-shadow: 0 1px 4px rgba(217, 119, 6, 0.3);
+    }
+    .sb-canto-soon-note {
+      padding: 0.7rem 0.9rem;
+      font-size: 0.78rem;
+      color: #78716c;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body data-mode="all" data-skandha="{{ skandha_num }}" data-lang="{{ lang_code }}">
+
+  <!-- Top Decorative Pancharangi Line -->
+  <div class="pancharangi-bar pancharangi-top"></div>
+
+  <!-- Main Canto Container (All chapters in DOM for SEO & Find-in-page; 1 chapter shown at a time) -->
+  <main class="sb-main" id="sb-canto-main">
+    {% for ch in chapters %}
+    {% set ch_pad = '%02d'|format(ch.num) %}
+    <section id="ch{{ ch_pad }}"
+             class="sb-chapter"
+             data-chapter="{{ ch.num }}"
+             data-total-verses="{{ ch.meta.total_verses }}"
+             data-chapter-title="{{ ch.topic | e }}"
+             {% if not loop.first %}hidden="until-found"{% endif %}>
+      <div class="sb-chapter-inner">
+
+        <!-- Cover Art & Scripture Title (Clean unobstructed top) -->
+        <div class="sb-hero-section">
+          {% if skandha_num == 1 and ch.num == 1 %}
+          <div>
+            <div class="sb-hero-wrap">
+              <img src="srimad_bhagavatam_cover_page.jpg"
+                   alt="Lord Śrī Kṛṣṇa - Śrīmad Bhāgavata Mahāpurāṇa"
+                   class="sb-hero-img"
+                   width="1200"
+                   height="800"
+                   fetchpriority="high" />
+            </div>
+            <div class="sb-invoc-pill">
+              <span>{{ native_invocation | default('॥ ॐ नमो भगवते वासुदेवाय ॥') }}</span>
+            </div>
+            <h2 class="sb-scripture-title font-title hero">
+              {{ native_scripture_title | default('Śrīmad Bhāgavata Mahāpurāṇa') }}
+            </h2>
+            {% if native_scripture_title and native_scripture_title != "Śrīmad Bhāgavata Mahāpurāṇa" %}
+            <div class="sb-scripture-sub font-title">Śrīmad Bhāgavata Mahāpurāṇa</div>
+            {% endif %}
+          </div>
+          {% else %}
+          <div>
+            <div class="sb-invoc-pill">
+              <span>{{ native_invocation | default('॥ ॐ नमो भगवते वासुदेवाय ॥') }}</span>
+            </div>
+            <h2 class="sb-scripture-title font-title compact">
+              {{ native_scripture_title | default('Śrīmad Bhāgavata Mahāpurāṇa') }}
+            </h2>
+            {% if native_scripture_title and native_scripture_title != "Śrīmad Bhāgavata Mahāpurāṇa" %}
+            <div class="sb-scripture-sub font-title">Śrīmad Bhāgavata Mahāpurāṇa</div>
+            {% endif %}
+          </div>
+          {% endif %}
+        </div>
+
+        <!-- Sticky Controls Bar (Index Icon beside Mode Capsule + Verse Pills, right above Chapter Title) -->
+        <nav class="sb-sticky-nav" aria-label="Reading controls">
+          <div class="sb-nav-inner">
+            <div class="sb-controls-left">
+              <button type="button"
+                      class="sb-nav-index-btn"
+                      data-open-index
+                      aria-haspopup="dialog"
+                      aria-label="{{ ch.translate.contents_btn | default('Index') }}"
+                      title="{{ ch.translate.contents_btn | default('Index') }}">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10"/>
+                </svg>
+              </button>
+              <div class="sb-mode-capsule" role="group" aria-label="Reading mode">
+                <button type="button" data-mode="all" class="mode-pill active">
+                  {{ ch.translate.mode_all_btn | default('All') }}
+                </button>
+                <button type="button" data-mode="shloka" class="mode-pill">
+                  {{ ch.translate.mode_shloka_btn | default('📿 Shlokas') }}
+                </button>
+                <button type="button" data-mode="meaning" class="mode-pill">
+                  {{ ch.translate.mode_meaning_btn | default('📖 Meaning') }}
+                </button>
+              </div>
+            </div>
+
+            <div class="sb-nav-divider"></div>
+
+            <div class="sb-pills-wrap">
+              <span class="sb-verses-label">{{ ch.translate.verses_label | default('Verses:') }}</span>
+              <div class="sticky-pills">
+                {% for v_num in range(1, ch.meta.total_verses + 1) %}
+                <a href="#ch{{ ch_pad }}-v{{ v_num }}"
+                   data-verse-pill="{{ v_num }}"
+                   class="verse-pill{% if loop.first %} active{% endif %}">{{ v_num }}</a>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Chapter Header (Skanda/Adhyaya Badges, Chapter Title & Overview) -->
+        <header class="sb-ch-header">
+          <div class="sb-badges-row">
+            <span class="sb-badge-canto">🕉️ {{ ch.translate.canto_badge }}</span>
+            <span class="sb-badge-chapter">{{ ch.translate.chapter_badge }}</span>
+            <button type="button"
+                    class="sb-header-flag-btn"
+                    data-flag-chapter="{{ ch.num }}"
+                    aria-pressed="false"
+                    title="Mark Chapter {{ ch.num }} with Kalkiram Flag">
+              <svg width="16" height="15" viewBox="0 0 260 240" aria-hidden="true">
+                <rect x="36" y="20" width="8" height="200" rx="4" fill="#8a6d1f"/>
+                <circle cx="40" cy="18" r="8" fill="#d4a017"/>
+                <polygon points="44,30 247,30 202,85 247,140 44,140" fill="#fef3c7" stroke="#b98a1e" stroke-width="6"/>
+                <rect x="44" y="30" width="200" height="22" fill="#ffffff"/>
+                <rect x="44" y="52" width="200" height="22" fill="#e02424"/>
+                <rect x="44" y="74" width="200" height="22" fill="#16a34a"/>
+                <rect x="44" y="96" width="200" height="22" fill="#facc15"/>
+                <rect x="44" y="118" width="200" height="22" fill="#1e3a8a"/>
+              </svg>
+              <span class="sb-flag-label">Flag Ch {{ ch.num }}</span>
+            </button>
+          </div>
+
+          <h1 class="sb-ch-topic font-title">{{ ch.topic | default(ch.translate.chapter_title) }}</h1>
+
+          <div class="sb-overview-box">
+            <div class="sb-overview-title">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+              </svg>
+              <span>{{ ch.translate.chapter_overview_label | default('Chapter Overview') }}</span>
+            </div>
+            <p class="overview-text">{{ ch.translate.chapter_intro }}</p>
+          </div>
+        </header>
+
+        <!-- Verse Cards -->
+        <div class="sb-verses-list">
+          {% for v_num in range(1, ch.meta.total_verses + 1) %}
+          {% set v_key = 'v' ~ v_num %}
+          <article id="ch{{ ch_pad }}-v{{ v_num }}" data-verse="{{ v_num }}" class="verse-card">
+            <div class="verse-header">
+              <span class="shloka-pill">{{ ch.translate.shloka_prefix | default('Shloka') }} {{ v_num }}</span>
+              <a href="#ch{{ ch_pad }}-v{{ v_num }}" class="verse-anchor" title="Direct link to Chapter {{ ch.num }}, Verse {{ v_num }}">#{{ v_num }}</a>
+            </div>
+
+            <div class="verse-sanskrit font-sanskrit">{{ ch.transliterate[v_key ~ '_sanskrit'] }}</div>
+
+            {% if ch.transliterate[v_key ~ '_devanagari'] and ch.transliterate[v_key ~ '_devanagari'] != ch.transliterate[v_key ~ '_sanskrit'] %}
+            <div class="verse-devanagari font-sanskrit">{{ ch.transliterate[v_key ~ '_devanagari'] }}</div>
+            {% endif %}
+
+            {% if not is_indian_lang and ch.transliterate[v_key ~ '_iast'] %}
+            <div class="verse-iast">{{ ch.transliterate[v_key ~ '_iast'] }}</div>
+            {% endif %}
+
+            {% if ch.translate[v_key ~ '_synonyms'] %}
+            <div class="verse-synonyms">
+              <span class="synonyms-label">{{ ch.translate.synonyms_label | default('Word Meanings') }}:</span>
+              <div class="verse-synonyms-body">{{ ch.translate[v_key ~ '_synonyms'] }}</div>
+            </div>
+            {% endif %}
+
+            <div class="verse-translation">
+              <span class="translation-label">{{ ch.translate.translation_label | default('Translation') }}:</span>
+              <p class="translation-body">{{ ch.translate[v_key ~ '_translation'] }}</p>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+
+        <!-- Chapter Colophon & Navigation Footer -->
+        <footer class="sb-ch-footer">
+          <div class="sb-colophon">
+            <p class="sb-colophon-sa font-sanskrit">{{ ch.translate.colophon_sanskrit }}</p>
+            <p class="sb-colophon-tr">{{ ch.translate.colophon_translation }}</p>
+          </div>
+
+          <div class="sb-footer-nav">
+            {% if not loop.first %}
+            <button type="button" class="sb-nav-btn sb-btn-prev" data-jump-chapter="{{ ch.num - 1 }}">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19l-7-7 7-7"/></svg>
+              <span>{{ ch.translate.prev_chapter_btn | default('Previous Chapter') }}</span>
+            </button>
+            {% elif prev_canto_url %}
+            <a href="{{ prev_canto_url }}" class="sb-nav-btn sb-btn-prev">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19l-7-7 7-7"/></svg>
+              <span>{{ ch.translate.prev_chapter_btn | default('Previous Chapter') }}</span>
+            </a>
+            {% else %}
+            <div></div>
+            {% endif %}
+
+            <button type="button" class="sb-btn-top" data-scroll-top>
+              ↑ {{ ch.translate.back_to_top_btn | default('Back to Top') }}
+            </button>
+
+            {% if not loop.last %}
+            <button type="button" class="sb-nav-btn sb-btn-next" data-jump-chapter="{{ ch.num + 1 }}">
+              <span>{{ ch.translate.next_chapter_btn | default('Next Chapter') }}</span>
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+            {% elif next_canto_url %}
+            <a href="{{ next_canto_url }}" class="sb-nav-btn sb-btn-next">
+              <span>{{ ch.translate.next_chapter_btn | default('Next Chapter') }}</span>
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </a>
+            {% else %}
+            <div class="sb-btn-soon">
+              <span>{{ ch.translate.next_chapter_btn | default('Next Chapter') }}</span>
+              <span class="sb-soon-tag">Coming Soon / शीघ्र उपलब्ध</span>
+            </div>
+            {% endif %}
+          </div>
+        </footer>
+
+      </div>
+    </section>
+    {% endfor %}
+  </main>
+
+  <!-- Collapsible Index Modal Dialog -->
+  <dialog id="sb-index-dialog" class="sb-index-dialog" closedby="any" aria-labelledby="sb-index-title">
+    <div class="pancharangi-bar" style="flex-shrink:0;"></div>
+    <div class="sb-dialog-header">
+      <div class="sb-dialog-title-wrap">
+        <h1 id="sb-index-title">{{ native_scripture_title | default('Śrīmad Bhāgavata Mahāpurāṇa') }} — {{ translate.contents_btn | default('Index') }}</h1>
+        <div class="sb-dialog-sub">Select any Canto or Chapter · Tap the Kalkiram Flag to bookmark</div>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="sb-dialog-close" aria-label="Close" autofocus>✕</button>
+      </form>
+    </div>
+
+    <!-- Active Kalkiram Flag Bookmark Bar -->
+    <div id="sb-bookmark-banner" class="sb-bookmark-banner">
+      <div class="sb-bm-info">
+        <svg width="24" height="22" viewBox="0 0 260 240" aria-hidden="true">
+          <rect x="36" y="20" width="8" height="200" rx="4" fill="#8a6d1f"/>
+          <circle cx="40" cy="18" r="8" fill="#d4a017"/>
+          <rect x="44" y="30" width="200" height="22" fill="#ffffff"/>
+          <rect x="44" y="52" width="200" height="22" fill="#e02424"/>
+          <rect x="44" y="74" width="200" height="22" fill="#16a34a"/>
+          <rect x="44" y="96" width="200" height="22" fill="#facc15"/>
+          <rect x="44" y="118" width="200" height="22" fill="#1e3a8a"/>
+        </svg>
+        <div class="sb-bm-text">
+          <div class="sb-bm-kicker">Kalkiram Flag Bookmark</div>
+          <div id="sb-bm-target-text" class="sb-bm-target">Canto 1 · Chapter 1</div>
+        </div>
+      </div>
+      <div class="sb-bm-actions">
+        <button type="button" id="sb-bm-go-btn" class="sb-bm-go">Jump</button>
+        <button type="button" id="sb-bm-clear-btn" class="sb-bm-clear" title="Clear Flag">✕</button>
+      </div>
+    </div>
+
+    <div class="sb-dialog-body" id="sb-canto-accordion">
+      {% for canto in canto_catalog %}
+      <details class="sb-canto-details"{% if canto.num == skandha_num %} open{% endif %}>
+        <summary class="sb-canto-summary">
+          <span class="sb-canto-title-text">{{ canto.short_label }}</span>
+          {% if canto.available %}
+          <span class="sb-canto-pill live">{{ canto.chapters|length }}/{{ canto.total_expected }} Ch</span>
+          {% else %}
+          <span class="sb-canto-pill soon">Coming Soon</span>
+          {% endif %}
+        </summary>
+        {% if canto.subtitle %}
+        <div class="sb-canto-expanded-sub">{{ canto.subtitle }}</div>
+        {% endif %}
+        {% if canto.available %}
+        <div class="sb-chapter-list">
+          {% for c_item in canto.chapters %}
+          <div class="sb-chapter-row" data-index-sk="{{ canto.num }}" data-index-ch="{{ c_item.num }}">
+            {% if canto.num == skandha_num %}
+            <button type="button" class="sb-chapter-link" data-jump-chapter="{{ c_item.num }}">
+              <span class="sb-ch-num">Ch {{ c_item.num }}</span>
+              <span class="sb-ch-name">{{ c_item.topic }}</span>
+              <span class="sb-ch-verses">{{ c_item.total_verses }}v</span>
+            </button>
+            {% else %}
+            <a href="../sk{{ canto.num }}/sb_sk{{ canto.num }}_{{ lang_code }}.html#ch{{ '%02d'|format(c_item.num) }}" class="sb-chapter-link">
+              <span class="sb-ch-num">Ch {{ c_item.num }}</span>
+              <span class="sb-ch-name">{{ c_item.topic }}</span>
+              <span class="sb-ch-verses">{{ c_item.total_verses }}v</span>
+            </a>
+            {% endif %}
+            <button type="button"
+                    class="sb-row-flag-btn"
+                    data-flag-sk="{{ canto.num }}"
+                    data-flag-ch="{{ c_item.num }}"
+                    data-flag-title="{{ c_item.topic | e }}"
+                    aria-pressed="false"
+                    title="Mark Chapter {{ c_item.num }} with Kalkiram Flag">
+              <svg width="18" height="17" viewBox="0 0 260 240" aria-hidden="true">
+                <rect x="36" y="20" width="8" height="200" rx="4" fill="#8a6d1f"/>
+                <circle cx="40" cy="18" r="8" fill="#d4a017"/>
+                <rect x="44" y="30" width="200" height="22" fill="#ffffff"/>
+                <rect x="44" y="52" width="200" height="22" fill="#e02424"/>
+                <rect x="44" y="74" width="200" height="22" fill="#16a34a"/>
+                <rect x="44" y="96" width="200" height="22" fill="#facc15"/>
+                <rect x="44" y="118" width="200" height="22" fill="#1e3a8a"/>
+              </svg>
+            </button>
+          </div>
+          {% endfor %}
+        </div>
+        {% else %}
+        <div class="sb-canto-soon-note">
+          Canto {{ canto.num }} ({{ canto.total_expected }} Chapters) — Publishing soon.
+        </div>
+        {% endif %}
+      </details>
+      {% endfor %}
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      const SKANDHA_NUM = Number(document.body.dataset.skandha || 1);
+      const LANG_CODE = document.body.dataset.lang || 'en';
+      const BOOKMARK_KEY = 'sb_kalkiram_bookmark_' + LANG_CODE;
+      const LATEST_BOOKMARK_KEY = 'sb_kalkiram_bookmark_latest';
+      const chapterSections = Array.from(document.querySelectorAll('.sb-chapter'));
+      const indexDialog = document.getElementById('sb-index-dialog');
+
+      let activeChapter = 1;
+      let activeObserver = null;
+      let isManualPillClick = false;
+      let manualPillTimer = null;
+
+      function pad2(n) { return String(n).padStart(2, '0'); }
+
+      // 1. Reading Mode
+      function setReadingMode(mode) {
+        if (!['all', 'shloka', 'meaning'].includes(mode)) mode = 'all';
+        document.body.setAttribute('data-mode', mode);
+        document.querySelectorAll('.mode-pill').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.mode === mode);
+        });
+        try { localStorage.setItem('sb_reading_mode', mode); } catch {}
+      }
+
+      document.querySelectorAll('.mode-pill').forEach(btn => {
+        btn.addEventListener('click', () => setReadingMode(btn.dataset.mode));
+      });
+      try {
+        const savedMode = localStorage.getItem('sb_reading_mode');
+        if (savedMode) setReadingMode(savedMode);
+      } catch {}
+
+      // 2. Sticky Verse Pills & Scroll-Spy per Active Chapter
+      function setActivePill(section, vNum, shouldScroll) {
+        if (!section) return;
+        section.querySelectorAll('.verse-pill').forEach(p => {
+          const isMatch = p.dataset.versePill === String(vNum);
+          p.classList.toggle('active', isMatch);
+          if (isMatch && shouldScroll) {
+            const container = p.parentElement;
+            if (container) {
+              const targetLeft = p.offsetLeft - (container.clientWidth - p.offsetWidth) / 2;
+              container.scrollTo({
+                left: Math.max(0, targetLeft),
+                behavior: shouldScroll === 'instant' ? 'auto' : 'smooth'
+              });
+            }
+          }
+        });
+      }
+
+      function scrollToTopInstant() {
+        const root = document.documentElement;
+        const prevBehavior = root.style.scrollBehavior;
+        root.style.scrollBehavior = 'auto';
+        window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+        root.scrollTop = 0;
+        if (document.body) document.body.scrollTop = 0;
+        requestAnimationFrame(() => {
+          root.style.scrollBehavior = prevBehavior;
+        });
+      }
+
+      const mainElRef = document.getElementById('sb-canto-main');
+      if (mainElRef) {
+        mainElRef.addEventListener('click', (e) => {
+          const pill = e.target.closest('.verse-pill');
+          if (!pill) return;
+          const sec = pill.closest('.sb-chapter');
+          isManualPillClick = true;
+          setActivePill(sec, pill.dataset.versePill, true);
+          clearTimeout(manualPillTimer);
+          manualPillTimer = setTimeout(() => { isManualPillClick = false; }, 800);
+        });
+      }
+
+      function observeActiveChapterVerses(section) {
+        if (activeObserver) { activeObserver.disconnect(); activeObserver = null; }
+        if (!('IntersectionObserver' in window) || !section) return;
+        activeObserver = new IntersectionObserver((entries) => {
+          if (isManualPillClick) return;
+          for (const entry of entries) {
+            if (entry.isIntersecting && entry.target.dataset.verse) {
+              setActivePill(section, entry.target.dataset.verse, true);
+              break;
+            }
+          }
+        }, { root: null, rootMargin: '-15% 0px -65% 0px', threshold: 0 });
+
+        section.querySelectorAll('article[data-verse]').forEach(el => activeObserver.observe(el));
+      }
+
+      // 3. Single Active Chapter Switcher
+      function activateChapter(chNum, opts) {
+        opts = opts || {};
+        const target = chapterSections.find(s => Number(s.dataset.chapter) === Number(chNum)) || chapterSections[0];
+        if (!target) return;
+        const resolvedCh = Number(target.dataset.chapter);
+        activeChapter = resolvedCh;
+
+        // Disconnect observer before swapping DOM/scroll so old viewport offset cannot trigger bottom verse pills
+        if (activeObserver) { activeObserver.disconnect(); activeObserver = null; }
+
+        chapterSections.forEach(sec => {
+          if (sec === target) {
+            sec.removeAttribute('hidden');
+          } else {
+            sec.setAttribute('hidden', 'until-found');
+          }
+        });
+
+        const targetVerse = opts.verse ? Number(opts.verse) : 1;
+        setActivePill(target, targetVerse, false);
+
+        document.querySelectorAll('.sb-chapter-row').forEach(row => {
+          const isCurrent = Number(row.dataset.indexSk) === SKANDHA_NUM && Number(row.dataset.indexCh) === resolvedCh;
+          row.classList.toggle('is-current', isCurrent);
+        });
+
+        if (opts.updateHash !== false) {
+          const newHash = opts.verse ? ('#ch' + pad2(resolvedCh) + '-v' + opts.verse) : ('#ch' + pad2(resolvedCh));
+          try { history.replaceState(null, '', newHash); } catch {}
+        }
+
+        if (opts.verse) {
+          const vEl = document.getElementById('ch' + pad2(resolvedCh) + '-v' + opts.verse);
+          if (vEl) {
+            isManualPillClick = true;
+            clearTimeout(manualPillTimer);
+            manualPillTimer = setTimeout(() => { isManualPillClick = false; }, 800);
+            setActivePill(target, opts.verse, true);
+            setTimeout(() => vEl.scrollIntoView({ behavior: 'smooth', block: 'start' }), 40);
+          }
+          observeActiveChapterVerses(target);
+        } else if (opts.scrollToTop !== false) {
+          isManualPillClick = true;
+          clearTimeout(manualPillTimer);
+          const pillsEl = target.querySelector('.sticky-pills');
+          if (pillsEl) pillsEl.scrollLeft = 0;
+          scrollToTopInstant();
+          requestAnimationFrame(() => {
+            scrollToTopInstant();
+            observeActiveChapterVerses(target);
+            manualPillTimer = setTimeout(() => { isManualPillClick = false; }, 150);
+          });
+        } else {
+          observeActiveChapterVerses(target);
+        }
+      }
+
+      // Reveal chapter automatically on browser Find-in-page match
+      const mainEl = document.getElementById('sb-canto-main');
+      if (mainEl) {
+        mainEl.addEventListener('beforematch', (e) => {
+          const sec = e.target.closest('.sb-chapter');
+          if (sec) activateChapter(Number(sec.dataset.chapter), { scrollToTop: false, updateHash: true });
+        });
+      }
+
+      // 4. Kalkiram Flag Bookmark State
+      function readBookmark() {
+        try {
+          const raw = localStorage.getItem(BOOKMARK_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch { return null; }
+      }
+
+      function writeBookmark(bm) {
+        try {
+          if (bm) {
+            localStorage.setItem(BOOKMARK_KEY, JSON.stringify(bm));
+            localStorage.setItem(LATEST_BOOKMARK_KEY, JSON.stringify(bm));
+          } else {
+            localStorage.removeItem(BOOKMARK_KEY);
+          }
+        } catch {}
+        try {
+          if (window.parent && window.parent !== window) {
+            window.parent.postMessage({ type: 'SB_BOOKMARK_UPDATE', lang: LANG_CODE, bookmark: bm }, '*');
+          }
+        } catch {}
+        renderBookmarkUI(bm);
+      }
+
+      function renderBookmarkUI(bm) {
+        const banner = document.getElementById('sb-bookmark-banner');
+        const targetText = document.getElementById('sb-bm-target-text');
+        if (banner && targetText) {
+          if (bm && bm.chapter) {
+            banner.classList.add('has-bookmark');
+            targetText.textContent = 'Canto ' + bm.skandha + ' · Ch ' + bm.chapter + (bm.title ? ' — ' + bm.title : '');
+          } else {
+            banner.classList.remove('has-bookmark');
+          }
+        }
+
+        document.querySelectorAll('.sb-row-flag-btn').forEach(btn => {
+          const match = bm && Number(btn.dataset.flagSk) === Number(bm.skandha) && Number(btn.dataset.flagCh) === Number(bm.chapter);
+          btn.classList.toggle('is-flagged', !!match);
+          btn.setAttribute('aria-pressed', match ? 'true' : 'false');
+        });
+        document.querySelectorAll('.sb-header-flag-btn').forEach(btn => {
+          const ch = Number(btn.dataset.flagChapter);
+          const match = bm && Number(bm.skandha) === SKANDHA_NUM && Number(bm.chapter) === ch;
+          btn.classList.toggle('is-flagged', !!match);
+          btn.setAttribute('aria-pressed', match ? 'true' : 'false');
+          const lbl = btn.querySelector('.sb-flag-label');
+          if (lbl) lbl.textContent = match ? ('Flagged Ch ' + ch) : ('Flag Ch ' + ch);
+        });
+      }
+
+      function toggleFlag(sk, ch, title) {
+        const cur = readBookmark();
+        if (cur && Number(cur.skandha) === Number(sk) && Number(cur.chapter) === Number(ch)) {
+          writeBookmark(null);
+        } else {
+          writeBookmark({
+            skandha: Number(sk),
+            chapter: Number(ch),
+            title: title || '',
+            lang: LANG_CODE,
+            updatedAt: new Date().toISOString()
+          });
+        }
+      }
+
+      document.addEventListener('click', (e) => {
+        const openBtn = e.target.closest('[data-open-index]');
+        if (openBtn && indexDialog) {
+          indexDialog.showModal();
+          return;
+        }
+        const jumpBtn = e.target.closest('[data-jump-chapter]');
+        if (jumpBtn) {
+          const targetCh = Number(jumpBtn.dataset.jumpChapter);
+          if (indexDialog && indexDialog.open) indexDialog.close();
+          activateChapter(targetCh, { scrollToTop: true });
+          return;
+        }
+        const topBtn = e.target.closest('[data-scroll-top]');
+        if (topBtn) {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+        const rowFlag = e.target.closest('.sb-row-flag-btn');
+        if (rowFlag) {
+          toggleFlag(rowFlag.dataset.flagSk, rowFlag.dataset.flagCh, rowFlag.dataset.flagTitle);
+          return;
+        }
+        const hdrFlag = e.target.closest('.sb-header-flag-btn');
+        if (hdrFlag) {
+          const ch = Number(hdrFlag.dataset.flagChapter);
+          const sec = chapterSections.find(s => Number(s.dataset.chapter) === ch);
+          toggleFlag(SKANDHA_NUM, ch, sec ? sec.dataset.chapterTitle : '');
+          return;
+        }
+      });
+
+      const bmGoBtn = document.getElementById('sb-bm-go-btn');
+      if (bmGoBtn) {
+        bmGoBtn.addEventListener('click', () => {
+          const bm = readBookmark();
+          if (!bm) return;
+          if (indexDialog && indexDialog.open) indexDialog.close();
+          if (Number(bm.skandha) === SKANDHA_NUM) {
+            activateChapter(bm.chapter, { scrollToTop: true });
+          } else {
+            window.location.href = '../sk' + bm.skandha + '/sb_sk' + bm.skandha + '_' + LANG_CODE + '.html#ch' + pad2(bm.chapter);
+          }
+        });
+      }
+      const bmClearBtn = document.getElementById('sb-bm-clear-btn');
+      if (bmClearBtn) bmClearBtn.addEventListener('click', () => writeBookmark(null));
+
+      // 5. Index Modal Dialog + Safari closedby="any" fallback
+      if (indexDialog && !('closedBy' in HTMLDialogElement.prototype)) {
+        const outside = (e) => {
+          const r = indexDialog.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        let pressedOutside = false;
+        indexDialog.addEventListener('pointerdown', (e) => { pressedOutside = outside(e); });
+        indexDialog.addEventListener('pointerup', (e) => { if (pressedOutside && outside(e)) indexDialog.close(); });
+      }
+
+      // 6. Hash / Parent Message Deep-Linking & Init
+      function handleHash(hashStr) {
+        if (!hashStr) return false;
+        const m = hashStr.match(/^#ch(\d+)(?:-v(\d+))?/i);
+        if (m) {
+          activateChapter(Number(m[1]), { verse: m[2] ? Number(m[2]) : null, scrollToTop: !m[2], updateHash: false });
+          return true;
+        }
+        return false;
+      }
+
+      window.addEventListener('hashchange', () => handleHash(window.location.hash));
+      window.addEventListener('message', (e) => {
+        if (e.data && e.data.type === 'SB_SET_HASH' && e.data.hash) {
+          handleHash(e.data.hash);
+        } else if (e.data && e.data.type === 'SB_SYNC_BOOKMARK') {
+          if (e.data.bookmark) {
+            try { localStorage.setItem(BOOKMARK_KEY, JSON.stringify(e.data.bookmark)); } catch {}
+          }
+          renderBookmarkUI(e.data.bookmark || readBookmark());
+        }
+      });
+
+      window.addEventListener('DOMContentLoaded', () => {
+        const bm = readBookmark();
+        renderBookmarkUI(bm);
+        if (!handleHash(window.location.hash)) {
+          const initialCh = (bm && Number(bm.skandha) === SKANDHA_NUM) ? Number(bm.chapter) : 1;
+          activateChapter(initialCh, { scrollToTop: false, updateHash: false });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

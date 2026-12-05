@@ -1,0 +1,45 @@
+{
+  "lang_code": "pl",
+  "language": "Polish",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use an elevated literary register ('rzekł', 'uczynił'); avoid casual colloquial verb forms ('powiedział', 'zrobił') that lower the sacred tone.",
+    "Always use highest honorific forms ('Pan', 'Pani') with respectful third-person verbs for venerable figures like 'Pan Śukadeva' and 'Pan Kṛṣṇa'.",
+    "Apply proper Polish declension to Sanskrit names (genitive 'Kṛṣṇy', dative 'Kṛṣṇie', instrumental 'z Kṛṣṇą'); never leave them uninflected.",
+    "Strictly preserve the original narrative tense (perfective/imperfective past vs. habitual present), grammatical person, and active/passive voice.",
+    "Use authentic Polish prepositions and grammatical cases with Sanskrit names ('do Kṛṣṇy', 'o Vyāsadevie') to ensure natural sacred syntax."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Najwyższy Pan",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Pierwotna Istota Najwyższa / Puruṣa",
+    "Sākṣāt Parabrahma": "Najwyższa Prawda Absolutna",
+    "Celestials / Devas": "Niebiańskie istoty / Deva",
+    "Demons / Asura": "Demoniczne istoty / Asura",
+    "Divine opulence / Aiśvarya": "Boska wspaniałość",
+    "Incarnation / Avatāra": "Inkarnacja / Avatāra",
+    "Plenary portion / Aṁśa": "Boska cząstka",
+    "Transcendental": "Ponadmaterialny",
+    "Superimposed / Adhyāropa": "Nałożenie",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Śloka",
+    "Colophon closing formula": "Tak kończy się [N] rozdział [N] kanto chwalebnej Śrīmad Bhāgavata Mahāpurāṇy."
+  },
+  "global_hard_bans": [
+    "prorok",
+    "apostoł",
+    "pastor",
+    "biskup",
+    "imam",
+    "kościół",
+    "meczet",
+    "synagoga",
+    "Biblia",
+    "Koran",
+    "ewangelia",
+    "chrzest",
+    "Allah",
+    "Lord",
+    "kapitan"
+  ]
+}

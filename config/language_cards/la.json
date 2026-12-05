@@ -1,0 +1,47 @@
+{
+  "lang_code": "la",
+  "language": "Latin",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use classical verb forms ('-ērunt', '-it'); avoid Vulgar Latin ('-arunt', '-īvit'). Maintain an elevated, formal prose style suitable for sacred philosophical discourse.",
+    "Employ the highest honorifics, using 'vōs' for a single venerable person. Verbs and pronouns must consistently show utmost respect for sages and the Supreme Lord.",
+    "Correctly decline all Sanskrit names according to Latin grammar. For example, use 'Kṛṣṇas' (nominative), 'Kṛṣṇam' (accusative), 'Kṛṣṇae' (genitive), not the uninflected base form.",
+    "Preserve the exact narrative tense (e.g., perfect for past), grammatical person, and active or passive voice from the source text without alteration.",
+    "Utilize flexible Latin word order to create a dignified, poetic rhythm, while ensuring grammatical clarity and adherence to the original meaning."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Dominus",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Puruṣa / Persona Cosmica",
+    "Sākṣāt Parabrahma": "Suprēma Vēritās Absolūta",
+    "Celestials / Devas": "Dēva / Caelestēs",
+    "Demons / Asura": "Asura / Daitya",
+    "Divine opulence / Aiśvarya": "Maiestās Dīvīna",
+    "Incarnation / Avatāra": "Avatāra",
+    "Plenary portion / Aṁśa": "Portiō Plēnāria",
+    "Transcendental": "Trānscendēns",
+    "Superimposed / Adhyāropa": "Superimpositiō",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Śloka",
+    "Colophon closing formula": "Sīc fīnitur capitulum [N] cantūs [N] glōriōsī Śrīmad Bhāgavata Mahāpurāṇa."
+  },
+  "global_hard_bans": [
+    "propheta",
+    "apostolus",
+    "pastor",
+    "episcopus",
+    "imamus",
+    "ecclesia",
+    "moschea",
+    "synagoga",
+    "Biblia",
+    "Coranus",
+    "evangelium",
+    "baptismus",
+    "Allah",
+    "Lord",
+    "masters",
+    "chant",
+    "Priō"
+  ]
+}

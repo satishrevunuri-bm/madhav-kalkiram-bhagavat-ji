@@ -1,0 +1,44 @@
+{
+  "lang_code": "ha",
+  "language": "Hausa",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use the formal literary register ('harshen adabi'); avoid common spoken forms like 'sunā zuwā' where a more classical 'suka zo' fits the narrative.",
+    "Always use plural pronouns ('su') and respectful titles ('Maigirma') for venerable figures like sages and the Supreme Lord, even when referring to a single person.",
+    "Render Sanskrit case endings using Hausa possessive linkers ('na', 'ta'). For example, 'Kṛṣṇasya līlā' must become 'Līlā na Kṛṣṇa', not just 'Kṛṣṇa līlā'.",
+    "Strictly preserve the original narrative tense, such as the difference between past perfective ('ya yi') and the habitual aspect ('yana yi'), to maintain narrative flow.",
+    "Maintain the original active or passive voice. Translate 'an gina shi' for 'it was built', not 'sun gina shi' ('they built it')."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Ubangiji",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Puruṣa",
+    "Sākṣāt Parabrahma": "Mafi Ɗaukakar Gaskiya ta Asali",
+    "Celestials / Devas": "Halittun sama / Devas",
+    "Demons / Asura": "Asuras / Daityas",
+    "Divine opulence / Aiśvarya": "Ɗaukaka ta allahntaka",
+    "Incarnation / Avatāra": "Saukowa / Avatāra",
+    "Plenary portion / Aṁśa": "Ɓangaren allahntaka",
+    "Transcendental": "Na sama da halitta",
+    "Superimposed / Adhyāropa": "Karyar-sanya",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Baiti",
+    "Colophon closing formula": "Ta haka ne Babi na [N] na Kashi na [N] na babban littafin nan mai daraja, Śrīmad Bhāgavata Mahāpurāṇa, ya zo ƙarshe."
+  },
+  "global_hard_bans": [
+    "annabi",
+    "liman",
+    "fasto",
+    "bishof",
+    "cocin",
+    "masallaci",
+    "Baibul",
+    "Alkur'ani",
+    "bishara",
+    "baftisma",
+    "Allah",
+    "Lord",
+    "kyaftin",
+    "chant"
+  ]
+}

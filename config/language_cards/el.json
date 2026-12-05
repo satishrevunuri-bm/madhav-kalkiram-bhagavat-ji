@@ -1,0 +1,45 @@
+{
+  "lang_code": "el",
+  "language": "Greek",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use an elevated, formal register ('λόγια γλώσσα'); avoid colloquialisms ('λαϊκά'). Prefer literary verb forms like 'εἶπεν' over common spoken forms like 'είπε'.",
+    "Always use the highest honorific plural pronoun 'Εσείς' and corresponding verb forms when addressing venerable sages, the Lord, or other respected personalities.",
+    "Render Sanskrit names in Greek script, like 'Κρίσνα' (Kṛṣṇa), adding the IAST spelling in parentheses only on their first appearance in a chapter.",
+    "Correctly decline all Sanskrit names according to Greek grammatical cases. For example, 'του Βιάσα' (of Vyāsa), 'στον Νάραντα' (to Nārada).",
+    "Precisely preserve the original narrative tense (past vs. habitual present), grammatical person, and active/passive voice from the source text without alteration."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Ύψιστος Κύριος / Κύριος",
+    "Bhagavān": "Μπαγκαβάν",
+    "Puruṣa": "Πουρούσα / Κοσμικό Πρόσωπο",
+    "Sākṣāt Parabrahma": "Η Υπέρτατη Απόλυτη Αλήθεια",
+    "Celestials / Devas": "Ντέβα / Ουράνια όντα",
+    "Demons / Asura": "Ασούρα / Αντιθεϊκά όντα",
+    "Divine opulence / Aiśvarya": "Θεϊκή μεγαλοπρέπεια",
+    "Incarnation / Avatāra": "Ενσάρκωση / Αβατάρα",
+    "Plenary portion / Aṁśa": "Θεϊκή έκφανση",
+    "Transcendental": "Υπερβατικός",
+    "Superimposed / Adhyāropa": "Επιπρόσθεση",
+    "Canto / Skandha": "Σκάντα",
+    "Shloka": "Σλόκα",
+    "Colophon closing formula": "Έτσι τελειώνει το [N] Κεφάλαιο του [N] Άσματος της ένδοξης Σρίμαντ Μπαγκαβάτα Πουράνα."
+  },
+  "global_hard_bans": [
+    "προφήτης",
+    "απόστολος",
+    "πάστορας",
+    "επίσκοπος",
+    "ιμάμης",
+    "εκκλησία",
+    "τζαμί",
+    "συναγωγή",
+    "Βίβλος",
+    "Κοράνι",
+    "Ευαγγέλιο",
+    "Αλλάχ",
+    "βάπτιση",
+    "Λορντ",
+    "κάπταιν"
+  ]
+}

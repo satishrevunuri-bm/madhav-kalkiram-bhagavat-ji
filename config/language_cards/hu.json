@@ -1,0 +1,45 @@
+{
+  "lang_code": "hu",
+  "language": "Hungarian",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use an elevated literary Hungarian register ('szólott', 'vala'); avoid casual spoken forms ('mondta', 'volt').",
+    "Always use highest honorific pronouns and conjugations ('Ön', 'Őszentsége') when addressing venerable sages and the Supreme Lord.",
+    "Attach authentic Hungarian case suffixes to Sanskrit proper names ('Kṛṣṇának', 'Vyāsadevától'); never leave them uninflected.",
+    "Strictly preserve the original grammatical person, active/passive voice, and narrative tense (past vs. habitual present) from the source text.",
+    "Translate every clause faithfully without paraphrasing or summarizing verses, preserving exact doctrinal meaning."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Legfelsőbb Úr / Úr",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Ősi Kozmikus Személy / Puruṣa",
+    "Sākṣāt Parabrahma": "Legfelsőbb Abszolút Igazság",
+    "Celestials / Devas": "Égi lények / Devák",
+    "Demons / Asura": "Démoni lények / Asurák / Daityák",
+    "Divine opulence / Aiśvarya": "Isteni fenség",
+    "Incarnation / Avatāra": "Megtestesülés / Avatāra",
+    "Plenary portion / Aṁśa": "Isteni rész",
+    "Transcendental": "Transzcendentális",
+    "Superimposed / Adhyāropa": "Rávetítés",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Śloka",
+    "Colophon closing formula": "Így végződik a dicsőséges Śrīmad Bhāgavata Mahāpurāṇa [N]. énekének [N]. fejezete."
+  },
+  "global_hard_bans": [
+    "próféta",
+    "apostol",
+    "pásztor",
+    "püspök",
+    "imám",
+    "egyház",
+    "mecset",
+    "zsinagóga",
+    "Biblia",
+    "Korán",
+    "evangélium",
+    "keresztelés",
+    "Allah",
+    "Lord",
+    "kapitány"
+  ]
+}

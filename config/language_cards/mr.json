@@ -1,0 +1,44 @@
+{
+  "lang_code": "mr",
+  "language": "Marathi",
+  "script_group": "indian_pure_native",
+  "register_and_grammar_rules": [
+    "Use classical literary verb forms ('केले', 'गेले'); avoid colloquial spoken forms ('केलं', 'गेलं') for formal narrative and dialogues of sages.",
+    "Always use the highest honorific pronoun 'आपण' and its verb forms when addressing venerable sages, deities, and the Supreme Lord.",
+    "Preserve authentic Marathi case endings for Sanskrit names, like 'कृष्णाने' for the instrumental case, rather than using the uninflected form 'कृष्ण'.",
+    "Maintain the original narrative tense, distinguishing past events ('म्हणाले') from habitual truths or timeless descriptions ('असतात').",
+    "Translate active and passive voice constructions directly; do not convert passive sentences like 'it was said' into active ones.",
+    "Never insert hyphens inside native-script Sanskrit compounds (write compounds cleanly without '-' hyphens)."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "भगवान / परमेश्वर / प्रभू",
+    "Bhagavān": "भगवान",
+    "Puruṣa": "पुरुष",
+    "Sākṣāt Parabrahma": "साक्षात परब्रह्म",
+    "Celestials / Devas": "देव",
+    "Demons / Asura": "असुर / दैत्य",
+    "Divine opulence / Aiśvarya": "ऐश्वर्य",
+    "Incarnation / Avatāra": "अवतार",
+    "Plenary portion / Aṁśa": "अंश",
+    "Transcendental": "अप्राकृत",
+    "Superimposed / Adhyāropa": "अध्यारोप",
+    "Canto / Skandha": "स्कंध",
+    "Shloka": "श्लोक",
+    "Colophon closing formula": "श्रीमद्भागवत महापुराणाच्या [N] स्कंधातील [N] क्रमांकाचा अध्याय समाप्त."
+  },
+  "global_hard_bans": [
+    "पैगंबर",
+    "पास्टर",
+    "बिशप",
+    "इमाम",
+    "चर्च",
+    "मशीद",
+    "बायबल",
+    "कुराण",
+    "अल्लाह",
+    "लॉर्ड",
+    "कॅप्टन",
+    "मास्तर",
+    "चॅन्ट"
+  ]
+}

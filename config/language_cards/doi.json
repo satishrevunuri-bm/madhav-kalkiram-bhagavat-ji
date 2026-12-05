@@ -1,0 +1,44 @@
+{
+  "lang_code": "doi",
+  "language": "Dogri",
+  "script_group": "indian_pure_native",
+  "register_and_grammar_rules": [
+    "Use elevated, classical Dogri verb forms ('आखेआ', 'कीता'); avoid modern colloquialisms ('बोलेया', 'करया') to maintain a sacred, literary register.",
+    "Employ highest honorific pronouns ('तुस') and verbs ('आखेङन') for the Lord and great sages, never familiar forms ('तू', 'आखेआ').",
+    "Apply authentic Dogri case endings to Sanskrit names, like the oblique 'कृष्णै' in constructions such as 'कृष्णै दी लीला' (Krishna's pastime).",
+    "Preserve the original narrative tense (past vs. habitual present), grammatical person (first, second, third), and active or passive voice exactly.",
+    "Maintain Dogri authenticity by using native postpositions ('कन्ने', 'च') and vocabulary; do not substitute them with Standard Hindi equivalents ('के साथ', 'में').",
+    "Never insert hyphens inside native-script Sanskrit compounds (write compounds cleanly without '-' hyphens)."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "भगवान / परमेश्वर / प्रभु",
+    "Bhagavān": "भगवान",
+    "Puruṣa": "पुरुष",
+    "Sākṣāt Parabrahma": "साक्षात परब्रह्म",
+    "Celestials / Devas": "देवता",
+    "Demons / Asura": "असुर / दैत्य",
+    "Divine opulence / Aiśvarya": "ऐश्वर्य",
+    "Incarnation / Avatāra": "अवतार",
+    "Plenary portion / Aṁśa": "अंश",
+    "Transcendental": "अप्राकृत",
+    "Superimposed / Adhyāropa": "अध्यारोप",
+    "Canto / Skandha": "स्कंध",
+    "Shloka": "श्लोक",
+    "Colophon closing formula": "इत्थै श्रीमद्भागवत महापुराण दे [N]वें स्कंध दा [N]मा अध्याय समाप्त होंदा ऐ।"
+  },
+  "global_hard_bans": [
+    "पैगंबर",
+    "इमाम",
+    "पादरी",
+    "बिशप",
+    "चर्च",
+    "मस्जिद",
+    "बाइबल",
+    "कुरान",
+    "अल्लाह",
+    "लार्ड",
+    "मास्टर",
+    "कैप्टन",
+    "पालिश्ड"
+  ]
+}

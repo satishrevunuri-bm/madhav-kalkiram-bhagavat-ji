@@ -1,0 +1,44 @@
+{
+  "lang_code": "su",
+  "language": "Sundanese",
+  "script_group": "latin_iast",
+  "register_and_grammar_rules": [
+    "Use formal literary Sundanese (`basa lemes`); avoid colloquialisms. Use verbs like 'ngadawuh' (to say, formal) instead of 'ngomong' (to speak, informal).",
+    "Always use highest honorifics (`basa lemes pisan`) for the Lord and sages. Use pronouns like 'Mantenna' for revered persons, not 'manéhna' (he/she, informal).",
+    "Preserve IAST diacritics on Sanskrit names. Integrate them using Sundanese prepositions like 'ka Kṛṣṇa' (to Kṛṣṇa) or 'ti Vyāsadeva' (from Vyāsadeva).",
+    "Exactly mirror the source's narrative tense and voice. Distinguish past actions ('parantos sumping') from habitual present ('sok sumping') and active from passive voice.",
+    "Maintain authentic Sundanese vocabulary and grammar. Do not substitute words or structures from Javanese or Indonesian unless they are established, natural loanwords."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "Gusti / Pangéran",
+    "Bhagavān": "Bhagavān",
+    "Puruṣa": "Puruṣa",
+    "Sākṣāt Parabrahma": "Kabeneran Mutlak Nu Pangagungna",
+    "Celestials / Devas": "Para Déwa",
+    "Demons / Asura": "Asura / Daitya",
+    "Divine opulence / Aiśvarya": "Kamulyaan Ilahi",
+    "Incarnation / Avatāra": "Avatāra",
+    "Plenary portion / Aṁśa": "Bagian Ilahi",
+    "Transcendental": "Transéndéntal",
+    "Superimposed / Adhyāropa": "Tumpangan ilusi",
+    "Canto / Skandha": "Skandha",
+    "Shloka": "Śloka",
+    "Colophon closing formula": "Kieu mungkasna Bab ka-[N] tina Skandha ka-[N] Śrīmad Bhāgavata Mahāpurāṇa anu agung."
+  },
+  "global_hard_bans": [
+    "nabi",
+    "imam",
+    "pastur",
+    "uskup",
+    "gereja",
+    "masjid",
+    "sinagoga",
+    "Injil",
+    "Al-Quran",
+    "Alkitab",
+    "baptis",
+    "Allah",
+    "lord",
+    "kaptén"
+  ]
+}

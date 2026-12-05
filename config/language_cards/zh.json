@@ -1,0 +1,46 @@
+{
+  "lang_code": "zh",
+  "language": "Chinese",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Employ a formal, classical literary register (书面语); avoid casual spoken idioms ('超赞') and modern internet slang ('YYDS').",
+    "Use highest honorifics for the Lord and sages, such as '您' and reverent titles like '世尊', never the casual '你'.",
+    "Render Sanskrit names like 'Kṛṣṇa' (奎师那) phonetically, adding '(IAST)' on first mention only. Preserve their grammatical role via context.",
+    "Preserve the original narrative tense, such as using '了' for past actions, and avoid shifting to a historical present.",
+    "Exactly mirror the grammatical person (我, 您, 他) and active versus passive voice (e.g., using '被' for passive) from the source.",
+    "Use authentic Dharmic terminology instead of secular psychology/bureaucratic calques: render gross/subtle as '粗显/精微' (never '粗糙/微妙'), self-realization as '证悟真我' (never '自我实现'), divine opulences as '圣德/功德' (never '财富'), spiritual practice as '修持/奉行' (never '执行'), and 'born to [Parents]' as '由...所生' (never '诞生于...之家'). Place modifiers before nouns rather than trailing English relative clauses."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "主 / 上主",
+    "Bhagavān": "薄伽梵",
+    "Puruṣa": "原人 / 宇宙主宰",
+    "Sākṣāt Parabrahma": "绝对真理本身",
+    "Celestials / Devas": "天人 / 提婆",
+    "Demons / Asura": "阿修罗",
+    "Divine opulence / Aiśvarya": "神圣妙德",
+    "Incarnation / Avatāra": "化身",
+    "Plenary portion / Aṁśa": "神圣分身",
+    "Transcendental": "超然的",
+    "Superimposed / Adhyāropa": "虚妄加诸",
+    "Canto / Skandha": "篇 / 斯坎达",
+    "Shloka": "诗节",
+    "Colophon closing formula": "辉煌的《圣典博伽瓦谭》第[N]篇第[N]章就此结束。"
+  },
+  "global_hard_bans": [
+    "先知",
+    "使徒",
+    "牧师",
+    "主教",
+    "伊玛目",
+    "教堂",
+    "清真寺",
+    "圣经",
+    "古兰经",
+    "福音",
+    "洗礼",
+    "安拉",
+    "洛德",
+    "开普腾",
+    "禅特"
+  ]
+}

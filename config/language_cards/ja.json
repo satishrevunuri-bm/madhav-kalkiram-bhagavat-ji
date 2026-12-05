@@ -1,0 +1,42 @@
+{
+  "lang_code": "ja",
+  "language": "Japanese",
+  "script_group": "non_indian_non_latin_iast",
+  "register_and_grammar_rules": [
+    "Use classical literary forms ('〜けり', '〜ぬ'); avoid modern colloquial forms ('〜ました', '〜です').",
+    "Apply highest honorifics (尊敬語) like '〜なさる', '〜あられる', and '〜給う' ONLY for the Lord and sages; NEVER attach '〜あられる' or '〜給う' to first-person '我ら' (use humble '〜奉る') or inanimate concepts like 'ダルマ'.",
+    "Preserve the original text's grammatical person, active/passive voice, and narrative tense without alteration.",
+    "Correctly use particles like 'が', 'の', 'を' with Sanskrit names (transliterate 'Sūta' accurately as 'スータ', never 'スーダ'); do not inflect the names themselves."
+  ],
+  "core_sacred_glossary": {
+    "Supreme Lord / Lord": "至高主 / 主",
+    "Bhagavān": "バガヴァーン",
+    "Puruṣa": "原初至高者 / 宇宙的人格",
+    "Sākṣāt Parabrahma": "至高絶対真理",
+    "Celestials / Devas": "天人 / デーヴァ",
+    "Demons / Asura": "阿修羅 / アスラ",
+    "Divine opulence / Aiśvarya": "神的威光",
+    "Incarnation / Avatāra": "化身 / アヴァターラ",
+    "Plenary portion / Aṁśa": "分身",
+    "Transcendental": "超越的",
+    "Superimposed / Adhyāropa": "重畳",
+    "Canto / Skandha": "編 / スカンダ",
+    "Shloka": "詩節",
+    "Colophon closing formula": "栄光あるシュリーマド・バーガヴァタ・マハープラーナ、第[N]編、第[N]章、ここに終わる。"
+  },
+  "global_hard_bans": [
+    "預言者",
+    "使徒",
+    "牧師",
+    "教会",
+    "モスク",
+    "聖書",
+    "コーラン",
+    "アッラー",
+    "洗礼",
+    "ロード",
+    "マスター",
+    "インカネーション",
+    "チャント"
+  ]
+}
