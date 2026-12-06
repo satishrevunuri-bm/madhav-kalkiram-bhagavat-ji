@@ -448,8 +448,15 @@ def audit_file_quality_gates(data: dict, lang_code: str, en_tr: dict | None = No
                 clean_text = re.sub(r'\([^)]*\)', '', text)
                 clean_text = re.sub(r'<[^>]+>', '', clean_text)
                 tokens = [w.lower() for w in re.findall(r'\b[A-Za-z]{3,}\b', clean_text)]
-                fr_cognates = {"compassion", "ignorance", "dissolution"} if lang_code == "fr" else set()
-                leaked = [w for w in tokens if w in SUSPICIOUS_ENGLISH_WORDS and w not in fr_cognates]
+                lang_cognates = {
+                    "fr": {"compassion", "ignorance", "dissolution"},
+                    "it": {"sincere"},
+                    "co": {"sincere"},
+                    "ro": {"sincere"},
+                    "lus": {"that"},  # Mizo native verb 'that' = 'to kill'
+                    "sq": {"the"},    # Albanian native verb 'the' = 'you said'
+                }.get(lang_code, set())
+                leaked = [w for w in tokens if w in SUSPICIOUS_ENGLISH_WORDS and w not in lang_cognates]
                 if leaked:
                     untranslated_english_items.append({
                         "key": k,
