@@ -61,6 +61,8 @@ COMPACT_RATIO_FLOORS = {
     "lo": 0.38,
     "my": 0.38,
     "bo": 0.38,
+    "am": 0.45,
+    "he": 0.45,
 }
 
 # 1. 38 Indian & Subcontinental Languages (Strict Native Script Purity)
@@ -455,6 +457,11 @@ def audit_file_quality_gates(data: dict, lang_code: str, en_tr: dict | None = No
                     "ro": {"sincere"},
                     "lus": {"that"},  # Mizo native verb 'that' = 'to kill'
                     "sq": {"the"},    # Albanian native verb 'the' = 'you said'
+                    "es": {"labor"},
+                    "gl": {"labor"},
+                    "la": {"labor"},
+                    "pt": {"labor"},
+                    "hmn": {"this"},  # Hmong 'vib nas this' = 'second / moment'
                 }.get(lang_code, set())
                 leaked = [w for w in tokens if w in SUSPICIOUS_ENGLISH_WORDS and w not in lang_cognates]
                 if leaked:
@@ -547,9 +554,9 @@ def audit_file_quality_gates(data: dict, lang_code: str, en_tr: dict | None = No
         combined_text = " ".join([v for k, v in tr.items() if isinstance(v, str) and (k.endswith("_translation") or k == "chapter_intro")])
         if en_tr:
             en_combined = " ".join([v for k, v in en_tr.items() if isinstance(v, str) and (k.endswith("_translation") or k == "chapter_intro")])
-            norm_en = remove_diacritics(en_combined).lower()
+            en_combined_lower = en_combined.lower()
             candidate_anchors = ["Kṛṣṇa", "Vāsudeva", "Bhagavān", "Viṣṇu", "Adhokṣaja", "Vyāsa", "Sūta", "Śukadeva", "Hari", "Nārāyaṇa"]
-            key_divine_anchors = [a for a in candidate_anchors if remove_diacritics(a).lower() in norm_en]
+            key_divine_anchors = [a for a in candidate_anchors if re.search(r'\b' + re.escape(a.lower()) + r'\b', en_combined_lower)]
         else:
             key_divine_anchors = ["Kṛṣṇa", "Vyāsa", "Sūta"]
         missing_anchors = []
