@@ -1147,7 +1147,7 @@
 
     <div class="sb-dialog-body" id="sb-canto-accordion">
       {% for canto in canto_catalog %}
-      <details class="sb-canto-details"{% if canto.num == skandha_num %} open{% endif %}>
+      <details class="sb-canto-details">
         <summary class="sb-canto-summary">
           <span class="sb-canto-title-text">{{ canto.short_label }}</span>
           {% if canto.available %}

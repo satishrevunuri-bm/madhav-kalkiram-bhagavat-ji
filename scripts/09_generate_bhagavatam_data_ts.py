@@ -10,6 +10,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 JSONS_DIR = BASE_DIR / "src" / "jsons" / "sk1" / "ch01"
+MANIFEST_FILE = BASE_DIR / "dist_html" / "bhagavatam_manifest.json"
 UI_APP_DATA = Path("c:/BHAVISHYAMALIKA/QnAProject/madhav-kalkiram-home/bm-qna-ui/src/app/data")
 BM_LANG_FILE = UI_APP_DATA / "bm-languages.data.ts"
 OUTPUT_FILE = UI_APP_DATA / "bhagavatam-languages.data.ts"
@@ -122,14 +123,25 @@ def main():
         }
         entries.append(entry)
 
-    ts_code = """export interface BhagavatamLanguage {
+    content_version = "1"
+    if MANIFEST_FILE.exists():
+        try:
+            manifest_data = json.loads(MANIFEST_FILE.read_text(encoding="utf-8"))
+            if manifest_data.get("version"):
+                content_version = str(manifest_data["version"])
+        except Exception:
+            pass
+
+    ts_code = f"""export const BHAGAVATAM_CONTENT_VERSION = {json.dumps(content_version)};
+
+export interface BhagavatamLanguage {{
   code: string;
   nativeTitle: string;
   englishTitle: string;
   nativeName: string;
   englishName: string;
   viewUrl: string;
-}
+}}
 
 export const activeBhagavatamLanguages: BhagavatamLanguage[] = [
   // --- TOP 3 PRIORITY (Fixed Order) ---

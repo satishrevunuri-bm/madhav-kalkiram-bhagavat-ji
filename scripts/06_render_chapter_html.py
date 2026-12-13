@@ -155,18 +155,27 @@ def discover_canto_chapters(skandha: int, lang_code: str) -> list[dict]:
     return chapters
 
 
+CONFIG_DIR = PROJECT_ROOT / "config"
+CANTO_NAMES_FILE = CONFIG_DIR / "canto_names_130.json"
+CANTO_NAMES_130 = json.loads(CANTO_NAMES_FILE.read_text(encoding="utf-8")) if CANTO_NAMES_FILE.exists() else {}
+
+
 def build_canto_catalog(lang_code: str, active_skandha: int, active_chapters: list[dict]) -> list[dict]:
+    lang_canto_names = CANTO_NAMES_130.get(lang_code, {})
     catalog = []
     for sk_num, default_label, total_expected in CANTO_INFO:
+        is_published = (sk_num == active_skandha) or (DIST_DIR / f"sk{sk_num}" / f"sb_sk{sk_num}_{lang_code}.html").exists()
         if sk_num == active_skandha:
             ch_list = active_chapters
-        else:
+        elif is_published:
             ch_list = discover_canto_chapters(sk_num, lang_code)
+        else:
+            ch_list = []
 
-        label = default_label
+        label = lang_canto_names.get(str(sk_num)) or default_label
         if ch_list:
             canto_badge = ch_list[0]["translate"].get("canto_badge")
-            if canto_badge:
+            if canto_badge and ("·" in canto_badge or ":" in canto_badge):
                 label = canto_badge
 
         if "·" in label:
@@ -182,7 +191,7 @@ def build_canto_catalog(lang_code: str, active_skandha: int, active_chapters: li
             "short_label": short_label,
             "subtitle": subtitle,
             "total_expected": total_expected,
-            "available": len(ch_list) > 0,
+            "available": is_published and len(ch_list) > 0,
             "chapters": [
                 {
                     "num": c["num"],
@@ -236,10 +245,10 @@ def render_canto(skandha: int, lang_code: str, env: Environment) -> tuple[bool, 
     native_inv = NATIVE_INVOCATIONS.get(lang_code, DEFAULT_INVOCATION)
     canto_catalog = build_canto_catalog(lang_code, skandha, chapters)
 
-    prev_canto_dir = JSONS_DIR / f"sk{skandha - 1}"
-    next_canto_dir = JSONS_DIR / f"sk{skandha + 1}"
-    prev_canto_url = f"../sk{skandha - 1}/sb_sk{skandha - 1}_{lang_code}.html" if (skandha > 1 and prev_canto_dir.exists()) else ""
-    next_canto_url = f"../sk{skandha + 1}/sb_sk{skandha + 1}_{lang_code}.html" if next_canto_dir.exists() else ""
+    prev_canto_file = DIST_DIR / f"sk{skandha - 1}" / f"sb_sk{skandha - 1}_{lang_code}.html"
+    next_canto_file = DIST_DIR / f"sk{skandha + 1}" / f"sb_sk{skandha + 1}_{lang_code}.html"
+    prev_canto_url = f"../sk{skandha - 1}/sb_sk{skandha - 1}_{lang_code}.html" if (skandha > 1 and prev_canto_file.exists()) else ""
+    next_canto_url = f"../sk{skandha + 1}/sb_sk{skandha + 1}_{lang_code}.html" if next_canto_file.exists() else ""
 
     canonical_url = f"https://kalkiram.com/bhagavatam/sk{skandha}/sb_sk{skandha}_{lang_code}.html"
     ch_names = ", ".join(c["topic"] for c in chapters[:6])
