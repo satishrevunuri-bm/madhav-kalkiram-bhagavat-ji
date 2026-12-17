@@ -7,17 +7,14 @@
     "Fix detached Arabic preposition spacing such as 'كـ ' followed by a space (attach properly as 'كـ...' or 'بوصفه' / 'مثل'), fix misplaced commas separating prepositions from their objects (e.g. 'إلى، و...'), and verify passive gender agreement (e.g. 'يُقضى على' rather than 'تُقضى على')."
   ],
   "hi": [
-    "Verify ergative 'ने' is never dropped after subjects before transitive past-tense verbs (e.g. 'परम भगवान ने ... रचना की').",
-    "Ensure zero leaked English words in Devanagari prose and maintain elevated Śuddha-Hindī register."
+    "Ensure zero leaked English words in Devanagari prose."
   ],
   "kn": [
     "Verify active/passive voice polarity carefully (e.g., devotion must be unobstructed by worldly circumstances, not obstructing circumstances).",
-    "Avoid literal physical-item calques such as 'ಅಂತಿಮ ವಸ್ತು' for 'ultimate object'; use 'ಪರಮ ಗುರಿ' or 'ಪರಮ ಲಕ್ಷ್ಯ'.",
-    "Maintain consistent respectful plural honorific pronouns ('ಅವರು / ಅವರ / ಅವರಿಗೆ') for the Supreme Lord throughout all verses—never drop to casual singular ('ಅವನು / ಅವನ')."
+    "Avoid literal physical-item calques such as 'ಅಂತಿಮ ವಸ್ತು' for 'ultimate object'; use 'ಪರಮ ಗುರಿ' or 'ಪರಮ ಲಕ್ಷ್ಯ'."
   ],
   "te": [
-    "Preserve sacred divine epithets like 'అధోక్షజుడు' directly in Telugu rather than replacing them with descriptive parenthetical glosses like '(ఇంద్రియములకు గోచరము కాని)'.",
-    "Maintain consistent classical granthika register across badges and verses (e.g., 'శ్లోకములు' rather than mixing colloquial 'శ్లోకాలు') and verify clean appositional case agreement."
+    "Preserve sacred divine epithets like 'అధోక్షజుడు' directly in Telugu rather than replacing them with descriptive parenthetical glosses."
   ],
   "es": [
     "Smooth out awkward anglicisms (e.g., 'someterse' for undergoing Vedic initiation) and ensure 'all-opulent' is rendered accurately ('pleno de toda opulencia' / 'todo opulento') rather than merely 'omnipotente'."
@@ -32,10 +29,10 @@
     "Ensure zero leaked English words (such as 'noble') remain in Devanagari prose and preserve authentic Braj Bhāṣā cadence."
   ],
   "ml": [
-    "Ensure zero leaked English words (such as 'venerable') remain in Malayalam prose and preserve consistent honorific register for the Supreme Lord and sages."
+    "Ensure zero leaked English words (such as 'venerable') remain in Malayalam prose."
   ],
   "ne": [
-    "Ensure zero leaked English words (such as 'noble', 'sages') remain in Devanagari prose and preserve consistent Nepali honorific register."
+    "Ensure zero leaked English words (such as 'noble', 'sages') remain in Devanagari prose."
   ],
   "hne": [
     "Remove unnecessary inline explanatory parentheses in Devanagari prose and preserve natural Chhattisgarhi devotional flow."

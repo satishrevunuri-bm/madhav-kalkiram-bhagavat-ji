@@ -12,15 +12,22 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
 - **Deluge Preservation:** For Matsya preserving Manu on deluge waters, prefer *"safely protected amid the vast deluge waters"*, not *"ferried across to another shore"*.
 - **Sages & Enumerations:** Clarify bare `"Kumāras"` as `"the four Sanakādi Kumāra sages"`. Keep plural sage/Manu enumerations consistent (e.g., Telugu *Maharṣulu*, *Manuvulu*, not mixed *Maharṣulandaru*).
 
-## 2. English-Pivot Propagation Principle
+## 2. English-Pivot Generation & EN-Only Stage-1D Audit Principles
 
-- Whenever a doctrinal or semantic issue stems from `en_base.json` and propagates across languages, fix `en_base.json` first, apply manual curated edits to `te_base.json` (or user-curated files like `mni_base.json`), and run a targeted surgical propagation across the remaining languages rather than hot-patching one language only.
+- **Follow Authentic Context (Śrīdhara Svāmī, Gītā Press, BBT):** Match the Sanskrit speaker–listener mood and devotional *rasa*. For example, routine didactic imperatives from a guru or narrator (`śṛṇu / nibodha`) read naturally as `"Hear attentively..."`, whereas genuine compassion or entreaty may naturally use `"please..."`. Preserve subtle devotional *rasa* nuances (such as *dṛḍha-māna* → `"composure and loving pride"`, not arrogant `"fixed pride"`).
+- **Natural Deity & Non-Supreme Vocatives (`-deva / -devī`):** Reserve `Bhagavān` for the Supreme Lord. When Sanskrit addresses a deity or personified principle (e.g., Dharma, Indra, Agni, Vāyu, Kāla, Mṛtyu, Lakṣmī), prefer natural gender-appropriate forms (`Dharmadeva`, `Indradeva`, `Agnideva`, `Lakṣmīdevī`) — do **not** tack on extra reverential adjectives like `"worshipful"` unless the Sanskrit itself carries one in that context (and keep male deities clearly masculine in phrasing). For sages addressed as `bhagavan`, use context-appropriate natural vocatives (e.g., `"O sage"`, `"O Nārada"`, `"O revered sage"` when reverential in context).
+- **130-Language Pivot Clarity:** Prefer universally clear Dharmic/natural English over Western mythological names (`Kāmadeva`, not `Cupid`), ambiguous raw homographs (`Indian kino trees`, not `āsana trees`), or literal calques that can mislead downstream translators.
+- **English-Pivot Propagation Principle:** Whenever a doctrinal or semantic issue stems from `en_base.json` and propagates across languages, fix `en_base.json` first and run a targeted surgical propagation across all 129 other languages (including `te`) rather than hot-patching one language only.
 
-## 3. Telugu (`te_base.json`) House Style
+## 3. Telugu (`te_base.json`) Parity + Human-Reader House Style
 
-- **No bracketed explanatory glosses** inside Telugu translations.
-- **No em-dashes (`—`)** in Telugu prose and **no hyphens** inside Indian-script Sanskrit compounds.
-- Preserve manually reviewed Telugu translations intact during global LLM propagation (`SKIP_CODES` must include `"en"` and `"te"`).
+- Telugu follows the same **EN-Pivot Parity + Human-Reader Proofread** pipeline as the other 128 languages (free-hand natural devotional Telugu — **no** forced archaic Grānthika `-ఎను` verb chains).
+- **4 Lean Telugu Principles** (synced with `config/proofreading_language_notes.json`):
+  1. Respectful honorifics (`ఆయన / వారు / -ఆరు`) for the Lord, sages, devas, and noble kings — avoid casual `-ఆడు`.
+  2. Natural gender-matched `-దేవుడు / -దేవా` for male deities (`ధర్మదేవుడు`, `ఇంద్రదేవా`, `మృత్యుదేవుడు`, `అగ్నిదేవుడు`) and `-దేవి / -దేవీ` for goddesses — avoid feminine `-దేవత` for male devas.
+  3. Match speaker–listener mood for imperatives (`శ్రద్ధతో వినండి / ఆలకించండి` for routine narrator/guru instruction; reserve `దయచేసి` for genuine entreaty).
+  4. Reserve `భగవాన్` for the Supreme Lord; for non-Supreme deities use natural `<Name>దేవా` / `<Name>దేవీ` (without adding extra `పూజ్యులైన` unless the Sanskrit context calls for it).
+- **No bracketed explanatory glosses**, **no em-dashes (`—`)**, and **no hyphens** inside Indian-script Sanskrit compounds in Telugu prose.
 
 ## 4. Prompting & Output Cleanliness Guardrails
 
@@ -28,3 +35,21 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
 - **Zero unprompted parenthetical glosses (`Gate 3b`):** When `en_base.json` has zero parentheses `()` in a field, instruct the LLM **never** to insert inline parentheticals such as `(Adhyāropa)`, `(tattvas)`, `(22)`, `(Kumāra)`, or `(Kali-yuga)`.
 - **Low-resource & ban safety:** Verify outputs do not copy English reference phrases verbatim (`Gate 2`) or emit `global_hard_bans` (such as `"Lord"`).
 - **Vertex AI model & protected scripts:** Use exact Vertex AI model `gemini-3.1-flash-lite` (not `gemini-3.1-flash-lite-preview`) on project `gcv1-505014`, location `global`. When touching `mni`, keep pure Manipuri numerals (e.g., `কুন-নিগী` for 22, `মরি` for four—not Hindi `চার`) and `হী` for boat.
+
+## 5. Official v2 "All-130-Flagship" Pipeline Architecture
+
+- **Universal Non-Condensing / Surgical Preservation Rule (Applies to ALL Stages — `EN Trans`, `EN 1D`, `EN 1F`, `Lang Trans`, `Lang HR+FC`, `Lang Tiny 1F`):**
+  - **Never condense, summarize, or compress** verses or merge crisp devotional sentences into shorter/telegraphic headlines.
+  - **Surgical edits only:** Change *only* the exact phrase that has a factual, register, false-friend, or clarity issue — preserve the surrounding sentence structure, complete devotional verb clauses (e.g., `"We offer our respectful obeisances..."`, not clipped `"Obeisances to..."`), and the Sanskrit climax/closing cadence (e.g., *satyaṃ paraṃ dhīmahi* at the end of `Sk1 Ch01 v1`).
+  - **`1F` Rejection Check:** Automatically reject or tweak any `1D` or `HR+FC` proposal that noticeably shortens, summarizes, or strips devotional warmth or closing lines.
+- **Stage 1 (Golden English Pivot):**
+  1. `EN (Trans)` — Generate `en_base.json` from Sanskrit/IAST (grounded in Śrīdhara Svāmī, Gītā Press, BBT, and Section 1–2 principles).
+  2. `EN (1D)` — Fresh EN-only Fact-Checker & 130-Language Pivot Auditor outputs only flagged verses (surgical fixes only — zero condensing).
+  3. `EN (1E)` — Zero-token Python word-level diff script.
+  4. `EN (1F)` — Second-opinion triage (Fact & Readability 0–100 + Anti-Condensing check) on flagged EN cards only → Auto-Apply to `en_base.json`.
+- **Stage 2 (All 129 Target Languages, including Telugu — 1 Language per Worker, Zero Micro-Rules):**
+  1. `2A. Lang Trans` — **Native `<Language>` speaker first**, scholar of Sanskrit Śrīmad Bhāgavatam, and Pravacanakarta conveying authentic spiritual cadence. Reads **Golden `en_base.json` (`translate` ONLY — no Sanskrit block)** + `<lang>` Language Card + `proofreading_language_notes.json` (if present). Zero condensing, zero book-name bias (`BBT`/`Gītā Press`), zero grammar/honorific handcuffs.
+  2. `2B. Lang Fact-Check (FC)` — Fresh **Sanskrit Śrīmad Bhāgavatam scholar first** (anchored in Śrīdhara Svāmī's traditional commentary), fluent native `<Language>` speaker, proficient in English. Audits Pass 2A draft strictly for factual/doctrinal accuracy against **Golden EN + Sanskrit/IAST** (surgical factual fixes only — never condenses or introduces heavy bookish compounds).
+  3. `2C. Lang Human-Reader (HR)` — Fresh **Native `<Language>` speaker and daily reader of Sanskrit Śrīmad Bhāgavatam**, fluent in everyday `<Language>`, conveying authentic spiritual cadence. Polishes Pass 2B output with a pure native ear against **Golden EN only** (no Sanskrit clutter), strictly preserving every fact, meaning, and full non-condensed devotional cadence.
+- **Stage 3 (Verification & Publish):** `03_run_quality_gates.py --all-langs` (`130/130 PASS, 0 flagged`) → `06_render_chapter_html.py` → `07_sync_to_app.py` → `09_generate_bhagavatam_data_ts.py`.
+- **Model Pinning:** All rollout / `HR+FC` / `1F` workers run strictly on `gemini-4-neon-medium` (never fall back to lower-tier models).
