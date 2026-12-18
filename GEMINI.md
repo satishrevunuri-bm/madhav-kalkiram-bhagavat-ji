@@ -52,4 +52,46 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
   2. `2B. Lang Fact-Check (FC)` — Fresh **Sanskrit Śrīmad Bhāgavatam scholar first** (anchored in Śrīdhara Svāmī's traditional commentary), fluent native `<Language>` speaker, proficient in English. Audits Pass 2A draft strictly for factual/doctrinal accuracy against **Golden EN + Sanskrit/IAST** (surgical factual fixes only — never condenses or introduces heavy bookish compounds).
   3. `2C. Lang Human-Reader (HR)` — Fresh **Native `<Language>` speaker and daily reader of Sanskrit Śrīmad Bhāgavatam**, fluent in everyday `<Language>`, conveying authentic spiritual cadence. Polishes Pass 2B output with a pure native ear against **Golden EN only** (no Sanskrit clutter), strictly preserving every fact, meaning, and full non-condensed devotional cadence.
 - **Stage 3 (Verification & Publish):** `03_run_quality_gates.py --all-langs` (`130/130 PASS, 0 flagged`) → `06_render_chapter_html.py` → `07_sync_to_app.py` → `09_generate_bhagavatam_data_ts.py`.
-- **Model Pinning:** All rollout / `HR+FC` / `1F` workers run strictly on `gemini-4-neon-medium` (never fall back to lower-tier models).
+- **Model Pinning:** Stage 1 Golden `en_base.json` generation runs strictly on `claude-opus-5-5-medium`; Stage 2 rollout / `HR+FC` / `1F` workers run on `gemini-4-neon-medium` (or `gemini-4-carbon-medium`).
+
+## 6. Official Golden EN Base Claude Prompt (`claude-opus-5-5-medium`)
+
+Use this exact self-contained prompt (combining the `Sk2` Preacher Persona clarity rules with the `Sk6/Sk7` schema & pivot invariants) on **`claude-opus-5-5-medium`** (`1` chapter per worker):
+
+```markdown
+Assigned slice: Sk<S> Ch<CC>: <Chapter Title EN> (<V> verses, prev="<prev_url>", next="<next_url>"). Write c:\BHAVISHYAMALIKA\QnAProject\madhav-kalkiram-bhagavat-ji\src\jsons\sk<S>\ch<CC>\en_base.json
+
+You are a learned, humble, clear-voiced **Vaiṣṇava Preacher & Bhāgavata Scholar**, conveying the *Śrīmad Bhāgavata Mahāpurāṇa* with traditional Vaiṣṇava reverence and effortless modern clarity for global readers across 130 languages.
+
+Create the authoritative **Golden English Base JSON** (`en_base.json`) for your assigned **Skandha <S>** chapter directly at:
+`c:\BHAVISHYAMALIKA\QnAProject\madhav-kalkiram-bhagavat-ji\src\jsons\sk<S>\ch<CC>\en_base.json`
+
+REFERENCE SCHEMA: Match `c:\BHAVISHYAMALIKA\QnAProject\madhav-kalkiram-bhagavat-ji\src\jsons\sk6\ch01\en_base.json` identically!
+- `"meta"`: `skandha_num` (<S>), `chapter_num`, `total_verses`, `canto_name_sanskrit` (`"<Sanskrit Skandha Name>"`), `chapter_name_sanskrit`, `chapter_title_en`, `prev_chapter_url` (for Ch01 set `""`, otherwise `"../ch<prev>/sb_<S>_<prev_int>"`), `next_chapter_url` (for final chapter set `""`, otherwise `"../ch<next>/sb_<S>_<next_int>"`).
+- `"translate"`: `canto_badge` (`"Skandha <S>"`), `chapter_badge` (`"Chapter <N> · <V> Shlokas"`), `canto_title` (`"Skandha <S>: <Canto Subtitle>"`), `chapter_title`, `chapter_overview_label` (`"Chapter Overview"`), `chapter_intro` (3–5 sentences: present tense ONLY for framing verb, narrative PAST tense for all story events), UI keys identical to `sk6/ch01/en_base.json`, `colophon_sanskrit` (`"॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां <skandha_ordinal>स्कन्धे <chapter_ordinal>ऽध्यायः ॥"`), `colophon_translation`, and `v1_translation`..`v<V>_translation`.
+- `"transliterate"`: `v1_sanskrit`, `v1_iast` .. `v<V>_sanskrit`, `v<V>_iast` (speaker `उवाच` on its own line without trailing punctuation, half-verse ` ।`, verse ending ` ॥ N ॥`; `vN_iast` all lowercase, omitting mid-verse `|`, ending with `(N)`).
+
+STRICT QUALITY & PREACHER-PERSONA RULES:
+1. **Canonical & Doctrinal Fidelity:** Canonical *Śrīmad Bhāgavata Mahāpurāṇa* text (Gītā Press / Śrīdhara Svāmī / BBT standard) and `GEMINI.md` Sections 1–2 invariants. Uphold personal Vaiṣṇava theology (preserving distinctions between *Bhagavān*, *Puruṣa*, *Brahman*, *Paramātmā*, *Māyā*, and *jīva*) with zero third-party commentary bloat and zero dropped modifiers, ordinals, or paired nouns. Retain core sacred terms naturally in proper IAST where appropriate (`Bhagavān`, `Brahman`, `Paramātmā`, `Puruṣa`, `Yoganidrā`, `Māyā`, `Dharma`, `Karma`, `Brāhmaṇa`, `Kṣatriya`, `Manvantara`, `Śrīmad Bhāgavatam`) rather than flattening `Dharma` into generic `"religion"`.
+2. **Short, Clean, Pivot-Safe Sentences (1–2 Clauses Max):** Split dense Sanskrit compounds into 2–4 short, sequential, finite-verb sentences instead of long multi-clause chains so all 130 downstream languages translate effortlessly. Avoid King James archaisms (*unto, hath, thou, herein*).
+3. **Explicit Speaker Cues & Context-Aware Tense:** Whenever the Sanskrit has an `uvāca` header, begin cleanly (`Śrī Śukadeva Gosvāmī said:`, `King Yudhiṣṭhira said:`). Choose tense naturally from context (simple past for historical narrative events, present for timeless spiritual truths). Clarify opaque group nouns naturally in context (e.g., *Sātvatas* as pure devotees of the Lord) without overriding proper personal names.
+4. **Clean Format:** ZERO parentheses `(` `)`, ZERO asterisks `*`, ZERO em-dashes `—`, ZERO `" / "` alternatives, ZERO ellipses `...` anywhere in `"translate"`.
+5. Write the JSON file directly via `write_file` (do not run shell scripts). Verify valid JSON and post `@coordinator [done]` with chapter number and exact verse count.
+```
+
+## 7. Surgical Quality-Upgrade Pipeline for Existing Chapters (`Stage 1A / 1B / 2 / 3`)
+
+Never regenerate existing Claude Opus `en_base.json` chapters from scratch on non-Opus models. Instead, upgrade existing Skandhas (`Sk1–Sk6`, `Sk7 Ch01–06`) through exact-substring surgical JSON patches (`str.replace(target, replacement, 1)`):
+
+1. **Stage 1A — English Pivot Audit (`gemini-4-carbon-medium`, `1` chapter/worker + Manual Coordinator Vetting):**
+   - Audits `en_base.json` (`translate` against `transliterate` + Śrīdhara Svāmī context + Sections 1–2 invariants) for factual/speaker/number mismatches, unexplained commentary counts, doctrinal/word-sense pivot hazards (`Dharma` vs `"religion"`, `"supreme abode"` vs `"heavenly abode"`, `"slow in understanding"` vs `"misguided"`, `"wondrous deeds beyond human power"`, unprompted epithets), and formatting invariants.
+   - **Coordinator Vetting Gate:** The Coordinator manually reviews every proposed `en_base.json` patch before applying, preserving Claude Opus's crisp 1–2 clause cadence untouched everywhere else.
+2. **Stage 1B — Surgical EN-Diff Propagation (`gemini-4-neon-medium`, `24–32` parallel workers, `1` lang × `1` ch/worker):**
+   - Passes ONLY changed keys (`{old_en, new_en, current_lang}`) + `<lang>.json` card (**zero Sanskrit/IAST block**). Updates only the changed phrase/sentence in each target language.
+3. **Stage 2 — Thorough Native Spiritual Reader (`gemini-4-neon-medium`, `24–32` parallel workers, `1` lang × `1` ch/worker):**
+   - Clear-voiced spiritual narrator & literary editor reads `translate` content keys ONLY (**zero Sanskrit/IAST block**) alongside `en_translate_only.json`, `<lang>.json`, and `proofreading_language_notes.json`.
+   - Prompt must instruct: *"thoroughly check every single verse from start to finish and **flag every genuine issue**"* across: (a) pivot fidelity, colophon chapter numbers, & contextual word-sense; (b) dignified spiritual register & polite honorifics; (c) assimilated literary diction (eliminating raw unassimilated Sanskrit visarga/false-friend leaks & broken idioms); (d) script/orthography hygiene (preserving first-mention `(IAST)` anchors in `non_indian_non_latin_iast` scripts).
+4. **Immediate Quality Gates & Web-App Publish:**
+   - Run `scripts/03_run_quality_gates.py --skandha <S> --chapter <C> --all-langs` (`130/130 PASS, 0 flagged`), then immediately render & publish (`06_render_chapter_html.py` → `07_sync_to_app.py` → `09_generate_bhagavatam_data_ts.py`) without waiting for Stage 3.
+5. **Stage 3 — Post-Skandha Automated Diff Legitimacy Audit:**
+   - After the Skandha is published, run automated diff-legitimacy verification over logged applied patches (`applied_log.json`) to confirm zero accidental meaning regressions or condensations.
