@@ -297,6 +297,17 @@ def replace_nth_numbers(text: str, new_nums: list[str]) -> str:
     return re.sub(r"\d+", repl, text)
 
 
+def get_expected_chapter_badge(lang_code: str, en_meta: dict | None) -> str | None:
+    if not en_meta or lang_code not in COLOPHON_TEMPLATES:
+        return None
+    btpl = COLOPHON_TEMPLATES[lang_code].get("chapter_badge_template", "")
+    ch_num = str(en_meta.get("chapter_num", ""))
+    tot_v = str(en_meta.get("total_verses", ""))
+    if btpl and ch_num and tot_v and "{ch}" in btpl and "{verses}" in btpl:
+        return btpl.format(ch=ch_num, verses=tot_v)
+    return None
+
+
 def get_expected_colophon(lang_code: str, en_meta: dict | None) -> str | None:
     if not en_meta or lang_code not in COLOPHON_TEMPLATES:
         return None
@@ -414,14 +425,12 @@ def process_file_auto_fixes(data: dict, lang_code: str, en_meta: dict | None = N
         if sk_num and ch_num and tot_v:
             chb = tr.get("chapter_badge", "")
             if isinstance(chb, str):
-                raw = re.findall(r"\d+", chb)
-                if len(raw) == 2:
-                    new_chb = replace_nth_numbers(chb, [ch_num, tot_v])
-                    if new_chb != chb:
-                        tr["chapter_badge"] = new_chb
-                        fix_stats["badge_nums"] += 1
-                elif len(raw) == 1:
-                    new_chb = replace_nth_numbers(chb, [tot_v])
+                raw = re.findall(r"[0-9]+", chb)
+                if raw != [ch_num, tot_v]:
+                    if len(re.findall(r"\d+", chb)) == 2:
+                        new_chb = replace_nth_numbers(chb, [ch_num, tot_v])
+                    else:
+                        new_chb = get_expected_chapter_badge(lang_code, en_meta) or chb
                     if new_chb != chb:
                         tr["chapter_badge"] = new_chb
                         fix_stats["badge_nums"] += 1
@@ -771,11 +780,9 @@ def audit_file_quality_gates(data: dict, lang_code: str, en_tr: dict | None = No
         if sk_num and ch_num and tot_v:
             chb = tr.get("chapter_badge", "")
             if isinstance(chb, str):
-                raw = re.findall(r"\d+", chb)
-                if len(raw) == 2 and raw != [ch_num, tot_v]:
-                    badge_issues.append(("chapter_badge", chb, f"expected {ch_num}, {tot_v}"))
-                elif len(raw) == 1 and raw != [tot_v]:
-                    badge_issues.append(("chapter_badge", chb, f"expected verse count {tot_v}"))
+                raw = re.findall(r"[0-9]+", chb)
+                if raw != [ch_num, tot_v]:
+                    badge_issues.append(("chapter_badge", chb, f"expected 2 ASCII numbers [{ch_num}, {tot_v}]"))
             for k, exp in [("canto_badge", sk_num), ("canto_title", sk_num), ("chapter_title", ch_num)]:
                 val = tr.get(k, "")
                 if isinstance(val, str):
