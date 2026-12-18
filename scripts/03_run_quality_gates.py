@@ -48,9 +48,16 @@ from pathlib import Path
 SCRIPT_DIR = Path(__file__).parent.resolve()
 PROJECT_ROOT = SCRIPT_DIR.parent
 CARDS_DIR = PROJECT_ROOT / "config" / "language_cards"
+COLOPHON_TEMPLATES_PATH = PROJECT_ROOT / "config" / "colophon_templates.json"
 JSONS_ROOT = PROJECT_ROOT / "src" / "jsons"
 DIST_AUDIT_DIR = PROJECT_ROOT / "dist_audit"
 DIST_AUDIT_DIR.mkdir(parents=True, exist_ok=True)
+
+COLOPHON_TEMPLATES = (
+    json.loads(COLOPHON_TEMPLATES_PATH.read_text(encoding="utf-8"))
+    if COLOPHON_TEMPLATES_PATH.exists()
+    else {}
+)
 
 UNSPACED_SCRIPTS_LANGS = {"zh", "ja", "th", "lo", "my", "bo"}
 COMPACT_RATIO_FLOORS = {
@@ -279,7 +286,30 @@ def clean_indian_text(text: str) -> tuple[str, list]:
 
     return new_text, cleaned_items
 
-def process_file_auto_fixes(data: dict, lang_code: str) -> dict:
+def replace_nth_numbers(text: str, new_nums: list[str]) -> str:
+    idx = [0]
+    def repl(m):
+        i = idx[0]
+        idx[0] += 1
+        if i < len(new_nums):
+            return new_nums[i]
+        return str(int(m.group(0)))
+    return re.sub(r"\d+", repl, text)
+
+
+def get_expected_colophon(lang_code: str, en_meta: dict | None) -> str | None:
+    if not en_meta or lang_code not in COLOPHON_TEMPLATES:
+        return None
+    entry = COLOPHON_TEMPLATES[lang_code]
+    sk_ord = entry.get("sk_ordinals", {}).get(str(en_meta.get("skandha_num")))
+    ch_ord = entry.get("ch_ordinals", {}).get(str(en_meta.get("chapter_num")))
+    tpl = entry.get("template", "")
+    if sk_ord and ch_ord and "{sk_ord}" in tpl and "{ch_ord}" in tpl:
+        return tpl.format(sk_ord=sk_ord, ch_ord=ch_ord)
+    return None
+
+
+def process_file_auto_fixes(data: dict, lang_code: str, en_meta: dict | None = None) -> dict:
     """
     Applies deterministic auto-repairs to the loaded data dict:
     - Gate 1: Normalizes 19 regional/fullwidth numeral scripts to 0-9
@@ -287,6 +317,8 @@ def process_file_auto_fixes(data: dict, lang_code: str) -> dict:
     - Gate 4: Cleans Latin identical parenthetical duplicates
     - Gate 5: Enforces Indian script purity (strips parenthetical Latin tags)
     - Gate 6: Deduplicates repeated (IAST) parentheticals on 25 non-Latin world languages (keeps 1st occurrence)
+    - Gate 11: Auto-repairs wrong Skandha/Chapter/Verse numbers in badges and titles
+    - Gate 12: Enforces canonical colophon_translation from config/colophon_templates.json
     """
     tr = data.get("translate", {})
     tl = data.get("transliterate", {})
@@ -299,7 +331,9 @@ def process_file_auto_fixes(data: dict, lang_code: str) -> dict:
         "numerals": 0,
         "duplicates": 0,
         "empty_parens": 0,
-        "indian_latin": 0
+        "indian_latin": 0,
+        "badge_nums": 0,
+        "colophon": 0,
     }
 
     # 1. Gate 1: Normalize numerals in transliterate & translate
@@ -372,11 +406,45 @@ def process_file_auto_fixes(data: dict, lang_code: str) -> dict:
         val = re.sub(r'  +', ' ', val).strip()
         tr[k] = val
 
+    # 4. Gate 11: Auto-repair wrong Skandha/Chapter/Verse numbers in badges & titles
+    if en_meta:
+        sk_num = str(en_meta.get("skandha_num", ""))
+        ch_num = str(en_meta.get("chapter_num", ""))
+        tot_v = str(en_meta.get("total_verses", ""))
+        if sk_num and ch_num and tot_v:
+            chb = tr.get("chapter_badge", "")
+            if isinstance(chb, str):
+                raw = re.findall(r"\d+", chb)
+                if len(raw) == 2:
+                    new_chb = replace_nth_numbers(chb, [ch_num, tot_v])
+                    if new_chb != chb:
+                        tr["chapter_badge"] = new_chb
+                        fix_stats["badge_nums"] += 1
+                elif len(raw) == 1:
+                    new_chb = replace_nth_numbers(chb, [tot_v])
+                    if new_chb != chb:
+                        tr["chapter_badge"] = new_chb
+                        fix_stats["badge_nums"] += 1
+
+            for k, exp in [("canto_badge", [sk_num]), ("canto_title", [sk_num]), ("chapter_title", [ch_num])]:
+                val = tr.get(k, "")
+                if isinstance(val, str) and re.search(r"\d+", val):
+                    new_val = replace_nth_numbers(val, exp)
+                    if new_val != val:
+                        tr[k] = new_val
+                        fix_stats["badge_nums"] += 1
+
+    # 5. Gate 12: Auto-enforce canonical colophon_translation from config/colophon_templates.json
+    expected_col = get_expected_colophon(lang_code, en_meta)
+    if expected_col and tr.get("colophon_translation") != expected_col:
+        tr["colophon_translation"] = expected_col
+        fix_stats["colophon"] += 1
+
     data["translate"] = tr
     data["transliterate"] = tl
     return fix_stats
 
-def audit_file_quality_gates(data: dict, lang_code: str, en_tr: dict | None = None) -> tuple[list, list]:
+def audit_file_quality_gates(data: dict, lang_code: str, en_tr: dict | None = None, en_meta: dict | None = None) -> tuple[list, list]:
     """
     Audits the data dict across all 8 Quality Gates.
     Returns (findings, untranslated_english_items).
@@ -694,10 +762,50 @@ def audit_file_quality_gates(data: dict, lang_code: str, en_tr: dict | None = No
                 "items": [{"key": k, "tgt_len": tl_, "en_len": el_, "ratio": r_} for k, tl_, el_, r_ in short_verses]
             })
 
+    # --- Gate 11: Badge & Title Number Integrity ---
+    if en_meta:
+        sk_num = str(en_meta.get("skandha_num", ""))
+        ch_num = str(en_meta.get("chapter_num", ""))
+        tot_v = str(en_meta.get("total_verses", ""))
+        badge_issues = []
+        if sk_num and ch_num and tot_v:
+            chb = tr.get("chapter_badge", "")
+            if isinstance(chb, str):
+                raw = re.findall(r"\d+", chb)
+                if len(raw) == 2 and raw != [ch_num, tot_v]:
+                    badge_issues.append(("chapter_badge", chb, f"expected {ch_num}, {tot_v}"))
+                elif len(raw) == 1 and raw != [tot_v]:
+                    badge_issues.append(("chapter_badge", chb, f"expected verse count {tot_v}"))
+            for k, exp in [("canto_badge", sk_num), ("canto_title", sk_num), ("chapter_title", ch_num)]:
+                val = tr.get(k, "")
+                if isinstance(val, str):
+                    raw = re.findall(r"\d+", val)
+                    if raw and raw[0] != exp:
+                        badge_issues.append((k, val, f"expected {exp}"))
+        if badge_issues:
+            findings.append({
+                "gate": "Gate 11 (Badge/Title Number Integrity)",
+                "severity": "HIGH",
+                "count": len(badge_issues),
+                "details": f"Mismatched badge/title number(s): {badge_issues[:4]}"
+            })
+
+    # --- Gate 12: Canonical Colophon Integrity ---
+    expected_col = get_expected_colophon(lang_code, en_meta)
+    if expected_col:
+        cur_col = tr.get("colophon_translation", "")
+        if cur_col != expected_col:
+            findings.append({
+                "gate": "Gate 12 (Canonical Colophon Integrity)",
+                "severity": "HIGH",
+                "count": 1,
+                "details": f"Colophon drift: got {cur_col[:60]!r}, expected {expected_col[:60]!r}"
+            })
+
     return findings, untranslated_english_items
 
 def main():
-    parser = argparse.ArgumentParser(description="Unified Quality Gates Engine (Gates 1-10): Auto-repairs and audits chapter JSONs.")
+    parser = argparse.ArgumentParser(description="Unified Quality Gates Engine (Gates 1-12): Auto-repairs and audits chapter JSONs.")
     parser.add_argument("--skandha", type=int, default=1, help="Skandha number (default: 1)")
     parser.add_argument("--chapter", type=int, default=1, help="Chapter number (default: 1)")
     parser.add_argument("--lang", type=str, default="", help="Single language code")
@@ -715,7 +823,9 @@ def main():
         sys.exit(1)
 
     with open(en_file, "r", encoding="utf-8") as f:
-        en_tr = json.load(f).get("translate", {})
+        en_data = json.load(f)
+        en_tr = en_data.get("translate", {})
+        en_meta = en_data.get("meta", {})
 
     if args.langs:
         codes = [x.strip() for x in args.langs.split(",") if x.strip()]
@@ -729,11 +839,11 @@ def main():
         sys.exit(1)
 
     mode_label = "[CHECK-ONLY AUDIT]" if args.check_only else "[AUTO-REPAIR & AUDIT]"
-    print(f"{mode_label} Running Quality Gates Engine (Gates 1-10) across {len(files)} files (Skandha {args.skandha}, Chapter {args.chapter})...\n")
+    print(f"{mode_label} Running Quality Gates Engine (Gates 1-12) across {len(files)} files (Skandha {args.skandha}, Chapter {args.chapter})...\n")
 
     total_clean = 0
     total_flagged = 0
-    total_fixes = {"numerals": 0, "duplicates": 0, "empty_parens": 0, "indian_latin": 0}
+    total_fixes = {"numerals": 0, "duplicates": 0, "empty_parens": 0, "indian_latin": 0, "badge_nums": 0, "colophon": 0}
     gate_findings_count = {}
 
     full_audit_scorecard = {}
@@ -748,9 +858,9 @@ def main():
             data = json.load(f)
 
         # 1. Deterministic Auto-Fixes (unless check-only)
-        fix_stats = {"numerals": 0, "duplicates": 0, "empty_parens": 0, "indian_latin": 0}
+        fix_stats = {"numerals": 0, "duplicates": 0, "empty_parens": 0, "indian_latin": 0, "badge_nums": 0, "colophon": 0}
         if not args.check_only:
-            fix_stats = process_file_auto_fixes(data, lang_code)
+            fix_stats = process_file_auto_fixes(data, lang_code, en_meta=en_meta)
             has_changes = any(v > 0 for v in fix_stats.values())
             if has_changes:
                 for k, v in fix_stats.items():
@@ -759,8 +869,8 @@ def main():
                     json.dump(data, f, ensure_ascii=False, indent=2)
                     f.write("\n")
 
-        # 2. Quality Gates Audit (Gates 1-8)
-        findings, untranslated_items = audit_file_quality_gates(data, lang_code, en_tr=en_tr)
+        # 2. Quality Gates Audit (Gates 1-12)
+        findings, untranslated_items = audit_file_quality_gates(data, lang_code, en_tr=en_tr, en_meta=en_meta)
 
         full_audit_scorecard[lang_code] = {
             "is_clean": len(findings) == 0,
@@ -774,8 +884,11 @@ def main():
             total_clean += 1
             fix_summary = ""
             if not args.check_only and any(fix_stats.values()):
-                fix_summary = f" (Auto-repaired: {fix_stats['numerals']} nums, {fix_stats['duplicates']} dupes, {fix_stats['indian_latin']} latin)"
-            print(f"  [PASS] {fpath.name:18} - 100% Clean across all 10 Quality Gates{fix_summary}")
+                fix_summary = (
+                    f" (Auto-repaired: {fix_stats['numerals']} nums, {fix_stats['duplicates']} dupes, "
+                    f"{fix_stats['indian_latin']} latin, {fix_stats['badge_nums']} badges, {fix_stats['colophon']} colophon)"
+                )
+            print(f"  [PASS] {fpath.name:18} - 100% Clean across all 12 Quality Gates{fix_summary}")
         else:
             total_flagged += 1
             print(f"  [FLAG] {fpath.name:18} - {len(findings)} gate issues remaining:")
@@ -796,7 +909,7 @@ def main():
         json.dump(untranslated_english_catalog, f, ensure_ascii=False, indent=2)
 
     print("\n" + "=" * 70)
-    print(f"QUALITY GATES SUMMARY (Gates 1-10): Skandha {args.skandha}, Chapter {args.chapter}")
+    print(f"QUALITY GATES SUMMARY (Gates 1-12): Skandha {args.skandha}, Chapter {args.chapter}")
     print("=" * 70)
     print(f"Total files audited:     {len(files)}")
     print(f"Clean files (100% PASS): {total_clean}")
@@ -808,6 +921,8 @@ def main():
         print(f"  • Redundant Parentheticals Cleaned:   {total_fixes['duplicates']}")
         print(f"  • Empty Parentheses Removed:          {total_fixes['empty_parens']}")
         print(f"  • Indian Latin Encroachments Stripped:{total_fixes['indian_latin']}")
+        print(f"  • Badge/Title Numbers Repaired:       {total_fixes['badge_nums']}")
+        print(f"  • Canonical Colophons Enforced:       {total_fixes['colophon']}")
     if gate_findings_count:
         print("-" * 70)
         print("REMAINING GATE ISSUES:")
