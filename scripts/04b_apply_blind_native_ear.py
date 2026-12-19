@@ -4,7 +4,7 @@
 
 Validates exact-substring surgical patches (`count == 1`, zero `—`, zero `" / "`,
 zero unpermitted `()`, zero `global_hard_bans`, zero Latin in Indian scripts),
-flags verse-level `>=35%` shrink for manual audit review (applied, not omitted),
+flags sentence-level `>=35%` shrink for manual audit review (applied, not omitted),
 applies them to `src/jsons/sk<S>/ch<CC>/<lang>_base.json`, and appends every applied
 patch to `dist_audit/sk<S>/native_ear_audit_log.json`.
 
@@ -29,6 +29,19 @@ INDIAN_CODES = {
     "mwr", "new", "tcy", "doi", "ks-deva", "sd-deva", "kok", "brx", "mni",
     "si", "ne", "sat", "bo", "ks", "sd", "ur",
 }
+
+
+SENT_END_RE = re.compile(r"[.।॥。؟!?۔]")
+
+
+def extract_sentence(text: str, start: int, length: int) -> str:
+    """Return the sentence (between previous and next sentence terminator) containing text[start:start+length]."""
+    left = 0
+    for m in SENT_END_RE.finditer(text, 0, start):
+        left = m.end()
+    m_right = SENT_END_RE.search(text, max(start, start + length - 1))
+    right = m_right.end() if m_right else len(text)
+    return text[left:right].strip()
 
 
 def validate_patch(lang: str, script_group: str, hard_bans: list[str], cur: str, target: str, repl: str) -> str | None:
@@ -96,11 +109,14 @@ def main() -> None:
                     print(f"  [SKIP] {ch_key} {lang} {key}: {err}")
                     skipped += 1
                     continue
+                idx = tr[key].find(tgt)
+                old_sent = extract_sentence(tr[key], idx, len(tgt))
+                new_sent = old_sent.replace(tgt, rep, 1)
+                sent_shrink = round((len(old_sent) - len(new_sent)) / max(1, len(old_sent)) * 100, 1)
                 new_val = tr[key].replace(tgt, rep, 1)
-                verse_shrink = round((len(tr[key]) - len(new_val)) / max(1, len(tr[key])) * 100, 1)
-                needs_review = verse_shrink >= 35.0
+                needs_review = sent_shrink >= 35.0
                 if needs_review:
-                    print(f"  [REVIEW] {ch_key} {lang} {key}: verse_shrink={verse_shrink}% (>=35%)")
+                    print(f"  [REVIEW] {ch_key} {lang} {key}: sentence_shrink={sent_shrink}% (>=35%)")
                 tr[key] = new_val
                 changed = True
                 applied += 1
@@ -115,7 +131,7 @@ def main() -> None:
                 }
                 if needs_review:
                     entry["needs_shrink_review"] = True
-                    entry["verse_shrink_pct"] = verse_shrink
+                    entry["sentence_shrink_pct"] = sent_shrink
                 audit_log.append(entry)
             if changed and not args.dry_run:
                 target_file.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
