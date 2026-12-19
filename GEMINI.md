@@ -170,11 +170,6 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
 3. **Central Guarded Apply & Audit Log (`scripts/04b_apply_blind_native_ear.py`):**
    - Run `python scripts/04b_apply_blind_native_ear.py --skandha <S> --patch-dir <dir>` to enforce `count == 1`, zero `—`/`" / "`/`...`/`*`, zero unpermitted `()`, zero `global_hard_bans`, zero Latin in Indian scripts, and `<35%` shrink, apply patches to `src/jsons/`, and append every applied patch to `dist_audit/sk<S>/native_ear_audit_log.json`.
    - Finish with Section 8.6 (Gates 1–12 `130/130 PASS` → render → sync → `bhagavatam-languages.data.ts` → local `git commit` → diff audit).
-4. **Expected Weekly Quota Throughput (`~0.055–0.07%` per slice ≈ `1,350–1,700` slices / `10–13` full 129-lang chapters per 95% usable week):**
-   - `Sk2` (`10` ch, `393`v, `1,290` slices): **~0.8–1.0 week** (completes in 1 week)
-   - `Sk1` remaining (`1,957` slices): **~1.2–1.4 weeks**
-   - `Sk6` (`19` ch, `851`v, `2,451` slices): **~1.5–1.9 weeks**
-   - `Sk5` (`26` ch, `668`v, `3,354` slices): **~1.5–2.0 weeks**
-   - `Sk4` (`31` ch, `1,445`v, `3,999` slices): **~2.6–3.2 weeks**
-   - `Sk3` (`33` ch, `1,416`v, `4,257` slices): **~2.7–3.3 weeks**
+4. **Execution Pacing:**
+   - Complete as much as possible per weekly quota (estimated **~3–4 Skandhas/week** with the ~30–40% turn/token savings), proceeding Skandha-by-Skandha and hard-stopping new waves at **5% remaining quota** (Section 8.7).
 
