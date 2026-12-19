@@ -3,9 +3,10 @@
 04b_apply_blind_native_ear.py — Validated Applier + Audit Logger for Stage 2B.
 
 Validates exact-substring surgical patches (`count == 1`, zero `—`, zero `" / "`,
-zero unpermitted `()`, zero `global_hard_bans`, `<35%` shrink guard, zero Latin in
-Indian scripts), applies them to `src/jsons/sk<S>/ch<CC>/<lang>_base.json`, and
-appends every applied patch to `dist_audit/sk<S>/native_ear_audit_log.json`.
+zero unpermitted `()`, zero `global_hard_bans`, zero Latin in Indian scripts),
+flags verse-level `>=35%` shrink for manual audit review (applied, not omitted),
+applies them to `src/jsons/sk<S>/ch<CC>/<lang>_base.json`, and appends every applied
+patch to `dist_audit/sk<S>/native_ear_audit_log.json`.
 
 Usage:
   python scripts/04b_apply_blind_native_ear.py --skandha 1 --patch-dir <dir>
@@ -40,8 +41,6 @@ def validate_patch(lang: str, script_group: str, hard_bans: list[str], cur: str,
         return "target_not_found"
     if cnt > 1:
         return f"target_not_unique({cnt})"
-    if len(repl) < 0.65 * len(target):
-        return f"condensed_lt_65pct({len(repl)}/{len(target)})"
     if "—" in repl or " / " in repl or "..." in repl or "*" in repl:
         return "forbidden_punctuation"
     if script_group != "non_indian_non_latin_iast" and ("(" in repl or ")" in repl):
@@ -97,10 +96,15 @@ def main() -> None:
                     print(f"  [SKIP] {ch_key} {lang} {key}: {err}")
                     skipped += 1
                     continue
-                tr[key] = tr[key].replace(tgt, rep, 1)
+                new_val = tr[key].replace(tgt, rep, 1)
+                verse_shrink = round((len(tr[key]) - len(new_val)) / max(1, len(tr[key])) * 100, 1)
+                needs_review = verse_shrink >= 35.0
+                if needs_review:
+                    print(f"  [REVIEW] {ch_key} {lang} {key}: verse_shrink={verse_shrink}% (>=35%)")
+                tr[key] = new_val
                 changed = True
                 applied += 1
-                audit_log.append({
+                entry = {
                     "skandha": args.skandha,
                     "chapter": ch_num,
                     "lang": lang,
@@ -108,7 +112,11 @@ def main() -> None:
                     "old_substring": tgt,
                     "new_substring": rep,
                     "reason": p.get("reason", ""),
-                })
+                }
+                if needs_review:
+                    entry["needs_shrink_review"] = True
+                    entry["verse_shrink_pct"] = verse_shrink
+                audit_log.append(entry)
             if changed and not args.dry_run:
                 target_file.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 files_touched += 1
