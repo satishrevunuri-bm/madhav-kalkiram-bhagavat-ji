@@ -153,7 +153,7 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
 1. **Pre-Clean & Bundle (`scripts/04a_prep_blind_native_ear.py` — Zero LLM Tokens):**
    - Run `python scripts/11_apply_colophon_templates.py --skandha <S>` first so workers never waste patch slots on colophons.
    - Run `python scripts/04a_prep_blind_native_ear.py --skandha <S> --all-chapters` to generate one compact UTF-8 text bundle per `(chapter, lang)` in `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt`.
-   - Each bundle contains ONLY `LANG`, `script_group`, `global_hard_bans`, `chapter_title`, `chapter_intro`, and `v1_translation..vN_translation` (zero `en_base.json`, zero `transliterate`, zero JSON escaping, zero `core_sacred_glossary` / colophon bloat).
+   - Each bundle contains the **full verbatim `config/language_cards/<lang>.json`** (including `core_sacred_glossary`, `global_hard_bans`, `script_group`, exactly as in Section 8.5) plus `chapter_title`, `chapter_intro`, and `v1_translation..vN_translation` as plain lines (zero `en_base.json`, zero `transliterate`, zero verse-JSON escaping). **Quality parity with Section 8.5 is mandatory; never trim the language card.**
 2. **2-Turn Worker Execution (`gemini-4-neon-medium`, `1 lang × 1 ch/worker`, `16–24` active workers):**
    - Worker performs **1 `read_file`** on `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt` → **1 `write_file`** of `{"ch<CC>": [{"key", "target", "replacement", "reason"}]}` → `post_message` (`@coordinator [done]`).
    - **No worker shell validation** (`run_command` skipped inside workers; central applier handles all checks).
@@ -161,9 +161,9 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
      ```markdown
      Assigned slice: Sk<S> Ch<CC> for `<Language>` (`<lang>`).
 
-     Read ONLY `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt`. Do NOT read any other file or run shell commands.
+     Read ONLY your pre-extracted bundle `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt` (language card + `chapter_title`, `chapter_intro`, `v1_translation..vN_translation`) for Ch<CC>. Do NOT read `en_base.json` or `src/jsons/`, and do NOT modify `src/jsons/`.
 
-     You are a native `<Language>` speaker and daily reader of Śrīmad Bhāgavatam, fluent in everyday `<Language>`, conveying authentic spiritual cadence. Read every clause of every verse to the end and flag genuine native-ear defects (unnatural calques, awkward verb-noun pairings, stiff/bureaucratic wording, broken grammar, or honorific/deity-gender breaks) as exact-substring surgical patches (`count == 1`, ZERO `—`, ZERO `" / "`, ZERO unpermitted `()`, ZERO listed `BANS`), without rewriting clean verses, condensing (<35% shrink), or replacing modern devotional phrasing with stiff archaisms.
+     You are a native `<Language>` speaker and daily reader of Śrīmad Bhāgavatam, fluent in everyday `<Language>`, conveying authentic spiritual cadence. Read every clause of every verse to the end and flag genuine native-ear defects (unnatural calques, awkward verb-noun pairings, stiff/bureaucratic wording, broken grammar, or honorific/deity-gender breaks) as exact-substring surgical patches (`count == 1`, ZERO `—`, ZERO `" / "`, ZERO unpermitted `()`, ZERO `global_hard_bans`), without rewriting clean verses, condensing (<35% shrink), or replacing modern devotional phrasing with stiff archaisms.
 
      Write valid JSON to `<output_patch_path>` (`{"ch<CC>": [{"key", "target", "replacement", "reason"}]}`) and post `@coordinator [done]` with the patch count.
      ```
@@ -171,6 +171,6 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
    - Run `python scripts/04b_apply_blind_native_ear.py --skandha <S> --patch-dir <dir>` to enforce `count == 1`, zero `—`/`" / "`/`...`/`*`, zero unpermitted `()`, zero `global_hard_bans`, zero Latin in Indian scripts, and `<35%` shrink, apply patches to `src/jsons/`, and append every applied patch to `dist_audit/sk<S>/native_ear_audit_log.json`.
    - Finish with Section 8.6 (Gates 1–12 `130/130 PASS` → render → sync → `bhagavatam-languages.data.ts` → local `git commit` → diff audit).
 4. **Execution Pacing:**
-   - Baseline `1 lang × 1 ch` across 129 languages was **~25–28% per 19-ch Skandha** (~3+ Skandhas/week). With `04a` + `04b` (~30–40% turn/token savings), expected cost is **~16–20% per 19-ch Skandha** (**~4–5 Skandhas/week**).
+   - Baseline `1 lang × 1 ch` across 129 languages was **~25–28% per 19-ch Skandha** (~3+ Skandhas/week). Because the bundle keeps the full language card (zero quality drop), savings come only from fewer worker turns and no verse-JSON escaping: **estimated ~5–15% (UNVERIFIED, measure on first slices)**, i.e. **~22–26% per 19-ch Skandha, ~3–4 Skandhas/week**.
    - Complete as much as possible per weekly quota, proceeding Skandha-by-Skandha and hard-stopping new waves at **5% remaining quota** (Section 8.7).
 

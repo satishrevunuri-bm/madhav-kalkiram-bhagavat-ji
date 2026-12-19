@@ -3,8 +3,9 @@
 04a_prep_blind_native_ear.py — Single-File Bundler for Stage 2B Pure Blind Native-Ear Polish.
 
 Bundles ONLY the clean native `translate` fields (`chapter_title`, `chapter_intro`,
-`v1_translation..vN_translation`) + minimal card constraints (`language`, `script_group`,
-`global_hard_bans`) into ONE compact UTF-8 text file per `(chapter, lang)`.
+`v1_translation..vN_translation`) + the FULL verbatim `config/language_cards/<lang>.json`
+(`core_sacred_glossary`, `global_hard_bans`, `script_group`: zero quality drop vs Section 8.5)
+into ONE UTF-8 text file per `(chapter, lang)`.
 
 Why:
   - Guarantees 100% blind isolation (no `en_base.json`, no `transliterate`, no colophon formulas).
@@ -76,7 +77,8 @@ def main() -> None:
 
             lines = [
                 f"LANG: {card.get('language', lang)} ({lang}) | script_group: {card.get('script_group', '')}",
-                "BANS: " + ", ".join(card.get("global_hard_bans", [])),
+                "LANGUAGE_CARD (full, verbatim from config/language_cards/" + lang + ".json):",
+                json.dumps(card, ensure_ascii=False, indent=2),
                 "---",
                 f"chapter_title: {tr.get('chapter_title', '')}",
                 f"chapter_intro: {tr.get('chapter_intro', '')}",

@@ -158,7 +158,7 @@ def parse_gretil(raw_text: str) -> dict[tuple[int, int], dict[int, list[str]]]:
     txt = re.sub(r"(//\s*bhp_\d+\.\d+\.\d+\*?\s*//)", r"\1\n", txt, flags=re.I)
     # Split glued speaker prefix "bhp_SS.CC.VVV/0 <speaker uvāca/ūcuḥ> <verse text>" onto 2 lines
     txt = re.sub(
-        r"(bhp_\d+\.\d+\.\d+/0\s+[^\n]*?\b(?:uvāca|ūcuḥ))\s+(?=\S)",
+        r"(bhp_\d+\.\d+\.\d+/0\s+[^\n]*?(?:uvāca|ūcuḥ))\s+(?=\S)",
         r"\1\n",
         txt,
         flags=re.I,
