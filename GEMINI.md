@@ -170,7 +170,8 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
 3. **Central Guarded Apply & Audit Log (`scripts/04b_apply_blind_native_ear.py`):**
    - Run `python scripts/04b_apply_blind_native_ear.py --skandha <S> --patch-dir <dir>` to enforce `count == 1`, zero `—`/`" / "`/`...`/`*`, zero unpermitted `()`, zero `global_hard_bans`, zero Latin in Indian scripts, and `<35%` shrink, apply patches to `src/jsons/`, and append every applied patch to `dist_audit/sk<S>/native_ear_audit_log.json`.
    - Finish with Section 8.6 (Gates 1–12 `130/130 PASS` → render → sync → `bhagavatam-languages.data.ts` → local `git commit` → diff audit).
-4. **Execution Pacing:**
+4. **Execution Pacing & 10-Chapter Checkpoints:**
    - Baseline `1 lang × 1 ch` across 129 languages was **~25–28% per 19-ch Skandha** (~3+ Skandhas/week). Because the bundle keeps the full language card (zero quality drop), savings come only from fewer worker turns and no verse-JSON escaping: **estimated ~5–15% (UNVERIFIED, measure on first slices)**, i.e. **~22–26% per 19-ch Skandha, ~3–4 Skandhas/week**.
+   - **10-Chapter Checkpoint Rule:** Pause every **10 chapters** (after all active workers finish and are `kill`ed), run `04b_apply_blind_native_ear.py` + `03_run_quality_gates.py` (`130/130 PASS`), make a **local `git commit`**, and wait for the user's `/compact` before resuming the next 10 chapters. Use a **fresh chat window per Skandha**.
    - Complete as much as possible per weekly quota, proceeding Skandha-by-Skandha and hard-stopping new waves at **5% remaining quota** (Section 8.7).
 
