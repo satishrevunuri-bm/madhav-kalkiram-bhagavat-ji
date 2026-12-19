@@ -95,3 +95,46 @@ Never regenerate existing Claude Opus `en_base.json` chapters from scratch on no
    - Run `scripts/03_run_quality_gates.py --skandha <S> --chapter <C> --all-langs` (`130/130 PASS, 0 flagged`), then immediately render & publish (`06_render_chapter_html.py` → `07_sync_to_app.py` → `09_generate_bhagavatam_data_ts.py`) without waiting for Stage 3.
 5. **Stage 3 — Post-Skandha Automated Diff Legitimacy Audit:**
    - After the Skandha is published, run automated diff-legitimacy verification over logged applied patches (`applied_log.json`) to confirm zero accidental meaning regressions or condensations.
+
+## 8. Locked Sk7–Sk12 Production Pipeline (`1A → 1B → 1C → 2A → 2B Blind Native-Ear → 3`)
+
+Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12`) and for redoing Blind Native-Ear polish on `Sk1–Sk6`:
+
+1. **Stage 1A — Golden English Generation (`claude-opus-5-5-medium`, `1` ch/worker):**
+   - Generate `en_base.json` using Section 6 verbatim. Run zero-token Python schema/format verification (`meta`, verse count, zero `()`/`—`/`" / "`/`*`, valid 2-number ASCII `chapter_badge`).
+   - **Never run a stylistic/native-ear rewrite on `en_base.json`** — preserve Claude Opus's spiritual English cadence intact.
+2. **Stage 1B — Deep EN Fact-Check & 130-Language Pivot Pitfall Audit (`gemini-4-carbon-medium`, `1` ch/worker + Coordinator Vetting):**
+   - Audits `en_base.json` (`translate` vs `transliterate` Sanskrit/IAST + Śrīdhara Svāmī / Gītā Press / BBT + Sections 1–2 invariants) for doctrinal/factual accuracy, speaker cues, numbers/ordinals, and 130-language pivot hazards.
+   - Emits exact-substring surgical patches (`count == 1`, zero stylistic rewrites); Coordinator vets and applies.
+3. **Stage 1C — Minor Fact Deviations Sweep (`gemini-4-neon-medium`, `1` ch/worker + Coordinator Vetting):**
+   - Lightweight second-opinion factual sweep on `en_base.json` after Stage 1B to catch any remaining minor factual/number/speaker deviations via exact-substring surgical patches (zero stylistic rewrites).
+4. **Stage 2A — 129-Language Translation (`gemini-4-neon-medium`, `1` lang × `2` ch/worker):**
+   - Each worker translates **1 language × 2 chapters** from verified `en_translate_only.json` (**NO `transliterate` block**) + `config/language_cards/<lang>.json` (+ `proofreading_language_notes.json` if present).
+   - Inject deterministic UI chrome, `chapter_badge` (strict 2-number ASCII), and canonical `colophon_translation` (`config/colophon_templates.json` / `11_apply_colophon_templates.py`) via Python so Gates 11–12 pass on the first try.
+5. **Stage 2B — Pure Blind Native-Ear Polish (`gemini-4-neon-medium`, `1` lang × `1` ch/worker, ALL 129 Non-EN Languages):**
+   - **Strictly BLIND:** Fresh worker receives ONLY pre-extracted `chapter_title`, `chapter_intro`, and `v1_translation..vN_translation` for **1 language × 1 chapter** + `config/language_cards/<lang>.json` (**ZERO `en_base.json`**, **ZERO `transliterate`**, **ZERO cross-language or multi-chapter batching**).
+   - **Validated Python Applier + Permanent Audit Log:** Exact-substring `count == 1`, zero `—`, zero `" / "`, zero unpermitted `()`, zero `global_hard_bans`, `<35%` shrink guard. Log every applied patch to `dist_audit/sk<S>/native_ear_audit_log.json`.
+   - **Verbatim Worker Prompt (Single Source of Truth):**
+     ```markdown
+     Assigned slice: Sk<S> Ch<CC> for `<Language>` (`<lang>`).
+
+     Read ONLY your pre-extracted clean native file (`chapter_title`, `chapter_intro`, `v1_translation..vN_translation`) for Ch<CC>, plus `config/language_cards/<lang>.json`. Do NOT read `en_base.json` or `src/jsons/`, and do NOT modify `src/jsons/`.
+
+     You are a native `<Language>` speaker and daily reader of Śrīmad Bhāgavatam, fluent in everyday `<Language>`, conveying authentic spiritual cadence. Read every clause of every verse to the end and flag genuine native-ear defects (unnatural calques, awkward verb-noun pairings, stiff/bureaucratic wording, broken grammar, or honorific/deity-gender breaks) as exact-substring surgical patches (`count == 1`, ZERO `—`, ZERO `" / "`, ZERO unpermitted `()`, ZERO `global_hard_bans`), without rewriting clean verses, condensing (<35% shrink), or replacing modern devotional phrasing with stiff archaisms.
+
+     Write valid JSON to `<output_patch_path>` (`{"ch<CC>": [{"key", "target", "replacement", "reason"}]}`) and post `@coordinator [done]` with the patch count.
+     ```
+6. **Stage 3 — Deterministic Gates 1–12, Publish, Backup & Post-Skandha Diff Audit:**
+   - Run `scripts/03_run_quality_gates.py --skandha <S> --all-langs` (`130/130 PASS, 0 flagged`) → `06_render_chapter_html.py --skandha <S> --all-langs` → `07_sync_to_app.py` → `09_generate_bhagavatam_data_ts.py` → local `git commit` backup per Skandha.
+   - After the Skandha finishes, run a lightweight diff-only audit over `dist_audit/sk<S>/native_ear_audit_log.json` to verify zero Abrahamic drift or Sanātana Dharma term dilution.
+7. **Swarm Operational Guardrails:**
+   - Hard stop launching new waves at **5% remaining weekly quota** (reserve buffer before ~3% 429 throttling).
+   - Always `kill` finished workers immediately; keep concurrency at **16–24 active workers** on fresh quota (drop to **4–8** if any 429 occurs), and use **1 fresh chat window per Skandha**.
+8. **TODO (Before Launching Sk7 Ch07+):**
+   - Review and lock verbatim prompt templates for **Stage 1B**, **Stage 1C**, and **Stage 2A** (Stage 1A is locked in Section 6; Stage 2B is locked in Section 8.5).
+
+## 9. Locked Sk1–Sk6 Blind Native-Ear Polish Rollout Plan
+
+- **Skip EN Fact-Check on Sk1–Sk6:** Leave existing Golden `en_base.json` untouched across `Sk1–Sk6` to avoid over-correction and unnecessary 129-language diff churn.
+- **Scope & Granularity:** Run **Stage 2B Pure Blind Native-Ear Polish** (verbatim prompt & applier from Section 8.5) across **all 129 non-EN languages** for `Sk1–Sk6` (`138` chapters total: Sk1=19, Sk2=10, Sk3=33, Sk4=31, Sk5=26, Sk6=19).
+- **Execution Order:** Proceed Skandha-by-Skandha (`Sk1 → Sk2 → Sk3 → Sk4 → Sk5 → Sk6`) with **1 fresh chat window per Skandha** and **16–24 active workers** on fresh quota (Section 8.7; drop to **4–8** if any 429 occurs, hard stop at **5% remaining quota**), publishing each Skandha immediately upon completion (Section 8.6), before transitioning into `Sk7 Ch07+` through `Sk12` (Section 8).
