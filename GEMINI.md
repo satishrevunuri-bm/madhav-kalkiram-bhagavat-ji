@@ -145,3 +145,36 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
 - **Skip EN Fact-Check on Sk1–Sk6:** Leave existing Golden `en_base.json` untouched across `Sk1–Sk6` to avoid over-correction and unnecessary 129-language diff churn.
 - **Scope & Granularity:** Run **Stage 2B Pure Blind Native-Ear Polish** (verbatim prompt & applier from Section 8.5) across **all 129 non-EN languages** for `Sk1–Sk6` (`138` chapters total: Sk1=19, Sk2=10, Sk3=33, Sk4=31, Sk5=26, Sk6=19).
 - **Execution Order:** Proceed Skandha-by-Skandha (`Sk1 → Sk2 → Sk3 → Sk4 → Sk5 → Sk6`) with **1 fresh chat window per Skandha** and **16–24 active workers** on fresh quota (Section 8.7; drop to **4–8** if any 429 occurs, hard stop at **5% remaining quota**), publishing each Skandha immediately upon completion (Section 8.6), before transitioning into `Sk7 Ch07+` through `Sk12` (Section 8).
+
+## 10. Optimized Stage 2B Execution Plan (Single-File Bundler, Optimization of Section 8.5)
+
+*(Keeps Section 8 & Section 9 intact as the baseline reference. Implements the same `1 lang × 1 ch/worker` Blind Native-Ear logic from Section 8.5 with ~30–40% token/turn savings.)*
+
+1. **Pre-Clean & Bundle (`scripts/04a_prep_blind_native_ear.py` — Zero LLM Tokens):**
+   - Run `python scripts/11_apply_colophon_templates.py --skandha <S>` first so workers never waste patch slots on colophons.
+   - Run `python scripts/04a_prep_blind_native_ear.py --skandha <S> --all-chapters` to generate one compact UTF-8 text bundle per `(chapter, lang)` in `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt`.
+   - Each bundle contains ONLY `LANG`, `script_group`, `global_hard_bans`, `chapter_title`, `chapter_intro`, and `v1_translation..vN_translation` (zero `en_base.json`, zero `transliterate`, zero JSON escaping, zero `core_sacred_glossary` / colophon bloat).
+2. **2-Turn Worker Execution (`gemini-4-neon-medium`, `1 lang × 1 ch/worker`, `16–24` active workers):**
+   - Worker performs **1 `read_file`** on `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt` → **1 `write_file`** of `{"ch<CC>": [{"key", "target", "replacement", "reason"}]}` → `post_message` (`@coordinator [done]`).
+   - **No worker shell validation** (`run_command` skipped inside workers; central applier handles all checks).
+   - **Verbatim Optimized Worker Prompt (Single Source of Truth):**
+     ```markdown
+     Assigned slice: Sk<S> Ch<CC> for `<Language>` (`<lang>`).
+
+     Read ONLY `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt`. Do NOT read any other file or run shell commands.
+
+     You are a native `<Language>` speaker and daily reader of Śrīmad Bhāgavatam, fluent in everyday `<Language>`, conveying authentic spiritual cadence. Read every clause of every verse to the end and flag genuine native-ear defects (unnatural calques, awkward verb-noun pairings, stiff/bureaucratic wording, broken grammar, or honorific/deity-gender breaks) as exact-substring surgical patches (`count == 1`, ZERO `—`, ZERO `" / "`, ZERO unpermitted `()`, ZERO listed `BANS`), without rewriting clean verses, condensing (<35% shrink), or replacing modern devotional phrasing with stiff archaisms.
+
+     Write valid JSON to `<output_patch_path>` (`{"ch<CC>": [{"key", "target", "replacement", "reason"}]}`) and post `@coordinator [done]` with the patch count.
+     ```
+3. **Central Guarded Apply & Audit Log (`scripts/04b_apply_blind_native_ear.py`):**
+   - Run `python scripts/04b_apply_blind_native_ear.py --skandha <S> --patch-dir <dir>` to enforce `count == 1`, zero `—`/`" / "`/`...`/`*`, zero unpermitted `()`, zero `global_hard_bans`, zero Latin in Indian scripts, and `<35%` shrink, apply patches to `src/jsons/`, and append every applied patch to `dist_audit/sk<S>/native_ear_audit_log.json`.
+   - Finish with Section 8.6 (Gates 1–12 `130/130 PASS` → render → sync → `bhagavatam-languages.data.ts` → local `git commit` → diff audit).
+4. **Expected Weekly Quota Throughput (`~0.055–0.07%` per slice ≈ `1,350–1,700` slices / `10–13` full 129-lang chapters per 95% usable week):**
+   - `Sk2` (`10` ch, `393`v, `1,290` slices): **~0.8–1.0 week** (completes in 1 week)
+   - `Sk1` remaining (`1,957` slices): **~1.2–1.4 weeks**
+   - `Sk6` (`19` ch, `851`v, `2,451` slices): **~1.5–1.9 weeks**
+   - `Sk5` (`26` ch, `668`v, `3,354` slices): **~1.5–2.0 weeks**
+   - `Sk4` (`31` ch, `1,445`v, `3,999` slices): **~2.6–3.2 weeks**
+   - `Sk3` (`33` ch, `1,416`v, `4,257` slices): **~2.7–3.3 weeks**
+
