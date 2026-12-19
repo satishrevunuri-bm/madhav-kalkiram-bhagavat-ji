@@ -129,7 +129,7 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
 
      You are a native `<Language>` speaker and daily reader of Śrīmad Bhāgavatam, fluent in everyday `<Language>`, conveying authentic spiritual cadence. Read every clause of every verse to the end and flag genuine native-ear defects (unnatural calques, awkward verb-noun pairings, stiff/bureaucratic wording, broken grammar, or honorific/deity-gender breaks) as exact-substring surgical patches (`count == 1`, ZERO `—`, ZERO `" / "`, ZERO unpermitted `()`, ZERO `global_hard_bans`), without rewriting clean verses, condensing (<35% shrink), or replacing modern devotional phrasing with stiff archaisms.
 
-     Write valid JSON to `<output_patch_path>` (`{"ch<CC>": [{"key", "target", "replacement", "reason"}]}`) and post `@coordinator [done]` with the patch count.
+     Write valid JSON to `<output_patch_path>` (`{"ch<CC>": [{"key", "target", "replacement", "reason"}]}`; keep `"reason"` concise at 3–6 words) and post `@coordinator [done]` with the patch count. Call `write_file` and `post_message` in the same turn.
      ```
 6. **Stage 3 — Deterministic Gates 1–12, Publish, Backup & Post-Skandha Diff Audit:**
    - Run `scripts/03_run_quality_gates.py --skandha <S> --all-langs` (`130/130 PASS, 0 flagged`) → `06_render_chapter_html.py --skandha <S> --all-langs` → `07_sync_to_app.py` → `09_generate_bhagavatam_data_ts.py` → local `git commit` backup per Skandha.
@@ -153,7 +153,7 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
 1. **Pre-Clean & Bundle (`scripts/04a_prep_blind_native_ear.py` — Zero LLM Tokens):**
    - Run `python scripts/11_apply_colophon_templates.py --skandha <S>` first so workers never waste patch slots on colophons.
    - Run `python scripts/04a_prep_blind_native_ear.py --skandha <S> --all-chapters` to generate one compact UTF-8 text bundle per `(chapter, lang)` in `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt`.
-   - Each bundle contains the **full verbatim `config/language_cards/<lang>.json`** (including `core_sacred_glossary`, `global_hard_bans`, `script_group`, exactly as in Section 8.5) plus `chapter_title`, `chapter_intro`, and `v1_translation..vN_translation` as plain lines (zero `en_base.json`, zero `transliterate`, zero verse-JSON escaping). **Quality parity with Section 8.5 is mandatory; never trim the language card.**
+   - Each bundle contains the **full verbatim `config/language_cards/<lang>.json`** (minified via `separators=(",", ":")` with all keys, `core_sacred_glossary`, `global_hard_bans`, and `script_group` intact) plus `chapter_title`, `chapter_intro`, and `v1_translation..vN_translation` as plain lines (zero `en_base.json`, zero `transliterate`, zero verse-JSON escaping). **Quality parity with Section 8.5 is mandatory; never trim the language card.**
 2. **2-Turn Worker Execution (`gemini-4-neon-medium`, `1 lang × 1 ch/worker`, `16–24` active workers):**
    - Worker performs **1 `read_file`** on `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt` → **1 `write_file`** of `{"ch<CC>": [{"key", "target", "replacement", "reason"}]}` → `post_message` (`@coordinator [done]`).
    - **No worker shell validation** (`run_command` skipped inside workers; central applier handles all checks).
@@ -165,7 +165,7 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
 
      You are a native `<Language>` speaker and daily reader of Śrīmad Bhāgavatam, fluent in everyday `<Language>`, conveying authentic spiritual cadence. Read every clause of every verse to the end and flag genuine native-ear defects (unnatural calques, awkward verb-noun pairings, stiff/bureaucratic wording, broken grammar, or honorific/deity-gender breaks) as exact-substring surgical patches (`count == 1`, ZERO `—`, ZERO `" / "`, ZERO unpermitted `()`, ZERO `global_hard_bans`), without rewriting clean verses, condensing (<35% shrink), or replacing modern devotional phrasing with stiff archaisms.
 
-     Write valid JSON to `<output_patch_path>` (`{"ch<CC>": [{"key", "target", "replacement", "reason"}]}`) and post `@coordinator [done]` with the patch count.
+     Write valid JSON to `<output_patch_path>` (`{"ch<CC>": [{"key", "target", "replacement", "reason"}]}`; keep `"reason"` concise at 3–6 words) and post `@coordinator [done]` with the patch count. Call `write_file` and `post_message` in the same turn.
      ```
 3. **Central Guarded Apply & Audit Log (`scripts/04b_apply_blind_native_ear.py`):**
    - Run `python scripts/04b_apply_blind_native_ear.py --skandha <S> --patch-dir <dir>` to enforce `count == 1`, zero `—`/`" / "`/`...`/`*`, zero unpermitted `()`, zero `global_hard_bans`, zero Latin in Indian scripts, and `<35%` shrink, apply patches to `src/jsons/`, and append every applied patch to `dist_audit/sk<S>/native_ear_audit_log.json`.

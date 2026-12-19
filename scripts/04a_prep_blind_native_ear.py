@@ -78,7 +78,7 @@ def main() -> None:
             lines = [
                 f"LANG: {card.get('language', lang)} ({lang}) | script_group: {card.get('script_group', '')}",
                 "LANGUAGE_CARD (full, verbatim from config/language_cards/" + lang + ".json):",
-                json.dumps(card, ensure_ascii=False, indent=2),
+                json.dumps(card, ensure_ascii=False, separators=(",", ":")),
                 "---",
                 f"chapter_title: {tr.get('chapter_title', '')}",
                 f"chapter_intro: {tr.get('chapter_intro', '')}",
