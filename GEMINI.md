@@ -171,5 +171,6 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
    - Run `python scripts/04b_apply_blind_native_ear.py --skandha <S> --patch-dir <dir>` to enforce `count == 1`, zero `—`/`" / "`/`...`/`*`, zero unpermitted `()`, zero `global_hard_bans`, zero Latin in Indian scripts, and `<35%` shrink, apply patches to `src/jsons/`, and append every applied patch to `dist_audit/sk<S>/native_ear_audit_log.json`.
    - Finish with Section 8.6 (Gates 1–12 `130/130 PASS` → render → sync → `bhagavatam-languages.data.ts` → local `git commit` → diff audit).
 4. **Execution Pacing:**
-   - Complete as much as possible per weekly quota (estimated **~3–4 Skandhas/week** with the ~30–40% turn/token savings), proceeding Skandha-by-Skandha and hard-stopping new waves at **5% remaining quota** (Section 8.7).
+   - Baseline `1 lang × 1 ch` across 129 languages was **~25–28% per 19-ch Skandha** (~3+ Skandhas/week). With `04a` + `04b` (~30–40% turn/token savings), expected cost is **~16–20% per 19-ch Skandha** (**~4–5 Skandhas/week**).
+   - Complete as much as possible per weekly quota, proceeding Skandha-by-Skandha and hard-stopping new waves at **5% remaining quota** (Section 8.7).
 
