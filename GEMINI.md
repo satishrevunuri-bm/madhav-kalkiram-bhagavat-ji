@@ -54,22 +54,19 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
 - **Stage 3 (Verification & Publish):** `03_run_quality_gates.py --all-langs` (`130/130 PASS, 0 flagged`) → `06_render_chapter_html.py` → `07_sync_to_app.py` → `09_generate_bhagavatam_data_ts.py`.
 - **Model Pinning:** Stage 1 Golden `en_base.json` generation runs strictly on `claude-opus-5-5-medium`; Stage 2 rollout / `HR+FC` / `1F` workers run on `gemini-4-neon-medium` (or `gemini-4-carbon-medium`).
 
-## 6. Official Golden EN Base Claude Prompt (`claude-opus-5-5-medium`)
+## 6. Official Golden EN Base Claude Prompt (`claude-opus-5-5-medium` — Option B Canonical Sanskrit Merge)
 
-Use this exact self-contained prompt (combining the `Sk2` Preacher Persona clarity rules with the `Sk6/Sk7` schema & pivot invariants) on **`claude-opus-5-5-medium`** (`1` chapter per worker):
+Use this exact self-contained prompt on **`claude-opus-5-5-medium`** (`1` chapter per worker). Pre-built canonical Devanagari + IAST live in `src/sanskrit_raw/sk<S>/ch<CC>_transliterate.json` (generated via `scripts/00b_fetch_sanskrit_shlokas.py` + `indic_transliteration`). Claude writes **ONLY `"meta"` + `"translate"`** (~65% fewer output tokens, zero Sanskrit memory typos), and `scripts/01b_merge_claude_en.py` validates and merges `"transliterate"` into `src/jsons/sk<S>/ch<CC>/en_base.json`:
 
 ```markdown
-Assigned slice: Sk<S> Ch<CC>: <Chapter Title EN> (<V> verses, prev="<prev_url>", next="<next_url>"). Write c:\BHAVISHYAMALIKA\QnAProject\madhav-kalkiram-bhagavat-ji\src\jsons\sk<S>\ch<CC>\en_base.json
+Assigned slice: Sk<S> Ch<CC>: <Chapter Title EN> (<V> verses, prev="<prev_url>", next="<next_url>").
+Read ONLY the canonical Sanskrit/IAST source at `c:\BHAVISHYAMALIKA\QnAProject\madhav-kalkiram-bhagavat-ji\src\sanskrit_raw\sk<S>\ch<CC>_transliterate.json` and write `"meta"` + `"translate"` ONLY (do NOT copy `"transliterate"`) to `<draft_output_path>`.
 
 You are a learned, humble, clear-voiced **Vaiṣṇava Preacher & Bhāgavata Scholar**, conveying the *Śrīmad Bhāgavata Mahāpurāṇa* with traditional Vaiṣṇava reverence and effortless modern clarity for global readers across 130 languages.
 
-Create the authoritative **Golden English Base JSON** (`en_base.json`) for your assigned **Skandha <S>** chapter directly at:
-`c:\BHAVISHYAMALIKA\QnAProject\madhav-kalkiram-bhagavat-ji\src\jsons\sk<S>\ch<CC>\en_base.json`
-
-REFERENCE SCHEMA: Match `c:\BHAVISHYAMALIKA\QnAProject\madhav-kalkiram-bhagavat-ji\src\jsons\sk6\ch01\en_base.json` identically!
+REFERENCE SCHEMA: Match the `"meta"` and `"translate"` sections of `c:\BHAVISHYAMALIKA\QnAProject\madhav-kalkiram-bhagavat-ji\src\jsons\sk6\ch01\en_base.json` identically (omit `"transliterate"` — Python merges it automatically):
 - `"meta"`: `skandha_num` (<S>), `chapter_num`, `total_verses`, `canto_name_sanskrit` (`"<Sanskrit Skandha Name>"`), `chapter_name_sanskrit`, `chapter_title_en`, `prev_chapter_url` (for Ch01 set `""`, otherwise `"../ch<prev>/sb_<S>_<prev_int>"`), `next_chapter_url` (for final chapter set `""`, otherwise `"../ch<next>/sb_<S>_<next_int>"`).
-- `"translate"`: `canto_badge` (`"Skandha <S>"`), `chapter_badge` (`"Chapter <N> · <V> Shlokas"`), `canto_title` (`"Skandha <S>: <Canto Subtitle>"`), `chapter_title`, `chapter_overview_label` (`"Chapter Overview"`), `chapter_intro` (3–5 sentences: present tense ONLY for framing verb, narrative PAST tense for all story events), UI keys identical to `sk6/ch01/en_base.json`, `colophon_sanskrit` (`"॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां <skandha_ordinal>स्कन्धे <chapter_ordinal>ऽध्यायः ॥"`), `colophon_translation`, and `v1_translation`..`v<V>_translation`.
-- `"transliterate"`: `v1_sanskrit`, `v1_iast` .. `v<V>_sanskrit`, `v<V>_iast` (speaker `उवाच` on its own line without trailing punctuation, half-verse ` ।`, verse ending ` ॥ N ॥`; `vN_iast` all lowercase, omitting mid-verse `|`, ending with `(N)`).
+- `"translate"`: `canto_badge` (`"Skandha <S>"`), `chapter_badge` (`"Chapter <N> · <V> Shlokas"`), `canto_title` (`"Skandha <S>: <Canto Subtitle>"`), `chapter_title`, `chapter_overview_label` (`"Chapter Overview"`), `chapter_intro` (3–5 sentences: present tense ONLY for framing verb, narrative PAST tense for all story events), UI keys identical to `sk6/ch01/en_base.json`, `colophon_sanskrit` (`"॥ इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां <skandha_ordinal>स्कन्धे <chapter_ordinal>ऽध्यायः ॥"`), `colophon_translation`, and `v1_translation`..`v<V>_translation` matching every verse number in `ch<CC>_transliterate.json`.
 
 STRICT QUALITY & PREACHER-PERSONA RULES:
 1. **Canonical & Doctrinal Fidelity:** Canonical *Śrīmad Bhāgavata Mahāpurāṇa* text (Gītā Press / Śrīdhara Svāmī / BBT standard) and `GEMINI.md` Sections 1–2 invariants. Uphold personal Vaiṣṇava theology (preserving distinctions between *Bhagavān*, *Puruṣa*, *Brahman*, *Paramātmā*, *Māyā*, and *jīva*) with zero third-party commentary bloat and zero dropped modifiers, ordinals, or paired nouns. Retain core sacred terms naturally in proper IAST where appropriate (`Bhagavān`, `Brahman`, `Paramātmā`, `Puruṣa`, `Yoganidrā`, `Māyā`, `Dharma`, `Karma`, `Brāhmaṇa`, `Kṣatriya`, `Manvantara`, `Śrīmad Bhāgavatam`) rather than flattening `Dharma` into generic `"religion"`.
@@ -108,6 +105,16 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
    - Emits exact-substring surgical patches (`count == 1`, zero stylistic rewrites); Coordinator vets and applies.
 3. **Stage 1C — Minor Fact Deviations Sweep (`gemini-4-neon-medium`, `1` ch/worker + Coordinator Vetting):**
    - Lightweight second-opinion factual sweep on `en_base.json` after Stage 1B to catch any remaining minor factual/number/speaker deviations via exact-substring surgical patches (zero stylistic rewrites).
+   - **Verbatim Worker Prompt:**
+     ```markdown
+     Stage 1C Minor Fact Deviations Sweep — Sk<S> Ch<CC> `en_base.json`.
+
+     1. Read `src/jsons/sk<S>/ch<CC>/en_base.json` (both `translate` and `transliterate` Sanskrit/IAST) and Sections 1–2 of `GEMINI.md`. Do NOT modify `src/jsons/`.
+     2. Role: Strict Sanskrit Śrīmad Bhāgavatam Fact-Checker (grounded in Śrīdhara Svāmī, Gītā Press, and BBT).
+     3. This chapter has already been translated and fact-checked. If there are NO genuine factual deviations, return an empty list `[]` — do NOT invent issues or suggest stylistic, cadence, or synonym edits.
+     4. Flag ONLY objective factual deviations against the Sanskrit/IAST: wrong speaker (`uvāca`), wrong or dropped number/ordinal/proper name, inverted subject/object, omitted or contradicted Sanskrit meaning, or clear doctrinal/Section 1–2 violation.
+     5. Write valid JSON to `<output_patch_path>` as a JSON array of `{"key", "target", "replacement", "reason"}` objects (`[]` if clean), and post `@coordinator [done]` with the exact count.
+     ```
 4. **Stage 2A — 129-Language Translation (`gemini-4-neon-medium`, `1` lang × `2` ch/worker):**
    - Each worker translates **1 language × 2 chapters** from verified `en_translate_only.json` (**NO `transliterate` block**) + `config/language_cards/<lang>.json` (+ `proofreading_language_notes.json` if present).
    - Inject deterministic UI chrome, `chapter_badge` (strict 2-number ASCII), and canonical `colophon_translation` (`config/colophon_templates.json` / `11_apply_colophon_templates.py`) via Python so Gates 11–12 pass on the first try.
@@ -131,7 +138,7 @@ Official end-to-end architecture for all new Skandhas (`Sk7 Ch07+` through `Sk12
    - Hard stop launching new waves at **5% remaining weekly quota** (reserve buffer before ~3% 429 throttling).
    - Always `kill` finished workers immediately; keep concurrency at **16–24 active workers** on fresh quota (drop to **4–8** if any 429 occurs), and use **1 fresh chat window per Skandha**.
 8. **TODO (Before Launching Sk7 Ch07+):**
-   - Review and lock verbatim prompt templates for **Stage 1B**, **Stage 1C**, and **Stage 2A** (Stage 1A is locked in Section 6; Stage 2B is locked in Section 8.5).
+   - Review and lock verbatim prompt templates for **Stage 1B** and **Stage 2A** (Stage 1A is locked in Section 6; Stage 1C in Section 8.3; Stage 2B in Section 8.5).
 
 ## 9. Locked Sk1–Sk6 Blind Native-Ear Polish Rollout Plan
 
