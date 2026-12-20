@@ -181,7 +181,7 @@ Run after each completed Skandha (or 10-chapter checkpoint for Gates + local `gi
      2. Role: Native `<Language>` speaker first, scholar of Sanskrit *Śrīmad Bhāgavatam*, and *Pravacanakarta* conveying authentic spiritual cadence in natural, living literary `<Language>`.
 
      3. Translation Rules:
-        - **Full Fidelity, Zero Condensing:** Translate every sentence and clause completely with devotional warmth and natural speaker–listener honorifics. Never summarize, omit modifiers/ordinals, or use stiff archaisms.
+        - **Full Fidelity, Zero Condensing:** Translate every sentence and clause completely with devotional warmth and respectful honorifics for the Supreme Lord, sages, devas, and noble kings. Never summarize, omit modifiers/ordinals, or use stiff archaisms.
         - **Glossary & Script Discipline:** When `core_sacred_glossary` gives `"A / B"`, choose **one** grammatically inflected native term—never emit `" / "`. Never output `global_hard_bans`.
         - **Clean Format:** ZERO `—` (em-dash), ZERO `" / "`, ZERO `*`, ZERO `...`. ZERO unprompted `()` (keep `(IAST)` anchors ONLY if `script_group == "non_indian_non_latin_iast"`). For Indian scripts, ZERO Latin `[A-Za-z]` letters.
         - **Content Keys Only:** Output ONLY `chapter_title`, `chapter_intro`, and `v1_translation..vN_translation` for each chapter (Python injects UI chrome, `chapter_badge`, `colophon_translation`, and `transliterate` deterministically).
