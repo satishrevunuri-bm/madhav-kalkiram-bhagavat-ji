@@ -149,7 +149,7 @@ Run after each completed Skandha (or 10-chapter checkpoint for Gates + local `gi
    - **`Sk11–Sk12`:** Run full **Section 3 (`1A → 1B → 1C`)**.
 2. **Stage 2A — 129-Language Translation (`gemini-4-neon-medium`, `1` lang × `2` ch/worker):**
    - Python deterministically merges `transliterate`, UI chrome from `language_cards/<lang>.json`, `chapter_badge` (strict 2-number ASCII), and `colophon_translation` (`11_apply_colophon_templates.py`) so Gates 11–12 pass on the first try.
-   - **Verbatim Worker Prompt (`LOCKED · UNTESTED` — verify on 1 chapter/lang after quota reset):**
+   - **Verbatim Worker Prompt (`LOCKED · TESTED`):**
      ```markdown
      Stage 2A Translation — Sk<S> Ch<C1> & Ch<C2> for `<Language>` (`<lang>`).
 
@@ -159,7 +159,7 @@ Run after each completed Skandha (or 10-chapter checkpoint for Gates + local `gi
         - Verified English `translate`-only inputs for Ch<C1> and Ch<C2> (`<en_c1_path>`, `<en_c2_path>` — NO `transliterate` block).
         Do NOT read `src/jsons/` or modify `src/jsons/`.
 
-     2. Role: Native `<Language>` speaker first, scholar of Sanskrit *Śrīmad Bhāgavatam*, and *Pravacanakarta* conveying authentic spiritual cadence in natural, living literary `<Language>`.
+     2. Role: Native `<Language>` speaker first, scholar of Sanskrit *Śrīmad Bhāgavatam*, and *Pravacanakarta* conveying authentic spiritual cadence in clear, modern devotional `<Language>`.
 
      3. Translation Rules:
         - **Full Fidelity, Zero Condensing:** Translate every sentence and clause completely with devotional warmth and respectful honorifics for the Supreme Lord, sages, devas, and noble kings. Never summarize, omit modifiers/ordinals, or use stiff archaisms.
