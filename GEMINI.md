@@ -79,7 +79,7 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
      ```
 
 2. **Stage 1B — Deep EN Fact-Check & 130-Language Pivot Pitfall Audit (`gemini-4-carbon-medium`, `1` ch/worker + Coordinator Vetting):**
-   - **Verbatim Worker Prompt (`LOCKED · UNTESTED` — verify on `Sk7 Ch07` after quota reset):**
+   - **Verbatim Worker Prompt (`LOCKED · TESTED`):**
      ```markdown
      Stage 1B Deep EN Fact-Check & 130-Language Pivot Audit — Sk<S> Ch<CC> `en_base.json`.
 
