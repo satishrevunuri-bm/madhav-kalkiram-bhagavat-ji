@@ -131,7 +131,7 @@ Run after each completed Skandha (or 10-chapter checkpoint for Gates + local `gi
 3. `python scripts/07_sync_to_app.py`
 4. `python scripts/09_generate_bhagavatam_data_ts.py`
 5. Local `git commit` backup per Skandha (never `git push` unless explicitly requested).
-6. Lightweight post-Skandha diff audit over `dist_audit/sk<S>/native_ear_audit_log.json` (plus any `"needs_shrink_review": true` items) to verify zero Abrahamic drift or Sanātana Dharma term dilution.
+6. Post-Skandha targeted diff review over `dist_audit/sk<S>/native_ear_audit_log.json` (zero-token Python filter): review **only** `"needs_shrink_review": true` items (`sentence_shrink >= 35%`) and any patch where a `core_sacred_glossary` / `(IAST)` term in `old_substring` disappeared in `new_substring` (`global_hard_bans` / Abrahamic drift are already enforced deterministically by `04b` and `03`).
 
 ---
 
