@@ -54,8 +54,11 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
 ## 5. Golden EN Creation (`Stage 1A → 1B → 1C`)
 
 1. **Stage 1A — Golden EN Generation (`claude-opus-5-5-medium`, `1` ch/worker — Option B Canonical Sanskrit Merge):**
-   - Pre-built canonical Devanagari + IAST live in `src/sanskrit_raw/sk<S>/ch<CC>_transliterate.json` (`scripts/00b_fetch_sanskrit_shlokas.py` + `indic_transliteration`). Claude writes **ONLY `"meta"` + `"translate"`**, and `scripts/01b_merge_claude_en.py` validates and merges `"transliterate"` into `src/jsons/sk<S>/ch<CC>/en_base.json`.
-   - **Never run a stylistic/native-ear rewrite on `en_base.json`** — preserve Claude Opus's spiritual English cadence intact.
+   - **Coordinator Runbook (4 Steps):**
+     1. **Ensure & Pre-Audit Raw Sanskrit:** Confirm `src/sanskrit_raw/sk<S>/ch<CC>_transliterate.json` exists (if not, run `python scripts/00b_fetch_sanskrit_shlokas.py --skandhas <S>`). Before launching Claude, run a zero-token Python pre-audit on `src/sanskrit_raw/sk<S>/` for `missing_verse_nums`, `bhp_` prefix leaks, consecutive duplicate verses, and Devanagari↔IAST sync (`indic_transliteration`).
+     2. **Launch Claude Workers (`~15` ch/wave):** Pass the verbatim prompt below with `<draft_output_path>` = `<draft_dir>/sk<S>_ch<CC>_en_draft.json`. Claude writes **ONLY `"meta"` + `"translate"`** (~65% fewer output tokens, zero Sanskrit memory typos).
+     3. **Validate & Merge:** Run `python scripts/01b_merge_claude_en.py --skandha <S> --chapters <C1> <C2> ... --draft-dir <draft_dir>`, which validates format/verse counts and merges canonical `"transliterate"` into `src/jsons/sk<S>/ch<CC>/en_base.json`.
+     4. **Local Backup:** Make a local `git commit` after each wave/Skandha. **Never run a stylistic/native-ear rewrite on `en_base.json`** — preserve Claude Opus's spiritual English cadence intact.
    - **Verbatim Worker Prompt (`LOCKED`):**
      ```markdown
      Assigned slice: Sk<S> Ch<CC>: <Chapter Title EN> (<V> verses, prev="<prev_url>", next="<next_url>").
