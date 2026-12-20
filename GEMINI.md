@@ -59,7 +59,7 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
      2. **Launch Claude Workers (`~15` ch/wave):** Pass the verbatim prompt below with `<draft_output_path>` = `<draft_dir>/sk<S>_ch<CC>_en_draft.json`. Claude writes **ONLY `"meta"` + `"translate"`** (~65% fewer output tokens, zero Sanskrit memory typos).
      3. **Validate & Merge:** Run `python scripts/01b_merge_claude_en.py --skandha <S> --chapters <C1> <C2> ... --draft-dir <draft_dir>`, which validates format/verse counts and merges canonical `"transliterate"` into `src/jsons/sk<S>/ch<CC>/en_base.json`.
      4. **Local Backup:** Make a local `git commit` after each wave/Skandha. **Never run a stylistic/native-ear rewrite on `en_base.json`** — preserve Claude Opus's spiritual English cadence intact.
-   - **Verbatim Worker Prompt (`LOCKED`):**
+   - **Verbatim Worker Prompt (`LOCKED · TESTED`):**
      ```markdown
      Assigned slice: Sk<S> Ch<CC>: <Chapter Title EN> (<V> verses, prev="<prev_url>", next="<next_url>").
      Read ONLY the canonical Sanskrit/IAST source at `c:\BHAVISHYAMALIKA\QnAProject\madhav-kalkiram-bhagavat-ji\src\sanskrit_raw\sk<S>\ch<CC>_transliterate.json` and write `"meta"` + `"translate"` ONLY (do NOT copy `"transliterate"`) to `<draft_output_path>`.
@@ -79,7 +79,7 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
      ```
 
 2. **Stage 1B — Deep EN Fact-Check & 130-Language Pivot Pitfall Audit (`gemini-4-carbon-medium`, `1` ch/worker + Coordinator Vetting):**
-   - **Verbatim Worker Prompt (`UNTESTED` — verify on `Sk7 Ch07` after quota reset):**
+   - **Verbatim Worker Prompt (`LOCKED · UNTESTED` — verify on `Sk7 Ch07` after quota reset):**
      ```markdown
      Stage 1B Deep EN Fact-Check & 130-Language Pivot Audit — Sk<S> Ch<CC> `en_base.json`.
 
@@ -93,7 +93,7 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
      ```
 
 3. **Stage 1C — Minor Fact Deviations Sweep (`gemini-4-neon-medium`, `1` ch/worker + Coordinator Vetting):**
-   - **Verbatim Worker Prompt (`LOCKED`):**
+   - **Verbatim Worker Prompt (`LOCKED · TESTED`):**
      ```markdown
      Stage 1C Minor Fact Deviations Sweep — Sk<S> Ch<CC> `en_base.json`.
 
@@ -113,7 +113,7 @@ All Stage 2B runs are **strictly BLIND** (`1 lang × 1 ch/worker` on `gemini-4-n
 ### 6A. Stage 2B Baseline (Non-Optimized — 2-Read Reference)
 - Worker reads pre-extracted clean native JSON (`chapter_title`, `chapter_intro`, `v1_translation..vN_translation`) + `config/language_cards/<lang>.json`.
 - **Baseline Quota Estimate:** **~25–28% per 19-ch Skandha** (~3+ Skandhas/week).
-- **Verbatim Worker Prompt (`LOCKED`):**
+- **Verbatim Worker Prompt (`LOCKED · TESTED`):**
   ```markdown
   Assigned slice: Sk<S> Ch<CC> for `<Language>` (`<lang>`).
 
@@ -129,7 +129,7 @@ All Stage 2B runs are **strictly BLIND** (`1 lang × 1 ch/worker` on `gemini-4-n
   1. Run `python scripts/11_apply_colophon_templates.py` so workers never waste patch slots on colophons.
   2. Run `python scripts/04a_prep_blind_native_ear.py --skandha <S> --all-chapters` to generate one compact UTF-8 bundle per `(chapter, lang)` in `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt` containing the **full verbatim minified `config/language_cards/<lang>.json`** (`separators=(",", ":")`) plus `chapter_title`, `chapter_intro`, and `v1_translation..vN_translation` as plain lines (no `run_command` inside workers).
 - **Optimized Quota Estimate:** **~22–26% per 19-ch Skandha** (~5–15% savings UNVERIFIED — measure on first 16–24-worker wave), obeying the Section 4 **10-Chapter Checkpoint Rule**.
-- **Verbatim Worker Prompt (`LOCKED`):**
+- **Verbatim Worker Prompt (`LOCKED · TESTED`):**
   ```markdown
   Assigned slice: Sk<S> Ch<CC> for `<Language>` (`<lang>`).
 
@@ -163,10 +163,12 @@ Run after each completed Skandha (or 10-chapter checkpoint for Gates + local `gi
 
 ## 9. Sk7 Ch07+ through Sk12 End-to-End Pipeline (`Stage 1 → 2A → 2B → 3`)
 
-1. **Stage 1 (Golden EN):** Execute **Section 5 (`1A → 1B → 1C`)** on `en_base.json`.
+1. **Stage 1 (Golden EN):**
+   - **`Sk7 Ch07+` through `Sk10`:** Stage 1A (`en_base.json`) is **already complete** — start at **Section 5.2–5.3 (`1B → 1C`)**.
+   - **`Sk11–Sk12`:** Run full **Section 5 (`1A → 1B → 1C`)**.
 2. **Stage 2A — 129-Language Translation (`gemini-4-neon-medium`, `1` lang × `2` ch/worker):**
    - Python deterministically merges `transliterate`, UI chrome from `language_cards/<lang>.json`, `chapter_badge` (strict 2-number ASCII), and `colophon_translation` (`11_apply_colophon_templates.py`) so Gates 11–12 pass on the first try.
-   - **Verbatim Worker Prompt (`UNTESTED` — verify on 1 chapter/lang after quota reset):**
+   - **Verbatim Worker Prompt (`LOCKED · UNTESTED` — verify on 1 chapter/lang after quota reset):**
      ```markdown
      Stage 2A Translation — Sk<S> Ch<C1> & Ch<C2> for `<Language>` (`<lang>`).
 
