@@ -34,9 +34,9 @@ def main():
             en_p = ch_dir / "en_base.json"
             if not en_p.exists():
                 continue
-            en_meta = json.loads(en_p.read_text(encoding="utf-8"))["meta"]
-            sk_num = str(en_meta["skandha_num"])
-            ch_num = str(en_meta["chapter_num"])
+            en_meta = json.loads(en_p.read_text(encoding="utf-8")).get("meta", {})
+            sk_num = str(en_meta.get("skandha_num") or sk_dir.name.lstrip("sk"))
+            ch_num = str(en_meta.get("chapter_num") or int(ch_dir.name.lstrip("ch")))
 
             for fp in sorted(ch_dir.glob("*_base.json")):
                 total_scanned += 1

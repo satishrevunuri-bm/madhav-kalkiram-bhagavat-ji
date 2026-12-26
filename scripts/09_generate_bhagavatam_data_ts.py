@@ -97,10 +97,12 @@ def main():
 
     print(f"Loaded metadata for {len(lang_info)} languages")
 
-    # Fixed top 3 priority: Hindi, English, Russian (or Telugu)
-    top_priority_codes = ["hi", "en", "ru"]
-    all_codes = sorted(list(lang_info.keys()))
-    other_codes = [c for c in all_codes if c not in top_priority_codes]
+    # Fixed top 3 priority: English, Hindi, Russian
+    top_priority_codes = ["en", "hi", "ru"]
+    other_codes = sorted(
+        [c for c in lang_info.keys() if c not in top_priority_codes],
+        key=lambda c: (lang_info[c]["englishName"].lower(), c),
+    )
     ordered_codes = top_priority_codes + other_codes
 
     entries = []
