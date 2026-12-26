@@ -27,8 +27,9 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
 - **Clean Format & Ban Safety:** ZERO em-dashes (`—`), ZERO asterisks (`*`), ZERO ellipses (`...`), ZERO `global_hard_bans` (such as `"Lord"`), ZERO English reference leaks (`Gate 2`), and ZERO Latin `[A-Za-z]` letters in Indian-script prose.
 - **Swarm Operational Guardrails:**
   - Hard-stop launching new waves at **5% remaining weekly quota** (reserve buffer before ~3% 429 throttling).
-  - Always `kill` finished workers immediately; keep concurrency at **16–24 active workers** on fresh quota (drop to **4–8** if any 429 occurs).
-  - **10-Chapter Checkpoint Rule (Stage 2B):** Pause every **10 chapters** (once all active workers finish and are `kill`ed), run `04b_apply_blind_native_ear.py` + `03_run_quality_gates.py`, make a **local `git commit`**, and wait for `/compact` before resuming. Use **1 fresh chat window per Skandha**.
+  - Always `kill` finished workers immediately; launch **all `129` workers at once** (one `swarm(add, tasks=...)` call per chapter) while zero `429` errors occur. If any `429` errors are observed, cut down the swarm wave size proportionally to the number of `429`s (e.g., `-10` for isolated `429`s, or halving to `~60–65` / `~30–40` on heavy `429` bursts, down to a minimum of `4–8`), wait for each wave to finish, and scale back up toward `129` once waves run cleanly with zero `429`s.
+  - **Pipelined Chapter Execution:** Once `Ch<N>` workers finish and are `kill`ed (and quota is above the `5%` hard-stop), immediately launch the `Ch<N+1>` `129`-worker wave first, then run `04b_apply_blind_native_ear.py`, `03_run_quality_gates.py`, and any deterministic Gate 6 fixes for `Ch<N>` in parallel while `Ch<N+1>` workers are running.
+  - **15-Chapter Checkpoint Rule (Stage 2B):** Pause every **15 chapters** (once all active workers finish and are `kill`ed), `kill` the swarm `monitor` (`swarm(action="kill", name="monitor")`) whenever a swarm job finishes or pauses so it does not keep firing on a timer, run `04b_apply_blind_native_ear.py` + `03_run_quality_gates.py`, make a **local `git commit`**, and wait for `/compact` (or open a fresh `/swarm` chat window) before resuming. Use **1 fresh chat window per Skandha**.
 
 ---
 
@@ -109,7 +110,7 @@ All Stage 2B runs are **strictly BLIND** (`1 lang × 1 ch/worker` on `gemini-4-n
 - **Pre-Clean & Bundle (Zero LLM Tokens):**
   1. Run `python scripts/11_apply_colophon_templates.py` so workers never waste patch slots on colophons.
   2. Run `python scripts/04a_prep_blind_native_ear.py --skandha <S> --all-chapters` to generate one compact UTF-8 bundle per `(chapter, lang)` in `dist_audit/sk<S>/blind_prep/ch<CC>/<lang>.txt` containing the **full verbatim minified `config/language_cards/<lang>.json`** (`separators=(",", ":")`) plus `chapter_title`, `chapter_intro`, and `v1_translation..vN_translation` as plain lines (no `run_command` inside workers).
-- **Optimized Quota Estimate:** **~22–26% per 19-ch Skandha** (~5–15% savings UNVERIFIED — measure on first 16–24-worker wave), obeying the Section 2 **10-Chapter Checkpoint Rule**.
+- **Optimized Quota Estimate:** **~22–26% per 19-ch Skandha** (~5–15% savings UNVERIFIED — measure on first 16–24-worker wave), obeying the Section 2 **15-Chapter Checkpoint Rule**.
 - **Verbatim Worker Prompt (`LOCKED · TESTED`):**
   ```markdown
   Assigned slice: Sk<S> Ch<CC> for `<Language>` (`<lang>`).
@@ -125,12 +126,12 @@ All Stage 2B runs are **strictly BLIND** (`1 lang × 1 ch/worker` on `gemini-4-n
 
 ## 5. Reusable Stage 3 — Deterministic Gates, Publish & Diff Audit
 
-Run after each completed Skandha (or 10-chapter checkpoint for Gates + local `git commit`):
+Run after each completed Skandha (or 15-chapter checkpoint for Gates + local `git commit`):
 1. `python scripts/03_run_quality_gates.py --skandha <S> --all-langs` (`130/130 PASS, 0 flagged`).
 2. `python scripts/06_render_chapter_html.py --skandha <S> --all-langs`
 3. `python scripts/07_sync_to_app.py`
 4. `python scripts/09_generate_bhagavatam_data_ts.py`
-5. Local `git commit` backup per Skandha (never `git push` unless explicitly requested).
+5. Local `git commit` backup per Skandha in **both** `madhav-kalkiram-bhagavat-ji/` and the web app (`../madhav-kalkiram-home/`, after `07_sync_to_app.py` and `09_generate_bhagavatam_data_ts.py`) — **never `git push` either repo** unless explicitly requested.
 6. Post-Skandha targeted diff review over `dist_audit/sk<S>/native_ear_audit_log.json` (zero-token Python filter): review **only** `"needs_shrink_review": true` items (`sentence_shrink >= 35%`) and any patch where a `core_sacred_glossary` / `(IAST)` term in `old_substring` disappeared in `new_substring` (`global_hard_bans` / Abrahamic drift are already enforced deterministically by `04b` and `03`).
 
 ---
@@ -138,7 +139,7 @@ Run after each completed Skandha (or 10-chapter checkpoint for Gates + local `gi
 ## 6. Sk1–Sk6 Rollout Plan (Existing Golden EN: `Stage 2B Only → Stage 3`)
 
 - **Skip Stage 1 (`1A / 1B / 1C`) on `Sk1–Sk6`:** Leave existing Golden `en_base.json` untouched across `Sk1–Sk6` (`138` chapters: Sk1=19, Sk2=10, Sk3=33, Sk4=31, Sk5=26, Sk6=19) to avoid over-correction and unnecessary 129-language diff churn.
-- **Execute:** Proceed Skandha-by-Skandha (`Sk1 → Sk2 → Sk3 → Sk4 → Sk5 → Sk6`) using **Section 4B (Stage 2B Optimized)** — or **Section 4A (Baseline)** as fallback — with Section 2 Swarm Guardrails (`10`-chapter checkpoints, `1` fresh chat window/Skandha, `5%` quota hard stop), followed by **Section 5 (Stage 3)**.
+- **Execute:** Proceed Skandha-by-Skandha (`Sk1 → Sk2 → Sk3 → Sk4 → Sk5 → Sk6`) using **Section 4B (Stage 2B Optimized)** — or **Section 4A (Baseline)** as fallback — with Section 2 Swarm Guardrails (`15`-chapter checkpoints, `1` fresh chat window/Skandha, `5%` quota hard stop), followed by **Section 5 (Stage 3)**.
 
 ---
 
