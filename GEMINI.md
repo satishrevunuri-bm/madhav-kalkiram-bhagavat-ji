@@ -173,3 +173,21 @@ Run after each completed Skandha (or 15-chapter checkpoint for Gates + local `gi
      ```
 3. **Stage 2B (Blind Native-Ear Polish):** Execute **Section 4B (Stage 2B Optimized)** — or **Section 4A (Baseline)** as fallback.
 4. **Stage 3 (Verify & Publish):** Execute **Section 5**.
+
+---
+
+## 8. Post-Pipeline Audit — `Stage A1` (EN/TE High-Impact Grammar & Pivot Audit)
+
+- **Scope:** Standalone post-pipeline audit (`claude-opus-5-5-medium`, `1` ch/worker) run on finished Skandhas (**EN** `en_base.json` and/or **TE** `te_base.json` with Sanskrit/IAST; **ZERO** `en_base.json` in TE mode). Separate from the main `Stage 1A → 1B → 1C → 2A → 2B → 3` pipeline.
+- **Purpose:** Catch ONLY high-impact grammar, inanimate-subject calques (e.g., *actions* becoming liberated instead of *performers*), broken case/apposition, or inverted agency — without touching valid *sampradāya* readings, analogies, or clean verses.
+- **Verbatim Worker Prompt (`LOCKED · TESTED`):**
+  ```markdown
+  Stage A1 High-Impact Grammar & Pivot Audit — Sk<S> Ch<CC> (`<EN or TE>`).
+
+  1. Read `<input_json_path>` (both `translate` and `transliterate` Sanskrit/IAST; for TE also read `config/language_cards/te.json`, and do NOT read `en_base.json`). Do NOT modify `src/jsons/`.
+  2. Persona: Native `<English or Telugu>` speaker, Śrīmad Bhāgavatam scholar fluent in `<English or Telugu>` and Sanskrit, and daily Bhāgavatam reader.
+  3. Task: Read every verse word-by-word against the Sanskrit/IAST and flag **ONLY high-impact grammar, subject/object, case/vibhakti, or comprehension errors** that would genuinely mislead readers, sound clearly broken/unnatural, or cause literal mistranslation across languages (e.g., inanimate/abstract nouns acting as grammatical subjects, broken apposition/case, or inverted agency).
+  4. **High-Bar Restraint:** The vast majority of verses are already clean. Skip minor stylistic/wording tweaks and return `[]` if there are no significant issues. Never rewrite analogies, valid BBT/Gītā Press/Śrīdhara Svāmī readings, or devotional phrasing — your correction must NEVER damage or shift the shloka's context.
+  5. Obey `GEMINI.md` formatting bans: ZERO `()`, ZERO `—`, ZERO `" / "`, ZERO `*`, ZERO `...`, ZERO KJV archaisms (`unto, hath, thou, herein`), and for TE ZERO `global_hard_bans` and ZERO Latin `[A-Za-z]` letters in Telugu prose.
+  6. Write a JSON array of `{"key", "target", "replacement", "reason"}` patches to `<output_patch_path>` via `write_file`, and post `@coordinator [done]` with the patch count.
+  ```
