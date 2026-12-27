@@ -176,18 +176,33 @@ Run after each completed Skandha (or 15-chapter checkpoint for Gates + local `gi
 
 ---
 
-## 8. Post-Pipeline Audit — `Stage A1` (EN/TE High-Impact Grammar & Pivot Audit)
+## 8. Post-Pipeline Audit — `Stage A1` (`A1A 4-Band Scorer` → `A1B Watchlist` → `A1R Review Sheet` → `A1C Surgical Fix`)
 
-- **Scope:** Standalone post-pipeline audit (`claude-opus-5-5-medium`, `1` ch/worker) run on finished Skandhas (**EN** `en_base.json` and/or **TE** `te_base.json` with Sanskrit/IAST; **ZERO** `en_base.json` in TE mode). Separate from the main `Stage 1A → 1B → 1C → 2A → 2B → 3` pipeline.
-- **Purpose:** Catch ONLY high-impact grammar, inanimate-subject calques (e.g., *actions* becoming liberated instead of *performers*), broken case/apposition, or inverted agency — without touching valid *sampradāya* readings, analogies, or clean verses.
-- **Verbatim Worker Prompt (`LOCKED · TESTED`):**
+- **Scope:** Standalone post-pipeline audit run on finished Skandhas, separate from the main `Stage 1A → 1B → 1C → 2A → 2B → 3` pipeline (leaves `config/language_cards/*.json` and `config/proofreading_language_notes.json` untouched). **ZERO auto-applied LLM rewrites** — every fix is human-approved.
+  - **`Stage A1A` (Anchored 4-Band Telugu Shloka Scorer — `claude-opus-5-5-medium`, `1` ch/worker, Read-Only):** Reads `src/jsons/sk<S>/ch<CC>/te_base.json` (both Telugu `translate` and Sanskrit/IAST `transliterate`; **ZERO** `en_base.json`) and scores every verse `0–100` on 4 axes (`noun_term`, `verb_choice`, `case_connector`, `readability`) into 4 anchored bands (`must_change` `0–54`, `should_review` `55–74`, `minor` `75–89`, `publish` `90–100`) with a 3–8 word `note` whenever `min < 90`. Output: `dist_audit/sk<S>/stage_a1/scores/ch<CC>_te_scores.json`.
+  - **`Stage A1B` (Zero-Token Deterministic Python Watchlist):** Runs `python scripts/12_stage_a1b_watchlist.py --skandha <S>` across `en_base.json` and `te_base.json` for confirmed TE watchwords (`వేదయజ్ఞ`, `ప్రేమోన్మాద`, `ఆమరణ నిరాహార దీక్ష`, `నిరాహార దీక్ష`) and Sanskrit-context rules (`upaspṛś`/`spṛṣṭvā` + water → `ācamana`/`ఆచమన`, `prāyop` → `Prāyopaveśa`/`ప్రాయోపవేశ`, `vṛtti`/`indriya`/`manas` + `వ్యాపార`, `sātvata` + `సత్వగుణ`, `-maya` + `అనే`, `లీనం` merging check, `తనలో తాను ... అన్నారు` → `అనుకున్నారు`, bare `Puruṣa`/`పురుష`). Whenever manual review uncovers a new recurring pattern, add it here and re-sweep all finished Skandhas at 0 tokens. Output: `dist_audit/sk<S>/stage_a1/a1b_watchlist.json`.
+  - **`Stage A1R` (Zero-Token Per-Chapter Review Sheet):** Runs `python scripts/14_build_a1_review_sheets.py --skandha <S>` to build one editable Markdown review sheet per chapter (`dist_audit/sk<S>/stage_a1/reviews/ch<CC>_review.md`) ordered: **1) `MUST CHANGE` → 2) `SHOULD REVIEW` → 3) `MINOR` → 4) `A1B WATCHLIST`**, each with full Telugu shloka, English pivot, Sanskrit IAST, scores, `note`, and `[ ] APPROVE` / `[ ] REJECT` checkboxes (`publish` `90–100` verses are omitted).
+  - **`Stage A1C` (Approved Fix Triage & Propagation):** For every **APPROVED** item:
+    - **EN-root defect:** Patch `en_base.json` first and propagate surgically to all 129 languages.
+    - **Non-EN-root defect:** Spot-check major Indian languages (`hi`, `kn`, `ta`, `ml`, `mr`), then patch `te_base.json` (plus any other affected Indian language).
+    - **New recurring pattern:** Add to `scripts/12_stage_a1b_watchlist.py` for 0-token global sweeps.
+- **Verbatim `Stage A1A` Worker Prompt (`LOCKED · TESTED`):**
   ```markdown
-  Stage A1 High-Impact Grammar & Pivot Audit — Sk<S> Ch<CC> (`<EN or TE>`).
+  Stage A1A 4-Axis Anchored-Band Quality Scoring — Sk<S> Ch<CC> (0–100, Read-Only, ZERO Rewrites).
 
-  1. Read `<input_json_path>` (both `translate` and `transliterate` Sanskrit/IAST; for TE also read `config/language_cards/te.json`, and do NOT read `en_base.json`). Do NOT modify `src/jsons/`.
-  2. Persona: Native `<English or Telugu>` speaker, Śrīmad Bhāgavatam scholar fluent in `<English or Telugu>` and Sanskrit, and daily Bhāgavatam reader.
-  3. Task: Read every verse word-by-word against the Sanskrit/IAST and flag **ONLY high-impact grammar, subject/object, case/vibhakti, or comprehension errors** that would genuinely mislead readers, sound clearly broken/unnatural, or cause literal mistranslation across languages (e.g., inanimate/abstract nouns acting as grammatical subjects, broken apposition/case, or inverted agency).
-  4. **High-Bar Restraint:** The vast majority of verses are already clean. Skip minor stylistic/wording tweaks and return `[]` if there are no significant issues. Never rewrite analogies, valid BBT/Gītā Press/Śrīdhara Svāmī readings, or devotional phrasing — your correction must NEVER damage or shift the shloka's context.
-  5. Obey `GEMINI.md` formatting bans: ZERO `()`, ZERO `—`, ZERO `" / "`, ZERO `*`, ZERO `...`, ZERO KJV archaisms (`unto, hath, thou, herein`), and for TE ZERO `global_hard_bans` and ZERO Latin `[A-Za-z]` letters in Telugu prose.
-  6. Write a JSON array of `{"key", "target", "replacement", "reason"}` patches to `<output_patch_path>` via `write_file`, and post `@coordinator [done]` with the patch count.
+  1. Read `src/jsons/sk<S>/ch<CC>/te_base.json` (both `translate` Telugu and `transliterate` Sanskrit/IAST). Do NOT read `en_base.json` and do NOT modify `src/jsons/`.
+  2. Persona: Discerning native Telugu speaker, Śrīmad Bhāgavatam scholar fluent in Telugu and Sanskrit, and daily Bhāgavatam reader.
+  3. Score EVERY verse (`v1`..`vN`) on 4 Telugu axes (`noun_term`, `verb_choice`, `case_connector`, `readability`) using these **strict anchored bands** (spread scores across bands — do NOT compress defects into the 80s–90s):
+     - **`90–100` (`publish`):** Clear, accurate, natural devotional Telugu.
+     - **`75–89` (`minor`):** Mildly heavy phrasing or minor stylistic roughness, acceptable online as-is.
+     - **`55–74` (`should_review`):** Noticeable slip that makes a daily Telugu reader pause — wrong/ambiguous postposition or vibhakti, weak/imprecise action verb for the context, clumsy apposition/conjunction, or obscure/misleading compound.
+     - **`0–54` (`must_change`):** Wrong/inverted Sanskrit meaning, jarring modern political/protest/commercial/crime-news connotation, broken grammar/agency, or over-literal rendering of a Sanskrit ritual action.
+  4. Axes:
+     - `noun_term`: Telugu nouns, Sanskrit compounds, and devotional register.
+     - `verb_choice`: Telugu verbs, verb endings, and Sanskrit ritual/action verbs.
+     - `case_connector`: Telugu vibhakti/postpositions, appositions, and conjunctions.
+     - `readability`: smooth, natural devotional Telugu flow when read aloud.
+     - `band`: `"must_change"` if `min < 55`, `"should_review"` if `55 <= min < 75`, `"minor"` if `75 <= min < 90`, `"publish"` if `min >= 90`.
+     - `note`: `""` if `min >= 90`, otherwise a concise 3–8 word note naming the exact offending word/issue (NO verse rewrites).
+  5. Write a JSON array of `{"v": 1, "noun_term": 96, "verb_choice": 95, "case_connector": 97, "readability": 96, "band": "publish", "note": ""}` (one entry per verse `1..N`) to `dist_audit/sk<S>/stage_a1/scores/ch<CC>_te_scores.json` via `write_file`, and post `@coordinator [done]` with the chapter number and counts per band.
   ```
