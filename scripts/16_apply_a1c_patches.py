@@ -7,11 +7,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-QUEUE_PATH = ROOT / "dist_audit" / "sk1" / "stage_a1" / "pending_129_propagation.json"
 CARDS_DIR = ROOT / "config" / "language_cards"
-JSONS_DIR = ROOT / "src" / "jsons" / "sk1"
-OUT_DIR = ROOT / "dist_audit" / "sk1" / "stage_a1" / "propagation_out"
-SUMMARY_PATH = ROOT / "dist_audit" / "sk1" / "stage_a1" / "a1c_apply_summary.json"
 
 
 def check_text_bans(text: str, script_group: str, hard_bans: list[str]) -> list[str]:
@@ -38,9 +34,15 @@ def check_text_bans(text: str, script_group: str, hard_bans: list[str]) -> list[
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--apply", action="store_true", help="Apply validated patches to src/jsons/sk1/")
+    parser.add_argument("--skandha", type=int, default=1, help="Skandha number (e.g. 1..12)")
+    parser.add_argument("--apply", action="store_true", help="Apply validated patches to src/jsons/sk<S>/")
     parser.add_argument("--langs", nargs="*", help="Optional subset of language codes")
     args = parser.parse_args()
+    sk = f"sk{args.skandha}"
+    QUEUE_PATH = ROOT / "dist_audit" / sk / "stage_a1" / "pending_129_propagation.json"
+    JSONS_DIR = ROOT / "src" / "jsons" / sk
+    OUT_DIR = ROOT / "dist_audit" / sk / "stage_a1" / "propagation_out"
+    SUMMARY_PATH = ROOT / "dist_audit" / sk / "stage_a1" / "a1c_apply_summary.json"
 
     queue = json.loads(QUEUE_PATH.read_text(encoding="utf-8"))
     mandatory_ids = {f"{x['chapter']}:{x['key']}" for x in queue if x.get("scope") == "all_128_non_en_te"}

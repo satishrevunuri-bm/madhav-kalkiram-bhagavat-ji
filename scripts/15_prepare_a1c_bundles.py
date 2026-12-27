@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Prepare compact single-file surgical propagation bundles for Stage A1C (128 non-EN/TE languages)."""
 
+import argparse
 import glob
 import json
 import os
@@ -8,10 +9,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-QUEUE_PATH = ROOT / "dist_audit" / "sk1" / "stage_a1" / "pending_129_propagation.json"
 CARDS_DIR = ROOT / "config" / "language_cards"
-JSONS_DIR = ROOT / "src" / "jsons" / "sk1"
-OUT_DIR = ROOT / "dist_audit" / "sk1" / "stage_a1" / "propagation_in"
 
 # Trim pure UI/colophon fields from language card to save tokens while preserving all linguistic rules
 DROP_CARD_KEYS = {
@@ -37,6 +35,14 @@ def get_iast(en_data: dict, key: str) -> str:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--skandha", type=int, default=1, help="Skandha number (e.g. 1..12)")
+    args = parser.parse_args()
+    sk = f"sk{args.skandha}"
+    QUEUE_PATH = ROOT / "dist_audit" / sk / "stage_a1" / "pending_129_propagation.json"
+    JSONS_DIR = ROOT / "src" / "jsons" / sk
+    OUT_DIR = ROOT / "dist_audit" / sk / "stage_a1" / "propagation_in"
+
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     queue = json.loads(QUEUE_PATH.read_text(encoding="utf-8"))
     mandatory_items = [x for x in queue if x.get("scope") == "all_128_non_en_te"]
