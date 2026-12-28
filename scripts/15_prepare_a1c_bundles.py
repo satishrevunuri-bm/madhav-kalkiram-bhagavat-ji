@@ -37,11 +37,14 @@ def get_iast(en_data: dict, key: str) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--skandha", type=int, default=1, help="Skandha number (e.g. 1..12)")
+    parser.add_argument("--queue", default="pending_129_propagation.json", help="Queue JSON filename relative to dist_audit/sk<S>/stage_a1")
+    parser.add_argument("--out-dir", default="propagation_in", help="Output directory relative to dist_audit/sk<S>/stage_a1")
     args = parser.parse_args()
     sk = f"sk{args.skandha}"
-    QUEUE_PATH = ROOT / "dist_audit" / sk / "stage_a1" / "pending_129_propagation.json"
+    STAGE_DIR = ROOT / "dist_audit" / sk / "stage_a1"
+    QUEUE_PATH = STAGE_DIR / args.queue
     JSONS_DIR = ROOT / "src" / "jsons" / sk
-    OUT_DIR = ROOT / "dist_audit" / sk / "stage_a1" / "propagation_in"
+    OUT_DIR = STAGE_DIR / args.out_dir
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     queue = json.loads(QUEUE_PATH.read_text(encoding="utf-8"))
@@ -122,8 +125,8 @@ def main() -> None:
     max_lang, max_b = max(sizes, key=lambda x: x[1])
     min_lang, min_b = min(sizes, key=lambda x: x[1])
     print(f"Prepared {len(langs)} bundles in {OUT_DIR}")
-    print(f"  Indian (41 mandatory + 57 spot-check): {len(indian_langs)} -> {indian_langs}")
-    print(f"  Non-Indian (41 mandatory only):        {len(non_indian_langs)}")
+    print(f"  Indian ({len(mandatory_items)} mandatory + {len(spot_items)} spot-check): {len(indian_langs)} -> {indian_langs}")
+    print(f"  Non-Indian ({len(mandatory_items)} mandatory only):        {len(non_indian_langs)}")
     print(f"  Bundle size: avg={avg_kb:.1f} KB, min={min_b/1024:.1f} KB ({min_lang}), max={max_b/1024:.1f} KB ({max_lang})")
 
 

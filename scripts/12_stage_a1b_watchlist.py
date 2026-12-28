@@ -34,7 +34,7 @@ IAST_MIND_SENSE_VRTTI = re.compile(r"(vṛtti|indriya|manas|manaḥ|citta|kara�
 IAST_SATVATA = re.compile(r"sātvat", re.IGNORECASE)
 IAST_MAYA = re.compile(r"may[īāeoaṁṃy]", re.IGNORECASE)
 EN_BARE_PURUSHA = re.compile(r"(?<!Ādi )(?<!Virāṭ )(?<!Parama )(?<!Supreme )(?<!Primeval )(?<!Ancient )(?<!Original )\bPuruṣa\b")
-TE_BARE_PURUSHA = re.compile(r"(?<!ఆది )(?<!ఆది)(?<!విరాట్ )(?<!విరాట్)(?<!పరమ )(?<!పరమ)(?<!పురాణ )(?<!పురాణ)(?<!యజ్ఞ )(?<!యజ్ఞ)(?<!దివ్య)(?<!దివ్య )(?<!సాధు)(?<!సాధు )(?<!మహా)(?<!మహా )పురుష(?:ుడు|ుని|ుడి| రూప|ులకు)")
+TE_BARE_PURUSHA = re.compile(r"(?<![\u0C00-\u0C7F])(?<!ఆది )(?<!విరాట్ )(?<!పరమ )(?<!పురాణ )(?<!యజ్ఞ )(?<!దివ్య )(?<!సాధు )(?<!మహా )పురుష(?!ార్థ|ోత్తమ|వ్యాఘ్ర)[\u0C00-\u0C7F]*")
 TE_LEENAM = re.compile(r"లీనమ[యైా]|లీనం\s+చేశ|లీనం\s+అయ")
 
 

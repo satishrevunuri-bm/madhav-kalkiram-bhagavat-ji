@@ -40,21 +40,8 @@
     "findings": []
   },
   "bn": {
-    "is_clean": false,
-    "findings": [
-      {
-        "gate": "Gate 1 (Native Numerals)",
-        "severity": "HIGH",
-        "count": 1,
-        "details": "Remaining non-Western digits (1): [('chapter_title', '২')]"
-      },
-      {
-        "gate": "Gate 11 (Badge/Title Number Integrity)",
-        "severity": "HIGH",
-        "count": 1,
-        "details": "Mismatched badge/title number(s): [('chapter_title', 'অধ্যায় ২: ভগবত্তত্ত্ব ও ভগবৎসেবা', 'expected 2')]"
-      }
-    ]
+    "is_clean": true,
+    "findings": []
   },
   "bo": {
     "is_clean": true,

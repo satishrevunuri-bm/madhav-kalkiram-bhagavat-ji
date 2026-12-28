@@ -37,12 +37,16 @@ def main() -> None:
     parser.add_argument("--skandha", type=int, default=1, help="Skandha number (e.g. 1..12)")
     parser.add_argument("--apply", action="store_true", help="Apply validated patches to src/jsons/sk<S>/")
     parser.add_argument("--langs", nargs="*", help="Optional subset of language codes")
+    parser.add_argument("--queue", default="pending_129_propagation.json", help="Queue JSON filename relative to dist_audit/sk<S>/stage_a1")
+    parser.add_argument("--out-dir", default="propagation_out", help="Patch directory relative to dist_audit/sk<S>/stage_a1")
+    parser.add_argument("--summary", default="a1c_apply_summary.json", help="Summary JSON filename relative to dist_audit/sk<S>/stage_a1")
     args = parser.parse_args()
     sk = f"sk{args.skandha}"
-    QUEUE_PATH = ROOT / "dist_audit" / sk / "stage_a1" / "pending_129_propagation.json"
+    STAGE_DIR = ROOT / "dist_audit" / sk / "stage_a1"
+    QUEUE_PATH = STAGE_DIR / args.queue
     JSONS_DIR = ROOT / "src" / "jsons" / sk
-    OUT_DIR = ROOT / "dist_audit" / sk / "stage_a1" / "propagation_out"
-    SUMMARY_PATH = ROOT / "dist_audit" / sk / "stage_a1" / "a1c_apply_summary.json"
+    OUT_DIR = STAGE_DIR / args.out_dir
+    SUMMARY_PATH = STAGE_DIR / args.summary
 
     queue = json.loads(QUEUE_PATH.read_text(encoding="utf-8"))
     mandatory_ids = {f"{x['chapter']}:{x['key']}" for x in queue if x.get("scope") == "all_128_non_en_te"}
