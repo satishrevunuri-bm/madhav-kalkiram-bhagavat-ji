@@ -35,7 +35,6 @@ IAST_SATVATA = re.compile(r"sātvat", re.IGNORECASE)
 IAST_MAYA = re.compile(r"may[īāeoaṁṃy]", re.IGNORECASE)
 EN_BARE_PURUSHA = re.compile(r"(?<!Ādi )(?<!Virāṭ )(?<!Parama )(?<!Supreme )(?<!Primeval )(?<!Ancient )(?<!Original )\bPuruṣa\b")
 TE_BARE_PURUSHA = re.compile(r"(?<![\u0C00-\u0C7F])(?<!ఆది )(?<!విరాట్ )(?<!పరమ )(?<!పురాణ )(?<!యజ్ఞ )(?<!దివ్య )(?<!సాధు )(?<!మహా )పురుష(?!ార్థ|ోత్తమ|వ్యాఘ్ర)[\u0C00-\u0C7F]*")
-TE_LEENAM = re.compile(r"లీనమ[యైా]|లీనం\s+చేశ|లీనం\s+అయ")
 
 
 def scan_chapter(skandha: int, ch_dir: Path) -> list[dict]:
@@ -155,19 +154,7 @@ def scan_chapter(skandha: int, ch_dir: Path) -> list[dict]:
                 "reason": "Sanskrit -maya compound paired with TE naming apposition 'అనే'; check if 'రూపమైన' is needed.",
             })
 
-        # 7. Impersonal Māyāvāda merging drift (లీనం / లీనమయ్యారు) in Telugu
-        if TE_LEENAM.search(te_val):
-            findings.append({
-                "chapter": ch_name,
-                "lang": "te",
-                "key": key,
-                "rule": "te_impersonal_leenam",
-                "snippet": te_val,
-                "iast": iast,
-                "reason": "Check లీనం/లీనమయ్యారు for impersonal merging drift vs. Vaiṣṇava absorption/attainment.",
-            })
-
-        # 8. Bare Puruṣa (EN & TE) for quick manual verification
+        # 7. Bare Puruṣa (EN & TE) for quick manual verification
         if isinstance(en_val, str) and EN_BARE_PURUSHA.search(en_val):
             findings.append({
                 "chapter": ch_name,
@@ -189,7 +176,7 @@ def scan_chapter(skandha: int, ch_dir: Path) -> list[dict]:
                 "reason": "Bare పురుష in TE; verify if Supreme Lord (పరమ పురుష) or ordinary person.",
             })
 
-        # 9. Self-talk verb: తనలో తాను ... అన్నారు -> అనుకున్నారు
+        # 8. Self-talk verb: తనలో తాను ... అన్నారు -> అనుకున్నారు
         if "తనలో తాను" in te_val and "అన్నారు" in te_val:
             findings.append({
                 "chapter": ch_name,

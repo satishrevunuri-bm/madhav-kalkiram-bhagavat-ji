@@ -811,17 +811,8 @@ def audit_file_quality_gates(data: dict, lang_code: str, en_tr: dict | None = No
 
     return findings, untranslated_english_items
 
-def main():
-    parser = argparse.ArgumentParser(description="Unified Quality Gates Engine (Gates 1-12): Auto-repairs and audits chapter JSONs.")
-    parser.add_argument("--skandha", type=int, default=1, help="Skandha number (default: 1)")
-    parser.add_argument("--chapter", type=int, default=1, help="Chapter number (default: 1)")
-    parser.add_argument("--lang", type=str, default="", help="Single language code")
-    parser.add_argument("--langs", type=str, default="", help="Comma-separated language codes")
-    parser.add_argument("--all-langs", action="store_true", help="Process all language JSONs in chapter")
-    parser.add_argument("--check-only", action="store_true", help="Perform read-only audit without writing auto-fixes")
-    args = parser.parse_args()
-
-    ch_str = f"ch{args.chapter:02d}"
+def run_chapter(args, chapter_num: int) -> tuple[int, int]:
+    ch_str = f"ch{chapter_num:02d}"
     chapter_dir = JSONS_ROOT / f"sk{args.skandha}" / ch_str
     en_file = chapter_dir / "en_base.json"
 
@@ -846,7 +837,7 @@ def main():
         sys.exit(1)
 
     mode_label = "[CHECK-ONLY AUDIT]" if args.check_only else "[AUTO-REPAIR & AUDIT]"
-    print(f"{mode_label} Running Quality Gates Engine (Gates 1-12) across {len(files)} files (Skandha {args.skandha}, Chapter {args.chapter})...\n")
+    print(f"{mode_label} Running Quality Gates Engine (Gates 1-12) across {len(files)} files (Skandha {args.skandha}, Chapter {chapter_num})...\n")
 
     total_clean = 0
     total_flagged = 0
@@ -889,16 +880,17 @@ def main():
 
         if len(findings) == 0:
             total_clean += 1
-            fix_summary = ""
-            if not args.check_only and any(fix_stats.values()):
-                fix_summary = (
-                    f" (Auto-repaired: {fix_stats['numerals']} nums, {fix_stats['duplicates']} dupes, "
-                    f"{fix_stats['indian_latin']} latin, {fix_stats['badge_nums']} badges, {fix_stats['colophon']} colophon)"
-                )
-            print(f"  [PASS] {fpath.name:18} - 100% Clean across all 12 Quality Gates{fix_summary}")
+            if not args.all_chapters:
+                fix_summary = ""
+                if not args.check_only and any(fix_stats.values()):
+                    fix_summary = (
+                        f" (Auto-repaired: {fix_stats['numerals']} nums, {fix_stats['duplicates']} dupes, "
+                        f"{fix_stats['indian_latin']} latin, {fix_stats['badge_nums']} badges, {fix_stats['colophon']} colophon)"
+                    )
+                print(f"  [PASS] {fpath.name:18} - 100% Clean across all 12 Quality Gates{fix_summary}")
         else:
             total_flagged += 1
-            print(f"  [FLAG] {fpath.name:18} - {len(findings)} gate issues remaining:")
+            print(f"  [FLAG] {ch_str}/{fpath.name:18} - {len(findings)} gate issues remaining:")
             for item in findings:
                 gname = item["gate"]
                 gate_findings_count[gname] = gate_findings_count.get(gname, 0) + 1
@@ -916,7 +908,7 @@ def main():
         json.dump(untranslated_english_catalog, f, ensure_ascii=False, indent=2)
 
     print("\n" + "=" * 70)
-    print(f"QUALITY GATES SUMMARY (Gates 1-12): Skandha {args.skandha}, Chapter {args.chapter}")
+    print(f"QUALITY GATES SUMMARY (Gates 1-12): Skandha {args.skandha}, Chapter {chapter_num}")
     print("=" * 70)
     print(f"Total files audited:     {len(files)}")
     print(f"Clean files (100% PASS): {total_clean}")
@@ -936,9 +928,49 @@ def main():
         for gname, count in sorted(gate_findings_count.items()):
             print(f"  • {gname:40}: {count} files")
     print("=" * 70)
-    print("[REPORTS SAVED]:")
-    print(f"  - Full Audit Scorecard: {report_file}")
-    print(f"  - Untranslated English: {untranslated_file}")
+    if not args.all_chapters:
+        print("[REPORTS SAVED]:")
+        print(f"  - Full Audit Scorecard: {report_file}")
+        print(f"  - Untranslated English: {untranslated_file}")
+    return total_clean, total_flagged
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Unified Quality Gates Engine (Gates 1-12): Auto-repairs and audits chapter JSONs.")
+    parser.add_argument("--skandha", type=int, default=1, help="Skandha number (default: 1)")
+    parser.add_argument("--chapter", type=int, default=1, help="Chapter number (default: 1)")
+    parser.add_argument("--all-chapters", action="store_true", help="Audit all chapters in the Skandha")
+    parser.add_argument("--lang", type=str, default="", help="Single language code")
+    parser.add_argument("--langs", type=str, default="", help="Comma-separated language codes")
+    parser.add_argument("--all-langs", action="store_true", help="Process all language JSONs in chapter")
+    parser.add_argument("--check-only", action="store_true", help="Perform read-only audit without writing auto-fixes")
+    args = parser.parse_args()
+
+    if args.all_chapters:
+        sk_dir = JSONS_ROOT / f"sk{args.skandha}"
+        if not sk_dir.exists():
+            print(f"[ERROR] Skandha directory not found: {sk_dir}")
+            sys.exit(1)
+        ch_nums = sorted(int(p.name[2:]) for p in sk_dir.iterdir() if p.is_dir() and re.match(r"^ch\d+$", p.name))
+        grand_clean = 0
+        grand_flagged = 0
+        failed_chapters = []
+        for ch_num in ch_nums:
+            c_clean, c_flagged = run_chapter(args, ch_num)
+            grand_clean += c_clean
+            grand_flagged += c_flagged
+            if c_flagged:
+                failed_chapters.append(f"ch{ch_num:02d}({c_flagged})")
+        print("\n" + "#" * 70)
+        print(f"SKANDHA {args.skandha} ALL-CHAPTERS TOTAL ({len(ch_nums)} chapters): "
+              f"{grand_clean} PASS / {grand_flagged} FLAGGED")
+        if failed_chapters:
+            print(f"Failed chapters: {', '.join(failed_chapters)}")
+        print("#" * 70)
+        if grand_flagged:
+            sys.exit(1)
+    else:
+        run_chapter(args, args.chapter)
 
 if __name__ == "__main__":
     main()

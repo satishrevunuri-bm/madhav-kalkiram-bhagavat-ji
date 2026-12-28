@@ -34,11 +34,17 @@ def render_entry(
     en_text: str,
     iast: str,
     a1b_tags: list[str] | None = None,
+    proposed_fix: str = "",
+    fix_scope: str = "",
+    default_decision: int = 1,
 ) -> list[str]:
     lines = [
         f"### {idx}. `{vlabel}` — {header_meta}",
         f"- **Note:** {note}",
     ]
+    if proposed_fix:
+        scope_label = f" ({fix_scope})" if fix_scope else ""
+        lines.append(f"- **Proposed Fix{scope_label}:** {proposed_fix}")
     if a1b_tags:
         lines.append(f"- **A1B Watchlist:** {'; '.join(a1b_tags)}")
     lines.extend([
@@ -49,7 +55,7 @@ def render_entry(
         iast_one = " / ".join(ln.strip() for ln in iast.splitlines() if ln.strip())
         lines.append(f"- **IAST:** `{iast_one}`")
     lines.extend([
-        "- **Decision:** 3",
+        f"- **Decision:** {default_decision}",
         "- **Fix / Comment:** ",
         "",
     ])
@@ -62,6 +68,8 @@ def build_chapter_review(
     scores_dir: Path,
     a1b_items: list[dict],
     out_dir: Path,
+    proposed_fixes_dir: Path | None = None,
+    default_decision: int = 1,
 ) -> Path | None:
     ch_name = f"ch{ch_num:02d}"
     te_path = JSONS_DIR / f"sk{skandha}" / ch_name / "te_base.json"
@@ -83,12 +91,25 @@ def build_chapter_review(
     for s in scores:
         s["min_s"] = min(s["noun_term"], s["verb_choice"], s["case_connector"], s["readability"])
 
+    proposed_map: dict[str, dict] = {}
+    if proposed_fixes_dir:
+        pf_path = proposed_fixes_dir / f"{ch_name}_fixes.json"
+        if pf_path.exists():
+            proposed_map = json.loads(pf_path.read_text(encoding="utf-8"))
+
     counts = Counter(s.get("band", "publish") for s in scores)
     by_band = {
         "must_change": sorted([s for s in scores if s.get("band") == "must_change"], key=lambda x: x["min_s"]),
         "should_review": sorted([s for s in scores if s.get("band") == "should_review"], key=lambda x: x["min_s"]),
         "minor": sorted([s for s in scores if s.get("band") == "minor"], key=lambda x: x["min_s"]),
     }
+
+    if default_decision == 1:
+        decision_legend = "**Decision key (prefilled `1` = APPROVE EN+129, or `2` = APPROVE TE/IN only):** keep `1`/`2` to approve, or flip to **`3`** (`REJECT`) / add a note in `Fix / Comment`."
+    elif default_decision == 2:
+        decision_legend = "**Decision key (prefilled `2` = APPROVE TE/IN only):** change to **`1`** (`APPROVE EN+129`) or **`3`** (`REJECT`) as needed."
+    else:
+        decision_legend = "**Decision key (default `3` = REJECT):** change `3` → **`1`** (`APPROVE EN+129`) or **`2`** (`APPROVE TE/IN only`) where a fix is needed."
 
     lines = [
         f"# Sk{skandha} {ch_name.upper()} — Stage A1 Manual Review Sheet",
@@ -100,7 +121,7 @@ def build_chapter_review(
         f"`publish` (skipped): **{counts['publish']}** | "
         f"`A1B` hits: **{len(a1b_items)}**",
         "",
-        "**Decision key (default `3` = REJECT):** change `3` → **`1`** (`APPROVE EN+129`) or **`2`** (`APPROVE TE/IN only`) where a fix is needed.",
+        decision_legend,
         "",
     ]
 
@@ -126,19 +147,27 @@ def build_chapter_review(
             continue
         for s in items:
             v = s["v"]
+            vlabel = f"v{v}"
             k = f"v{v}_translation"
             seen_keys.add(k)
             meta = f"min={s['min_s']} (`N={s['noun_term']} V={s['verb_choice']} C={s['case_connector']} R={s['readability']}`)"
             tags = [f"`{x['rule']}` ({x['lang'].upper()})" for x in a1b_by_key.get(k, [])]
+            pf = proposed_map.get(vlabel) or proposed_map.get(k) or {}
+            fix_text = pf.get("fix", s.get("proposed_fix", ""))
+            fix_scope = pf.get("scope", s.get("fix_scope", ""))
+            entry_dec = pf.get("decision", 2 if (fix_scope == "TE/IN" and default_decision == 1) else default_decision)
             lines.extend(render_entry(
                 idx,
-                f"v{v}",
+                vlabel,
                 meta,
                 s.get("note", ""),
                 te_t.get(k, ""),
                 en_t.get(k, ""),
                 tr.get(f"v{v}_iast", ""),
                 a1b_tags=tags or None,
+                proposed_fix=fix_text,
+                fix_scope=fix_scope,
+                default_decision=entry_dec,
             ))
             idx += 1
 
@@ -155,6 +184,10 @@ def build_chapter_review(
             rules_str = ", ".join(f"`{x['rule']}` ({x['lang'].upper()})" for x in grp)
             reasons_str = " | ".join(dict.fromkeys(x["reason"] for x in grp))
             iast_val = next((x.get("iast", "") for x in grp if x.get("iast")), "")
+            pf = proposed_map.get(vlabel) or proposed_map.get(k) or {}
+            fix_text = pf.get("fix", "")
+            fix_scope = pf.get("scope", "")
+            entry_dec = pf.get("decision", 2 if (fix_scope == "TE/IN" and default_decision == 1) else default_decision)
             lines.extend(render_entry(
                 idx,
                 vlabel,
@@ -163,6 +196,9 @@ def build_chapter_review(
                 te_t.get(k, ""),
                 en_t.get(k, ""),
                 iast_val,
+                proposed_fix=fix_text,
+                fix_scope=fix_scope,
+                default_decision=entry_dec,
             ))
             idx += 1
 
@@ -177,10 +213,13 @@ def main() -> None:
     parser.add_argument("--skandha", type=int, required=True)
     parser.add_argument("--chapters", type=int, nargs="*", help="Optional chapter numbers (default: all scored)")
     parser.add_argument("--scores-dir", type=str, default="", help="Override scores directory")
+    parser.add_argument("--proposed-fixes-dir", type=str, default="", help="Optional proposed_fixes/ overlay dir (ch<CC>_fixes.json)")
+    parser.add_argument("--default-decision", type=int, default=1, choices=[1, 2, 3], help="Default prefilled Decision value (default: 1)")
     args = parser.parse_args()
 
     stage_dir = AUDIT_DIR / f"sk{args.skandha}" / "stage_a1"
     scores_dir = Path(args.scores_dir) if args.scores_dir else (stage_dir / "scores")
+    proposed_fixes_dir = Path(args.proposed_fixes_dir) if args.proposed_fixes_dir else (stage_dir / "proposed_fixes")
     out_dir = stage_dir / "reviews"
 
     a1b_path = stage_dir / "a1b_watchlist.json"
@@ -200,7 +239,15 @@ def main() -> None:
     built = []
     for c in ch_nums:
         ch_name = f"ch{c:02d}"
-        p = build_chapter_review(args.skandha, c, scores_dir, a1b_by_ch.get(ch_name, []), out_dir)
+        p = build_chapter_review(
+            args.skandha,
+            c,
+            scores_dir,
+            a1b_by_ch.get(ch_name, []),
+            out_dir,
+            proposed_fixes_dir=proposed_fixes_dir,
+            default_decision=args.default_decision,
+        )
         if p:
             built.append(p)
     print(f"Built {len(built)} review sheet(s) -> {out_dir}")

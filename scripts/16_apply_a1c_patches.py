@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate and surgically merge Stage A1C propagation patches into src/jsons/sk1/."""
+"""Validate and surgically merge Stage A1C propagation patches into src/jsons/sk<S>/."""
 
 import argparse
 import json
@@ -27,9 +27,33 @@ def check_text_bans(text: str, script_group: str, hard_bans: list[str]) -> list[
     if script_group != "non_indian_non_latin_iast" and ("(" in text or ")" in text):
         errs.append("unpermitted_parens")
     for ban in hard_bans:
-        if ban and re.search(rf"(?<!\w){re.escape(ban)}(?!\w)", text):
+        if ban and re.search(rf"(?<!\w){re.escape(ban)}(?!\w)", text, re.IGNORECASE):
             errs.append(f"hard_ban:{ban}")
     return errs
+
+
+def find_gate9_ids(jsons_dir: Path, lang: str, hard_bans: list[str], exclude_ids: set[str]) -> set[str]:
+    bans = [b for b in hard_bans if b]
+    if not bans:
+        return set()
+    pat = re.compile("|".join(rf"(?<!\w){re.escape(b)}(?!\w)" for b in bans), re.IGNORECASE)
+    hit_ids: set[str] = set()
+    for ch_dir in sorted(p for p in jsons_dir.iterdir() if p.is_dir() and p.name.startswith("ch")):
+        fpath = ch_dir / f"{lang}_base.json"
+        if not fpath.exists():
+            continue
+        tr_map = json.loads(fpath.read_text(encoding="utf-8")).get("translate", {})
+        for key, val in tr_map.items():
+            if not isinstance(val, str):
+                continue
+            if not (key in ("chapter_title", "chapter_intro") or key.endswith("_translation")):
+                continue
+            item_id = f"{ch_dir.name}:{key}"
+            if item_id in exclude_ids:
+                continue
+            if pat.search(val):
+                hit_ids.add(item_id)
+    return hit_ids
 
 
 def main() -> None:
@@ -40,6 +64,7 @@ def main() -> None:
     parser.add_argument("--queue", default="pending_129_propagation.json", help="Queue JSON filename relative to dist_audit/sk<S>/stage_a1")
     parser.add_argument("--out-dir", default="propagation_out", help="Patch directory relative to dist_audit/sk<S>/stage_a1")
     parser.add_argument("--summary", default="a1c_apply_summary.json", help="Summary JSON filename relative to dist_audit/sk<S>/stage_a1")
+    parser.add_argument("--include-gate9-bans", action="store_true", help="Also require and apply Gate 9 global_hard_bans fixes bundled via 15_prepare_a1c_bundles.py --include-gate9-bans")
     args = parser.parse_args()
     sk = f"sk{args.skandha}"
     STAGE_DIR = ROOT / "dist_audit" / sk / "stage_a1"
@@ -48,7 +73,7 @@ def main() -> None:
     OUT_DIR = STAGE_DIR / args.out_dir
     SUMMARY_PATH = STAGE_DIR / args.summary
 
-    queue = json.loads(QUEUE_PATH.read_text(encoding="utf-8"))
+    queue = json.loads(QUEUE_PATH.read_text(encoding="utf-8")) if QUEUE_PATH.exists() else []
     mandatory_ids = {f"{x['chapter']}:{x['key']}" for x in queue if x.get("scope") == "all_128_non_en_te"}
     spot_ids = {f"{x['chapter']}:{x['key']}" for x in queue if x.get("scope") == "spot_check_indian"}
 
@@ -59,7 +84,8 @@ def main() -> None:
     missing_files = []
     invalid_langs = {}
     valid_patches = {}
-    stats = {"mandatory_applied": 0, "spot_applied": 0, "unchanged_skipped": 0}
+    gate9_ids_by_lang: dict[str, set[str]] = {}
+    stats = {"mandatory_applied": 0, "spot_applied": 0, "gate9_applied": 0, "unchanged_skipped": 0}
 
     for lang in langs:
         patch_path = OUT_DIR / f"{lang}.json"
@@ -80,10 +106,13 @@ def main() -> None:
         card = json.loads((CARDS_DIR / f"{lang}.json").read_text(encoding="utf-8"))
         script_group = card.get("script_group", "")
         hard_bans = card.get("global_hard_bans", [])
-        allowed_ids = mandatory_ids | (spot_ids if script_group == "indian_pure_native" else set())
+        g9_ids = find_gate9_ids(JSONS_DIR, lang, hard_bans, mandatory_ids) if args.include_gate9_bans else set()
+        gate9_ids_by_lang[lang] = g9_ids
+        required_ids = mandatory_ids | g9_ids
+        allowed_ids = required_ids | (spot_ids if script_group == "indian_pure_native" else set())
 
         errs = []
-        missing_mandatory = sorted(mandatory_ids - set(data.keys()))
+        missing_mandatory = sorted(required_ids - set(data.keys()))
         if missing_mandatory:
             errs.append(f"missing_mandatory({len(missing_mandatory)}): {missing_mandatory[:5]}")
 
@@ -131,8 +160,11 @@ def main() -> None:
                         doc["translate"][key] = new_val
                         modified = True
                         lang_changed += 1
-                        if f"{ch}:{key}" in mandatory_ids:
+                        full_id = f"{ch}:{key}"
+                        if full_id in mandatory_ids:
                             stats["mandatory_applied"] += 1
+                        elif full_id in gate9_ids_by_lang.get(lang, set()):
+                            stats["gate9_applied"] += 1
                         else:
                             stats["spot_applied"] += 1
                             lang_spot += 1
