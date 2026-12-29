@@ -4,10 +4,28 @@
 import argparse
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CARDS_DIR = ROOT / "config" / "language_cards"
+
+
+def _is_word_char(ch: str) -> bool:
+    return ch.isalnum() or ch == "_" or unicodedata.category(ch) in ("Mn", "Mc")
+
+
+def _has_whole_word_ban(text: str, ban: str) -> bool:
+    if not ban:
+        return False
+    for m in re.finditer(re.escape(ban), text, re.IGNORECASE):
+        s, e = m.start(), m.end()
+        if s > 0 and _is_word_char(text[s - 1]):
+            continue
+        if e < len(text) and _is_word_char(text[e]):
+            continue
+        return True
+    return False
 
 
 def check_text_bans(text: str, script_group: str, hard_bans: list[str]) -> list[str]:
@@ -27,7 +45,7 @@ def check_text_bans(text: str, script_group: str, hard_bans: list[str]) -> list[
     if script_group != "non_indian_non_latin_iast" and ("(" in text or ")" in text):
         errs.append("unpermitted_parens")
     for ban in hard_bans:
-        if ban and re.search(rf"(?<!\w){re.escape(ban)}(?!\w)", text, re.IGNORECASE):
+        if _has_whole_word_ban(text, ban):
             errs.append(f"hard_ban:{ban}")
     return errs
 
