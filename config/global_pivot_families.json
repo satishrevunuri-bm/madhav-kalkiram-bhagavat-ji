@@ -1,6 +1,6 @@
 {
-  "description": "14 Flagship Pivot Families (10 Global + 4 Indian) covering 126 languages (14 pivots + 112 siblings). Remaining 4 languages (en, te, and Telugu's close siblings kn/tcy) are covered by Stage A1 + A1C.",
-  "a1_covered_languages": ["en", "te", "kn", "tcy"],
+  "description": "15 Flagship Pivot Families (10 Global + 4 Stage-G Indian + 1 Stage-A1 Telugu Pivot) covering 128 languages (14 Stage-G pivots + 1 Stage-A1 pivot 'te' + 114 siblings). Only 'en' and 'te' are scored/fixed in Stage A1; 'te' reuses its Stage A1A scorecards to drive 'kn' and 'tcy' in Stage G4 with zero G1-G3 cost.",
+  "a1_covered_languages": ["en", "te"],
   "families": [
     {
       "id": "romance",
@@ -99,6 +99,14 @@
       "name": "Tamil & Malayalam (South Dravidian)",
       "pivot": "ta",
       "siblings": ["ml"]
+    },
+    {
+      "id": "telugu_kannada_tulu",
+      "track": "indian",
+      "pivot_source": "stage_a1",
+      "name": "Telugu, Kannada & Tulu (South-Central / Coastal Dravidian)",
+      "pivot": "te",
+      "siblings": ["kn", "tcy"]
     }
   ]
 }

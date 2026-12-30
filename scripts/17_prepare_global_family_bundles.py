@@ -63,22 +63,31 @@ def compact_card(card: dict) -> dict:
 
 def verify_config() -> None:
     cfg = json.loads(FAMILIES_PATH.read_text(encoding="utf-8"))
-    a1_covered = set(cfg.get("a1_covered_languages", ["en", "te", "kn", "tcy"]))
-    pivots = []
+    a1_covered = set(cfg.get("a1_covered_languages", ["en", "te"]))
+    stage_g_pivots = []
+    stage_a1_pivots = []
     siblings = []
     for fam in cfg["families"]:
-        pivots.append(fam["pivot"])
+        if fam.get("pivot_source") == "stage_a1":
+            stage_a1_pivots.append(fam["pivot"])
+        else:
+            stage_g_pivots.append(fam["pivot"])
         siblings.extend(fam["siblings"])
-    all_cfg = pivots + siblings
-    dupes = [x for x in set(all_cfg) if all_cfg.count(x) > 1]
+    all_stage_g = stage_g_pivots + siblings
+    dupes = [x for x in set(all_stage_g + stage_a1_pivots) if (all_stage_g + stage_a1_pivots).count(x) > 1]
 
     expected_cards = {p.stem for p in sorted(CARDS_DIR.glob("*.json")) if p.stem not in a1_covered}
-    missing = sorted(expected_cards - set(all_cfg))
-    extra = sorted(set(all_cfg) - expected_cards)
-    overlap_a1 = sorted(set(all_cfg) & a1_covered)
-    print(f"Config verify: {len(cfg['families'])} families | {len(pivots)} pivots | {len(siblings)} siblings | total={len(all_cfg)} (+ {len(a1_covered)} Stage A1 = {len(all_cfg) + len(a1_covered)})")
-    print(f"  dupes={dupes} | missing={missing} | extra={extra} | overlap_a1={overlap_a1}")
-    if dupes or missing or extra or overlap_a1:
+    missing = sorted(expected_cards - set(all_stage_g))
+    extra = sorted(set(all_stage_g) - expected_cards)
+    overlap_a1 = sorted(set(all_stage_g) & a1_covered)
+    missing_a1_pivots = sorted(set(stage_a1_pivots) - a1_covered)
+    print(
+        f"Config verify: {len(cfg['families'])} families | {len(stage_g_pivots)} Stage-G pivots | "
+        f"{len(stage_a1_pivots)} Stage-A1 pivots ({stage_a1_pivots}) | {len(siblings)} siblings | "
+        f"total={len(all_stage_g) + len(a1_covered)} (Stage-G={len(all_stage_g)} + Stage-A1={len(a1_covered)})"
+    )
+    print(f"  dupes={dupes} | missing={missing} | extra={extra} | overlap_a1={overlap_a1} | missing_a1_pivots={missing_a1_pivots}")
+    if dupes or missing or extra or overlap_a1 or missing_a1_pivots:
         raise SystemExit(1)
 
 
@@ -113,6 +122,9 @@ def main() -> None:
 
     for fam in families:
         pivot = fam["pivot"]
+        if fam.get("pivot_source") == "stage_a1":
+            print(f"Pivot {pivot:5s} ({fam['id']}): pivot_source=stage_a1 (already applied in Stage A1; skipping G1-G3 pivot apply)")
+            continue
         card = json.loads((CARDS_DIR / f"{pivot}.json").read_text(encoding="utf-8"))
         sg = card.get("script_group", "")
         bans = card.get("global_hard_bans", [])
@@ -186,31 +198,43 @@ def main() -> None:
         # Collect high-impact (must_change + should_review, min < 75) items from scores/ per pivot
         # so sibling bundles stay compact (~20-70KB) and work even after pivots are applied.
         fam_spot_items: dict[str, list[dict]] = {}
+        stage_a1_scores_dir = ROOT / "dist_audit" / sk / "stage_a1" / "scores"
+        axes_5 = ("noun_term", "verb_choice", "case_connector", "readability", "spiritual_language")
         for fam in families:
             pivot = fam["pivot"]
+            is_a1_pivot = fam.get("pivot_source") == "stage_a1"
             items = []
             for ch in chapters:
-                sp = scores_dir / f"{pivot}_{ch}.json"
+                sp = (stage_a1_scores_dir / f"{ch}_{pivot}_scores.json") if is_a1_pivot else (scores_dir / f"{pivot}_{ch}.json")
                 if not sp.exists():
                     continue
                 try:
                     sdata = json.loads(sp.read_text(encoding="utf-8"))
                 except Exception:
                     continue
+                if isinstance(sdata, dict):
+                    sdata = sdata.get("scores") or sdata.get("verses") or sdata.get("items") or []
                 if not isinstance(sdata, list):
                     continue
                 en_doc = json.loads((jsons_dir / ch / "en_base.json").read_text(encoding="utf-8"))
+                piv_doc = json.loads((jsons_dir / ch / f"{pivot}_base.json").read_text(encoding="utf-8")) if is_a1_pivot else None
                 for row in sdata:
-                    m = row.get("min", 100)
+                    if not isinstance(row, dict):
+                        continue
+                    axis_vals = [row[a] for a in axes_5 if isinstance(row.get(a), (int, float))]
+                    m = row.get("min", min(axis_vals) if axis_vals else 100)
                     band = row.get("band", "")
                     if m < 75 or band in ("must_change", "should_review"):
                         k = row.get("key") or (f"v{row['v']}_translation" if "v" in row else "")
                         if k:
-                            items.append({
+                            entry = {
                                 "id": f"{ch}:{k}",
                                 "en": en_doc["translate"].get(k, ""),
                                 "pivot_note": row.get("note", "register/calque/grammar check"),
-                            })
+                            }
+                            if piv_doc is not None:
+                                entry["pivot_text"] = piv_doc["translate"].get(k, "")
+                            items.append(entry)
             fam_spot_items[pivot] = items
             print(f"Sibling spot-check queue for {pivot:3s} ({fam['id']}): {len(items)} items (min<75)")
 
@@ -227,12 +251,15 @@ def main() -> None:
                     ch, k = d["id"].split(":", 1)
                     if ch not in by_ch_cache:
                         by_ch_cache[ch] = json.loads((jsons_dir / ch / f"{sib}_base.json").read_text(encoding="utf-8"))["translate"]
-                    spot_checks.append({
+                    sc = {
                         "id": d["id"],
                         "en": d["en"],
                         "pivot_note": d["pivot_note"],
                         "current": by_ch_cache[ch].get(k, ""),
-                    })
+                    }
+                    if "pivot_text" in d:
+                        sc["pivot_text"] = d["pivot_text"]
+                    spot_checks.append(sc)
                 bundle = {
                     "lang": sib,
                     "family": fam["name"],
