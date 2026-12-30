@@ -252,3 +252,22 @@ Run after each completed Skandha (or 15-chapter checkpoint for Gates + local `gi
      - `note`: `""` if `min >= 90`, otherwise a concise 3–8 word note naming the exact offending word/issue (NO verse rewrites).
   5. Write a JSON array of `{"v": 1, "noun_term": 96, "verb_choice": 95, "case_connector": 97, "readability": 96, "spiritual_language": 95, "band": "publish", "note": ""}` (one entry per verse `1..N`) to `dist_audit/sk<S>/stage_a1/scores/ch<CC>_te_scores.json` via `write_file`, and post `@coordinator [done]` with the chapter number and counts per band.
   ```
+
+### 8C. Stage S — Reusable Sample Audit, Persistent Quality Ledger & Targeted Hardening (`Stage S1 → S3`, Model- & Quota-Agnostic)
+
+- **Scope:** Reusable post-Stage-G quality audit and targeted hardening pass for sibling languages across all Skandhas (`Sk1–Sk12`). Designed to run anytime spare quota is available (Gemini 5-hour leftover, Gemini weekly leftover, or Claude weekly quota) without ever re-touching already-verified chapters.
+- **Persistent Git-Tracked Quality Ledger (`metrics/sk<S>_ledger.json`):**
+  - Maintained by `python scripts/21_sync_metrics_ledger.py --skandha <S>` (or `--all-skandhas`).
+  - Backfills and locks `en`/`te` (`stage_a1_verified`) and all 14 Stage-G pivots (`stage_g3_verified`) automatically, and records per-chapter + per-śloka scores, `text_sha256` freshness hashes, and publish status for all 130 languages.
+  - **Empirical *Bhakti Rasa* Publishability Rules:**
+    - 🟢 **`book_print_ready` (`locked: true`):** `ch_avg >= 80` **AND** `ch_min >= 70` — locked; never re-processed unless `chapter_sha256` changes.
+    - 🟡 **`publishable_polish`:** `75 <= ch_avg < 80` **AND** `ch_min >= 70` — safe on #1 Facts, #2 Respect/Honorifics, #3 Gender; optional lexical/register polish.
+    - 🔴 **`non_publishable` (MUST FIX):** `ch_avg < 75` **OR** `ch_min < 70` (`Tier 1`: `ch_avg < 75`; `Tier 2`: `75–79` with `ch_min < 70`; `Tier 3`: `80+` with `ch_min < 70`).
+- **3-Stage Loop:**
+  1. **`Stage S1` — Top-10% Longest-Śloka 5-Axis Diagnostic Audit (`19_prepare_sample_audit.py` + `20_rollup_sample_audit.py`):** Samples the top 10% longest verses per chapter (rounded up) across all 128 non-EN/TE languages in 2 chapter halves (`H1` / `H2` on `gemini-4-neon-medium`), then syncs results into `metrics/sk<S>_ledger.json` via `21_sync_metrics_ledger.py`.
+  2. **`Stage S2` — Targeted Book-Print Hardening (`22_prepare_stage_s_hardening.py` + `23_apply_stage_s_hardening.py`):**
+     - Bundles `non_publishable` chapters by `--group` (`regional-in`, `indian`, `global`, `all`) and `--tiers` (`1`, `2,3`, `1,2,3`), packing **strictly ONE language per worker** (~150–180 verses/worker).
+     - **Zero Cross-Language Contamination Design:** Passes verified `en_base.json` + Sanskrit `IAST` + current `<lang>_base.json` + Language Card + **5–6 exemplary verses from that SAME language's own best Skandha chapter** as Gold Anchor (**NEVER** passes sister-language pivots like `hi_base` to Devanagari siblings, and **NEVER** includes `colophon_translation`).
+     - Workers (`Gemini Helium (High)` or Claude) review *every* verse in each target chapter on the 5 Non-Negotiable Book-Print Checks (**#1 Devotional Facts, #2 Deity/Sage Honorifics, #3 Gender/Case Grammar, #4 Authentic Native Script/Orthography, #5 Sacred Devotional Register — zero secular/Urdu/bureaucratic leaks**) and emit a **sparse JSON patch** (`{"lang": "...", "chapters": {"chXX": {"chapter_title": "...", "chapter_intro": "...", "verses": {"v3_translation": "..."}}}}`) containing every verse that needs fixing.
+     - `23_apply_stage_s_hardening.py --skandha <S> --wave <wave> --apply` validates hard bans, Indian Latin/paren purity, `(IAST)` anchor preservation, and colophon protection, applies patches to `src/jsons/`, logs to `dist_audit/sk<S>/stage_s/apply_log.json`, and is followed by `03_run_quality_gates.py --skandha <S> --all-chapters --all-langs --check-only`.
+  3. **`Stage S3` — Targeted Post-Hardening Verification:** Re-runs the Top-10% sample audit **only on hardened languages** into `dist_audit/sk<S>/stage_s/verify_out/<lang>.json`, then runs `21_sync_metrics_ledger.py --skandha <S>` to verify lift to `85+` (`90+` overall) and lock verified chapters 🟢 `book_print_ready`, followed by Stage 3 rendering (`06`, `07`, `09`) and local `git commit` in both repos.
