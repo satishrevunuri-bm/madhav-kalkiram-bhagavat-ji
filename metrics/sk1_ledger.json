@@ -1,6 +1,6 @@
 {
   "skandha": 1,
-  "updated_at": "2026-12-30T17:19:37Z",
+  "updated_at": "2026-12-30T17:38:23Z",
   "chapters": [
     "ch01",
     "ch02",
@@ -5208,7 +5208,7 @@
           "hardened_verses": 59
         },
         "ch08": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 75.3,
@@ -5222,7 +5222,7 @@
           },
           "source": "s1_sample",
           "total_verses": 52,
-          "chapter_sha256": "115835ea71a2",
+          "chapter_sha256": "cc708e3e1aed",
           "sampled_verses": {
             "v24": {
               "min": 72,
@@ -5234,7 +5234,7 @@
                 "spiritual_language": 74
               },
               "note": "Urdu 'जहर' for विष; 'कै/के' drift",
-              "sha256": "b97fd1550f18"
+              "sha256": "b21c3e8318f7"
             },
             "v27": {
               "min": 70,
@@ -5246,7 +5246,7 @@
                 "spiritual_language": 74
               },
               "note": "Bhojpuri 'लगे', Urdu 'दुनिया', colloquial 'एकदम'",
-              "sha256": "99f6a62080b8"
+              "sha256": "bd4ce1fcd2b4"
             },
             "v31": {
               "min": 68,
@@ -5258,7 +5258,7 @@
                 "spiritual_language": 68
               },
               "note": "Flat 'भूल होइ गइ', Urdu 'खुद', 'है'",
-              "sha256": "4b46f45b7eb9"
+              "sha256": "4c47d5201d72"
             },
             "v37": {
               "min": 83,
@@ -5270,7 +5270,7 @@
                 "spiritual_language": 84
               },
               "note": "Urdu 'सिवा', 'हई' drift, colloquial 'मोल'",
-              "sha256": "11408f4f6dfc"
+              "sha256": "cbc4e53a0726"
             },
             "v43": {
               "min": 87,
@@ -5282,7 +5282,7 @@
                 "spiritual_language": 88
               },
               "note": "Folksy 'गइया' beside योगेश्वर; 'हई' drift",
-              "sha256": "5e4cf7e71074"
+              "sha256": "f8567eb3ef36"
             },
             "v46": {
               "min": 72,
@@ -5294,9 +5294,11 @@
                 "spiritual_language": 72
               },
               "note": "Bureaucratic 'परामर्श' for Kṛṣṇa's teaching; 'कै/क'",
-              "sha256": "de42033ab87b"
+              "sha256": "46ff2d30c7c2"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 54
         },
         "ch09": {
           "status": "book_print_ready",
@@ -5753,7 +5755,7 @@
           }
         },
         "ch15": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.2,
@@ -5767,7 +5769,7 @@
           },
           "source": "s1_sample",
           "total_verses": 51,
-          "chapter_sha256": "f58f995c130e",
+          "chapter_sha256": "52433c6b340b",
           "sampled_verses": {
             "v9": {
               "min": 90,
@@ -5779,7 +5781,7 @@
                 "spiritual_language": 91
               },
               "note": "",
-              "sha256": "1c49a6527785"
+              "sha256": "31785a402f8d"
             },
             "v10": {
               "min": 84,
@@ -5791,7 +5793,7 @@
                 "spiritual_language": 89
               },
               "note": "भरल Bhojpuri tint; ओनका slightly ambiguous",
-              "sha256": "e21d892990e3"
+              "sha256": "e059290bc950"
             },
             "v11": {
               "min": 63,
@@ -5803,7 +5805,7 @@
                 "spiritual_language": 71
               },
               "note": "Rustic तिरिपित सत्रुअन सिष्य; जरा सा colloquial",
-              "sha256": "f877bd161ace"
+              "sha256": "5d9eebbdb034"
             },
             "v12": {
               "min": 70,
@@ -5815,7 +5817,7 @@
                 "spiritual_language": 74
               },
               "note": "Rustic जुद्ध त्रिसूलधारी सरीर; mixed verb endings",
-              "sha256": "71d5944e6f76"
+              "sha256": "665ecd98212d"
             },
             "v16": {
               "min": 87,
@@ -5827,7 +5829,7 @@
                 "spiritual_language": 91
               },
               "note": "महाबलवान slightly odd for weapons",
-              "sha256": "e7d64f26963e"
+              "sha256": "153709caef1b"
             },
             "v17": {
               "min": 69,
@@ -5839,9 +5841,11 @@
                 "spiritual_language": 74
               },
               "note": "Rustic भर्मित सत्रु; चक्कर flat; Hindi हैं",
-              "sha256": "813fa74340da"
+              "sha256": "a95867432986"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 51
         },
         "ch16": {
           "status": "pending_verify",
@@ -5913,7 +5917,7 @@
           "hardened_verses": 37
         },
         "ch17": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.6,
@@ -5927,7 +5931,7 @@
           },
           "source": "s1_sample",
           "total_verses": 45,
-          "chapter_sha256": "8e3cf63f5b93",
+          "chapter_sha256": "9d3c50b4aeaa",
           "sampled_verses": {
             "v3": {
               "min": 80,
@@ -5939,7 +5943,7 @@
                 "spiritual_language": 82
               },
               "note": "गैया दुबर folk; दुबर कमजोर tautology",
-              "sha256": "aa48ae85af19"
+              "sha256": "bb0cbe40373f"
             },
             "v17": {
               "min": 66,
@@ -5951,7 +5955,7 @@
                 "spiritual_language": 73
               },
               "note": "Bhojpuri राउर कइन; राउर shifts to उनके",
-              "sha256": "1a5e1f5a7feb"
+              "sha256": "b6620c4209e1"
             },
             "v19": {
               "min": 78,
@@ -5963,7 +5967,7 @@
                 "spiritual_language": 86
               },
               "note": "Repetitive कहत हइन कि ई cadence",
-              "sha256": "f4820b988776"
+              "sha256": "5abdcd56d518"
             },
             "v27": {
               "min": 80,
@@ -5975,7 +5979,7 @@
                 "spiritual_language": 82
               },
               "note": "आँखन म truncated; modern शोषण; मनई rustic",
-              "sha256": "7c086c8d850e"
+              "sha256": "3a55ebd97989"
             },
             "v34": {
               "min": 84,
@@ -5987,12 +5991,14 @@
                 "spiritual_language": 93
               },
               "note": "Truncated postposition म for मा twice",
-              "sha256": "4ff139e7f889"
+              "sha256": "766834604646"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 46
         },
         "ch18": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 80.4,
@@ -6006,7 +6012,7 @@
           },
           "source": "s1_sample",
           "total_verses": 50,
-          "chapter_sha256": "209da6319ba2",
+          "chapter_sha256": "4ba6c8e75735",
           "sampled_verses": {
             "v14": {
               "min": 84,
@@ -6018,7 +6024,7 @@
                 "spiritual_language": 87
               },
               "note": "Hindi हैं है leaks; अगुवाई slightly modern",
-              "sha256": "ffa172283f06"
+              "sha256": "2b202ebc2689"
             },
             "v16": {
               "min": 87,
@@ -6030,7 +6036,7 @@
                 "spiritual_language": 88
               },
               "note": "Hindi है leak; बड़े भक्त understates mahābhāgavata",
-              "sha256": "f25912d82f3d"
+              "sha256": "f4614bb963c5"
             },
             "v18": {
               "min": 78,
@@ -6042,7 +6048,7 @@
                 "spiritual_language": 78
               },
               "note": "झट casual; बुजुर्गन plain; Hindi है leaks",
-              "sha256": "81147f913421"
+              "sha256": "33ea6a005d17"
             },
             "v23": {
               "min": 68,
@@ -6054,7 +6060,7 @@
                 "spiritual_language": 68
               },
               "note": "Casual vocative ऋषि लोगो; Hindi हैं leaks",
-              "sha256": "2230c9a2c560"
+              "sha256": "315016b904a5"
             },
             "v45": {
               "min": 85,
@@ -6066,9 +6072,11 @@
                 "spiritual_language": 87
               },
               "note": "कुत्ता uninflected; varṇasaṅkara softened to सामाजिक मर्यादा",
-              "sha256": "601f3e0f8df5"
+              "sha256": "bc67bdc26db0"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 52
         },
         "ch19": {
           "status": "pending_verify",
@@ -10499,7 +10507,7 @@
       "summary": "Devotionally warm and largely accurate Haryanvi prose, not yet publish-ready due to shifting locatives (म/मैं/non-standard मां), isolated grammar slips (आप करैं सो, present-tense बोलै, wrong gender पहने होए थे), and minor Hindi/rustic lexical leaks (बस्तर, मुखड़ा, कै for कि). | Generally accurate and warm Haryanvi draft needing devotional-register polish (1 publish, 18 minor, 23 should_review, 1 must_change): recurring mundane/Urdu loans (तमन्ना, खानदान, फिक्रमंद, काबू, शोषण, आजाद), ch15 postpos",
       "chapters": {
         "ch01": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 80.6,
@@ -10513,7 +10521,7 @@
           },
           "source": "s1_sample",
           "total_verses": 23,
-          "chapter_sha256": "d05b1222a664",
+          "chapter_sha256": "9f397f734682",
           "sampled_verses": {
             "chapter_title": {
               "min": 84,
@@ -10525,7 +10533,7 @@
                 "spiritual_language": 84
               },
               "note": "सवाल slightly colloquial; प्रश्न more classical",
-              "sha256": "42fe1feae25c"
+              "sha256": "8a9b8162619d"
             },
             "chapter_intro": {
               "min": 74,
@@ -10537,7 +10545,7 @@
                 "spiritual_language": 80
               },
               "note": "passive प्रणाम करा गया सै; flat सवाल/आखिर",
-              "sha256": "aab5507771f6"
+              "sha256": "3477f1f07c3d"
             },
             "v1": {
               "min": 68,
@@ -10549,7 +10557,7 @@
                 "spiritual_language": 86
               },
               "note": "clunky उनै तैं/उनै के; loose nirastakuhaka",
-              "sha256": "01271cce5ba4"
+              "sha256": "58cfef130a03"
             },
             "v2": {
               "min": 84,
@@ -10561,7 +10569,7 @@
                 "spiritual_language": 88
               },
               "note": "repetitive यो openers; असली slightly plain",
-              "sha256": "aec944f3165a"
+              "sha256": "44ad4b008155"
             },
             "v3": {
               "min": 93,
@@ -10573,9 +10581,11 @@
                 "spiritual_language": 95
               },
               "note": "",
-              "sha256": "fe22b74e4c36"
+              "sha256": "81c58d3ecd2d"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 22
         },
         "ch02": {
           "status": "book_print_ready",
@@ -10724,7 +10734,7 @@
           }
         },
         "ch04": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 83.2,
@@ -10738,7 +10748,7 @@
           },
           "source": "s1_sample",
           "total_verses": 33,
-          "chapter_sha256": "b628565f4eb2",
+          "chapter_sha256": "7fa5fbb58689",
           "sampled_verses": {
             "v4": {
               "min": 92,
@@ -10762,7 +10772,7 @@
                 "spiritual_language": 70
               },
               "note": "wrong gender पहने होए थे; garbled context",
-              "sha256": "02cd37c4fe77"
+              "sha256": "1ce8b6e012c6"
             },
             "v12": {
               "min": 92,
@@ -10786,9 +10796,11 @@
                 "spiritual_language": 87
               },
               "note": "Hindi क्या; आधुनिक पहुंच slightly flat",
-              "sha256": "1856358c332c"
+              "sha256": "bc84f3c75585"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 17
         },
         "ch05": {
           "status": "pending_verify",
@@ -10860,7 +10872,7 @@
           "hardened_verses": 39
         },
         "ch06": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.2,
@@ -10874,7 +10886,7 @@
           },
           "source": "s1_sample",
           "total_verses": 38,
-          "chapter_sha256": "216ca0d28da4",
+          "chapter_sha256": "6d096268994b",
           "sampled_verses": {
             "v12": {
               "min": 88,
@@ -10886,7 +10898,7 @@
                 "spiritual_language": 90
               },
               "note": "repetitive मन्नै...देखे; Hindi रहे थे",
-              "sha256": "6322ff38634c"
+              "sha256": "5a1d24283aa8"
             },
             "v25": {
               "min": 66,
@@ -10898,7 +10910,7 @@
                 "spiritual_language": 84
               },
               "note": "non-standard मां locative; महसूस slightly flat",
-              "sha256": "f26be01b0aee"
+              "sha256": "46a28289acd6"
             },
             "v26": {
               "min": 89,
@@ -10910,7 +10922,7 @@
                 "spiritual_language": 92
               },
               "note": "घमंड slightly plain vs अहंकार",
-              "sha256": "82c8fbf1a2dc"
+              "sha256": "77f7fcbf7b96"
             },
             "v29": {
               "min": 66,
@@ -10922,9 +10934,11 @@
                 "spiritual_language": 82
               },
               "note": "non-standard मां locative; conversational यानी",
-              "sha256": "29c8fd3c4e46"
+              "sha256": "f72b96a6f8b6"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 39
         },
         "ch07": {
           "status": "book_print_ready",
@@ -11111,7 +11125,7 @@
           "hardened_verses": 48
         },
         "ch09": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.2,
@@ -11125,7 +11139,7 @@
           },
           "source": "s1_sample",
           "total_verses": 49,
-          "chapter_sha256": "854b13764427",
+          "chapter_sha256": "471faffe47e0",
           "sampled_verses": {
             "v32": {
               "min": 72,
@@ -11137,7 +11151,7 @@
                 "spiritual_language": 92
               },
               "note": "jarring मैं, मैं clash; लीलाआं vs लीलावां",
-              "sha256": "f94650f096b7"
+              "sha256": "35a884e90399"
             },
             "v33": {
               "min": 64,
@@ -11149,7 +11163,7 @@
                 "spiritual_language": 68
               },
               "note": "बस्तर for वस्त्र; मुखड़ा light for ānanābja",
-              "sha256": "48148d86180b"
+              "sha256": "d2ebb6ca1d4a"
             },
             "v39": {
               "min": 82,
@@ -11161,7 +11175,7 @@
                 "spiritual_language": 90
               },
               "note": "आनंदित करै थी stiff; सबसे Hindi drift",
-              "sha256": "467a293e360f"
+              "sha256": "2dd6705659fd"
             },
             "v40": {
               "min": 84,
@@ -11173,7 +11187,7 @@
                 "spiritual_language": 88
               },
               "note": "लीलाआं spelling; नजरां plain vs दृष्टि",
-              "sha256": "ffd3021b8b2a"
+              "sha256": "6ae45b65455c"
             },
             "v42": {
               "min": 84,
@@ -11185,9 +11199,11 @@
                 "spiritual_language": 89
               },
               "note": "हिरदे rustic vs हृदय; मैंनै vs मन्नै",
-              "sha256": "425126872ad4"
+              "sha256": "550aef9cfdbc"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 46
         },
         "ch10": {
           "status": "book_print_ready",
@@ -11727,7 +11743,7 @@
           "hardened_verses": 35
         },
         "ch17": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.4,
@@ -11741,7 +11757,7 @@
           },
           "source": "s1_sample",
           "total_verses": 45,
-          "chapter_sha256": "e7beec8a42d4",
+          "chapter_sha256": "0202c2308c8c",
           "sampled_verses": {
             "v3": {
               "min": 74,
@@ -11753,7 +11769,7 @@
                 "spiritual_language": 78
               },
               "note": "Repetitive लाग रह्या/रहे/रही; थोड़े से घास mismatch.",
-              "sha256": "fcb236f81ca3"
+              "sha256": "b2d129c26ad5"
             },
             "v17": {
               "min": 82,
@@ -11765,7 +11781,7 @@
                 "spiritual_language": 86
               },
               "note": "लायक slightly mundane; थारे→उनके pronoun shift.",
-              "sha256": "3c95649b4a80"
+              "sha256": "dde5d41bcd25"
             },
             "v19": {
               "min": 72,
@@ -11777,7 +11793,7 @@
                 "spiritual_language": 74
               },
               "note": "किछ dialect leak; repeated यह/कहवैं सैं.",
-              "sha256": "131a0e13067d"
+              "sha256": "8af0c162bed9"
             },
             "v27": {
               "min": 68,
@@ -11789,7 +11805,7 @@
                 "spiritual_language": 68
               },
               "note": "अभागन औरत/आदमी/शोषण lower tone; जिसा mismatches धरती.",
-              "sha256": "991393ca2722"
+              "sha256": "347d64e92d9d"
             },
             "v34": {
               "min": 86,
@@ -11801,12 +11817,14 @@
                 "spiritual_language": 86
               },
               "note": "खुद and खाली जांदे slightly conversational.",
-              "sha256": "a83e305a2bde"
+              "sha256": "9484f71cc3a1"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 46
         },
         "ch18": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.6,
@@ -11820,7 +11838,7 @@
           },
           "source": "s1_sample",
           "total_verses": 50,
-          "chapter_sha256": "fd0d2eb1056b",
+          "chapter_sha256": "beb590ada59d",
           "sampled_verses": {
             "v14": {
               "min": 87,
@@ -11832,7 +11850,7 @@
                 "spiritual_language": 89
               },
               "note": "अकेला सहारा slightly plain for ekāntaparāyaṇa.",
-              "sha256": "47380a49a269"
+              "sha256": "1302daed0078"
             },
             "v16": {
               "min": 84,
@@ -11844,7 +11862,7 @@
                 "spiritual_language": 85
               },
               "note": "तेज बुद्धि and सहारे slightly plain.",
-              "sha256": "62d7aa0a9618"
+              "sha256": "3e15c41fe9d5"
             },
             "v18": {
               "min": 67,
@@ -11856,7 +11874,7 @@
                 "spiritual_language": 67
               },
               "note": "वाह, सिर्फ, झट lower Suta's humble register.",
-              "sha256": "1948211b6dbd"
+              "sha256": "92183e11ceca"
             },
             "v23": {
               "min": 72,
@@ -11868,7 +11886,7 @@
                 "spiritual_language": 74
               },
               "note": "Repeated के हिसाब तै and ताकत mundane.",
-              "sha256": "b420fca20bc2"
+              "sha256": "47c6f5a29a9b"
             },
             "v45": {
               "min": 78,
@@ -11880,9 +11898,11 @@
                 "spiritual_language": 78
               },
               "note": "खत्म slightly mundane; नष्ट/विलीन fits better.",
-              "sha256": "2f37f82bbca5"
+              "sha256": "c6e50d7091e5"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 50
         },
         "ch19": {
           "status": "pending_verify",
@@ -12322,7 +12342,7 @@
           }
         },
         "ch06": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 79.5,
@@ -12336,7 +12356,7 @@
           },
           "source": "s1_sample",
           "total_verses": 38,
-          "chapter_sha256": "e733151ac11b",
+          "chapter_sha256": "b1afb1f7a5dd",
           "sampled_verses": {
             "v12": {
               "min": 77,
@@ -12348,7 +12368,7 @@
                 "spiritual_language": 77
               },
               "note": "folksy 'गाछ/बड़का डाल/चिरई/हाथी सब' tone",
-              "sha256": "9e10b066da3a"
+              "sha256": "85ca8ecc8d3e"
             },
             "v25": {
               "min": 87,
@@ -12360,7 +12380,7 @@
                 "spiritual_language": 91
               },
               "note": "spelling 'देहलन/देहनी' vs 'दिहलन', plain 'माथा'",
-              "sha256": "c06ec62b4fa2"
+              "sha256": "4d7679e3bf92"
             },
             "v26": {
               "min": 86,
@@ -12372,7 +12392,7 @@
                 "spiritual_language": 93
               },
               "note": "repetitive 'हम...करत रहनी' cadence, missing anusvara",
-              "sha256": "41cf58867763"
+              "sha256": "56b555e24258"
             },
             "v29": {
               "min": 68,
@@ -12384,9 +12404,11 @@
                 "spiritual_language": 78
               },
               "note": "misassigned śiśayiṣoḥ to Brahmā, colloquial 'यानी'",
-              "sha256": "8bd32277546a"
+              "sha256": "23c921fd57d0"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 32
         },
         "ch07": {
           "status": "book_print_ready",
@@ -12784,7 +12806,7 @@
           }
         },
         "ch12": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.2,
@@ -12798,7 +12820,7 @@
           },
           "source": "s1_sample",
           "total_verses": 36,
-          "chapter_sha256": "18868e668401",
+          "chapter_sha256": "1e2e22a04271",
           "sampled_verses": {
             "v6": {
               "min": 72,
@@ -12810,7 +12832,7 @@
                 "spiritual_language": 85
               },
               "note": "oblique case slip 'ऊ राजा के'",
-              "sha256": "93df45bcb091"
+              "sha256": "cb12c3f45a79"
             },
             "v9": {
               "min": 62,
@@ -12822,7 +12844,7 @@
                 "spiritual_language": 62
               },
               "note": "colloquial 'चार गो भुजा' for Lord; flat",
-              "sha256": "36dc3a9c2276"
+              "sha256": "ae81f9ff51da"
             },
             "v20": {
               "min": 88,
@@ -12834,7 +12856,7 @@
                 "spiritual_language": 88
               },
               "note": "repeated 'यश फैल...' and Hindi 'तरह'",
-              "sha256": "844df1e09753"
+              "sha256": "f343b3a01b70"
             },
             "v32": {
               "min": 83,
@@ -12846,9 +12868,11 @@
                 "spiritual_language": 83
               },
               "note": "mundane 'जरूरी'; slightly flat auxiliaries",
-              "sha256": "3667c3493f82"
+              "sha256": "1b818f96e010"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 32
         },
         "ch13": {
           "status": "book_print_ready",
@@ -18381,7 +18405,7 @@
           }
         },
         "ch09": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 78.0,
@@ -18395,7 +18419,7 @@
           },
           "source": "s1_sample",
           "total_verses": 49,
-          "chapter_sha256": "3c9769b7c757",
+          "chapter_sha256": "0f2d5dfbdb73",
           "sampled_verses": {
             "v32": {
               "min": 66,
@@ -18407,7 +18431,7 @@
                 "spiritual_language": 88
               },
               "note": "'नाजावो' (tries) looks wrong for 'आजावो' (accepts)",
-              "sha256": "cc3eca407572"
+              "sha256": "2df8db001a08"
             },
             "v33": {
               "min": 82,
@@ -18419,7 +18443,7 @@
                 "spiritual_language": 84
               },
               "note": "'मोजां मोननाय' slightly plain for sacred 'rati'",
-              "sha256": "6f042c741570"
+              "sha256": "4be562965302"
             },
             "v39": {
               "min": 82,
@@ -18431,7 +18455,7 @@
                 "spiritual_language": 84
               },
               "note": "Plain 'मोजां मोननाया' for 'rati'; 'जाय' calques",
-              "sha256": "b36a4d82837d"
+              "sha256": "8260f2e4b845"
             },
             "v40": {
               "min": 79,
@@ -18443,7 +18467,7 @@
                 "spiritual_language": 84
               },
               "note": "Clunky repeated 'मोजां मोन-'; 'दि' calque",
-              "sha256": "50bb117fae88"
+              "sha256": "11dcbb170660"
             },
             "v42": {
               "min": 81,
@@ -18455,9 +18479,11 @@
                 "spiritual_language": 86
               },
               "note": "'जीबनि' drift; 'गोरबोआव' evokes womb; repeated 'दानिया'",
-              "sha256": "b7b469826e18"
+              "sha256": "bcadda9df54b"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 33
         },
         "ch10": {
           "status": "book_print_ready",
@@ -18661,7 +18687,7 @@
           }
         },
         "ch13": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.3,
@@ -18675,7 +18701,7 @@
           },
           "source": "s1_sample",
           "total_verses": 60,
-          "chapter_sha256": "2970af3f7019",
+          "chapter_sha256": "f5078dcb489d",
           "sampled_verses": {
             "v29": {
               "min": 83,
@@ -18687,7 +18713,7 @@
                 "spiritual_language": 86
               },
               "note": "Blunt खाना for blind; धृतराष्ट्रा orthography mix",
-              "sha256": "7033788060a6"
+              "sha256": "7cb11b1882d3"
             },
             "v30": {
               "min": 84,
@@ -18699,7 +18725,7 @@
                 "spiritual_language": 86
               },
               "note": "हाजोफोरा plural for Himalaya; उनसोबाय slightly loose",
-              "sha256": "725d39ec310a"
+              "sha256": "666ac9772489"
             },
             "v31": {
               "min": 88,
@@ -18711,7 +18737,7 @@
                 "spiritual_language": 91
               },
               "note": "Missing apostrophe in राज नआव; plain गिदिरफोरनो",
-              "sha256": "31c30f4aa7ff"
+              "sha256": "e2e2d83a2e72"
             },
             "v33": {
               "min": 52,
@@ -18723,7 +18749,7 @@
                 "spiritual_language": 72
               },
               "note": "गोरा आखल wrong for śamala (evil/sin)",
-              "sha256": "e22bdbe8fa56"
+              "sha256": "1674fe7c6775"
             },
             "v41": {
               "min": 78,
@@ -18735,7 +18761,7 @@
                 "spiritual_language": 88
               },
               "note": "बिनि number mismatch; बिथांमोन over-honorific for bhūta",
-              "sha256": "911e1543aad2"
+              "sha256": "a9dd92cc8122"
             },
             "v54": {
               "min": 79,
@@ -18747,9 +18773,11 @@
                 "spiritual_language": 83
               },
               "note": "मैला plain for mala; गोरा awkward for jitāsana",
-              "sha256": "a83e205e8cf9"
+              "sha256": "d706feb47fa6"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 28
         },
         "ch14": {
           "status": "pending_verify",
@@ -18833,7 +18861,7 @@
           "hardened_verses": 31
         },
         "ch15": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 79.0,
@@ -18847,7 +18875,7 @@
           },
           "source": "s1_sample",
           "total_verses": 51,
-          "chapter_sha256": "caaad7609d42",
+          "chapter_sha256": "9e4327d7961b",
           "sampled_verses": {
             "v9": {
               "min": 71,
@@ -18859,7 +18887,7 @@
                 "spiritual_language": 78
               },
               "note": "एसे ... दि calque; 3x गोहो; split मोन",
-              "sha256": "d7109b116554"
+              "sha256": "2ac17aca7482"
             },
             "v10": {
               "min": 77,
@@ -18871,7 +18899,7 @@
                 "spiritual_language": 77
               },
               "note": "दुगैनाय plain for mahābhiṣeka; plain आथिंआव",
-              "sha256": "950eb7e6d026"
+              "sha256": "56cb6b0a332e"
             },
             "v11": {
               "min": 68,
@@ -18883,7 +18911,7 @@
                 "spiritual_language": 68
               },
               "note": "खामानि mundane for Lord's act; plain जाबाय; garbled end",
-              "sha256": "b7481c672269"
+              "sha256": "15ae01a11508"
             },
             "v12": {
               "min": 85,
@@ -18895,7 +18923,7 @@
                 "spiritual_language": 87
               },
               "note": "मासि slightly plain for Indra's throne-half",
-              "sha256": "5c419cdcca99"
+              "sha256": "544f623a4fa9"
             },
             "v16": {
               "min": 88,
@@ -18907,7 +18935,7 @@
                 "spiritual_language": 91
               },
               "note": "फेलें जायै मोन split tense suffix",
-              "sha256": "7661723e72f3"
+              "sha256": "a52de73d0dfc"
             },
             "v17": {
               "min": 85,
@@ -18919,9 +18947,11 @@
                 "spiritual_language": 88
               },
               "note": "गोरोन्थि softens kumati; थासारि slightly modern",
-              "sha256": "b11d82eca232"
+              "sha256": "24aecb94fdda"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 29
         },
         "ch16": {
           "status": "pending_verify",
@@ -18993,7 +19023,7 @@
           "hardened_verses": 34
         },
         "ch17": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.2,
@@ -19007,7 +19037,7 @@
           },
           "source": "s1_sample",
           "total_verses": 45,
-          "chapter_sha256": "33dc3dbaaa3b",
+          "chapter_sha256": "697e0e8d3bd2",
           "sampled_verses": {
             "v3": {
               "min": 84,
@@ -19019,7 +19049,7 @@
                 "spiritual_language": 84
               },
               "note": "खामानि slightly flat for dharmadughā",
-              "sha256": "8dc49a8d234b"
+              "sha256": "2c187bcf6063"
             },
             "v17": {
               "min": 72,
@@ -19031,7 +19061,7 @@
                 "spiritual_language": 72
               },
               "note": "Non-honorific नोंनि for Parīkṣit; खामानि/बुंदोंमोन shift",
-              "sha256": "5e1d7efa90d7"
+              "sha256": "730af0607db3"
             },
             "v19": {
               "min": 74,
@@ -19043,7 +19073,7 @@
                 "spiritual_language": 78
               },
               "note": "फोसावोदि calque; आखु/खाफाल flat; repetitive बुङो",
-              "sha256": "419e2a8726d3"
+              "sha256": "4903934ebe6e"
             },
             "v27": {
               "min": 68,
@@ -19055,7 +19085,7 @@
                 "spiritual_language": 68
               },
               "note": "Non-honorific बियो for Bhūmi; शोषण modern; double -नि",
-              "sha256": "dce495aa50fd"
+              "sha256": "17b10e65779d"
             },
             "v34": {
               "min": 83,
@@ -19067,9 +19097,11 @@
                 "spiritual_language": 87
               },
               "note": "3x पुजा repeat; हिसाबै/हा slightly plain",
-              "sha256": "418b1f50e3f0"
+              "sha256": "e95f39b806da"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 38
         },
         "ch18": {
           "status": "pending_verify",
@@ -31248,7 +31280,7 @@
           }
         },
         "ch03": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 81.8,
@@ -31262,7 +31294,7 @@
           },
           "source": "s1_sample",
           "total_verses": 44,
-          "chapter_sha256": "ed7fd12b40d4",
+          "chapter_sha256": "f23a6b5007ad",
           "sampled_verses": {
             "v1": {
               "min": 88,
@@ -31274,7 +31306,7 @@
                 "spiritual_language": 90
               },
               "note": "Slightly choppy sentences, repeated 'ओह्' opener",
-              "sha256": "b74d7ef1b0d7"
+              "sha256": "36965b486769"
             },
             "v8": {
               "min": 87,
@@ -31286,7 +31318,7 @@
                 "spiritual_language": 89
               },
               "note": "Repeated 'च'; plain 'बने' for incarnation",
-              "sha256": "56a19ea78a2b"
+              "sha256": "862dbd74dfd6"
             },
             "v36": {
               "min": 83,
@@ -31298,7 +31330,7 @@
                 "spiritual_language": 91
               },
               "note": "Four consecutive sentences start with 'ओह्'",
-              "sha256": "69bb9d64ecbc"
+              "sha256": "3a3e5791fc11"
             },
             "v40": {
               "min": 85,
@@ -31310,7 +31342,7 @@
                 "spiritual_language": 89
               },
               "note": "'बराबर' plain for 'brahma-sammitam'; choppy sentences",
-              "sha256": "7eb7a28aaa07"
+              "sha256": "8f565e254719"
             },
             "v44": {
               "min": 66,
@@ -31322,9 +31354,11 @@
                 "spiritual_language": 86
               },
               "note": "Present 'सुना करदा हां' vs future śrāvayiṣyāmi",
-              "sha256": "f12e00039a49"
+              "sha256": "61574cb4d04f"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 37
         },
         "ch04": {
           "status": "book_print_ready",
@@ -31858,7 +31892,7 @@
           }
         },
         "ch11": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.0,
@@ -31872,7 +31906,7 @@
           },
           "source": "s1_sample",
           "total_verses": 39,
-          "chapter_sha256": "0f4c39381cca",
+          "chapter_sha256": "f611b226dd98",
           "sampled_verses": {
             "v6": {
               "min": 72,
@@ -31884,7 +31918,7 @@
                 "spiritual_language": 83
               },
               "note": "Shift to 3rd person उंदी; odd ergative नें",
-              "sha256": "7e4969188821"
+              "sha256": "dd0775dfa236"
             },
             "v7": {
               "min": 92,
@@ -31896,7 +31930,7 @@
                 "spiritual_language": 94
               },
               "note": "",
-              "sha256": "db7947003494"
+              "sha256": "f80a9522e14f"
             },
             "v32": {
               "min": 66,
@@ -31908,7 +31942,7 @@
                 "spiritual_language": 84
               },
               "note": "Masc करदे होए for queens; नें; गले लगाया",
-              "sha256": "4e69f08df571"
+              "sha256": "c31c298f2b76"
             },
             "v34": {
               "min": 74,
@@ -31920,9 +31954,11 @@
                 "spiritual_language": 80
               },
               "note": "Hindi connectors तरह/बिच्च; ergative नें; पैदा",
-              "sha256": "a61b62013ab6"
+              "sha256": "1609eb7ad0ec"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 37
         },
         "ch12": {
           "status": "publishable_polish",
@@ -31992,7 +32028,7 @@
           }
         },
         "ch13": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 78.0,
@@ -32006,7 +32042,7 @@
           },
           "source": "s1_sample",
           "total_verses": 60,
-          "chapter_sha256": "c6e5144411a6",
+          "chapter_sha256": "272895f80910",
           "sampled_verses": {
             "v29": {
               "min": 80,
@@ -32018,7 +32054,7 @@
                 "spiritual_language": 82
               },
               "note": "Urdu इरादे/मजबूत; Hindi ने; हून inconsistency",
-              "sha256": "50d17297af21"
+              "sha256": "00e8e5b64c86"
             },
             "v30": {
               "min": 84,
@@ -32030,7 +32066,7 @@
                 "spiritual_language": 89
               },
               "note": "Missing दे in पति प्रति; repeated सुख",
-              "sha256": "c25348592440"
+              "sha256": "ec308c74679e"
             },
             "v31": {
               "min": 68,
@@ -32042,7 +32078,7 @@
                 "spiritual_language": 79
               },
               "note": "दोनों चाचे wrong for elder uncle ताया; बुजुर्गें",
-              "sha256": "4a2ebeac36be"
+              "sha256": "aeb92d743acd"
             },
             "v33": {
               "min": 68,
@@ -32054,7 +32090,7 @@
                 "spiritual_language": 76
               },
               "note": "कृतघ्न mistranslates akṛtaprajñe; Hindi क्या; चाचा ambiguity",
-              "sha256": "c2162bf78c05"
+              "sha256": "2a9ff4cdb356"
             },
             "v41": {
               "min": 83,
@@ -32066,7 +32102,7 @@
                 "spiritual_language": 90
               },
               "note": "Hindi ergative ने; slightly stiff नेईं करो",
-              "sha256": "42ea0dab5488"
+              "sha256": "a5553a65be6b"
             },
             "v54": {
               "min": 85,
@@ -32078,9 +32114,11 @@
                 "spiritual_language": 89
               },
               "note": "Mildly literal खिच्ची लैता; Punjabi होई करी",
-              "sha256": "4ff7b44fc246"
+              "sha256": "93a0de14adb3"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 59
         },
         "ch14": {
           "status": "pending_verify",
@@ -32403,7 +32441,7 @@
           }
         },
         "ch18": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 75.0,
@@ -32417,7 +32455,7 @@
           },
           "source": "s1_sample",
           "total_verses": 50,
-          "chapter_sha256": "409fab0ffde4",
+          "chapter_sha256": "90ce4e1f0523",
           "sampled_verses": {
             "v14": {
               "min": 72,
@@ -32429,7 +32467,7 @@
                 "spiritual_language": 84
               },
               "note": "Agreement उं'दी कथाएं; Punjabi comparative वर्गे",
-              "sha256": "fcca0728ce65"
+              "sha256": "fa29733d168d"
             },
             "v16": {
               "min": 82,
@@ -32441,7 +32479,7 @@
                 "spiritual_language": 84
               },
               "note": "Urdu जरिये; redundant बड़े महान; plain कहे",
-              "sha256": "3306cd5116d7"
+              "sha256": "2cfb26e84b8a"
             },
             "v18": {
               "min": 67,
@@ -32453,7 +32491,7 @@
                 "spiritual_language": 67
               },
               "note": "Casual बातचीत for abhidhānayogaḥ; Urdu हालांकि/सिर्फ",
-              "sha256": "05d8ce00fe57"
+              "sha256": "6067b07b1e39"
             },
             "v23": {
               "min": 82,
@@ -32465,7 +32503,7 @@
                 "spiritual_language": 87
               },
               "note": "Hindi उसै तरह/ही; triple अनुभव repetition",
-              "sha256": "78057ff8eace"
+              "sha256": "5a4de5ccf562"
             },
             "v45": {
               "min": 72,
@@ -32477,9 +32515,11 @@
                 "spiritual_language": 86
               },
               "note": "Agreement error दी इच्छाएं needs दियां",
-              "sha256": "f2e0707199ad"
+              "sha256": "a6b9635ff1ae"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 46
         },
         "ch19": {
           "status": "book_print_ready",
@@ -48057,7 +48097,7 @@
           }
         },
         "ch08": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 80.2,
@@ -48071,7 +48111,7 @@
           },
           "source": "s1_sample",
           "total_verses": 52,
-          "chapter_sha256": "1ed34cea6df0",
+          "chapter_sha256": "8125bc1937a3",
           "sampled_verses": {
             "v24": {
               "min": 83,
@@ -48083,7 +48123,7 @@
                 "spiritual_language": 88
               },
               "note": "Plain बड़ी आग for mahāgneḥ; minor भि/आपन",
-              "sha256": "f8bc067efa13"
+              "sha256": "f105caf5cf31"
             },
             "v27": {
               "min": 85,
@@ -48095,7 +48135,7 @@
                 "spiritual_language": 88
               },
               "note": "Slightly plain अछूता for nivṛtta-guṇa-vṛtti",
-              "sha256": "9c9121239777"
+              "sha256": "33b58e748706"
             },
             "v31": {
               "min": 69,
@@ -48107,7 +48147,7 @@
                 "spiritual_language": 78
               },
               "note": "Singular वु for plural आंखें; थु/थि/थिन; candrabindu",
-              "sha256": "df92a9b67b05"
+              "sha256": "c57b6d06d543"
             },
             "v37": {
               "min": 76,
@@ -48119,7 +48159,7 @@
                 "spiritual_language": 77
               },
               "note": "Urdu सिवाय; repeated पूरी तरह; छोडिक; वैर मोल",
-              "sha256": "0b50207f6b80"
+              "sha256": "d02e266ff522"
             },
             "v43": {
               "min": 90,
@@ -48131,7 +48171,7 @@
                 "spiritual_language": 94
               },
               "note": "",
-              "sha256": "18969fdf9b6a"
+              "sha256": "4ba2ed6bcb90"
             },
             "v46": {
               "min": 78,
@@ -48143,9 +48183,11 @@
                 "spiritual_language": 84
               },
               "note": "Kumaoni थ्या; repeated धीरज बंधि and ऊंतैं",
-              "sha256": "4e3e775d8eee"
+              "sha256": "4e2269eee3f2"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 53
         },
         "ch09": {
           "status": "publishable_polish",
@@ -48521,7 +48563,7 @@
           }
         },
         "ch14": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.4,
@@ -48535,7 +48577,7 @@
           },
           "source": "s1_sample",
           "total_verses": 44,
-          "chapter_sha256": "39c9a8382f36",
+          "chapter_sha256": "89b0389ab7f7",
           "sampled_verses": {
             "v1": {
               "min": 82,
@@ -48547,7 +48589,7 @@
                 "spiritual_language": 84
               },
               "note": "Mundane 'आगा का कार्य'; possessive drift 'जिनरी'.",
-              "sha256": "6e8be666fd17"
+              "sha256": "9153ea73f6d6"
             },
             "v13": {
               "min": 78,
@@ -48559,7 +48601,7 @@
                 "spiritual_language": 83
               },
               "note": "Fourfold loan 'तरफ'; clunky 'चारों तरफ से'.",
-              "sha256": "8293aa557007"
+              "sha256": "f6de84dec073"
             },
             "v20": {
               "min": 80,
@@ -48571,7 +48613,7 @@
                 "spiritual_language": 84
               },
               "note": "Loans 'बगीचा/जगह'; rough 'चली ग्या छ'.",
-              "sha256": "b3d4b4f0417f"
+              "sha256": "aafe1b8d6398"
             },
             "v37": {
               "min": 62,
@@ -48583,7 +48625,7 @@
                 "spiritual_language": 84
               },
               "note": "Split 'मानी कि' breaks clause; use 'मानिकि'.",
-              "sha256": "ae663fafb793"
+              "sha256": "70d86048c5be"
             },
             "v38": {
               "min": 80,
@@ -48595,9 +48637,11 @@
                 "spiritual_language": 86
               },
               "note": "Casual 'घूमदन', loan 'हर तरह', split 'ह्वे कि'.",
-              "sha256": "66a5cca45fed"
+              "sha256": "cea7eea45785"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 35
         },
         "ch15": {
           "status": "pending_verify",
@@ -76550,7 +76594,7 @@
           "hardened_verses": 37
         },
         "ch13": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 80.3,
@@ -76564,7 +76608,7 @@
           },
           "source": "s1_sample",
           "total_verses": 60,
-          "chapter_sha256": "386493136036",
+          "chapter_sha256": "f2ff7b0181c4",
           "sampled_verses": {
             "v29": {
               "min": 86,
@@ -76576,7 +76620,7 @@
                 "spiritual_language": 90
               },
               "note": "Double '-क' genitive; colloquial 'रस्ता'",
-              "sha256": "d123572233ae"
+              "sha256": "f3dca4af8918"
             },
             "v30": {
               "min": 74,
@@ -76588,7 +76632,7 @@
                 "spiritual_language": 80
               },
               "note": "Singular 'पहाड़' takes plural 'दीनी छन'; 'खुसी'",
-              "sha256": "af0e04e65ee4"
+              "sha256": "fb9a8e60d939"
             },
             "v31": {
               "min": 84,
@@ -76600,7 +76644,7 @@
                 "spiritual_language": 91
               },
               "note": "Mixed 'थै'/'कँ' datives; modern 'बुजुर्गन'",
-              "sha256": "008ea6b135d5"
+              "sha256": "7da989b8bc81"
             },
             "v33": {
               "min": 84,
@@ -76612,7 +76656,7 @@
                 "spiritual_language": 87
               },
               "note": "Slightly plain 'कूदि गया' for 'apatat'",
-              "sha256": "30b2696383ad"
+              "sha256": "7842fd4df914"
             },
             "v41": {
               "min": 64,
@@ -76624,7 +76668,7 @@
                 "spiritual_language": 68
               },
               "note": "Colloquial 'खाली' twice; ambiguous 'जीबन' for beings",
-              "sha256": "707e049d2789"
+              "sha256": "1d087150db9e"
             },
             "v54": {
               "min": 90,
@@ -76636,9 +76680,11 @@
                 "spiritual_language": 93
               },
               "note": "",
-              "sha256": "de7b758f6766"
+              "sha256": "0ee238812371"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 60
         },
         "ch14": {
           "status": "book_print_ready",
@@ -83530,7 +83576,7 @@
           }
         },
         "ch09": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.2,
@@ -83544,7 +83590,7 @@
           },
           "source": "s1_sample",
           "total_verses": 49,
-          "chapter_sha256": "6e18bebad289",
+          "chapter_sha256": "74feabc5da9c",
           "sampled_verses": {
             "v32": {
               "min": 84,
@@ -83556,7 +83602,7 @@
                 "spiritual_language": 86
               },
               "note": "Prefer شُدھ over پاک; توٚتہِ vs توتہِ",
-              "sha256": "7ae480baf6c1"
+              "sha256": "e49098a50657"
             },
             "v33": {
               "min": 84,
@@ -83568,7 +83614,7 @@
                 "spiritual_language": 84
               },
               "note": "Prefer نِشکَلَنک/شُدھ over پاک; plain پَلو لاگان",
-              "sha256": "fbc1cbd3ff73"
+              "sha256": "13dd9a291812"
             },
             "v39": {
               "min": 78,
@@ -83580,7 +83626,7 @@
                 "spiritual_language": 78
               },
               "note": "Modern/romantic حُسن، حِفاظَت، فَرض vs شوبھا، رَکشا",
-              "sha256": "ce5dc651c3f3"
+              "sha256": "3bdc37e7a1d8"
             },
             "v40": {
               "min": 66,
@@ -83592,7 +83638,7 @@
                 "spiritual_language": 70
               },
               "note": "Gender کوٚر/ہیوٗ+اَوَستھا; typos وَرَج چہٕ، لٔجِہ; نَقل",
-              "sha256": "2f9eacfbe27c"
+              "sha256": "410ef8ed0f5c"
             },
             "v42": {
               "min": 74,
@@ -83604,9 +83650,11 @@
                 "spiritual_language": 74
               },
               "note": "تَخلیٖق clashes in stuti; typo کَھڑٕ; flat خَتم",
-              "sha256": "e9a7c2d29918"
+              "sha256": "7a5a5a143c1d"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 49
         },
         "ch10": {
           "status": "pending_verify",
@@ -83814,7 +83862,7 @@
           "hardened_verses": 38
         },
         "ch13": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 82.8,
@@ -83828,7 +83876,7 @@
           },
           "source": "s1_sample",
           "total_verses": 60,
-          "chapter_sha256": "fc4f411c40d9",
+          "chapter_sha256": "014f702469f9",
           "sampled_verses": {
             "v29": {
               "min": 83,
@@ -83840,7 +83888,7 @@
                 "spiritual_language": 86
               },
               "note": "Minor spelling 'muhabat' and added 'irada'",
-              "sha256": "7ed3170919c1"
+              "sha256": "ddfe9ec9b9f0"
             },
             "v30": {
               "min": 86,
@@ -83852,7 +83900,7 @@
                 "spiritual_language": 91
               },
               "note": "Slightly loose correlative 'tizh... yith kan'",
-              "sha256": "5b19cfc84592"
+              "sha256": "4f6468dbf0c3"
             },
             "v31": {
               "min": 86,
@@ -83864,7 +83912,7 @@
                 "spiritual_language": 90
               },
               "note": "Slightly elliptical coordination with Gandhari at end",
-              "sha256": "466b23a5ab25"
+              "sha256": "e9bedbc385f2"
             },
             "v33": {
               "min": 66,
@@ -83876,7 +83924,7 @@
                 "spiritual_language": 72
               },
               "note": "Confuses Vidura with Dhritarashtra losing sons; verb slip",
-              "sha256": "24c14863d799"
+              "sha256": "b5b21fe5e3ce"
             },
             "v41": {
               "min": 90,
@@ -83888,7 +83936,7 @@
                 "spiritual_language": 91
               },
               "note": "",
-              "sha256": "0eec514fca82"
+              "sha256": "fc79271020eb"
             },
             "v54": {
               "min": 86,
@@ -83900,9 +83948,11 @@
                 "spiritual_language": 92
               },
               "note": "Missing oblique suffix on Hari before pyath",
-              "sha256": "ffa071f60cca"
+              "sha256": "357c366bb4be"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 20
         },
         "ch14": {
           "status": "publishable_polish",
@@ -84075,7 +84125,7 @@
           }
         },
         "ch16": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 75.0,
@@ -84089,7 +84139,7 @@
           },
           "source": "s1_sample",
           "total_verses": 36,
-          "chapter_sha256": "c5e2d82ca0eb",
+          "chapter_sha256": "6002c6a7a897",
           "sampled_verses": {
             "v16": {
               "min": 78,
@@ -84101,7 +84151,7 @@
                 "spiritual_language": 84
               },
               "note": "Repeats 'khidmat' 3x, 'pyath' 2x; 'mukammal taur'",
-              "sha256": "4cc14da8fd2c"
+              "sha256": "6fa08a8e1ddc"
             },
             "v20": {
               "min": 68,
@@ -84113,7 +84163,7 @@
                 "spiritual_language": 72
               },
               "note": "Modern political Urdu 'istihsal' jarring in pravacana",
-              "sha256": "cf7a31b088c0"
+              "sha256": "62948216c64a"
             },
             "v21": {
               "min": 78,
@@ -84125,7 +84175,7 @@
                 "spiritual_language": 78
               },
               "note": "Slightly modern 'ghalat istimal', 'tahzib', 'behtarin'",
-              "sha256": "b2da45a57b34"
+              "sha256": "ae0227f48b0e"
             },
             "v32": {
               "min": 76,
@@ -84137,9 +84187,11 @@
                 "spiritual_language": 81
               },
               "note": "Odd 'toti' (there) misses contrastive 'yet'",
-              "sha256": "cd0b3e39983d"
+              "sha256": "c5ea1b3e99cc"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 34
         },
         "ch17": {
           "status": "pending_verify",
@@ -84223,7 +84275,7 @@
           "hardened_verses": 43
         },
         "ch18": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.6,
@@ -84237,7 +84289,7 @@
           },
           "source": "s1_sample",
           "total_verses": 50,
-          "chapter_sha256": "e3a8f86383dd",
+          "chapter_sha256": "93b460f3a277",
           "sampled_verses": {
             "v14": {
               "min": 87,
@@ -84249,7 +84301,7 @@
                 "spiritual_language": 87
               },
               "note": "Non-honorific 'suh' and 'asli' slightly flatten tone",
-              "sha256": "f4a0f339a7c3"
+              "sha256": "25a2b9617b53"
             },
             "v16": {
               "min": 84,
@@ -84261,7 +84313,7 @@
                 "spiritual_language": 90
               },
               "note": "Slightly detached 'yath' clause; typo 'zariya'",
-              "sha256": "a40151599ccb"
+              "sha256": "a70d379bce7a"
             },
             "v18": {
               "min": 76,
@@ -84273,7 +84325,7 @@
                 "spiritual_language": 76
               },
               "note": "'ah' sounds lamenting for 'aho'; 'katha-bath' casual",
-              "sha256": "f4d0fed91ae6"
+              "sha256": "bcbd535bc6db"
             },
             "v23": {
               "min": 68,
@@ -84285,7 +84337,7 @@
                 "spiritual_language": 68
               },
               "note": "'Prabhu sund hal' sounds very casual for vishnugati",
-              "sha256": "212686e569d8"
+              "sha256": "b49450662981"
             },
             "v45": {
               "min": 73,
@@ -84297,9 +84349,11 @@
                 "spiritual_language": 74
               },
               "note": "Academic Urdu 'mabni/mushtamil'; typo 'lukhan'",
-              "sha256": "503096bad3f8"
+              "sha256": "126a5150049c"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 52
         },
         "ch19": {
           "status": "publishable_polish",
@@ -94633,7 +94687,7 @@
           }
         },
         "ch02": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.0,
@@ -94647,7 +94701,7 @@
           },
           "source": "s1_sample",
           "total_verses": 34,
-          "chapter_sha256": "451cba8581cd",
+          "chapter_sha256": "82b1ddd48494",
           "sampled_verses": {
             "v2": {
               "min": 82,
@@ -94659,7 +94713,7 @@
                 "spiritual_language": 90
               },
               "note": "Mild chu topic-demonstrative pause before mi fing",
-              "sha256": "a2b5e6a9f52d"
+              "sha256": "99a185c953e0"
             },
             "v3": {
               "min": 88,
@@ -94671,7 +94725,7 @@
                 "spiritual_language": 91
               },
               "note": "zirtîrtu slightly flattens Guru; otherwise poetic",
-              "sha256": "aabddc2c0c43"
+              "sha256": "c78085ffec0d"
             },
             "v23": {
               "min": 76,
@@ -94683,7 +94737,7 @@
                 "spiritual_language": 76
               },
               "note": "hamṭhatna feels transactional; lei leh vân Biblical",
-              "sha256": "2e8fe7413e5a"
+              "sha256": "4e0e5260773d"
             },
             "v24": {
               "min": 58,
@@ -94695,12 +94749,14 @@
                 "spiritual_language": 64
               },
               "note": "tisa phûrna implies carnal arousal for rajas",
-              "sha256": "4f1d8259de2d"
+              "sha256": "5482e35d5273"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 20
         },
         "ch03": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 75.2,
@@ -94714,7 +94770,7 @@
           },
           "source": "s1_sample",
           "total_verses": 44,
-          "chapter_sha256": "b7a72ddd0ad5",
+          "chapter_sha256": "662af4103afe",
           "sampled_verses": {
             "v1": {
               "min": 72,
@@ -94726,7 +94782,7 @@
                 "spiritual_language": 80
               },
               "note": "Literal calque mihring hmasa ber for Puruṣa",
-              "sha256": "4521e1d9c92d"
+              "sha256": "585484636d54"
             },
             "v8": {
               "min": 72,
@@ -94738,7 +94794,7 @@
                 "spiritual_language": 78
               },
               "note": "Opaque mi fingte siamna calque; lehkhabu vs Śāstra",
-              "sha256": "00bbe265090d"
+              "sha256": "6e83694c2fdf"
             },
             "v36": {
               "min": 68,
@@ -94750,7 +94806,7 @@
                 "spiritual_language": 78
               },
               "note": "hriatna means knowledge, not senses; lalpa clunky",
-              "sha256": "586a1d4c4fa3"
+              "sha256": "6a1ac17ad6ae"
             },
             "v40": {
               "min": 74,
@@ -94762,7 +94818,7 @@
                 "spiritual_language": 74
               },
               "note": "vanneihthlak means lucky, flat for blessed",
-              "sha256": "2f7807595f6a"
+              "sha256": "ee6021a2e454"
             },
             "v44": {
               "min": 90,
@@ -94774,9 +94830,11 @@
                 "spiritual_language": 90
               },
               "note": "",
-              "sha256": "1f415cb6fea6"
+              "sha256": "f1ebfe6babe0"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 38
         },
         "ch04": {
           "status": "book_print_ready",
@@ -94982,7 +95040,7 @@
           "hardened_verses": 36
         },
         "ch07": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.7,
@@ -94996,7 +95054,7 @@
           },
           "source": "s1_sample",
           "total_verses": 58,
-          "chapter_sha256": "b25ff9877dc0",
+          "chapter_sha256": "7d59abd5b21a",
           "sampled_verses": {
             "v6": {
               "min": 78,
@@ -95008,7 +95066,7 @@
                 "spiritual_language": 78
               },
               "note": "rawngbawlna leans Christian; lehkhabu vs Śāstra",
-              "sha256": "ff4290914c35"
+              "sha256": "4a9b03254035"
             },
             "v14": {
               "min": 90,
@@ -95032,7 +95090,7 @@
                 "spiritual_language": 82
               },
               "note": "tlaktlai lo mildly blunt for unworthy brāhmaṇa",
-              "sha256": "68d95f962bef"
+              "sha256": "865ac13b62d1"
             },
             "v17": {
               "min": 80,
@@ -95044,7 +95102,7 @@
                 "spiritual_language": 84
               },
               "note": "Stiff infallible calque; zirtirtu vs Guru",
-              "sha256": "755b9e511c12"
+              "sha256": "880377850f4d"
             },
             "v18": {
               "min": 84,
@@ -95056,7 +95114,7 @@
                 "spiritual_language": 88
               },
               "note": "Repeats tlan chhia twice in consecutive sentences",
-              "sha256": "55fd3c610d96"
+              "sha256": "3b11c112bd48"
             },
             "v29": {
               "min": 48,
@@ -95068,12 +95126,14 @@
                 "spiritual_language": 78
               },
               "note": "Wrong word Inthen (separate) for purify",
-              "sha256": "44c574ab7ffa"
+              "sha256": "dea7b622f148"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 31
         },
         "ch08": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 83.2,
@@ -95087,7 +95147,7 @@
           },
           "source": "s1_sample",
           "total_verses": 52,
-          "chapter_sha256": "5ae9ff542731",
+          "chapter_sha256": "3882cffe136d",
           "sampled_verses": {
             "v24": {
               "min": 88,
@@ -95099,7 +95159,7 @@
                 "spiritual_language": 92
               },
               "note": "ramhuaiho slightly generic for Asura; otherwise moving",
-              "sha256": "8ebeae616b42"
+              "sha256": "9f98dbda2f34"
             },
             "v27": {
               "min": 74,
@@ -95111,7 +95171,7 @@
                 "spiritual_language": 74
               },
               "note": "Zalenna flattens Mokṣa; abrupt ro dik tak clause",
-              "sha256": "e5502607a0e9"
+              "sha256": "77f3c4637764"
             },
             "v31": {
               "min": 94,
@@ -95135,7 +95195,7 @@
                 "spiritual_language": 76
               },
               "note": "Untranslated lotus; intodelh feels economically bureaucratic",
-              "sha256": "f48db5da3cc1"
+              "sha256": "0cd6fae032b5"
             },
             "v43": {
               "min": 84,
@@ -95147,7 +95207,7 @@
                 "spiritual_language": 90
               },
               "note": "tirittu mildly clunky; Zirtirtu avoids Guru",
-              "sha256": "e5d54ea38fbd"
+              "sha256": "12d57ea3f34d"
             },
             "v46": {
               "min": 91,
@@ -95161,10 +95221,12 @@
               "note": "",
               "sha256": "32869b0b3d49"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 17
         },
         "ch09": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 81.6,
@@ -95178,7 +95240,7 @@
           },
           "source": "s1_sample",
           "total_verses": 49,
-          "chapter_sha256": "f45b7fd50926",
+          "chapter_sha256": "eaa39fff32bb",
           "sampled_verses": {
             "v32": {
               "min": 92,
@@ -95202,7 +95264,7 @@
                 "spiritual_language": 90
               },
               "note": "Untranslated English lotus; otherwise sublime verse",
-              "sha256": "92950c76eb3a"
+              "sha256": "3c9ca7e5f31e"
             },
             "v39": {
               "min": 64,
@@ -95214,7 +95276,7 @@
                 "spiritual_language": 82
               },
               "note": "Awkward garbled tah chuan breaks sentence flow",
-              "sha256": "5a7b4b6d33ce"
+              "sha256": "f9be4a1b794f"
             },
             "v40": {
               "min": 92,
@@ -95240,7 +95302,9 @@
               "note": "",
               "sha256": "3f90d1298dd4"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 5
         },
         "ch10": {
           "status": "book_print_ready",
@@ -95444,7 +95508,7 @@
           }
         },
         "ch13": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.3,
@@ -95458,7 +95522,7 @@
           },
           "source": "s1_sample",
           "total_verses": 60,
-          "chapter_sha256": "0078be676701",
+          "chapter_sha256": "661488c57967",
           "sampled_verses": {
             "v29": {
               "min": 86,
@@ -95470,7 +95534,7 @@
                 "spiritual_language": 90
               },
               "note": "Four consecutive 'ta a' endings; prefer 'chhungte'",
-              "sha256": "52777ac7c5ec"
+              "sha256": "59ddfb110a20"
             },
             "v30": {
               "min": 85,
@@ -95482,7 +95546,7 @@
                 "spiritual_language": 89
               },
               "note": "Plural 'tlangte' takes singular verb 'a pe'",
-              "sha256": "07827facfaa6"
+              "sha256": "8eba61f4ccc5"
             },
             "v31": {
               "min": 58,
@@ -95494,7 +95558,7 @@
                 "spiritual_language": 86
               },
               "note": "Wrong noun 'chhibung' for sesame ('chhawhchhi')",
-              "sha256": "2958c9cbcee6"
+              "sha256": "8d2f6c2914ba"
             },
             "v33": {
               "min": 80,
@@ -95506,7 +95570,7 @@
                 "spiritual_language": 85
               },
               "note": "Awkward 'thah sak' spacing and 'Mi lawm nachang'",
-              "sha256": "d7ce424736b8"
+              "sha256": "247d3f931dd9"
             },
             "v41": {
               "min": 66,
@@ -95518,7 +95582,7 @@
                 "spiritual_language": 88
               },
               "note": "Missing 'ṭ' in 'thin'/'then' changes meaning",
-              "sha256": "da5072bb2f8d"
+              "sha256": "ea0fa91470b8"
             },
             "v54": {
               "min": 83,
@@ -95530,9 +95594,11 @@
                 "spiritual_language": 86
               },
               "note": "'kaihhnawih' slightly flat; 'chakna' mild for rajas",
-              "sha256": "04f558b5531a"
+              "sha256": "6225bf1d98d8"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 40
         },
         "ch14": {
           "status": "pending_verify",
@@ -97983,7 +98049,7 @@
           }
         },
         "ch08": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.3,
@@ -97997,7 +98063,7 @@
           },
           "source": "s1_sample",
           "total_verses": 52,
-          "chapter_sha256": "f4e4bb447151",
+          "chapter_sha256": "34a851fb536b",
           "sampled_verses": {
             "v24": {
               "min": 68,
@@ -98009,7 +98075,7 @@
                 "spiritual_language": 84
               },
               "note": "Honorific mismatch 'अपने'+'-लहूँ'; anusvara-less 'मे'",
-              "sha256": "7b7eca855827"
+              "sha256": "60f4bf7b300f"
             },
             "v27": {
               "min": 82,
@@ -98021,7 +98087,7 @@
                 "spiritual_language": 94
               },
               "note": "Anusvara-less 'मे'; mild Hindi calque phrasing",
-              "sha256": "6494cbf1da9f"
+              "sha256": "2d3b00dbb6f2"
             },
             "v31": {
               "min": 69,
@@ -98033,7 +98099,7 @@
                 "spiritual_language": 88
               },
               "note": "Mismatch 'अपने'+'लेलहूँ'; anusvara-less 'मे'; 'कोनो'",
-              "sha256": "283b8f545a18"
+              "sha256": "df063811ca1e"
             },
             "v37": {
               "min": 66,
@@ -98045,7 +98111,7 @@
                 "spiritual_language": 88
               },
               "note": "Maithili 'की'; 'पूरा तरह'; anusvara-less 'मे'",
-              "sha256": "84c65647eb6b"
+              "sha256": "2f116f7aa6fb"
             },
             "v43": {
               "min": 94,
@@ -98069,9 +98135,11 @@
                 "spiritual_language": 84
               },
               "note": "Anusvara-less 'मे'; bureaucratic 'परामर्श'; plain 'अगुवाई'",
-              "sha256": "8d0c434386f2"
+              "sha256": "209271ed5d34"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 38
         },
         "ch09": {
           "status": "publishable_polish",
@@ -98356,7 +98424,7 @@
           "hardened_verses": 38
         },
         "ch13": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.7,
@@ -98370,7 +98438,7 @@
           },
           "source": "s1_sample",
           "total_verses": 60,
-          "chapter_sha256": "b97753da6ce0",
+          "chapter_sha256": "fe3d12d3f727",
           "sampled_verses": {
             "v29": {
               "min": 82,
@@ -98382,7 +98450,7 @@
                 "spiritual_language": 84
               },
               "note": "Folksy छोटका भाइ; plain मजबूत रस्सी",
-              "sha256": "85bfda72d606"
+              "sha256": "54e3c77b8030"
             },
             "v30": {
               "min": 72,
@@ -98394,7 +98462,7 @@
                 "spiritual_language": 86
               },
               "note": "Awkward verb देव हइ; dialect drift रहथिन",
-              "sha256": "db533af00189"
+              "sha256": "1b8d7f816500"
             },
             "v31": {
               "min": 82,
@@ -98406,7 +98474,7 @@
                 "spiritual_language": 84
               },
               "note": "Slightly colloquial बड़न; न मिललखिन vs देखलखिन",
-              "sha256": "0e682c2536d8"
+              "sha256": "3b2af5e8ded4"
             },
             "v33": {
               "min": 62,
@@ -98418,7 +98486,7 @@
                 "spiritual_language": 72
               },
               "note": "Confuses Vidura with son-bereft Dhṛtarāṣṭra and wife",
-              "sha256": "165547ddb870"
+              "sha256": "15fae3c3ec89"
             },
             "v41": {
               "min": 76,
@@ -98430,7 +98498,7 @@
                 "spiritual_language": 89
               },
               "note": "Clipped मिलाव हथ; slightly blunt imperative करह",
-              "sha256": "a35c05d3407d"
+              "sha256": "3a60da226ee2"
             },
             "v54": {
               "min": 86,
@@ -98442,12 +98510,14 @@
                 "spiritual_language": 89
               },
               "note": "Repetitive लेले हथ/ऊ; mild honorific dip हथ",
-              "sha256": "6454198e0627"
+              "sha256": "9ebe6aa08c8c"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 59
         },
         "ch14": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 75.2,
@@ -98461,7 +98531,7 @@
           },
           "source": "s1_sample",
           "total_verses": 44,
-          "chapter_sha256": "59f86459fb81",
+          "chapter_sha256": "67469fd2d317",
           "sampled_verses": {
             "v1": {
               "min": 79,
@@ -98473,7 +98543,7 @@
                 "spiritual_language": 86
               },
               "note": "Repetitive सब; mild Bhojpuri/Maithili verb drift",
-              "sha256": "bb334d9d40af"
+              "sha256": "cbea7a098e40"
             },
             "v13": {
               "min": 68,
@@ -98485,7 +98555,7 @@
                 "spiritual_language": 75
               },
               "note": "Repetitive घूम रहलइ ह; overstates movement; देखइत",
-              "sha256": "f69428304c18"
+              "sha256": "a246072989bf"
             },
             "v20": {
               "min": 72,
@@ -98497,7 +98567,7 @@
                 "spiritual_language": 74
               },
               "note": "Maithili-ish -इत verbs; heavy -इ ह; mundane बगीचा",
-              "sha256": "5fda9090b69a"
+              "sha256": "2c45c23e234a"
             },
             "v37": {
               "min": 80,
@@ -98509,7 +98579,7 @@
                 "spiritual_language": 85
               },
               "note": "Repetitive सब; tautology सबसे मुख्य; plain मान हथ",
-              "sha256": "010ff7bc482e"
+              "sha256": "92751122465d"
             },
             "v38": {
               "min": 77,
@@ -98521,9 +98591,11 @@
                 "spiritual_language": 82
               },
               "note": "Repetitive रह हथ/ऊ सब; stiff स्वतन्त्र रूप",
-              "sha256": "d22a9956e87f"
+              "sha256": "4c464eb97ed1"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 41
         },
         "ch15": {
           "status": "pending_verify",
@@ -107626,7 +107698,7 @@
       "summary": "Mostly readable devotional Manipuri with no hard bans, requiring targeted revision before publishing due to inconsistent -বি- honorifics, real typos (অহুম্বা, পুন্নবা, লৌয়ি, উয়ি, লানবা, পুম্নমক্পু), ch09 orthography drift (য়/ং/ী), and stiff মদুদি calques. | Usable after targeted revision (5 publish, 19 minor, 18 should_review, 1 must_change); recurring defects include lexical/orthographic errors ('খোংলমশিং', 'পীরা', 'কোনাংদা', 'মশুগী মচা', 'ঐশাগী', 'মহাক্পু'), informal/mismatched honorifics (",
       "chapters": {
         "ch01": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 79.2,
@@ -107640,7 +107712,7 @@
           },
           "source": "s1_sample",
           "total_verses": 23,
-          "chapter_sha256": "fa0e2ed34b25",
+          "chapter_sha256": "300610c38bff",
           "sampled_verses": {
             "chapter_title": {
               "min": 88,
@@ -107664,7 +107736,7 @@
                 "spiritual_language": 87
               },
               "note": "colloquial করিগী/মচং ওইবদু; mild কল্পতরু/উমং pleonasm",
-              "sha256": "828f65d358f9"
+              "sha256": "3473db37ce3e"
             },
             "v1": {
               "min": 78,
@@ -107676,7 +107748,7 @@
                 "spiritual_language": 84
               },
               "note": "লম্নি for earth; সৃষ্টি-পালন-প্রলয় হৌরকই slightly loose",
-              "sha256": "d0ec8b0c5ece"
+              "sha256": "faace20deeff"
             },
             "v2": {
               "min": 79,
@@ -107688,7 +107760,7 @@
                 "spiritual_language": 85
               },
               "note": "হুন্দোকখ্রে slightly blunt; কপটনা য়ানশিন্নবা rough case",
-              "sha256": "47d8991b2ab7"
+              "sha256": "ae8a3bc81c4a"
             },
             "v3": {
               "min": 64,
@@ -107700,9 +107772,11 @@
                 "spiritual_language": 87
               },
               "note": "typo অহুম্বা instead of অথুম্বা (sweet)",
-              "sha256": "e99868d5941d"
+              "sha256": "b36ed73bbc6b"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 12
         },
         "ch02": {
           "status": "book_print_ready",
@@ -108384,7 +108458,7 @@
           }
         },
         "ch11": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 81.5,
@@ -108398,7 +108472,7 @@
           },
           "source": "s1_sample",
           "total_verses": 39,
-          "chapter_sha256": "384a54c17c89",
+          "chapter_sha256": "e3a441dc5f2a",
           "sampled_verses": {
             "v6": {
               "min": 90,
@@ -108434,7 +108508,7 @@
                 "spiritual_language": 84
               },
               "note": "Uses 'পীরা' (pain) instead of 'পীরাং' (tears) twice",
-              "sha256": "da3e78f1ba0f"
+              "sha256": "44557cd69c8c"
             },
             "v34": {
               "min": 82,
@@ -108446,9 +108520,11 @@
                 "spiritual_language": 85
               },
               "note": "Mildly flat 'মদুগী থবক্তগী পোত্থাখি' for uparataḥ",
-              "sha256": "86ead71e4033"
+              "sha256": "85c49a293a92"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 16
         },
         "ch12": {
           "status": "book_print_ready",
@@ -108609,7 +108685,7 @@
           }
         },
         "ch14": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 81.8,
@@ -108623,7 +108699,7 @@
           },
           "source": "s1_sample",
           "total_verses": 44,
-          "chapter_sha256": "375cdc746646",
+          "chapter_sha256": "846aa4d83864",
           "sampled_verses": {
             "v1": {
               "min": 83,
@@ -108635,7 +108711,7 @@
                 "spiritual_language": 89
               },
               "note": "Mildly plain 'মখা তাবা'; repeated 'পামখি'",
-              "sha256": "648565f0c91e"
+              "sha256": "8f8432311694"
             },
             "v13": {
               "min": 85,
@@ -108647,7 +108723,7 @@
                 "spiritual_language": 86
               },
               "note": "Slightly wordy calque for 'puruṣavyāghra'",
-              "sha256": "52c2ec8da9e8"
+              "sha256": "79f74f8c8b34"
             },
             "v20": {
               "min": 84,
@@ -108659,7 +108735,7 @@
                 "spiritual_language": 86
               },
               "note": "Mildly plain 'সহর' and 'খুদমশিং' diction",
-              "sha256": "5ed3766c026d"
+              "sha256": "c137b85297a2"
             },
             "v37": {
               "min": 88,
@@ -108671,7 +108747,7 @@
                 "spiritual_language": 92
               },
               "note": "Slightly modern 'মরু ওইবা' for mukhya",
-              "sha256": "b8988a8f0db0"
+              "sha256": "da91a5147014"
             },
             "v38": {
               "min": 69,
@@ -108683,9 +108759,11 @@
                 "spiritual_language": 86
               },
               "note": "Missing '-দা' or '-গী' case on 'মখোয়'",
-              "sha256": "3d4a4e38b479"
+              "sha256": "601bc7176f3e"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 16
         },
         "ch15": {
           "status": "pending_verify",
@@ -108848,7 +108926,7 @@
           }
         },
         "ch17": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 79.6,
@@ -108862,7 +108940,7 @@
           },
           "source": "s1_sample",
           "total_verses": 45,
-          "chapter_sha256": "5b6a58ca7ea1",
+          "chapter_sha256": "0035cf7cddbf",
           "sampled_verses": {
             "v3": {
               "min": 83,
@@ -108874,7 +108952,7 @@
                 "spiritual_language": 84
               },
               "note": "Unmarked 'শূদ্রনা'; mildly flat 'নুংঙাইতবা ফিভম'",
-              "sha256": "cfcef462a030"
+              "sha256": "3c2ced04a59a"
             },
             "v17": {
               "min": 85,
@@ -108886,7 +108964,7 @@
                 "spiritual_language": 85
               },
               "note": "Literal 'অকীবা লৈতবা পী' for 'অভয় পী'",
-              "sha256": "cc870127bb09"
+              "sha256": "ff813d1b1197"
             },
             "v19": {
               "min": 68,
@@ -108898,7 +108976,7 @@
                 "spiritual_language": 74
               },
               "note": "Vague 'মশাগী মওংনি' for svabhāva; choppy 'হায়'",
-              "sha256": "53cdf93d2b0a"
+              "sha256": "61a46bd6375e"
             },
             "v27": {
               "min": 70,
@@ -108910,7 +108988,7 @@
                 "spiritual_language": 84
               },
               "note": "Mixes indirect 'হায়রি মদুদি' with direct 'ঐবু'",
-              "sha256": "37c60cdec269"
+              "sha256": "b154df77f47e"
             },
             "v34": {
               "min": 92,
@@ -108924,7 +109002,9 @@
               "note": "",
               "sha256": "b6806e8c2fa1"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 17
         },
         "ch18": {
           "status": "pending_verify",
@@ -132007,7 +132087,7 @@
           }
         },
         "ch16": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 75.0,
@@ -132021,7 +132101,7 @@
           },
           "source": "s1_sample",
           "total_verses": 36,
-          "chapter_sha256": "14236a9f867d",
+          "chapter_sha256": "946a86eab3e2",
           "sampled_verses": {
             "v16": {
               "min": 68,
@@ -132033,7 +132113,7 @@
                 "spiritual_language": 70
               },
               "note": "flat 'काम कियो', 'तरीकां', 6x 'कर' calque",
-              "sha256": "5fa270797c40"
+              "sha256": "2c4eef421f6b"
             },
             "v20": {
               "min": 72,
@@ -132045,7 +132125,7 @@
                 "spiritual_language": 72
               },
               "note": "modern 'शोषण करसी', Urdu 'खुद', ambiguous 'कै'",
-              "sha256": "cd23214652b8"
+              "sha256": "c3b82bc8b6b3"
             },
             "v21": {
               "min": 74,
@@ -132057,7 +132137,7 @@
                 "spiritual_language": 74
               },
               "note": "modern 'संस्कृति रो सम्मान', 'दुरुपयोग', spoken 'रिया'",
-              "sha256": "98332a41ecfb"
+              "sha256": "29ff095e9559"
             },
             "v32": {
               "min": 86,
@@ -132069,12 +132149,14 @@
                 "spiritual_language": 92
               },
               "note": "Hindi-leaning 'छोड़ कर' and 'कर रही है'",
-              "sha256": "0454c1b3728c"
+              "sha256": "b4bbb9c02eb7"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 38
         },
         "ch17": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 79.2,
@@ -132088,7 +132170,7 @@
           },
           "source": "s1_sample",
           "total_verses": 45,
-          "chapter_sha256": "d35e3a61970f",
+          "chapter_sha256": "705ea7df9f59",
           "sampled_verses": {
             "v3": {
               "min": 82,
@@ -132100,7 +132182,7 @@
                 "spiritual_language": 85
               },
               "note": "casual 'मुंहडे', slight tautology 'दुर्बल अर दुबळी'",
-              "sha256": "26263be30c86"
+              "sha256": "80f397a22b79"
             },
             "v17": {
               "min": 85,
@@ -132112,7 +132194,7 @@
                 "spiritual_language": 91
               },
               "note": "'वां रे' before 'पांडवां', spaced 'श्री कृष्ण'",
-              "sha256": "7a264fb52fe1"
+              "sha256": "5768a249b135"
             },
             "v19": {
               "min": 68,
@@ -132124,7 +132206,7 @@
                 "spiritual_language": 68
               },
               "note": "dubious 'द्वैत ने नकारे' for vikalpavasanāḥ, 'खुद'",
-              "sha256": "d90393a0fc4b"
+              "sha256": "5a1d7a1c8795"
             },
             "v27": {
               "min": 73,
@@ -132136,7 +132218,7 @@
                 "spiritual_language": 73
               },
               "note": "modern 'शोषण', triple clipped 'र', 'रे प्रति'",
-              "sha256": "c1c3e7b3e59f"
+              "sha256": "243ef6268816"
             },
             "v34": {
               "min": 88,
@@ -132148,12 +132230,14 @@
                 "spiritual_language": 92
               },
               "note": "repeated 'पूज्या जावे/जायां', spaced 'श्री हरि'",
-              "sha256": "f32491796b48"
+              "sha256": "a40b1865364f"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 46
         },
         "ch18": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.4,
@@ -132167,7 +132251,7 @@
           },
           "source": "s1_sample",
           "total_verses": 50,
-          "chapter_sha256": "83fa764c6432",
+          "chapter_sha256": "98dedd81d2ff",
           "sampled_verses": {
             "v14": {
               "min": 87,
@@ -132179,7 +132263,7 @@
                 "spiritual_language": 94
               },
               "note": "missing '?' on rhetorical question, clipped 'र'",
-              "sha256": "bc8ca2710620"
+              "sha256": "e55b71712cc5"
             },
             "v16": {
               "min": 77,
@@ -132191,7 +132275,7 @@
                 "spiritual_language": 81
               },
               "note": "passive calque 'सूं कह्यो गयो', 'सहारे' flat",
-              "sha256": "0c650366696e"
+              "sha256": "c601375df389"
             },
             "v18": {
               "min": 67,
@@ -132203,7 +132287,7 @@
                 "spiritual_language": 67
               },
               "note": "mundane 'चाकरी', chatty 'बतळावण', Urdu 'हालांकि'",
-              "sha256": "67daf7e10cae"
+              "sha256": "cd4c0ce09894"
             },
             "v23": {
               "min": 75,
@@ -132215,7 +132299,7 @@
                 "spiritual_language": 75
               },
               "note": "triple 'मुजब', redundant 'आपरी खुद री', 'आसमान'",
-              "sha256": "bc1c12cf9707"
+              "sha256": "6ece1d489b77"
             },
             "v45": {
               "min": 81,
@@ -132227,9 +132311,11 @@
                 "spiritual_language": 81
               },
               "note": "mixed 'तथा', 'जुड्यो' spelling, flattens varṇasaṅkara",
-              "sha256": "e868476f2975"
+              "sha256": "bdf03b8210f0"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 52
         },
         "ch19": {
           "status": "book_print_ready",
@@ -136933,7 +137019,7 @@
       "summary": "Sindhi H1 is reverent and free of hard-ban leaks, but needs a targeted polish pass (1 must-change, 18 should-review) before publication: recurring issues are Perso-Arabic/Urdu-register terms (عالم، گناهه، فنا، تخليق، مطمئن), colloquial/flat wording (زال، سٺو، خواهش، بيڪار، ليٽي پيا), occasional grammar/spelling slips (دوي for دويه، ڀاسي ٿو، جيترو...تيئن), and Sanskrit sense slips (ch04:v5, ch06:v29, ch09:v42). | Generally accurate with no hard-ban violations, but needs devotional polish before p",
       "chapters": {
         "ch01": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 79.4,
@@ -136947,7 +137033,7 @@
           },
           "source": "s1_sample",
           "total_verses": 23,
-          "chapter_sha256": "8cb5e16d9830",
+          "chapter_sha256": "bd65ba914d3c",
           "sampled_verses": {
             "chapter_title": {
               "min": 85,
@@ -136959,7 +137045,7 @@
                 "spiritual_language": 88
               },
               "note": "Uses oblique اڌياءِ instead of nominative اڌياءُ",
-              "sha256": "bf62ce5c3e50"
+              "sha256": "0b7943edf108"
             },
             "chapter_intro": {
               "min": 78,
@@ -136971,7 +137057,7 @@
                 "spiritual_language": 80
               },
               "note": "اڌياءِ, جهنگ, repeated عزت سان slightly plain",
-              "sha256": "3fc103a86ac5"
+              "sha256": "189f6fc23307"
             },
             "v1": {
               "min": 66,
@@ -136983,7 +137069,7 @@
                 "spiritual_language": 72
               },
               "note": "روشني needs feminine ڀاسي ٿي; فنا Urdu-register",
-              "sha256": "52024bc10a03"
+              "sha256": "f8008884ba0a"
             },
             "v2": {
               "min": 78,
@@ -136995,7 +137081,7 @@
                 "spiritual_language": 80
               },
               "note": "لکيل/تعليم slightly flat; مضبوطيءَ سان heavy",
-              "sha256": "61dd5186566f"
+              "sha256": "95d292453b6a"
             },
             "v3": {
               "min": 90,
@@ -137007,12 +137093,14 @@
                 "spiritual_language": 92
               },
               "note": "",
-              "sha256": "aad736ab7548"
+              "sha256": "65a803fb981c"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 20
         },
         "ch02": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 78.2,
@@ -137026,7 +137114,7 @@
           },
           "source": "s1_sample",
           "total_verses": 34,
-          "chapter_sha256": "c1d8fcdbfb82",
+          "chapter_sha256": "11ab6c029d8d",
           "sampled_verses": {
             "v2": {
               "min": 85,
@@ -137038,7 +137126,7 @@
                 "spiritual_language": 91
               },
               "note": "چڪا هئا slightly modern Hindi-style perfective",
-              "sha256": "7f118bb76451"
+              "sha256": "7767b65d337f"
             },
             "v3": {
               "min": 82,
@@ -137050,7 +137138,7 @@
                 "spiritual_language": 86
               },
               "note": "تجربي slightly mundane for svānubhāvam",
-              "sha256": "1c2d25cc43ff"
+              "sha256": "5c09f4aba355"
             },
             "v23": {
               "min": 68,
@@ -137062,7 +137150,7 @@
                 "spiritual_language": 68
               },
               "note": "تخليق/فنا Urdu-register; prefer سرشٽي/پرليه",
-              "sha256": "35c429cd74c8"
+              "sha256": "31b9fb9c8b09"
             },
             "v24": {
               "min": 78,
@@ -137074,9 +137162,11 @@
                 "spiritual_language": 82
               },
               "note": "ڪم اچي ٿي and زمين slightly flat",
-              "sha256": "0d40c670fc44"
+              "sha256": "d353caa53665"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 33
         },
         "ch03": {
           "status": "publishable_polish",
@@ -137158,7 +137248,7 @@
           }
         },
         "ch04": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 80.2,
@@ -137172,7 +137262,7 @@
           },
           "source": "s1_sample",
           "total_verses": 33,
-          "chapter_sha256": "bd9daf7afc66",
+          "chapter_sha256": "12cd28b4ea43",
           "sampled_verses": {
             "v4": {
               "min": 90,
@@ -137184,7 +137274,7 @@
                 "spiritual_language": 92
               },
               "note": "",
-              "sha256": "9fe9be7fc0b7"
+              "sha256": "27852623fe48"
             },
             "v5": {
               "min": 50,
@@ -137196,7 +137286,7 @@
                 "spiritual_language": 50
               },
               "note": "Distorts 1.4.5: devīs were bathing, not dressed",
-              "sha256": "a7f30ce9bbdf"
+              "sha256": "bdffa24a5c29"
             },
             "v12": {
               "min": 91,
@@ -137208,7 +137298,7 @@
                 "spiritual_language": 92
               },
               "note": "",
-              "sha256": "b208bdbcfdad"
+              "sha256": "b7ecc9cd0ecb"
             },
             "v25": {
               "min": 90,
@@ -137222,10 +137312,12 @@
               "note": "",
               "sha256": "3873d80a349a"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 19
         },
         "ch05": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 78.2,
@@ -137239,7 +137331,7 @@
           },
           "source": "s1_sample",
           "total_verses": 40,
-          "chapter_sha256": "3692ddbed61a",
+          "chapter_sha256": "c7b82796d480",
           "sampled_verses": {
             "v10": {
               "min": 65,
@@ -137251,7 +137343,7 @@
                 "spiritual_language": 68
               },
               "note": "راند جي جاءِ weakens vāyasaṃ tīrtham metaphor",
-              "sha256": "6ece62f5415e"
+              "sha256": "dc8c684db2ac"
             },
             "v12": {
               "min": 82,
@@ -137263,7 +137355,7 @@
                 "spiritual_language": 84
               },
               "note": "فطرت and غرض slightly plain/Urdu-register",
-              "sha256": "41aa115492f4"
+              "sha256": "014b2643b39f"
             },
             "v16": {
               "min": 82,
@@ -137275,7 +137367,7 @@
                 "spiritual_language": 86
               },
               "note": "بيان ڪر slightly abrupt for bhavān darśaya",
-              "sha256": "2707463255cb"
+              "sha256": "cfadda2750fe"
             },
             "v40": {
               "min": 84,
@@ -137287,9 +137379,11 @@
                 "spiritual_language": 86
               },
               "note": "تمام وسيع and ستايا پيا وڃن slightly plain",
-              "sha256": "d8abcf7551fb"
+              "sha256": "b30f668da117"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 35
         },
         "ch06": {
           "status": "pending_verify",
@@ -137454,7 +137548,7 @@
           "hardened_verses": 36
         },
         "ch08": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 78.5,
@@ -137468,7 +137562,7 @@
           },
           "source": "s1_sample",
           "total_verses": 52,
-          "chapter_sha256": "9dc4573f5e79",
+          "chapter_sha256": "3d2b62d67d7f",
           "sampled_verses": {
             "v24": {
               "min": 80,
@@ -137480,7 +137574,7 @@
                 "spiritual_language": 84
               },
               "note": "درٻار/تڪليفن/جنگجوئن slightly plain vs classical terms",
-              "sha256": "5eb94ceda21f"
+              "sha256": "8da9e04686df"
             },
             "v27": {
               "min": 72,
@@ -137492,7 +137586,7 @@
                 "spiritual_language": 72
               },
               "note": "مطمئن Urdu-register for ātmārāma; مالڪ plain",
-              "sha256": "e74b1e745a08"
+              "sha256": "0e87987ecb48"
             },
             "v31": {
               "min": 78,
@@ -137504,7 +137598,7 @@
                 "spiritual_language": 80
               },
               "note": "گوالڻ rustic; حيران flattens vimohayati",
-              "sha256": "eef4397fc68d"
+              "sha256": "03ac77fcd3c4"
             },
             "v37": {
               "min": 91,
@@ -137516,7 +137610,7 @@
                 "spiritual_language": 94
               },
               "note": "",
-              "sha256": "747b16e75e0b"
+              "sha256": "1377522d594f"
             },
             "v43": {
               "min": 82,
@@ -137528,7 +137622,7 @@
                 "spiritual_language": 86
               },
               "note": "سردار and مالڪ slightly secular for titles",
-              "sha256": "d52df0cc9189"
+              "sha256": "b5013c96d7fc"
             },
             "v46": {
               "min": 68,
@@ -137540,9 +137634,11 @@
                 "spiritual_language": 68
               },
               "note": "سٺو اپديش far too flat for Kṛṣṇa",
-              "sha256": "718ef063a4f1"
+              "sha256": "3cead7b7cd21"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 36
         },
         "ch09": {
           "status": "pending_verify",
@@ -137827,7 +137923,7 @@
           }
         },
         "ch13": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 81.5,
@@ -137841,7 +137937,7 @@
           },
           "source": "s1_sample",
           "total_verses": 60,
-          "chapter_sha256": "3d40440d8c35",
+          "chapter_sha256": "29511e3e880c",
           "sampled_verses": {
             "v29": {
               "min": 89,
@@ -137853,7 +137949,7 @@
                 "spiritual_language": 90
               },
               "note": "\"ڳالهين\" mildly casual for Vidura's \"اپديش\"",
-              "sha256": "42ca5dd86da3"
+              "sha256": "57c47f450e47"
             },
             "v30": {
               "min": 82,
@@ -137865,7 +137961,7 @@
                 "spiritual_language": 84
               },
               "note": "\"فرمانبردار\" misses sādhvī; repeated \"خوشي\"",
-              "sha256": "9afccf435500"
+              "sha256": "19211482ce32"
             },
             "v31": {
               "min": 90,
@@ -137889,7 +137985,7 @@
                 "spiritual_language": 79
               },
               "note": "Abrupt \"ٽپو ڏئي ڇڏيو\"; modern \"رويي/انديشو\"",
-              "sha256": "420beacaf061"
+              "sha256": "477c2145ec13"
             },
             "v41": {
               "min": 68,
@@ -137901,7 +137997,7 @@
                 "spiritual_language": 88
               },
               "note": "Typos: \"شردا\"→\"شرڌا\", \"وندڻ\"→\"وندن\"",
-              "sha256": "d6eed06d21d6"
+              "sha256": "d0212bd34002"
             },
             "v54": {
               "min": 86,
@@ -137913,9 +138009,11 @@
                 "spiritual_language": 86
               },
               "note": "\"پاڪ/ذريعي/ضابطو\" modern; \"مڪت\" richer",
-              "sha256": "3b2172448ced"
+              "sha256": "10e7d48a5c21"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 38
         },
         "ch14": {
           "status": "publishable_polish",
@@ -138157,7 +138255,7 @@
           "hardened_verses": 38
         },
         "ch17": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.6,
@@ -138171,7 +138269,7 @@
           },
           "source": "s1_sample",
           "total_verses": 45,
-          "chapter_sha256": "c07c9aadfa29",
+          "chapter_sha256": "7f89c2f21cc5",
           "sampled_verses": {
             "v3": {
               "min": 87,
@@ -138183,7 +138281,7 @@
                 "spiritual_language": 89
               },
               "note": "\"سنهي\" mildly soft for kṣāmām",
-              "sha256": "6251339e449a"
+              "sha256": "9223e1cba728"
             },
             "v17": {
               "min": 74,
@@ -138195,7 +138293,7 @@
                 "spiritual_language": 74
               },
               "note": "\"قاصد\"→\"دوت\"; repeated \"تنهنجا لفظ\"",
-              "sha256": "b21d763dd1f7"
+              "sha256": "1e9cddbc6279"
             },
             "v19": {
               "min": 72,
@@ -138207,7 +138305,7 @@
                 "spiritual_language": 72
               },
               "note": "\"مفڪر/تقدير/اعلان\" non-devotional; loose vikalpa",
-              "sha256": "a04c06ba99b8"
+              "sha256": "dfd027501d8f"
             },
             "v27": {
               "min": 65,
@@ -138219,7 +138317,7 @@
                 "spiritual_language": 65
               },
               "note": "Jarring \"ماتم\"; Urduized \"پاڪدامن/بدبخت\"",
-              "sha256": "af3afb04d880"
+              "sha256": "02357b92a1f5"
             },
             "v34": {
               "min": 90,
@@ -138231,9 +138329,11 @@
                 "spiritual_language": 93
               },
               "note": "",
-              "sha256": "beaf1c4bcffe"
+              "sha256": "37eba51baff6"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 34
         },
         "ch18": {
           "status": "publishable_polish",
@@ -138470,7 +138570,7 @@
           }
         },
         "ch02": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 77.5,
@@ -138484,7 +138584,7 @@
           },
           "source": "s1_sample",
           "total_verses": 34,
-          "chapter_sha256": "432f153e32c0",
+          "chapter_sha256": "2379dcdfbf97",
           "sampled_verses": {
             "v2": {
               "min": 78,
@@ -138496,7 +138596,7 @@
                 "spiritual_language": 86
               },
               "note": "Missing ergative oblique on गोस्वामी; वक्त/जवाबु plain",
-              "sha256": "6e4f90c8fb44"
+              "sha256": "cc3087c8c6b9"
             },
             "v3": {
               "min": 80,
@@ -138508,7 +138608,7 @@
                 "spiritual_language": 81
               },
               "note": "बेमिसालु/रोशन Urdu-register; missing implosive marks",
-              "sha256": "fc27302e41ad"
+              "sha256": "887493349900"
             },
             "v23": {
               "min": 84,
@@ -138520,7 +138620,7 @@
                 "spiritual_language": 86
               },
               "note": "असली slightly colloquial; adds परे gloss",
-              "sha256": "8f7a18ac1c6f"
+              "sha256": "615e449c214b"
             },
             "v24": {
               "min": 68,
@@ -138532,9 +138632,11 @@
                 "spiritual_language": 68
               },
               "note": "4x बेहतर and इस्तेमालु flatten devotional tone",
-              "sha256": "ad4f576bf2c5"
+              "sha256": "49b876f0c3fc"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 34
         },
         "ch03": {
           "status": "book_print_ready",
@@ -139781,7 +139883,7 @@
           }
         },
         "ch19": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 79.0,
@@ -139795,7 +139897,7 @@
           },
           "source": "s1_sample",
           "total_verses": 40,
-          "chapter_sha256": "f1ff4edbf3d1",
+          "chapter_sha256": "8c43e3d166ed",
           "sampled_verses": {
             "v7": {
               "min": 76,
@@ -139807,7 +139909,7 @@
                 "spiritual_language": 80
               },
               "note": "भगवानु oblique; वरत/व्रतु mix; इरादो/कबूल plain",
-              "sha256": "b4426f2504b9"
+              "sha256": "e9d4b27034c9"
             },
             "v14": {
               "min": 87,
@@ -139819,7 +139921,7 @@
                 "spiritual_language": 89
               },
               "note": "Slightly plain जल्द; जुड़ियल/जड़ missing ॼ",
-              "sha256": "4e8573478ac9"
+              "sha256": "ff2879c8f3ec"
             },
             "v25": {
               "min": 66,
@@ -139831,7 +139933,7 @@
                 "spiritual_language": 70
               },
               "note": "खेंसि typo; पई आयो clash; heavy Urdu",
-              "sha256": "f3045e82a13c"
+              "sha256": "13da090edd52"
             },
             "v27": {
               "min": 87,
@@ -139843,9 +139945,11 @@
                 "spiritual_language": 87
               },
               "note": "Slightly plain चमक; कलहे/सींगारियल spelling",
-              "sha256": "90c75429d28e"
+              "sha256": "966be7f87662"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 41
         }
       }
     },
@@ -157962,7 +158066,7 @@
           "hardened_verses": 33
         },
         "ch07": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 75.3,
@@ -157976,7 +158080,7 @@
           },
           "source": "s1_sample",
           "total_verses": 58,
-          "chapter_sha256": "6ca56a767da1",
+          "chapter_sha256": "08c32cf10444",
           "sampled_verses": {
             "v6": {
               "min": 73,
@@ -157988,7 +158092,7 @@
                 "spiritual_language": 73
               },
               "note": "Non-honorific ಅಧೋಕ್ಷಜನ/ಭಗವಂತನ; ಗೊತ್ತಿಜ್ಜಿ slightly casual",
-              "sha256": "d624d2512012"
+              "sha256": "b5029345950e"
             },
             "v14": {
               "min": 86,
@@ -158000,7 +158104,7 @@
                 "spiritual_language": 86
               },
               "note": "ಜೆತ್ತುದಿನ aspect; ಕೆಲಸ plain; ದ್ರೋಣನ honorific",
-              "sha256": "2f43f788ec8a"
+              "sha256": "61ec50683823"
             },
             "v16": {
               "min": 83,
@@ -158012,7 +158116,7 @@
                 "spiritual_language": 84
               },
               "note": "Typo ಕನನ್ನಗ; ಅರ್ಜುನೆ ಪಂಡೆ lacks honorific",
-              "sha256": "e5b116d65fb8"
+              "sha256": "c9bf32e4d7cf"
             },
             "v17": {
               "min": 78,
@@ -158024,7 +158128,7 @@
                 "spiritual_language": 78
               },
               "note": "ಬುಡೆದಿ/ಗೆಳೆಯೆ/ಅರ್ಜುನೆ casual; ಹನುಮಂತನ/ಗುರುನ lack honorific",
-              "sha256": "68195352bb57"
+              "sha256": "99bd1e4d7175"
             },
             "v18": {
               "min": 68,
@@ -158036,7 +158140,7 @@
                 "spiritual_language": 68
               },
               "note": "Non-honorific ರುದ್ರನ, ಬ್ರಹ್ಮೆ ಬಲ್ತೆನೋ for deities",
-              "sha256": "6a40cf78b590"
+              "sha256": "0555c1db28f1"
             },
             "v29": {
               "min": 64,
@@ -158048,9 +158152,11 @@
                 "spiritual_language": 64
               },
               "note": "Non-honorific ಶ್ರೀ ಕೃಷ್ಣಗ್, ಭಗವಂತನ; ನೀರ್‌ಡ್ awkward",
-              "sha256": "2a1accc27067"
+              "sha256": "a5cf80ecea7c"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 53
         },
         "ch08": {
           "status": "book_print_ready",
@@ -158223,7 +158329,7 @@
           }
         },
         "ch10": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 79.5,
@@ -158237,7 +158343,7 @@
           },
           "source": "s1_sample",
           "total_verses": 36,
-          "chapter_sha256": "74bad77bfb28",
+          "chapter_sha256": "904f4c9aaf26",
           "sampled_verses": {
             "v1": {
               "min": 54,
@@ -158249,7 +158355,7 @@
                 "spiritual_language": 84
               },
               "note": "Causative ಅನುಭವಿಸಾವರೆ should be ಅನುಭವಿಸರೆ (enjoy)",
-              "sha256": "2e15170caf49"
+              "sha256": "1cd89e2c76c8"
             },
             "v3": {
               "min": 90,
@@ -158261,7 +158367,7 @@
                 "spiritual_language": 91
               },
               "note": "",
-              "sha256": "08750351634a"
+              "sha256": "b0c6a2b2ded8"
             },
             "v29": {
               "min": 83,
@@ -158273,7 +158379,7 @@
                 "spiritual_language": 84
               },
               "note": "ರುಕ್ಮಿಣಿ ಇಂಚಿನ stiff phrasing; ಭೌಮ ಅಸುರನ್ unjoined",
-              "sha256": "9bba44a654a2"
+              "sha256": "9636ad511133"
             },
             "v33": {
               "min": 91,
@@ -158287,10 +158393,12 @@
               "note": "",
               "sha256": "13427ff0c8ad"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 21
         },
         "ch11": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 3,
           "ch_avg": 80.8,
@@ -158304,7 +158412,7 @@
           },
           "source": "s1_sample",
           "total_verses": 39,
-          "chapter_sha256": "228e3a1f40e4",
+          "chapter_sha256": "909222002db4",
           "sampled_verses": {
             "v6": {
               "min": 91,
@@ -158340,7 +158448,7 @@
                 "spiritual_language": 86
               },
               "note": "Singular ತನ್ನ repeated for plural queens",
-              "sha256": "bce3e8876deb"
+              "sha256": "05ecd2c63979"
             },
             "v34": {
               "min": 70,
@@ -158352,9 +158460,11 @@
                 "spiritual_language": 86
               },
               "note": "Singular ತನ್ನ used for plural kings",
-              "sha256": "b1c8f32de6e6"
+              "sha256": "15e161ca0152"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 17
         },
         "ch12": {
           "status": "book_print_ready",
@@ -158837,7 +158947,7 @@
           }
         },
         "ch18": {
-          "status": "non_publishable",
+          "status": "pending_verify",
           "locked": false,
           "tier": 2,
           "ch_avg": 76.8,
@@ -158851,7 +158961,7 @@
           },
           "source": "s1_sample",
           "total_verses": 50,
-          "chapter_sha256": "c90afb0f944f",
+          "chapter_sha256": "40a615051e54",
           "sampled_verses": {
             "v14": {
               "min": 82,
@@ -158863,7 +158973,7 @@
                 "spiritual_language": 88
               },
               "note": "Kannada -ಅರೆ infinitive; modern ನೇತೃತ್ವೊದ",
-              "sha256": "ebb647b9732e"
+              "sha256": "b5dd2232f711"
             },
             "v16": {
               "min": 74,
@@ -158875,7 +158985,7 @@
                 "spiritual_language": 78
               },
               "note": "Flat ಬುದ್ಧಿ ಮಲ್ಲದಾದಿತ್ತ್ಂಡ್; bare ವ್ಯಾಸನ/ಶುಕದೇವ",
-              "sha256": "e2b6c0f7b13c"
+              "sha256": "326e7eaf496d"
             },
             "v18": {
               "min": 72,
@@ -158887,7 +158997,7 @@
                 "spiritual_language": 88
               },
               "note": "Singular ಆರೆನ್ for plural elders ಹಿರಿಯೆರೆನ",
-              "sha256": "82f1688df4b4"
+              "sha256": "60c1d1e7673c"
             },
             "v23": {
               "min": 68,
@@ -158899,7 +159009,7 @@
                 "spiritual_language": 80
               },
               "note": "Singular ಪಾರುಂಡು/ತನ್ನ for plurals; bare ಋಷಿಕುಲೆ",
-              "sha256": "8c00db470470"
+              "sha256": "a3b8b59a33e5"
             },
             "v45": {
               "min": 88,
@@ -158911,9 +159021,11 @@
                 "spiritual_language": 90
               },
               "note": "Slightly textbook ವರ್ಣೊಲೆನ್ ಮಿಶ್ರ ಮಲ್ಪುವೆರ್",
-              "sha256": "0f2a958c2727"
+              "sha256": "26e0474cf551"
             }
-          }
+          },
+          "hardened_at": "2026-12-30T17:31:26Z",
+          "hardened_verses": 45
         },
         "ch19": {
           "status": "book_print_ready",
