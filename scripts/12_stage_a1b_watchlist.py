@@ -24,6 +24,7 @@ TE_HARD_WATCHLIST = [
     ("ప్రేమోన్మాద", "Modern Telugu crime-news/stalker connotation; use ప్రేమపరవశం / దివ్యప్రేమ పారవశ్యం."),
     ("ఆమరణ నిరాహార దీక్ష", "Modern political hunger-strike jargon; use ప్రాయోపవేశం when Sanskrit has prāyopaviṣṭa."),
     ("నిరాహార దీక్ష", "Political protest jargon; verify against Sanskrit and prefer ఉపవాస వ్రతం or ప్రాయోపవేశం."),
+    ("మర్మస్థాన", "Anatomical/vulgar modern Telugu connotation; for Sanskrit marman (vital spot/heart), use హృదయం లోతుగా / అంతరంగాన్ని గాయపరిచే."),
 ]
 
 # Sanskrit IAST patterns for ritual water-sipping (ācamana), Prāyopaveśa, sense/mind vṛttis, sātvata, -maya

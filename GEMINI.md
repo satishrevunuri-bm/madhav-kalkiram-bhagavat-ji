@@ -137,10 +137,10 @@ Run after each completed Skandha (or 15-chapter checkpoint for Gates + local `gi
 
 ---
 
-## 6. Sk1–Sk6 Rollout Plan (Existing Golden EN: `Stage 2B Only → Stage 3`)
+## 6. Sk1–Sk6 Rollout Plan (`Sk5+`: Retire Stage 2B → Direct `Stage A1 + Expanded Stage G`)
 
-- **Skip Stage 1 (`1A / 1B / 1C`) on `Sk1–Sk6`:** Leave existing Golden `en_base.json` untouched across `Sk1–Sk6` (`138` chapters: Sk1=19, Sk2=10, Sk3=33, Sk4=31, Sk5=26, Sk6=19) to avoid over-correction and unnecessary 129-language diff churn.
-- **Execute:** Proceed Skandha-by-Skandha (`Sk1 → Sk2 → Sk3 → Sk4 → Sk5 → Sk6`) using **Section 4B (Stage 2B Optimized)** — or **Section 4A (Baseline)** as fallback — with Section 2 Swarm Guardrails (`15`-chapter checkpoints, `1` fresh chat window/Skandha, `5%` quota hard stop), followed by **Section 5 (Stage 3)**.
+- **Skip Stage 1 (`1A / 1B / 1C`) on `Sk1–Sk6`:** Leave existing Golden `en_base.json` untouched across `Sk1–Sk6` (`138` chapters: Sk1=19, Sk2=10, Sk3=33, Sk4=31, Sk5=26, Sk6=19) except for surgical `Stage A1` Book-Print fixes.
+- **Retire Stage 2B (`Sk5 Ch20+` and `Sk6–Sk12`):** Skip blind Stage 2B (which lacks a 4-axis scorecard and independent Gatekeeper and can introduce regressions). Proceed directly from `Stage 2A` → **Section 8 (`Stage A1` Automated EN/TE + `A1C` 128-Lang)** → **Section 8B (`Expanded Stage G1 → G5`, 14 Flagship Families: 10 Global + 4 Indian)** → **Section 5 (Stage 3)**. Stage 2B (Section 4) is retained as legacy/optional reference only.
 
 ---
 
@@ -171,7 +171,7 @@ Run after each completed Skandha (or 15-chapter checkpoint for Gates + local `gi
 
      4. Write valid JSON (`{"ch<C1>": {...}, "ch<C2>": {...}}`) to `<output_path>` via `write_file` and post `@coordinator [done]` with both chapter numbers and verse counts in the same turn. Do NOT run shell commands.
      ```
-3. **Stage 2B (Blind Native-Ear Polish):** Execute **Section 4B (Stage 2B Optimized)** — or **Section 4A (Baseline)** as fallback.
+3. **Stage A1 + Expanded Stage G (Replaces Stage 2B):** Execute **Section 8 (`Stage A1` Automated)** followed by **Section 8B (`Stage G1 → G5`, 14 Flagship Families)** — skipping Stage 2B.
 4. **Stage 3 (Verify & Publish):** Execute **Section 5**.
 
 ---
@@ -190,39 +190,45 @@ Run after each completed Skandha (or 15-chapter checkpoint for Gates + local `gi
     - **`PASS` (~88%)** → auto-approved.
     - **`FLAG` (~12%)** → **Auto-Refiner** rewrites ONLY flagged items using the Gatekeeper's exact objection (preserving the śloka fix while swapping heavy words for natural devotional Telugu; dropping pure nitpicks/drift).
   - **`Stage A1-AutoApply` (EN/TE Patch + Diff Queue):** Auto-applies all passing/refined fixes to `src/jsons/sk<S>/ch*/en_base.json` and `te_base.json`, verifies `03_run_quality_gates.py --skandha <S> --all-chapters --langs en,te --check-only` (`100% PASS`), and records pre-A1 → post-A1 deltas (`scope: all_128_non_en_te` or `spot_check_indian`) in `dist_audit/sk<S>/stage_a1/pending_129_stage_a1.json`.
-  - **`Stage A1-BookPrint` (Book-Printing Edition Auditor — `Gemini Helium (High)`, `1` ch/worker + `1` dedicated `chapter_title`/`chapter_intro` auditor):** Audits the freshly polished Skandha as a **Book-Printing Edition** and compiles **ONE** consolidated audit/review sheet (`dist_audit/sk<S>/stage_a1/sk<S>_book_print_review.md`) containing **ONLY `must_change` + `should_review`** (~2.5–3 items/ch; `minor` pedantry omitted), prefilled with `- **Proposed Fix (EN+129 / TE/IN):** Old → New`.
+  - **`Stage A1-BookPrint` (Book-Printing Edition Auditor — `Gemini Helium (High)`, `1` ch/worker + `1` dedicated `chapter_title`/`chapter_intro` auditor):** Audits the freshly polished Skandha as a **Book-Printing Edition** and compiles **ONE** consolidated audit/review sheet (`dist_audit/sk<S>/stage_a1/sk<S>_book_print_review.md`) containing **ONLY `must_change` + `should_review`** (~2.5–3 items/ch; `minor` pedantry omitted), prefilled with `- **Proposed Fix (EN+129 / TE/IN):** Old → New`. **Never edit `colophon_translation`** (canonical templates are enforced by Gate 12 / `11_apply_colophon_templates.py`).
   - **`Stage A1-Manual` / Automated Mode (`Sk3+`):**
-    - **Automated Mode (Default for `Sk3+`):** Auto-apply verified `A1-BookPrint` fixes (after a self-gatekeeper check on the 4 triggers + ban/Gate 6 rules) directly to `en_base.json` / `te_base.json`, preserve the full log in `dist_audit/sk<S>/stage_a1/sk<S>_book_print_review.md` for post-hoc human audit, and merge + deduplicate by `chXX:key` with `pending_129_stage_a1.json` (original pre-A1 `en_old` → final post-Book-Print `en_new`) into `dist_audit/sk<S>/stage_a1/pending_129_propagation.json` before `Stage A1C`.
+    - **Automated Mode (Default for `Sk3+`):** Auto-apply verified `A1-BookPrint` fixes (after a self-gatekeeper check on the 4 triggers + ban/Gate 6 rules, excluding `colophon_translation`) directly to `en_base.json` / `te_base.json`, preserve the full log in `dist_audit/sk<S>/stage_a1/sk<S>_book_print_review.md` for post-hoc human audit, and merge + deduplicate by `chXX:key` with `pending_129_stage_a1.json` (original pre-A1 `en_old` → final post-Book-Print `en_new`) into `dist_audit/sk<S>/stage_a1/pending_129_propagation.json` before `Stage A1C`.
     - **Manual Mode (Optional):** Pause for user review on `sk<S>_book_print_review.md` before applying and merging into `pending_129_propagation.json`.
   - **`Stage A1C` (Single-Wave 128-Lang Surgical Propagation + Stage 3):**
     1. **Bundle Prep (`0` tokens):** Run `python scripts/15_prepare_a1c_bundles.py --skandha <S> --include-gate9-bans` to build 128 compact single-file bundles in `dist_audit/sk<S>/stage_a1/propagation_in/<lang>.json` (language card minus UI chrome + all `mandatory_updates` + any per-language `gate9_ban_fixes` from `global_hard_bans`; `37` `indian_pure_native` languages also receive `optional_spot_checks` with EN + IAST + TE note).
-    2. **128-Worker Single Wave (`gemini-4-neon-medium`, ~1–2% weekly quota, ~2–3 min):** Launch all `128` workers simultaneously in 2 sharded groups — `a1c-in` (`37` Indian langs) and `a1c-gl` (`91` global non-Indian langs). Each worker reads ONLY its `propagation_in/<lang>.json`, never reads/touches `src/jsons/`, and writes a flat `{"chXX:key": "updated text"}` patch JSON to `dist_audit/sk<S>/stage_a1/propagation_out/<lang>.json`. **CRITICAL Gate 6 rule in global brief:** *For non-Latin scripts (`script_group == "non_indian_non_latin_iast"`), PRESERVE any existing `(IAST)` parenthetical anchor present in `current_text`; for Latin scripts, ZERO `()`.* (Guarantees 100% PASS on the first try with zero Gate 6 regressions.)
+    2. **128-Worker Single Wave (`gemini-4-neon-medium`, ~1–2% weekly quota, ~2–3 min):** Launch all `128` workers simultaneously in 2 sharded groups — `a1c-in` (`37` Indian langs) and `a1c-gl` (`91` global non-Indian langs). Each worker reads ONLY its `propagation_in/<lang>.json`, never reads/touches `src/jsons/`, and writes a flat `{"chXX:key": "updated text"}` patch JSON to `dist_audit/sk<S>/stage_a1/propagation_out/<lang>.json`. **CRITICAL rules in brief:** (a) Emit **every** key from `mandatory_updates` and `gate9_ban_fixes` (copy `"current"` unchanged if the target language already needs no edit — omitting a mandatory key causes `16_apply_a1c_patches.py` to reject the file); (b) For non-Latin scripts (`script_group == "non_indian_non_latin_iast"`), PRESERVE any existing `(IAST)` parenthetical anchor present in `current_text` (and add `(Bhagavān)` if `Bhagavān` is newly introduced); for Latin & Indian scripts, ZERO `()`.
     3. **Deterministic Validate, Merge & Stage 3 (`0` tokens):** Run `python scripts/16_apply_a1c_patches.py --skandha <S> --include-gate9-bans --apply` (uses Unicode combining-mark-aware word-boundary matching for `global_hard_bans`, formatting bans, and Indian Latin purity) → **Section 5 Stage 3** (`03_run_quality_gates.py --skandha <S> --all-chapters --all-langs`, `06_render_chapter_html.py --skandha <S> --all-langs`, `07_sync_to_app.py`, `09_generate_bhagavatam_data_ts.py`, local `git commit` in both repos).
     4. **Multi-Pass Support:** Both `15_prepare_a1c_bundles.py` and `16_apply_a1c_patches.py` support `--queue` and `--out-dir` (plus `--summary` on `16`) for secondary/follow-up passes.
 
-### 8B. Flagship Global Track — Automated 10-Family Pivot & Sibling Pipeline (`Stage G1 → G5`, Zero Manual Review)
+### 8B. Flagship Global & Indian Track — Automated 14-Family Pivot & Sibling Pipeline (`Stage G1 → G5`, Zero Manual Review)
 
-- **Scope:** Elevates all **91 non-Indian global languages** from Stage 2B (~17% Book-Print `publish`) to Book-Print quality (~75–85%+ `publish`, 0 `must_change`) without manual review, using **10 Flagship Family Pivots** mapped in `config/global_pivot_families.json` (`10` pivots → `81` siblings):
-  1. **Romance (`es`):** `ca, co, eo, fr, gl, ht, it, la, pt, ro` (`11`)
-  2. **Germanic & W/N Europe (`de`):** `af, cy, da, et, eu, fi, fy, ga, gd, hu, is, lb, nl, no, sv, yi` (`17`)
-  3. **Slavic, Baltic & E Europe (`ru`):** `be, bg, bs, cs, el, hr, hy, ka, lt, lv, mk, pl, sk, sl, sq, sr, uk` (`18`)
-  4. **Arabic, Semitic & Iranian (`ar`):** `am, ckb, fa, he, ku-Latn, mt, ps, tg` (`9`)
-  5. **Turkic & Mongolic (`tr`):** `az, kk, ky, mn, uz` (`6`)
-  6. **Austronesian / Nusantara (`id`):** `ceb, fil, haw, jv, mg, mi, ms, sm, su, tl` (`11`)
-  7. **Mainland SE Asia (`th`):** `hmn, lo, lus, my, vi` (`6`)
-  8. **Japanese & Korean (`ja`):** `ko` (`2`)
-  9. **Chinese (`zh`):** standalone flagship (`1`)
-  10. **Sub-Saharan African (`sw`):** `ha, ig, ny, sn, so, st, xh, yo, zu` (`10`)
+- **Scope:** Elevates **126 languages** (`91` non-Indian global + `35` non-Telugu Indian) to Book-Print quality (~75–95% `publish`, 0 `must_change`) without manual review or Stage 2B, using **14 Flagship Family Pivots** mapped in `config/global_pivot_families.json` (`14` pivots → `112` siblings; the remaining `4` languages — `en`, `te`, and Telugu's close siblings `kn, tcy` — are already covered by `Stage A1 + A1C`):
+  - **10 Global Families (`10` pivots → `81` siblings, `track: "global"`):**
+    1. **Romance (`es`):** `ca, co, eo, fr, gl, ht, it, la, pt, ro` (`11`)
+    2. **Germanic & W/N Europe (`de`):** `af, cy, da, et, eu, fi, fy, ga, gd, hu, is, lb, nl, no, sv, yi` (`17`)
+    3. **Slavic, Baltic & E Europe (`ru`):** `be, bg, bs, cs, el, hr, hy, ka, lt, lv, mk, pl, sk, sl, sq, sr, uk` (`18`)
+    4. **Arabic, Semitic & Iranian (`ar`):** `am, ckb, fa, he, ku-Latn, mt, ps, tg` (`9`)
+    5. **Turkic & Mongolic (`tr`):** `az, kk, ky, mn, uz` (`6`)
+    6. **Austronesian / Nusantara (`id`):** `ceb, fil, haw, jv, mg, mi, ms, sm, su, tl` (`11`)
+    7. **Mainland SE Asia (`th`):** `hmn, lo, lus, my, vi` (`6`)
+    8. **Japanese & Korean (`ja`):** `ko` (`2`)
+    9. **Chinese (`zh`):** standalone flagship (`1`)
+    10. **Sub-Saharan African (`sw`):** `ha, ig, ny, sn, so, st, xh, yo, zu` (`10`)
+  - **4 Indian Families (`4` pivots → `31` siblings, `track: "indian"`):**
+    11. **North & Central Indo-Aryan (`hi`):** `awa, bgc, bho, bra, doi, gbm, hne, kfy, ks, ks-deva, mag, mai, mwr, ne, pa, raj, sd, sd-deva, ur` (`20`)
+    12. **East Indian & Himalayan (`bn`):** `as, bo, brx, mni, new, or, sat` (`8`)
+    13. **West Indian, Konkan & Island (`mr`):** `gu, kok, sa, si` (`5`)
+    14. **Tamil & Malayalam (`ta`):** `ml` (`2`)
 - **Automated 5-Stage Loop (run per Skandha after Stage A1C):**
-  1. **`Stage G1` — Pivot A1A Scorecard (`Gemini Helium (High)`):** Scores `chapter_title`, `chapter_intro`, and all verses `v1..vN` for the 10 pivots on the 4 axes (`noun_term`, `verb_choice`, `case_connector`, `readability`), explicitly NOT penalizing required Gate 6 `(IAST)` anchors on non-Latin pivots (`ru, ar, th, ja, zh`). Output: `dist_audit/sk<S>/stage_g/scores/<pivot>_ch<CC>.json`.
-  2. **`Stage G2` — Pivot Fixer + Self-Gatekeeper (`Gemini Helium (High)`):** Rewrites every `min < 90` item (`must_change` + `should_review` + `minor`) for each pivot, self-checks the 4 Gatekeeper triggers (`heavy_word`, `meaning_drift`, `unnatural_compound`, `grammar_honorific_slip`), preserves all existing `(IAST)` anchors on non-Latin scripts, and obeys `global_hard_bans` + format bans. Output: `dist_audit/sk<S>/stage_g/fixed/<pivot>_ch<CC>.json`.
+  1. **`Stage G1` — Pivot A1A Scorecard (`Gemini Helium (High)`):** Scores `chapter_title`, `chapter_intro`, and all verses `v1..vN` for the 14 pivots on the 4 axes (`noun_term`, `verb_choice`, `case_connector`, `readability`), explicitly NOT penalizing required Gate 6 `(IAST)` anchors on non-Latin global pivots (`ru, ar, th, ja, zh`), and enforcing pure native script (zero Latin, zero `()`) on Indian pivots (`hi, bn, mr, ta`). Output: `dist_audit/sk<S>/stage_g/scores/<pivot>_ch<CC>.json`.
+  2. **`Stage G2` — Pivot Fixer + Self-Gatekeeper (`Gemini Helium (High)`):** Rewrites every `min < 90` item (`must_change` + `should_review` + `minor`) for each pivot, self-checks the 4 Gatekeeper triggers (`heavy_word`, `meaning_drift`, `unnatural_compound`, `grammar_honorific_slip`), preserves all existing `(IAST)` anchors on non-Latin global scripts, keeps Indian pivots 100% Latin-free & `()`-free, and obeys `global_hard_bans` + format bans. Output: `dist_audit/sk<S>/stage_g/fixed/<pivot>_ch<CC>.json`.
   3. **`Stage G3` — Independent Blind Book-Print Gatekeeper + Surgical Auto-Fix (`Gemini Helium (High)`):** Fresh blind auditor re-scores each pivot's fixed chapter and flags ONLY remaining `must_change` / `should_review` regressions (~0–3 items/ch); surgical auto-fixer resolves those items immediately, writes final verified pivot JSONs (`dist_audit/sk<S>/stage_g/final/<pivot>_ch<CC>.json`), AND saves structured gatekeeper findings to `dist_audit/sk<S>/stage_g/g3_audit/<pivot>_ch<CC>.json` (rolled up with G1 scorecards into `dist_audit/sk<S>/stage_g/sk<S>_global_audit_summary.md` for post-hoc audit).
-  4. **`Stage G4` — Family Sibling Propagation (`spot_check_family`, 81 workers on `gemini-4-neon-medium`):** `scripts/17_prepare_global_family_bundles.py` applies the 10 verified pivots and generates 81 compact sibling bundles (`dist_audit/sk<S>/stage_g/sibling_in/<lang>.json`) containing only verses where the family pivot changed (`en_text`, `pivot_note`, `current_text`, language card). Each sibling worker emits patches ONLY where its text shares the same register drift, EN calque, or grammar/honorific slip (preserving `(IAST)` anchors on non-Latin scripts).
+  4. **`Stage G4` — Family Sibling Propagation (`spot_check_family`, 112 workers on `gemini-4-neon-medium`):** `scripts/17_prepare_global_family_bundles.py` applies the 14 verified pivots and generates 112 compact sibling bundles (`dist_audit/sk<S>/stage_g/sibling_in/<lang>.json`; supports `--track all|global|indian`) containing high-impact (`min < 75`) pivot items (`en`, `pivot_note`, `current`, language card). Each sibling worker emits patches ONLY where its text shares the same register drift, EN calque, or grammar/honorific slip (preserving `(IAST)` anchors on non-Latin global scripts; zero Latin & zero `()` on Indian scripts).
   5. **`Stage G5` — Validate, Merge & Stage 3 (`0` tokens):** `scripts/18_apply_global_sibling_patches.py --skandha <S> --apply` → `03_run_quality_gates.py --skandha <S> --all-chapters --all-langs` (`100% PASS`) → `06_render_chapter_html.py` → `07_sync_to_app.py` → `09_generate_bhagavatam_data_ts.py` → local `git commit` in both repos.
-- **Large-Skandha Batching & Audit Preservation (`>15` chapters, e.g., `Sk3` 33 ch):**
+- **Large-Skandha Batching & Audit Preservation (`>15` chapters, e.g., `Sk5` 26 ch):**
   - Run **Phase A (`Stage A1` Automated EN/TE + `A1C` 128-lang)** first and make a local checkpoint commit before Phase B so all `en_base.json` fixes are baked in.
-  - Batch **Phase B (`G1 → G2 → G3`)** in **~10–11 chapter blocks (`100–110` workers/wave)** (e.g., `Ch01–Ch11`, `Ch12–Ch22`, `Ch23–Ch33` for `Sk3`) with a local checkpoint commit after each block.
-  - Split **Stage G4** (`81` sibling workers) into **2 chapter halves** (e.g., `Ch01–Ch17` and `Ch18–Ch33`) so each sibling bundle stays compact (`~120–200 KB`).
+  - Batch **Phase B (`G1 → G2 → G3`, 14 pivots)** in **~7–9 chapter blocks (`98–126` workers/wave)** (e.g., `Ch01–Ch09`, `Ch10–Ch18`, `Ch19–Ch26` for `Sk5` = `126, 126, 112` workers/wave) with a local checkpoint commit after each block.
+  - Split **Stage G4** (`112` sibling workers) into **2 chapter halves** (e.g., `Ch01–Ch13` and `Ch14–Ch26`) so each sibling bundle stays compact (`~30–120 KB`).
   - Always keep `scores/`, `g3_audit/`, `sk<S>_book_print_review.md`, and `sk<S>_global_audit_summary.md` on disk for later audit, and hard-stop cleanly at **5% remaining quota** at any block/stage boundary.
 - **Verbatim `Stage A1A` Worker Prompt (`LOCKED · TESTED`):**
   ```markdown

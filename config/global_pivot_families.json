@@ -1,65 +1,104 @@
 {
-  "description": "10 Flagship Global Pivot Families covering all 91 non-Indian languages (10 pivots + 81 siblings).",
+  "description": "14 Flagship Pivot Families (10 Global + 4 Indian) covering 126 languages (14 pivots + 112 siblings). Remaining 4 languages (en, te, and Telugu's close siblings kn/tcy) are covered by Stage A1 + A1C.",
+  "a1_covered_languages": ["en", "te", "kn", "tcy"],
   "families": [
     {
       "id": "romance",
+      "track": "global",
       "name": "Romance",
       "pivot": "es",
       "siblings": ["ca", "co", "eo", "fr", "gl", "ht", "it", "la", "pt", "ro"]
     },
     {
       "id": "germanic_wn_europe",
+      "track": "global",
       "name": "Germanic & Western/Northern Europe",
       "pivot": "de",
       "siblings": ["af", "cy", "da", "et", "eu", "fi", "fy", "ga", "gd", "hu", "is", "lb", "nl", "no", "sv", "yi"]
     },
     {
       "id": "slavic_baltic_e_europe",
+      "track": "global",
       "name": "Slavic, Baltic & Eastern Europe",
       "pivot": "ru",
       "siblings": ["be", "bg", "bs", "cs", "el", "hr", "hy", "ka", "lt", "lv", "mk", "pl", "sk", "sl", "sq", "sr", "uk"]
     },
     {
       "id": "arabic_semitic_iranian",
+      "track": "global",
       "name": "Arabic, Semitic & Iranian",
       "pivot": "ar",
       "siblings": ["am", "ckb", "fa", "he", "ku-Latn", "mt", "ps", "tg"]
     },
     {
       "id": "turkic_mongolic",
+      "track": "global",
       "name": "Turkic & Mongolic",
       "pivot": "tr",
       "siblings": ["az", "kk", "ky", "mn", "uz"]
     },
     {
       "id": "austronesian_nusantara",
+      "track": "global",
       "name": "Austronesian / Nusantara & Pacific",
       "pivot": "id",
       "siblings": ["ceb", "fil", "haw", "jv", "mg", "mi", "ms", "sm", "su", "tl"]
     },
     {
       "id": "mainland_se_asia",
+      "track": "global",
       "name": "Mainland Southeast Asia (Indosphere)",
       "pivot": "th",
       "siblings": ["hmn", "lo", "lus", "my", "vi"]
     },
     {
       "id": "japanese_korean",
+      "track": "global",
       "name": "Japanese & Korean",
       "pivot": "ja",
       "siblings": ["ko"]
     },
     {
       "id": "chinese",
+      "track": "global",
       "name": "Chinese",
       "pivot": "zh",
       "siblings": []
     },
     {
       "id": "sub_saharan_african",
+      "track": "global",
       "name": "Sub-Saharan African",
       "pivot": "sw",
       "siblings": ["ha", "ig", "ny", "sn", "so", "st", "xh", "yo", "zu"]
+    },
+    {
+      "id": "indo_aryan_north",
+      "track": "indian",
+      "name": "North & Central Indo-Aryan",
+      "pivot": "hi",
+      "siblings": ["awa", "bgc", "bho", "bra", "doi", "gbm", "hne", "kfy", "ks", "ks-deva", "mag", "mai", "mwr", "ne", "pa", "raj", "sd", "sd-deva", "ur"]
+    },
+    {
+      "id": "east_indian_himalayan",
+      "track": "indian",
+      "name": "East Indian & Himalayan",
+      "pivot": "bn",
+      "siblings": ["as", "bo", "brx", "mni", "new", "or", "sat"]
+    },
+    {
+      "id": "west_indian_konkan_island",
+      "track": "indian",
+      "name": "West Indian, Konkan & Island",
+      "pivot": "mr",
+      "siblings": ["gu", "kok", "sa", "si"]
+    },
+    {
+      "id": "tamil_malayalam",
+      "track": "indian",
+      "name": "Tamil & Malayalam (South Dravidian)",
+      "pivot": "ta",
+      "siblings": ["ml"]
     }
   ]
 }

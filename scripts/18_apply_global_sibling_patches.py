@@ -43,6 +43,8 @@ def check_text_bans(text: str, script_group: str, hard_bans: list[str]) -> list[
         errs.append("ellipsis")
     if script_group != "non_indian_non_latin_iast" and ("(" in text or ")" in text):
         errs.append("unpermitted_parens")
+    if script_group == "indian_pure_native" and re.search(r"[A-Za-z]", text):
+        errs.append("latin_in_indian")
     for ban in hard_bans:
         if _has_whole_word_ban(text, ban):
             errs.append(f"hard_ban:{ban}")
@@ -54,6 +56,7 @@ def main() -> None:
     parser.add_argument("--skandha", type=int, default=1)
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--langs", nargs="*")
+    parser.add_argument("--track", choices=["all", "global", "indian"], default="all")
     args = parser.parse_args()
 
     sk = f"sk{args.skandha}"
@@ -63,7 +66,8 @@ def main() -> None:
     out_dir = stage_g / "sibling_out"
 
     cfg = json.loads(FAMILIES_PATH.read_text(encoding="utf-8"))
-    all_sibs = [s for fam in cfg["families"] for s in fam["siblings"]]
+    families = [f for f in cfg["families"] if args.track == "all" or f.get("track", "global") == args.track]
+    all_sibs = [s for fam in families for s in fam["siblings"]]
     langs = args.langs if args.langs else all_sibs
 
     missing = []

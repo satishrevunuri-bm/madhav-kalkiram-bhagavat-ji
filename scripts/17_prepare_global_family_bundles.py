@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate/apply Flagship Global Pivot fixes (Stages G1-G3) and prepare 81 compact sibling bundles (Stage G4)."""
+"""Validate/apply Flagship Pivot fixes (Stages G1-G3, 10 Global + 4 Indian) and prepare compact sibling bundles (Stage G4)."""
 
 import argparse
 import json
@@ -43,6 +43,8 @@ def check_text_bans(text: str, script_group: str, hard_bans: list[str]) -> list[
         errs.append("ellipsis")
     if script_group != "non_indian_non_latin_iast" and ("(" in text or ")" in text):
         errs.append("unpermitted_parens")
+    if script_group == "indian_pure_native" and re.search(r"[A-Za-z]", text):
+        errs.append("latin_in_indian")
     for ban in hard_bans:
         if _has_whole_word_ban(text, ban):
             errs.append(f"hard_ban:{ban}")
@@ -61,6 +63,7 @@ def compact_card(card: dict) -> dict:
 
 def verify_config() -> None:
     cfg = json.loads(FAMILIES_PATH.read_text(encoding="utf-8"))
+    a1_covered = set(cfg.get("a1_covered_languages", ["en", "te", "kn", "tcy"]))
     pivots = []
     siblings = []
     for fam in cfg["families"]:
@@ -69,19 +72,13 @@ def verify_config() -> None:
     all_cfg = pivots + siblings
     dupes = [x for x in set(all_cfg) if all_cfg.count(x) > 1]
 
-    non_indian_cards = set()
-    for p in sorted(CARDS_DIR.glob("*.json")):
-        if p.stem in ("en", "te"):
-            continue
-        c = json.loads(p.read_text(encoding="utf-8"))
-        if c.get("script_group") != "indian_pure_native":
-            non_indian_cards.add(p.stem)
-
-    missing = sorted(non_indian_cards - set(all_cfg))
-    extra = sorted(set(all_cfg) - non_indian_cards)
-    print(f"Config verify: {len(cfg['families'])} families | {len(pivots)} pivots | {len(siblings)} siblings | total={len(all_cfg)}")
-    print(f"  dupes={dupes} | missing={missing} | extra={extra}")
-    if dupes or missing or extra:
+    expected_cards = {p.stem for p in sorted(CARDS_DIR.glob("*.json")) if p.stem not in a1_covered}
+    missing = sorted(expected_cards - set(all_cfg))
+    extra = sorted(set(all_cfg) - expected_cards)
+    overlap_a1 = sorted(set(all_cfg) & a1_covered)
+    print(f"Config verify: {len(cfg['families'])} families | {len(pivots)} pivots | {len(siblings)} siblings | total={len(all_cfg)} (+ {len(a1_covered)} Stage A1 = {len(all_cfg) + len(a1_covered)})")
+    print(f"  dupes={dupes} | missing={missing} | extra={extra} | overlap_a1={overlap_a1}")
+    if dupes or missing or extra or overlap_a1:
         raise SystemExit(1)
 
 
@@ -90,7 +87,8 @@ def main() -> None:
     parser.add_argument("--skandha", type=int, default=1)
     parser.add_argument("--verify-config", action="store_true")
     parser.add_argument("--apply-pivots", action="store_true", help="Validate & merge final/fixed pivot JSONs into src/jsons/sk<S>/")
-    parser.add_argument("--build-siblings", action="store_true", help="Build 81 compact sibling bundles in dist_audit/sk<S>/stage_g/sibling_in/")
+    parser.add_argument("--build-siblings", action="store_true", help="Build compact sibling bundles in dist_audit/sk<S>/stage_g/sibling_in/")
+    parser.add_argument("--track", choices=["all", "global", "indian"], default="all", help="Filter families by track (default: all)")
     args = parser.parse_args()
 
     if args.verify_config:
@@ -107,12 +105,13 @@ def main() -> None:
     sibling_in_dir = stage_g / "sibling_in"
 
     cfg = json.loads(FAMILIES_PATH.read_text(encoding="utf-8"))
+    families = [f for f in cfg["families"] if args.track == "all" or f.get("track", "global") == args.track]
     chapters = sorted(p.name for p in jsons_dir.iterdir() if p.is_dir() and p.name.startswith("ch"))
 
     # Track pivot changes per pivot: list of (ch, key, note)
     pivot_deltas: dict[str, list[dict]] = {}
 
-    for fam in cfg["families"]:
+    for fam in families:
         pivot = fam["pivot"]
         card = json.loads((CARDS_DIR / f"{pivot}.json").read_text(encoding="utf-8"))
         sg = card.get("script_group", "")
@@ -187,7 +186,7 @@ def main() -> None:
         # Collect high-impact (must_change + should_review, min < 75) items from scores/ per pivot
         # so sibling bundles stay compact (~20-70KB) and work even after pivots are applied.
         fam_spot_items: dict[str, list[dict]] = {}
-        for fam in cfg["families"]:
+        for fam in families:
             pivot = fam["pivot"]
             items = []
             for ch in chapters:
@@ -217,7 +216,7 @@ def main() -> None:
 
         total_bundles = 0
         sizes = []
-        for fam in cfg["families"]:
+        for fam in families:
             pivot = fam["pivot"]
             items = fam_spot_items.get(pivot, [])
             for sib in fam["siblings"]:
