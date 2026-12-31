@@ -389,7 +389,14 @@ def sync_skandha(sk: int, lang_meta: dict, a1_langs: set, g_pivots: set) -> dict
 
     # 5. Stage S3 Post-Hardening Verification
     if s_dir.exists():
-        v_dirs = [d for d in (s_dir / "verify_out", s_dir / "verify_h1_out", s_dir / "verify_h2_out") if d.exists()]
+        v_dirs = [
+            d for d in (
+                s_dir / "verify_out",
+                s_dir / "verify_h1_out",
+                s_dir / "verify_h2_out",
+                s_dir / "g_top20_w1_s3_out",
+            ) if d.exists()
+        ]
         if v_dirs:
             ingest_sample_dir(v_dirs, "s3_verify", overwrite_locked=True)
 
