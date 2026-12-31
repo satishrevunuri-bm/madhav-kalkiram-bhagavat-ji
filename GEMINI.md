@@ -32,6 +32,22 @@ These invariants apply to all Skandhas, chapters, Language Cards (`config/langua
   - **Verified Throughput (`Sk4 Ch15–Ch29`):** `129` simultaneous `gemini-4-neon-medium` workers achieved **0 `429` errors** across all `15` waves (`1,935` runs) at **~2.5–3.5 min/chapter** wall-clock time (~15 chapters per full 5-hour quota window).
   - **15-Chapter Checkpoint Rule (Stage 2B):** Pause every **15 chapters** (once all active workers finish and are `kill`ed), `kill` the swarm `monitor` (`swarm(action="kill", name="monitor")`) whenever a swarm job finishes or pauses so it does not keep firing on a timer, run `04b_apply_blind_native_ear.py` + `03_run_quality_gates.py`, make a **local `git commit`**, and wait for `/compact` (or open a fresh `/swarm` chat window) before resuming. Use **1 fresh chat window per Skandha**.
 
+### Fast Execution Playbook (One-Shot Python Orchestrators + Parallel LLM Waves)
+
+- **Root Cause of Slowdowns (Windows PowerShell Overhead):** On Windows, each `run_command` call pays a **~2–2.5 min sandbox/PowerShell startup overhead**, whereas Python itself executes in seconds (Sk1 `g_crit_w1` benchmarks: `23_apply_stage_s_hardening.py` `1.8s`, `741` quality gates `23.1s`, `S3` bundling `0.3s`, `21_sync_metrics_ledger.py` `4.8s`, `49` HTML renders `56.6s`, `07_sync_to_app.py` `6.8s`, both local `git commit`s `5.4s`). Spawning sequential helper LLM workers just to run shell commands compounds that overhead into 30–60+ minutes.
+- **One-Shot `.py` Orchestrator Rule (Zero Helper Shell Workers):**
+  - **NEVER** spawn LLM swarm workers (`wave-prep`, `apply-gate`, `s3-prep`, `sync-commit`) solely to run deterministic Python scripts or git commands.
+  - Chain deterministic steps into **one** `.py` orchestrator script (`subprocess.run(..., check=True)`) so you pay Windows shell startup **once per wave** instead of once per step, printing one concise summary at the end:
+    1. **Post-S2 Orchestrator:** `23_apply_stage_s_hardening.py --apply` → `03_run_quality_gates.py --check-only` → build `S3` input bundles (`25.2s` Python / `2m50s` wall-clock on Sk1 `g_crit_w1`).
+    2. **Wave Finalizer Orchestrator:** `21_sync_metrics_ledger.py` → incremental `06_render_chapter_html.py --langs <modified_langs>` → `07_sync_to_app.py` → local `git commit` in both repos (`74.0s` Python / `3m32s` wall-clock on Sk1).
+  - **CLI Flag Gotcha:** `03_run_quality_gates.py` uses `--chapter` (singular), not `--chapters`.
+- **Reserve Swarm Workers Strictly for Parallel `read_file` → `write_file` LLM Work:**
+  - Pure file-I/O workers run in parallel with zero shell overhead (Sk1 benchmarks: `11–45` `S2` workers in **`77–90s`**, `9–39` `S3` workers in **`60–110s`**).
+  - Batch review at the end of a wave: print and inspect **one** consolidated wave summary instead of reviewing micro-steps one by one.
+- **Incremental Rendering & Sync:** For targeted waves, pass `--langs <comma-separated modified langs>` to `06_render_chapter_html.py` (instead of `--all-langs`); `07_sync_to_app.py` automatically skips unchanged bundles.
+- **Asymmetric Model Split for Speed + Blind-Spot Protection:** Use `gemini-helium-medium` for bulk `S2` fixing (`$1.50/$7.50` per 1M vs `Neon` `$3.00/$15.00` per 1M) and `gemini-helium-high` for small-payload `S1`/`S3` scoring (~3–5 verses/ch). On Sk1, `4,877` fixed verses + `531+` verified items consumed only **~1% weekly quota**.
+- **Immediate Cleanup:** `kill` all finished workers and the `monitor` immediately upon wave completion or pause.
+
 ---
 
 ## 3. Golden EN Creation (`Stage 1A → 1B → 1C`)
