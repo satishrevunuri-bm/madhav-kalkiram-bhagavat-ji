@@ -40,18 +40,26 @@ def sync_html_files():
                 shutil.rmtree(stale_ch_dir, ignore_errors=True)
                 print(f"[CLEANED] Removed legacy directory: {stale_ch_dir}")
 
-    print(f"[INFO] Syncing {len(all_files)} files to {PUBLIC_BHAGAVATAM_DIR}...")
+    print(f"[INFO] Scanning {len(all_files)} files for incremental sync to {PUBLIC_BHAGAVATAM_DIR}...")
     PUBLIC_BHAGAVATAM_DIR.mkdir(parents=True, exist_ok=True)
 
     synced_count = 0
+    skipped_count = 0
     for src_file in all_files:
         rel_path = src_file.relative_to(DIST_DIR)
         dest_file = PUBLIC_BHAGAVATAM_DIR / rel_path
         dest_file.parent.mkdir(parents=True, exist_ok=True)
+        if (
+            dest_file.exists()
+            and dest_file.stat().st_size == src_file.stat().st_size
+            and dest_file.read_bytes() == src_file.read_bytes()
+        ):
+            skipped_count += 1
+            continue
         shutil.copy2(src_file, dest_file)
         synced_count += 1
 
-    print(f"[SUCCESS] {synced_count} files synced to {PUBLIC_BHAGAVATAM_DIR} successfully!")
+    print(f"[SUCCESS] Synced {synced_count} updated files ({skipped_count} unchanged skipped) to {PUBLIC_BHAGAVATAM_DIR}!")
 
 
 if __name__ == "__main__":

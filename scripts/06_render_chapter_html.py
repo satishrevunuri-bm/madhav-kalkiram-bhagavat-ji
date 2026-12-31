@@ -355,13 +355,16 @@ def generate_manifest():
     print(f"[SUCCESS] Wrote manifest: {manifest_path} ({len(cantos)} canto(s))")
 
 
-def render_all_languages(skandha: int):
+def render_all_languages(skandha: int, only_langs: list[str] | None = None):
     ch01_dir = JSONS_DIR / f"sk{skandha}" / "ch01"
     if not ch01_dir.exists():
         print(f"[ERROR] Directory not found: {ch01_dir}")
         return
 
-    json_files = sorted(ch01_dir.glob("*_base.json"))
+    if only_langs:
+        json_files = [ch01_dir / f"{code}_base.json" for code in only_langs if (ch01_dir / f"{code}_base.json").exists()]
+    else:
+        json_files = sorted(ch01_dir.glob("*_base.json"))
     print(f"[INFO] Rendering Canto {skandha} bundles for {len(json_files)} languages...")
     env = Environment(loader=FileSystemLoader(str(TEMPLATES_DIR)), autoescape=False)
 
@@ -374,7 +377,7 @@ def render_all_languages(skandha: int):
         ok, out_file = render_canto(skandha, lang_code, env)
         if ok and out_file:
             count += 1
-            if count % 25 == 0 or lang_code in ("en", "te", "hi", "sa", "mni", "zh"):
+            if only_langs or count % 25 == 0 or lang_code in ("en", "te", "hi", "sa", "mni", "zh"):
                 print(f"[SUCCESS] Rendered ({count}/{len(json_files)}): {out_file.name} ({out_file.stat().st_size:,} bytes)")
 
     generate_manifest()
@@ -386,12 +389,16 @@ if __name__ == "__main__":
     parser.add_argument("--skandha", type=int, default=1, help="Skandha number (1-12)")
     parser.add_argument("--chapter", type=int, default=0, help="Optional chapter hint (renders full Skandha Canto bundle)")
     parser.add_argument("--lang", type=str, default="en", help="Language code (e.g. en, te, hi, es)")
+    parser.add_argument("--langs", type=str, default="", help="Comma-separated language codes to render (incremental)")
     parser.add_argument("--all-langs", action="store_true", help="Render all available language JSONs for this Skandha")
 
     args = parser.parse_args()
     if args.chapter:
         print(f"[INFO] Note: Bundling all available chapters of Skandha {args.skandha} into Canto HTML (--chapter {args.chapter} included).")
-    if args.all_langs:
+    if args.langs:
+        lang_list = [x.strip() for x in args.langs.split(",") if x.strip()]
+        render_all_languages(args.skandha, only_langs=lang_list)
+    elif args.all_langs:
         render_all_languages(args.skandha)
     else:
         env = Environment(loader=FileSystemLoader(str(TEMPLATES_DIR)), autoescape=False)
