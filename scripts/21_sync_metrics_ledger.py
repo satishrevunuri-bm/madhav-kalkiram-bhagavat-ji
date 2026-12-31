@@ -270,7 +270,7 @@ def sync_skandha(sk: int, lang_meta: dict, a1_langs: set, g_pivots: set) -> dict
     # 3. Stage S1 Sample Audit & Stage S3 Verify ingestion
     def ingest_sample_dir(out_dirs: list[Path], source_tag: str, overwrite_locked: bool = False):
         for lang in all_langs:
-            ch_items = defaultdict(list)
+            ch_items: dict[str, dict[str, tuple]] = defaultdict(dict)
             summaries = []
             for od in out_dirs:
                 p = od / f"{lang}.json"
@@ -293,7 +293,8 @@ def sync_skandha(sk: int, lang_meta: dict, a1_langs: set, g_pivots: set) -> dict
                     m, axes = extract_min_and_axes(it)
                     if m is None:
                         continue
-                    ch_items[ch].append((vid, m, axes, str(it.get("note", "")).strip()))
+                    # Latest wave score wins per (ch, vid) — never double-count stale historical scores
+                    ch_items[ch][vid] = (vid, m, axes, str(it.get("note", "")).strip())
 
             if not ch_items:
                 continue
@@ -302,7 +303,8 @@ def sync_skandha(sk: int, lang_meta: dict, a1_langs: set, g_pivots: set) -> dict
                 ledger["languages"][lang]["summary"] = " | ".join(summaries)[:500]
 
             all_mins = []
-            for ch, items in ch_items.items():
+            for ch, vid_map in ch_items.items():
+                items = sorted(vid_map.values(), key=lambda x: int(x[0][1:]) if x[0].startswith("v") and x[0][1:].isdigit() else 9999)
                 cur = ledger["languages"][lang]["chapters"][ch]
                 # Do not downgrade a Stage G3/A1 verified pivot unless explicitly requested
                 if cur.get("source") in ("stage_a1_verified", "stage_g3_verified") and not overwrite_locked:
@@ -394,7 +396,18 @@ def sync_skandha(sk: int, lang_meta: dict, a1_langs: set, g_pivots: set) -> dict
             s_dir / "verify_h1_out",
             s_dir / "verify_h2_out",
         ]
-        s3_wave_dirs = sorted(p for p in s_dir.glob("*_s3_out") if p.is_dir())
+        wave_order = {
+            "in_all_w1_s3_out": 10,
+            "g_top20_w1_s3_out": 20,
+            "g_crit_w1_s3_out": 30,
+            "g_next100_w1_s3_out": 40,
+            "g_final_w1_s3_out": 50,
+            "g_final_z_patch_s3_out": 60,
+        }
+        s3_wave_dirs = sorted(
+            (p for p in s_dir.glob("*_s3_out") if p.is_dir()),
+            key=lambda p: (wave_order.get(p.name, 100), p.name),
+        )
         v_dirs = [d for d in base_v_dirs if d.exists()] + s3_wave_dirs
         if v_dirs:
             ingest_sample_dir(v_dirs, "s3_verify", overwrite_locked=True)
