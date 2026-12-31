@@ -1,6 +1,6 @@
 {
   "skandha": 1,
-  "updated_at": "2026-12-31T06:47:50Z",
+  "updated_at": "2026-12-31T07:05:31Z",
   "chapters": [
     "ch01",
     "ch02",
@@ -138203,7 +138203,7 @@
       "track": "indian",
       "family_id": "indo_aryan_north",
       "role": "sibling",
-      "lang_avg": 89.6,
+      "lang_avg": 90.4,
       "summary": "Overall strong, reverent Sindhi translation with zero global_hard_bans, zero Latin/parenthetical leaks, and consistently authentic honorifics and 1sg/3pl verb morphology. Chapters 2 through 8 are largely book-print-ready, featuring accurate Sindhi implosives (ॻ, ॼ, ॾ, ॿ), rich idiomatic diction, and elevated devotional tone. The main remaining defects are clustered in ch01, ch09, and ch10: systematic omission of Sindhi implosives, four nominative 'भगवानु' forms used before postpositions, short '",
       "chapters": {
         "ch01": {
@@ -139028,69 +139028,69 @@
           }
         },
         "ch12": {
-          "status": "non_publishable",
-          "locked": false,
-          "tier": 2,
-          "ch_avg": 77.8,
-          "ch_min": 68,
+          "status": "book_print_ready",
+          "locked": true,
+          "tier": 0,
+          "ch_avg": 92.5,
+          "ch_min": 92,
           "axis_avgs": {
-            "noun_term": 81.2,
-            "verb_choice": 83.5,
-            "case_connector": 86.5,
-            "readability": 83.5,
-            "spiritual_language": 82.5
+            "noun_term": 93.0,
+            "verb_choice": 94.0,
+            "case_connector": 93.5,
+            "readability": 92.8,
+            "spiritual_language": 94.2
           },
           "source": "s3_verify",
           "total_verses": 36,
-          "chapter_sha256": "42cf9aaed5a2",
+          "chapter_sha256": "b155d95682f3",
           "sampled_verses": {
             "v6": {
-              "min": 85,
+              "min": 93,
               "axes": {
-                "noun_term": 85,
-                "verb_choice": 92,
-                "case_connector": 92,
-                "readability": 86,
-                "spiritual_language": 88
+                "noun_term": 93,
+                "verb_choice": 94,
+                "case_connector": 94,
+                "readability": 93,
+                "spiritual_language": 94
               },
-              "note": "Precomposed nukta ड़ (U+095C) in अहिड़नि (inconsistent with decomposed ड़ elsewhere); mild secular loans शै/खुशी/सिवाइ.",
-              "sha256": "0e91e2ef5aa2"
+              "note": "",
+              "sha256": "c127ed2da5ae"
             },
             "v9": {
-              "min": 68,
+              "min": 92,
               "axes": {
-                "noun_term": 82,
-                "verb_choice": 68,
-                "case_connector": 78,
-                "readability": 80,
-                "spiritual_language": 76
+                "noun_term": 93,
+                "verb_choice": 94,
+                "case_connector": 93,
+                "readability": 92,
+                "spiritual_language": 95
               },
-              "note": "Casual singular pronouns/verbs (संदसि, हुइसि, रहियो हो) for Lord Viṣṇu; precomposed nuktas ड़/ढ़/फ़; Persian/Arabic loans तरफ़, शानदार and Hindi-leaning बार बार.",
-              "sha256": "728b187ba14f"
+              "note": "",
+              "sha256": "b771ebb23b2f"
             },
             "v20": {
-              "min": 84,
+              "min": 93,
               "axes": {
-                "noun_term": 84,
-                "verb_choice": 90,
-                "case_connector": 90,
-                "readability": 86,
-                "spiritual_language": 88
+                "noun_term": 94,
+                "verb_choice": 94,
+                "case_connector": 94,
+                "readability": 93,
+                "spiritual_language": 94
               },
-              "note": "Arabic loan मशहूर (prefer प्रसिद्ध/विख्यात) and precomposed nukta ड़ (U+095C) inconsistent with rest of file.",
-              "sha256": "aad8e15a3f98"
+              "note": "",
+              "sha256": "6071492e6b9b"
             },
             "v32": {
-              "min": 74,
+              "min": 92,
               "axes": {
-                "noun_term": 74,
-                "verb_choice": 84,
-                "case_connector": 86,
-                "readability": 82,
-                "spiritual_language": 78
+                "noun_term": 92,
+                "verb_choice": 94,
+                "case_connector": 93,
+                "readability": 93,
+                "spiritual_language": 94
               },
-              "note": "Cluster of 5 Urdu/Persian/Arabic secular loans in one verse (उम्मीद, सिवाइ, वसीलो, ज़रूरी with nukta ज़, हासिल).",
-              "sha256": "fbe86289c8f8"
+              "note": "",
+              "sha256": "6d8e81a48eb0"
             }
           }
         },
